@@ -9,7 +9,9 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 from common import canonical_url, hamming, jaccard, simhash64, to_bj  # noqa: E402
+from cluster import actions_compatible, detect_actions  # noqa: E402
 from dedupe import check_layers  # noqa: E402
+from fetch import parse_xuangutong_api  # noqa: E402
 
 
 # 入口
@@ -30,6 +32,19 @@ class TestCore(unittest.TestCase):
         index = {"urls": set(), "titles": [("标题A", None, "", "x")], "semantic": []}
         article = {"id": "y", "url": "https://a.cn/2", "title": "完全不同标题", "body": ""}
         self.assertEqual(check_layers(article, index, [], {"title_jaccard": 0.78, "simhash_hamming": 3, "semantic_similarity": 0.85})[0], None)
+
+    def test_xuangutong_api_parser(self):
+        payload = [{"Id": "1", "Title": "某公司获得大额订单", "Summary": "摘要内容", "CreatedAt": 1796214300,
+                    "Stocks": [{"Name": "某公司"}], "BkjInfoArr": [{"Name": "算力"}]}]
+        rows = parse_xuangutong_api(payload, {"id": "x", "url": "https://xuangutong.com.cn/jihui"})
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["stocks"], ["某公司"])
+        self.assertEqual(rows[0]["plates"], ["算力"])
+        self.assertTrue(rows[0]["body"])
+
+    def test_action_conflict_blocks_merge(self):
+        self.assertFalse(actions_compatible(detect_actions("收购资产"), detect_actions("被收购")))
+        self.assertTrue(actions_compatible(detect_actions("发布新品"), detect_actions("发布新品")))
 
     def test_feed_xml(self):
         for name in ("main.xml", "updates.xml"):

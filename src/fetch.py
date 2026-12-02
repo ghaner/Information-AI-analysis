@@ -43,6 +43,8 @@ def fetch_all():
 
 # 代码
 def fetch_source(source, settings):
+    if source.get("type") == "xuangutong" and source.get("endpoint"):
+        return fetch_xuangutong_api(source, settings)
     request = urllib.request.Request(source["url"], headers={
         "User-Agent": settings["user_agent"],
         "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
@@ -56,6 +58,29 @@ def fetch_source(source, settings):
     rows = parser(content, source)
     articles = [normalize(row, source) for row in rows]
     return articles, "OK"
+
+
+def fetch_xuangutong_api(source, settings):
+    """选股通 JSON API 优先；失败时回退旧 HTML 解析并标注降级。"""
+    api = settings["xgt_api"]
+    path_name = api["endpoints"].get(source.get("endpoint"), api["endpoints"]["latest"])
+    headers = {"User-Agent": settings["user_agent"], "Accept-Language": "zh-CN,zh;q=0.9"}
+    headers.update(api.get("headers", {}))
+    request = urllib.request.Request(api["base_url"].rstrip("/") + path_name, headers=headers)
+    try:
+        with urllib.request.urlopen(request, timeout=settings["timeout_seconds"]) as response:
+            payload = json.loads(response.read().decode("utf-8", "replace"))
+        rows = parse_xuangutong_api(payload, source)
+        return [normalize(row, source) for row in rows], "OK(API)"
+    except (urllib.error.URLError, ValueError, json.JSONDecodeError):
+        request = urllib.request.Request(source["url"], headers={
+            "User-Agent": settings["user_agent"],
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+        })
+        with urllib.request.urlopen(request, timeout=settings["timeout_seconds"]) as response:
+            content = response.read().decode("utf-8", "replace")
+        rows = parse_xuangutong(content, source)
+        return [normalize(row, source) for row in rows], "OK(HTML_FALLBACK)"
 
 
 def is_fresh(article, watermark, settings):
@@ -94,6 +119,8 @@ def normalize(row, source):
         "title": clean_text(row.get("title", "")),
         "body": clean_text(row.get("body", "")),
         "image": row.get("image", ""),
+        "stocks": row.get("stocks", []),
+        "plates": row.get("plates", []),
         "published_at": to_bj(row.get("published_at")),
         "pub_conf": row.get("pub_conf", 0.7),
         "first_seen_at": now_bj(),
@@ -164,6 +191,34 @@ def parse_cls(content, source):
             "image": item.get("article_img", ""),
             "published_at": item.get("article_time"),
             "pub_conf": 0.95,
+        })
+    return rows
+
+
+def parse_xuangutong_api(payload, source):
+    """把选股通 API 条目归一为统一 article 行。"""
+    data = payload if isinstance(payload, list) else (payload.get("data") or [])
+    rows = []
+    for item in data:
+        if not isinstance(item, dict):
+            continue
+        item_id = item.get("Id") or item.get("id")
+        title = clean_text(item.get("Title") or item.get("title"))
+        if not item_id or not title:
+            continue
+        stocks = [s.get("Name") for s in (item.get("Stocks") or []) if isinstance(s, dict) and s.get("Name")]
+        plates = [b.get("Name") for b in (item.get("BkjInfoArr") or []) if isinstance(b, dict) and b.get("Name")]
+        image = clean_text(item.get("Image") or "")
+        rows.append({
+            "title": title,
+            "body": clean_text(item.get("Summary") or ""),
+            "link": "https://xuangutong.com.cn/article/" + str(item_id),
+            "original_link": "https://xuangutong.com.cn/article/" + str(item_id),
+            "image": image,
+            "published_at": item.get("CreatedAt"),
+            "pub_conf": 0.95,
+            "stocks": stocks,
+            "plates": plates,
         })
     return rows
 

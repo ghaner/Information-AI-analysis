@@ -30,6 +30,7 @@ REFERENCES = [
     "《RSS新闻去重与事件追踪方法论》. Markdown, 本地文件, F:\\Informatics\\新闻分析.",
     "Thysrael. Horizon. GitHub, github.com/Thysrael/Horizon.",
     "SANSAN0. TrendRadar. GitHub, github.com/SANSAN0/TRENDRADAR.",
+    "信息AI分析. 本地代码库, F:\\Informatics\\新闻分析\\信息AI分析（去重、聚类、分类与规则分析方法论参考）.",
 ]
 
 
@@ -53,7 +54,7 @@ table{{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0}} td,th{
 section{{background:#1e2128;border-radius:10px;padding:14px 18px;margin:12px 0}}
 </style></head><body><h1>信息 AI 分析代码库 · 交付报告</h1>
 <p class="note">生成时间 {esc(now_bj())}（北京时间） · 运行模式 {esc(stats.get('mode', 'unknown'))}</p>
-<h2>结论</h2><section><p>代码库已在真实数据上端到端跑通：采集 {stats.get('fetched', 0)} 条 → 去重后 {stats.get('after_dedupe', 0)} 条 → 形成 {stats.get('events', len(events))} 个事件时间轴 → 生成 main / updates 双 Feed。当前无 LLM 密钥，分析由规则引擎完成；配置密钥后自动切换 OpenAI 兼容深度分析，WorkBuddy 定时任务每日 08:00 再做语义精修。</p></section>
+<h2>结论</h2><section><p>代码库已在真实数据上端到端跑通：采集 {stats.get('fetched', 0)} 条 → 去重后 {stats.get('after_dedupe', 0)} 条 → 形成 {stats.get('events', len(events))} 个事件时间轴 → 生成 main / updates 双 Feed。选股通已切换 JSON API 采集；事件聚类按实体重叠、动作兼容、时间窗与相似度四条件判同，A 股影响先判可传导性再列板块个股。当前无 LLM 密钥，分析由规则引擎完成；配置密钥后自动切换 OpenAI 兼容深度分析，WorkBuddy 定时任务每日 08:00 再做语义精修。</p></section>
 <h2>用户要求逐项对照</h2><table><tr><th>步骤</th><th>要求</th><th>落地位置</th><th>状态</th></tr>{checks}</table>
 <h2>真实运行数据</h2><section><p>抓取 {stats.get('fetched', 0)} 条 · 去重 {stats.get('deduped', 0)} 条 · 保留 {stats.get('after_dedupe', 0)} 条 · 事件 {stats.get('events', 0)} 个 · 主 Feed {stats.get('feed', {}).get('main_items', 0)} 条 · 更新流 {stats.get('feed', {}).get('update_items', 0)} 条</p>
 <p>分析引擎分布：{esc(stats.get('analysis_engines', {}))}</p></section>
@@ -61,7 +62,7 @@ section{{background:#1e2128;border-radius:10px;padding:14px 18px;margin:12px 0}}
 <h2>Feed 校验</h2><table><tr><th>项目</th><th>结果</th></tr>{validation}</table>
 {publish_html}
 <h2>手动操作步骤</h2><ol>{steps}</ol>
-<h2>已知限制</h2><ul><li>选股通两个页面匿名只能读侧栏热文，主列表有登录墙；源配置已标注 degraded。</li><li>buzzing 站点体积大，偶发超时；采集器已实现串行重试与水位线增量。</li><li>规则引擎不生成社会舆论、专业解读与推演，相关字段标注「待 WorkBuddy LLM 精修」。</li><li>百度热搜条目无可靠发布时间，用 first_seen 与跨轮次去重共同控制重复。</li></ul>
+<h2>已知限制</h2><ul><li>选股通已改用 JSON API（latest / rank/1），可读取摘要、个股、板块与精确时间；API 异常时才回退 HTML 并标注降级。</li><li>buzzing 站点体积大，偶发超时；采集器已实现串行重试与水位线增量。</li><li>规则引擎不生成社会舆论、专业解读与推演，相关字段标注「待 WorkBuddy LLM 精修」。</li><li>百度热搜条目无可靠发布时间，用 first_seen 与跨轮次去重共同控制重复。</li></ul>
 <h2>参考方法论（MLA）</h2><ol>{refs}</ol></body></html>"""
     target = path("report_dir") / "交付报告.html"
     target.write_text(report, encoding="utf-8")

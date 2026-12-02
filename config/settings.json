@@ -5,7 +5,21 @@
     "max_workers": 8,
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (Chrome/131.0.0.0) Safari/537.36",
     "lookback_hours_first_run": 168,
-    "watermark_fallback_hours": 6
+    "watermark_fallback_hours": 6,
+    "xgt_api": {
+      "base_url": "https://api.xuangubao.com.cn",
+      "endpoints": {
+        "latest": "/api/pc/original/msg/latest",
+        "rank1": "/api/pc/original/msg/rank/1",
+        "rank2": "/api/pc/original/msg/rank/2"
+      },
+      "headers": {
+        "Referer": "https://xuangutong.com.cn/",
+        "X-Appgo-Platform": "device=pc",
+        "X-Track-Info": "{\"AppId\":\"com.xuangutong.web\",\"AppVersion\":\"1.0.0\"}",
+        "Accept": "application/json, text/plain, */*"
+      }
+    }
   },
   "dedupe": {
     "title_jaccard": 0.78,

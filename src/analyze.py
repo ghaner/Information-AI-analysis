@@ -37,11 +37,15 @@ def analyze(article):
 
 # 代码
 def classify(article):
+    """保守判别：行情/公告词汇优先判新闻；科研频道也要有研究要素才判科研。"""
+    text = article.get("title", "") + " " + article.get("body", "")[:1500]
+    research_hits = sum(1 for word in RESEARCH_HINTS if word in text)
+    market_hits = sum(1 for word in ("涨停", "跌停", "收盘", "成交额", "股价", "公告", "回购", "增持", "中标") if word in text)
+    if market_hits >= 2:
+        return "news"
     if article.get("kind_hint") == "research":
-        return "research"
-    text = article.get("title", "") + " " + article.get("body", "")
-    hits = sum(1 for word in RESEARCH_HINTS if word in text)
-    return "research" if hits >= 2 else "news"
+        return "research" if research_hits >= 2 else "news"
+    return "research" if research_hits >= 3 else "news"
 
 
 def rule_analyze(article, kind):
@@ -69,15 +73,20 @@ def news_rule(article):
     how = [s for s in re.split(r'[。！？\n]', text) if any(k in s for k in ("通过", "表示", "宣布", "计划", "将", "启动"))]
     quotes = re.findall(r'[「“]([^」”]{6,120})[」”]', text)
     watchlist = cfg("settings.json")["analysis"]["a_share_watchlist"]
-    stocks = [name for name in watchlist if name in text]
-    sectors = [name for key, name in SECTOR_MAP.items() if key in text]
+    reported_stocks = [str(name) for name in article.get("stocks", []) if name]
+    stocks = list(dict.fromkeys(reported_stocks + [name for name in watchlist if name in text]))
+    plates = [str(name) for name in article.get("plates", []) if name]
+    sectors = list(dict.fromkeys([name for key, name in SECTOR_MAP.items() if key in text] + plates))
     a_share_hit = any(word in text for word in A_SHARE_HINTS) or bool(stocks)
+    applicable = bool(stocks or sectors or a_share_hit)
     a_share = {
-        "sectors": sectors[:5],
-        "stocks": stocks[:5],
-        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据" if a_share_hit else "",
+        "applicable": applicable,
+        "reason": "报道直接标注 A 股个股/板块" if reported_stocks or plates else ("文本命中市场词汇，存在情绪层面传导" if a_share_hit else "无可核查的 A 股业务映射，不构成可交易影响"),
+        "sectors": sectors[:5] if applicable else [],
+        "stocks": stocks[:5] if applicable else [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据" if applicable else "",
         "observed_move": "",
-        "market_note": "以上为事件影响分析，不构成投资建议" if a_share_hit else "与 A 股无可核查关联，未硬凑标的",
+        "market_note": "以上为事件影响分析，不构成投资建议" if applicable else "与 A 股无可核查关联，未硬凑标的",
     }
     return {
         "five_w_one_h": {"who": who[:5] or ["未证实"], "what": article["title"], "when": article["published_at"], "where": where[:5] or ["未标注"], "why": why[:2] or ["未证实"], "how": how[:2] or ["未证实"]},
@@ -86,7 +95,7 @@ def news_rule(article):
         "professional_interpretation": [{"text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修", "source": ""}],
         "related_research": [],
         "impact": {"direct": article["title"][:120], "indirect": "待 LLM 精修", "scope": where[:3] or ["未标注"], "a_share": a_share},
-        "source_analysis": {"first_source": article["source_name"], "original_links": [article.get("original_link") or article["link"]], "cross_checks": [], "reliability": "tier" + str(article.get("tier", 3))},
+        "source_analysis": {"first_source": article["source_name"], "source_type": "公共媒体/平台" if article.get("tier", 3) <= 2 else "聚合/热榜", "original_links": [article.get("original_link") or article["link"]], "cross_checks": [], "reliability": "tier" + str(article.get("tier", 3))},
         "forecast": "待跟踪（规则引擎不生成推演）",
         "event_anchor": {"subject": who[0] if who else article["title"][:12], "keywords": list(dict.fromkeys(extract_entities(text) + stocks + where[:2])), "start_hint": article["published_at"]},
         "delta": [{"kind": "claim", "text": article["title"], "happened_at": article["published_at"], "reported_at": article["published_at"], "source": article["link"]}],

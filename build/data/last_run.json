@@ -1,7 +1,13 @@
 {
-  "started_at": "2026-12-02T21:23:56+08:00",
+  "started_at": "2026-12-02T21:33:50+08:00",
   "mode": "local",
   "sources": [
+    {
+      "id": "baidu_internation",
+      "status": "OK",
+      "raw": 27,
+      "fresh": 27
+    },
     {
       "id": "baidu_finance",
       "status": "OK",
@@ -15,22 +21,22 @@
       "fresh": 51
     },
     {
-      "id": "baidu_internation",
-      "status": "OK",
-      "raw": 27,
-      "fresh": 27
-    },
-    {
-      "id": "xuangutong_jingxuan",
-      "status": "OK",
+      "id": "xuangutong_jihui",
+      "status": "OK(API)",
       "raw": 10,
-      "fresh": 1
+      "fresh": 10
     },
     {
       "id": "cls_1151",
       "status": "OK",
       "raw": 20,
       "fresh": 1
+    },
+    {
+      "id": "xuangutong_jingxuan",
+      "status": "OK(API)",
+      "raw": 4,
+      "fresh": 4
     },
     {
       "id": "cls_1141",
@@ -43,12 +49,6 @@
       "status": "OK",
       "raw": 20,
       "fresh": 3
-    },
-    {
-      "id": "xuangutong_jihui",
-      "status": "OK",
-      "raw": 9,
-      "fresh": 2
     },
     {
       "id": "cls_1160",
@@ -69,47 +69,47 @@
       "fresh": 1
     },
     {
-      "id": "buzzing_sciencealert",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 3
-    },
-    {
       "id": "buzzing_nature",
       "status": "OK",
       "raw": 300,
       "fresh": 4
     },
     {
-      "id": "buzzing_livescience",
+      "id": "buzzing_news",
       "status": "OK",
       "raw": 300,
-      "fresh": 5
+      "fresh": 8
     },
     {
       "id": "buzzing_finance",
-      "status": "OK(retry)",
+      "status": "OK",
       "raw": 300,
-      "fresh": 10
+      "fresh": 6
     },
     {
-      "id": "buzzing_news",
-      "status": "OK(retry)",
-      "raw": 300,
-      "fresh": 8
+      "id": "buzzing_sciencealert",
+      "status": "FAIL:URLError:<urlopen error _ssl.c:1015: The handshake operation timed out>;RETRY_FAIL:URLError",
+      "raw": 0,
+      "fresh": 0
+    },
+    {
+      "id": "buzzing_livescience",
+      "status": "FAIL:URLError:<urlopen error _ssl.c:1015: The handshake operation timed out>;RETRY_FAIL:TimeoutError",
+      "raw": 0,
+      "fresh": 0
     }
   ],
-  "fetched": 149,
-  "after_dedupe": 10,
-  "deduped": 139,
+  "fetched": 148,
+  "after_dedupe": 12,
+  "deduped": 136,
   "analysis_engines": {
-    "rule": 10
+    "rule": 12
   },
-  "events": 141,
-  "touched": 10,
+  "events": 153,
+  "touched": 12,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-02T21:26:46+08:00"
+  "finished_at": "2026-12-02T21:42:52+08:00"
 }

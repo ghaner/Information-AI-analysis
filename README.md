@@ -19,6 +19,12 @@
 2. 手动分步：`python src/pipeline.py --mode local`、`python src/report.py`、`python src/publish.py`。
 3. 单元测试：`python test/test_core.py`。
 
+## 信息源与分析方法
+
+- 选股通两源走 JSON API：`config/settings.json` 的 `fetch.xgt_api` 配 base_url、请求头与端点；`config/sources.json` 用 `endpoint` 选 `latest` / `rank1` / `rank2`；API 异常时回退 HTML 并标注 `OK(HTML_FALLBACK)`。
+- 事件聚类采用参考库四条件：实体锚点重叠、时间窗、动作不冲突、标题相似/包含，共享关键数字作为强信号。
+- 新闻影响先写一般影响，再判断 A 股是否有可核查传导路径；不适用时 `a_share.applicable=false` 且板块个股留空。
+
 ## 分析引擎
 
 - 默认 `auto`：`config/llm.json` 的 `openai_compatible.enabled=true`，但无密钥时自动降级规则引擎。
@@ -37,7 +43,7 @@
 
 ## 已知限制
 
-- 选股通匿名仅可读侧栏热文，主列表有登录墙；配置已标注 `degraded`。
+- 选股通改用 JSON API（`api.xuangubao.com.cn`，`latest` / `rank/1`），可拿到标题、摘要、个股、板块与精确发布时间；API 失败时回退 HTML 并在源状态标注 `OK(HTML_FALLBACK)`。
 - buzzing 站点偶发超时，采集器会串行重试一次。
 - 百度热搜无可靠发布时间，按 first_seen + 跨轮次去重控制重复。
 - 规则引擎不生成社会舆论、专业解读与推演，字段标注「待 WorkBuddy LLM 精修」。
