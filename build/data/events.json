@@ -6,7 +6,7 @@
       "kind": "news",
       "status": "open",
       "created_at": "2026-12-02T21:13:49+08:00",
-      "updated_at": "2026-12-02T21:17:52+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
       "keywords": [
         "中国",
         "美国"
@@ -249,6 +249,13 @@
           "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a02e58187eb984f73823cce15bef77407928c235/",
           "source": "Buzzing·财经",
           "published_at": "2026-12-02T14:16:57+08:00"
+        },
+        {
+          "id": "21caf6968ed5",
+          "title": "国产取暖小家电在西班牙火了",
+          "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86",
+          "source": "百度热搜·国际",
+          "published_at": "2026-12-02T21:23:57+08:00"
         }
       ],
       "facts": [
@@ -557,6 +564,15 @@
           "reported_at": "2026-12-02T21:13:49+08:00",
           "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E7%9A%84%E7%BC%98%E5%88%86",
           "first_seen": "2026-12-02T21:17:51+08:00"
+        },
+        {
+          "id": "75a2b2793d5f",
+          "kind": "claim",
+          "text": "国产取暖小家电在西班牙火了",
+          "happened_at": "2026-12-02T21:23:57+08:00",
+          "reported_at": "2026-12-02T21:23:57+08:00",
+          "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86",
+          "first_seen": "2026-12-02T21:26:46+08:00"
         }
       ],
       "analysis": {
@@ -564,13 +580,14 @@
           "who": [
             "未证实"
           ],
-          "what": "17. 黄仁勋承认英伟达芯片被走私到中国 - Financial Times",
-          "when": "2026-12-02T14:16:57+08:00",
+          "what": "国产取暖小家电在西班牙火了",
+          "when": "2026-12-02T21:23:57+08:00",
           "where": [
             "中国"
           ],
           "why": [
-            "未证实"
+            "国产取暖小家电在西班牙火了 近期，中国制造的取暖小家电在西班牙黑色星期五促销季受到消费者青睐",
+            "因当地民众面临生活成本压力，消费趋于谨慎，中国取暖产品凭借好用、灵活、价格亲民及主打局部取暖的优势受到欢迎"
           ],
           "how": [
             "未证实"
@@ -596,72 +613,59 @@
         ],
         "related_research": [],
         "impact": {
-          "direct": "17. 黄仁勋承认英伟达芯片被走私到中国 - Financial Times",
+          "direct": "国产取暖小家电在西班牙火了",
           "indirect": "待 LLM 精修",
           "scope": [
             "中国"
           ],
           "a_share": {
-            "sectors": [
-              "半导体"
-            ],
-            "stocks": [
-              "英伟达"
-            ],
-            "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+            "sectors": [],
+            "stocks": [],
+            "price_effect": "",
             "observed_move": "",
-            "market_note": "以上为事件影响分析，不构成投资建议"
+            "market_note": "与 A 股无可核查关联，未硬凑标的"
           }
         },
         "source_analysis": {
-          "first_source": "Buzzing·财经",
+          "first_source": "百度热搜·国际",
           "original_links": [
-            "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+            "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86"
           ],
           "cross_checks": [],
           "reliability": "tier2"
         },
         "forecast": "待跟踪（规则引擎不生成推演）",
         "event_anchor": {
-          "subject": "17. 黄仁勋承认英伟达",
+          "subject": "国产取暖小家电在西班牙火",
           "keywords": [
-            "Times",
-            "smuggled",
-            "admits",
-            "Financial",
-            "英伟达",
-            "into",
-            "China",
-            "were",
-            "www",
-            "Jensen",
-            "Nvidia",
-            "Huang",
-            "com",
-            "chips",
             "中国"
           ],
-          "start_hint": "2026-12-02T14:16:57+08:00"
+          "start_hint": "2026-12-02T21:23:57+08:00"
         },
         "delta": [
           {
             "kind": "claim",
-            "text": "17. 黄仁勋承认英伟达芯片被走私到中国 - Financial Times",
-            "happened_at": "2026-12-02T14:16:57+08:00",
-            "reported_at": "2026-12-02T14:16:57+08:00",
-            "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a02e58187eb984f73823cce15bef77407928c235/"
+            "text": "国产取暖小家电在西班牙火了",
+            "happened_at": "2026-12-02T21:23:57+08:00",
+            "reported_at": "2026-12-02T21:23:57+08:00",
+            "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86"
           }
         ],
         "analysis_engine": "rule",
-        "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
         "kind": "news",
-        "article_id": "e8c6011407a0"
+        "article_id": "21caf6968ed5"
       },
       "versions": [
         {
           "at": "2026-12-02T21:17:52+08:00",
           "articles": 34,
           "facts": 34
+        },
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 35,
+          "facts": 35
         }
       ]
     },
@@ -1709,7 +1713,7 @@
       "kind": "news",
       "status": "open",
       "created_at": "2026-12-02T21:13:49+08:00",
-      "updated_at": "2026-12-02T21:17:52+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
       "keywords": [
         "巴菲特"
       ],
@@ -1811,6 +1815,13 @@
           "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__13466b61a35fac8a0e1307849403b89a5e2cf09c/",
           "source": "Buzzing·财经",
           "published_at": "2026-12-02T15:59:47+08:00"
+        },
+        {
+          "id": "04435305d526",
+          "title": "1. 沃伦·巴菲特逝世：格雷格·阿贝尔、蒂姆·库克等人纷纷致敬，悼念“奥马哈先知” - Yahoo Finance",
+          "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__f38759dfc26f6ff306467ba5505043646ee42740/",
+          "source": "Buzzing·财经",
+          "published_at": "2026-12-02T21:10:51+08:00"
         }
       ],
       "facts": [
@@ -1822,6 +1833,15 @@
           "reported_at": "2026-12-02T15:59:47+08:00",
           "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__13466b61a35fac8a0e1307849403b89a5e2cf09c/",
           "first_seen": "2026-12-02T21:17:52+08:00"
+        },
+        {
+          "id": "2ad36049ed4e",
+          "kind": "claim",
+          "text": "1. 沃伦·巴菲特逝世：格雷格·阿贝尔、蒂姆·库克等人纷纷致敬，悼念“奥马哈先知” - Yahoo Finance",
+          "happened_at": "2026-12-02T21:10:51+08:00",
+          "reported_at": "2026-12-02T21:10:51+08:00",
+          "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__f38759dfc26f6ff306467ba5505043646ee42740/",
+          "first_seen": "2026-12-02T21:26:46+08:00"
         },
         {
           "id": "0af2d87d304b",
@@ -1946,8 +1966,8 @@
           "who": [
             "未证实"
           ],
-          "what": "14. 投资者、亿万富翁慈善家沃伦·巴菲特去世，享年96岁 - Euronews.com",
-          "when": "2026-12-02T15:59:47+08:00",
+          "what": "1. 沃伦·巴菲特逝世：格雷格·阿贝尔、蒂姆·库克等人纷纷致敬，悼念“奥马哈先知” - Yahoo Finance",
+          "when": "2026-12-02T21:10:51+08:00",
           "where": [
             "未标注"
           ],
@@ -1978,7 +1998,7 @@
         ],
         "related_research": [],
         "impact": {
-          "direct": "14. 投资者、亿万富翁慈善家沃伦·巴菲特去世，享年96岁 - Euronews.com",
+          "direct": "1. 沃伦·巴菲特逝世：格雷格·阿贝尔、蒂姆·库克等人纷纷致敬，悼念“奥马哈先知” - Yahoo Finance",
           "indirect": "待 LLM 精修",
           "scope": [
             "未标注"
@@ -1994,49 +2014,64 @@
         "source_analysis": {
           "first_source": "Buzzing·财经",
           "original_links": [
-            "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96"
+            "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-131051908.html"
           ],
           "cross_checks": [],
           "reliability": "tier2"
         },
         "forecast": "待跟踪（规则引擎不生成推演）",
         "event_anchor": {
-          "subject": "14. 投资者、亿万富翁",
+          "subject": "1. 沃伦·巴菲特逝世：",
           "keywords": [
-            "巴菲特",
-            "Warren",
-            "Investor",
-            "Buffett",
-            "philanthropist",
-            "www",
-            "euronews",
-            "Euronews",
+            "Tributes",
+            "Yahoo",
+            "the",
             "and",
+            "yahoo",
+            "mourning",
+            "Cook",
+            "Greg",
+            "others",
+            "Warren",
+            "finance",
             "com",
+            "巴菲特",
+            "Omaha",
+            "from",
+            "Abel",
             "dies",
-            "billionaire"
+            "Tim",
+            "Finance",
+            "Buffett",
+            "pour",
+            "Oracle"
           ],
-          "start_hint": "2026-12-02T15:59:47+08:00"
+          "start_hint": "2026-12-02T21:10:51+08:00"
         },
         "delta": [
           {
             "kind": "claim",
-            "text": "14. 投资者、亿万富翁慈善家沃伦·巴菲特去世，享年96岁 - Euronews.com",
-            "happened_at": "2026-12-02T15:59:47+08:00",
-            "reported_at": "2026-12-02T15:59:47+08:00",
-            "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__13466b61a35fac8a0e1307849403b89a5e2cf09c/"
+            "text": "1. 沃伦·巴菲特逝世：格雷格·阿贝尔、蒂姆·库克等人纷纷致敬，悼念“奥马哈先知” - Yahoo Finance",
+            "happened_at": "2026-12-02T21:10:51+08:00",
+            "reported_at": "2026-12-02T21:10:51+08:00",
+            "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__f38759dfc26f6ff306467ba5505043646ee42740/"
           }
         ],
         "analysis_engine": "rule",
-        "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
         "kind": "news",
-        "article_id": "8083f90cf6dc"
+        "article_id": "04435305d526"
       },
       "versions": [
         {
           "at": "2026-12-02T21:17:52+08:00",
           "articles": 14,
           "facts": 14
+        },
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 15,
+          "facts": 15
         }
       ]
     },
@@ -15017,7 +15052,826 @@
           "facts": 3
         }
       ]
+    },
+    {
+      "uid": "E-2a55d4578cf8",
+      "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+      "kind": "news",
+      "status": "open",
+      "created_at": "2026-12-02T21:23:57+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [],
+      "articles": [
+        {
+          "id": "2a55d4578cf8",
+          "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+          "link": "https://www.baidu.com/s?wd=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4",
+          "source": "百度热搜·财经",
+          "published_at": "2026-12-02T21:23:57+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "22f6b87e87ac",
+          "kind": "claim",
+          "text": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+          "happened_at": "2026-12-02T21:23:57+08:00",
+          "reported_at": "2026-12-02T21:23:57+08:00",
+          "source": "https://www.baidu.com/s?wd=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "five_w_one_h": {
+          "who": [
+            "未证实"
+          ],
+          "what": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+          "when": "2026-12-02T21:23:57+08:00",
+          "where": [
+            "未标注"
+          ],
+          "why": [
+            "未证实"
+          ],
+          "how": [
+            "未证实"
+          ]
+        },
+        "stakeholder_voices": [
+          {
+            "text": "未检索到相关方发言",
+            "source": ""
+          }
+        ],
+        "social_commentary": [
+          {
+            "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "professional_interpretation": [
+          {
+            "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "related_research": [],
+        "impact": {
+          "direct": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+          "indirect": "待 LLM 精修",
+          "scope": [
+            "未标注"
+          ],
+          "a_share": {
+            "sectors": [],
+            "stocks": [],
+            "price_effect": "",
+            "observed_move": "",
+            "market_note": "与 A 股无可核查关联，未硬凑标的"
+          }
+        },
+        "source_analysis": {
+          "first_source": "百度热搜·财经",
+          "original_links": [
+            "https://www.baidu.com/s?wd=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4"
+          ],
+          "cross_checks": [],
+          "reliability": "tier2"
+        },
+        "forecast": "待跟踪（规则引擎不生成推演）",
+        "event_anchor": {
+          "subject": "50亿“诈骗”案宣判 金",
+          "keywords": [],
+          "start_hint": "2026-12-02T21:23:57+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+            "happened_at": "2026-12-02T21:23:57+08:00",
+            "reported_at": "2026-12-02T21:23:57+08:00",
+            "source": "https://www.baidu.com/s?wd=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "news",
+        "article_id": "2a55d4578cf8"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
+    },
+    {
+      "uid": "E-6316e1aafcd5",
+      "title": "何小鹏称人形机器人赚钱5年后超汽车",
+      "kind": "news",
+      "status": "open",
+      "created_at": "2026-12-02T21:23:57+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [
+        "IRON"
+      ],
+      "articles": [
+        {
+          "id": "6316e1aafcd5",
+          "title": "何小鹏称人形机器人赚钱5年后超汽车",
+          "link": "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B5%9A%E9%92%B15%E5%B9%B4%E5%90%8E%E8%B6%85%E6%B1%BD%E8%BD%A6",
+          "source": "百度热搜·财经",
+          "published_at": "2026-12-02T21:23:57+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "4389e874c8b1",
+          "kind": "claim",
+          "text": "何小鹏称人形机器人赚钱5年后超汽车",
+          "happened_at": "2026-12-02T21:23:57+08:00",
+          "reported_at": "2026-12-02T21:23:57+08:00",
+          "source": "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B5%9A%E9%92%B15%E5%B9%B4%E5%90%8E%E8%B6%85%E6%B1%BD%E8%BD%A6",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "five_w_one_h": {
+          "who": [
+            "未证实"
+          ],
+          "what": "何小鹏称人形机器人赚钱5年后超汽车",
+          "when": "2026-12-02T21:23:57+08:00",
+          "where": [
+            "未标注"
+          ],
+          "why": [
+            "未证实"
+          ],
+          "how": [
+            "何小鹏称人形机器人赚钱5年后超汽车 12月1日，据报道，何小鹏称未来3至5年小鹏人形机器人所赚将‌超过汽车主业‌"
+          ]
+        },
+        "stakeholder_voices": [
+          {
+            "text": "未检索到相关方发言",
+            "source": ""
+          }
+        ],
+        "social_commentary": [
+          {
+            "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "professional_interpretation": [
+          {
+            "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "related_research": [],
+        "impact": {
+          "direct": "何小鹏称人形机器人赚钱5年后超汽车",
+          "indirect": "待 LLM 精修",
+          "scope": [
+            "未标注"
+          ],
+          "a_share": {
+            "sectors": [],
+            "stocks": [],
+            "price_effect": "",
+            "observed_move": "",
+            "market_note": "与 A 股无可核查关联，未硬凑标的"
+          }
+        },
+        "source_analysis": {
+          "first_source": "百度热搜·财经",
+          "original_links": [
+            "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B5%9A%E9%92%B15%E5%B9%B4%E5%90%8E%E8%B6%85%E6%B1%BD%E8%BD%A6"
+          ],
+          "cross_checks": [],
+          "reliability": "tier2"
+        },
+        "forecast": "待跟踪（规则引擎不生成推演）",
+        "event_anchor": {
+          "subject": "何小鹏称人形机器人赚钱5",
+          "keywords": [
+            "IRON"
+          ],
+          "start_hint": "2026-12-02T21:23:57+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "何小鹏称人形机器人赚钱5年后超汽车",
+            "happened_at": "2026-12-02T21:23:57+08:00",
+            "reported_at": "2026-12-02T21:23:57+08:00",
+            "source": "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B5%9A%E9%92%B15%E5%B9%B4%E5%90%8E%E8%B6%85%E6%B1%BD%E8%BD%A6"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "news",
+        "article_id": "6316e1aafcd5"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
+    },
+    {
+      "uid": "E-4d648431f0a0",
+      "title": "零跑汽车周颖：当出海告别简单卖车",
+      "kind": "news",
+      "status": "open",
+      "created_at": "2026-12-02T21:23:57+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [
+        "Stellantis"
+      ],
+      "articles": [
+        {
+          "id": "4d648431f0a0",
+          "title": "零跑汽车周颖：当出海告别简单卖车",
+          "link": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A6%E5%91%A8%E9%A2%96%EF%BC%9A%E5%BD%93%E5%87%BA%E6%B5%B7%E5%91%8A%E5%88%AB%E7%AE%80%E5%8D%95%E5%8D%96%E8%BD%A6",
+          "source": "百度热搜·财经",
+          "published_at": "2026-12-02T21:23:57+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "5ceaa4d16318",
+          "kind": "claim",
+          "text": "零跑汽车周颖：当出海告别简单卖车",
+          "happened_at": "2026-12-02T21:23:57+08:00",
+          "reported_at": "2026-12-02T21:23:57+08:00",
+          "source": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A6%E5%91%A8%E9%A2%96%EF%BC%9A%E5%BD%93%E5%87%BA%E6%B5%B7%E5%91%8A%E5%88%AB%E7%AE%80%E5%8D%95%E5%8D%96%E8%BD%A6",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "five_w_one_h": {
+          "who": [
+            "未证实"
+          ],
+          "what": "零跑汽车周颖：当出海告别简单卖车",
+          "when": "2026-12-02T21:23:57+08:00",
+          "where": [
+            "未标注"
+          ],
+          "why": [
+            "未证实"
+          ],
+          "how": [
+            "零跑汽车周颖：当出海告别简单卖车 12月1日，零跑汽车副总裁周颖表示，零跑出海告别简单卖车，携手Stellantis清晰分工，以体系能力换取全球化效率，其前11个月海外出口已超20万辆"
+          ]
+        },
+        "stakeholder_voices": [
+          {
+            "text": "未检索到相关方发言",
+            "source": ""
+          }
+        ],
+        "social_commentary": [
+          {
+            "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "professional_interpretation": [
+          {
+            "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "related_research": [],
+        "impact": {
+          "direct": "零跑汽车周颖：当出海告别简单卖车",
+          "indirect": "待 LLM 精修",
+          "scope": [
+            "未标注"
+          ],
+          "a_share": {
+            "sectors": [],
+            "stocks": [],
+            "price_effect": "",
+            "observed_move": "",
+            "market_note": "与 A 股无可核查关联，未硬凑标的"
+          }
+        },
+        "source_analysis": {
+          "first_source": "百度热搜·财经",
+          "original_links": [
+            "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A6%E5%91%A8%E9%A2%96%EF%BC%9A%E5%BD%93%E5%87%BA%E6%B5%B7%E5%91%8A%E5%88%AB%E7%AE%80%E5%8D%95%E5%8D%96%E8%BD%A6"
+          ],
+          "cross_checks": [],
+          "reliability": "tier2"
+        },
+        "forecast": "待跟踪（规则引擎不生成推演）",
+        "event_anchor": {
+          "subject": "零跑汽车周颖：当出海告别",
+          "keywords": [
+            "Stellantis"
+          ],
+          "start_hint": "2026-12-02T21:23:57+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "零跑汽车周颖：当出海告别简单卖车",
+            "happened_at": "2026-12-02T21:23:57+08:00",
+            "reported_at": "2026-12-02T21:23:57+08:00",
+            "source": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A6%E5%91%A8%E9%A2%96%EF%BC%9A%E5%BD%93%E5%87%BA%E6%B5%B7%E5%91%8A%E5%88%AB%E7%AE%80%E5%8D%95%E5%8D%96%E8%BD%A6"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "news",
+        "article_id": "4d648431f0a0"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
+    },
+    {
+      "uid": "E-66a607ab00d5",
+      "title": "国际刑警组织新增“银色通报”",
+      "kind": "news",
+      "status": "open",
+      "created_at": "2026-12-02T21:23:57+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [
+        "国际刑警组织"
+      ],
+      "articles": [
+        {
+          "id": "66a607ab00d5",
+          "title": "国际刑警组织新增“银色通报”",
+          "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%99%85%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%96%B0%E5%A2%9E%E2%80%9C%E9%93%B6%E8%89%B2%E9%80%9A%E6%8A%A5%E2%80%9D",
+          "source": "百度热搜·国际",
+          "published_at": "2026-12-02T21:23:57+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "7b7c423ca386",
+          "kind": "claim",
+          "text": "国际刑警组织新增“银色通报”",
+          "happened_at": "2026-12-02T21:23:57+08:00",
+          "reported_at": "2026-12-02T21:23:57+08:00",
+          "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%99%85%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%96%B0%E5%A2%9E%E2%80%9C%E9%93%B6%E8%89%B2%E9%80%9A%E6%8A%A5%E2%80%9D",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "five_w_one_h": {
+          "who": [
+            "国际刑警组织",
+            "国际刑警组织"
+          ],
+          "what": "国际刑警组织新增“银色通报”",
+          "when": "2026-12-02T21:23:57+08:00",
+          "where": [
+            "未标注"
+          ],
+          "why": [
+            "未证实"
+          ],
+          "how": [
+            "国际刑警组织新增“银色通报” 12月1日，国际刑警组织将“银色通报”设为永久化警务警报，这是20多年来首次新增的颜色编码通报，用于跨境追踪识别犯罪资产，标志国际警务协作由追人延伸至追人加追赃"
+          ]
+        },
+        "stakeholder_voices": [
+          {
+            "text": "未检索到相关方发言",
+            "source": ""
+          }
+        ],
+        "social_commentary": [
+          {
+            "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "professional_interpretation": [
+          {
+            "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+            "source": ""
+          }
+        ],
+        "related_research": [],
+        "impact": {
+          "direct": "国际刑警组织新增“银色通报”",
+          "indirect": "待 LLM 精修",
+          "scope": [
+            "未标注"
+          ],
+          "a_share": {
+            "sectors": [],
+            "stocks": [],
+            "price_effect": "",
+            "observed_move": "",
+            "market_note": "与 A 股无可核查关联，未硬凑标的"
+          }
+        },
+        "source_analysis": {
+          "first_source": "百度热搜·国际",
+          "original_links": [
+            "https://www.baidu.com/s?wd=%E5%9B%BD%E9%99%85%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%96%B0%E5%A2%9E%E2%80%9C%E9%93%B6%E8%89%B2%E9%80%9A%E6%8A%A5%E2%80%9D"
+          ],
+          "cross_checks": [],
+          "reliability": "tier2"
+        },
+        "forecast": "待跟踪（规则引擎不生成推演）",
+        "event_anchor": {
+          "subject": "国际刑警组织",
+          "keywords": [
+            "国际刑警组织"
+          ],
+          "start_hint": "2026-12-02T21:23:57+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "国际刑警组织新增“银色通报”",
+            "happened_at": "2026-12-02T21:23:57+08:00",
+            "reported_at": "2026-12-02T21:23:57+08:00",
+            "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%99%85%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%96%B0%E5%A2%9E%E2%80%9C%E9%93%B6%E8%89%B2%E9%80%9A%E6%8A%A5%E2%80%9D"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "news",
+        "article_id": "66a607ab00d5"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
+    },
+    {
+      "uid": "E-d7cd58af65bf",
+      "title": "1. “我们现在非常害怕”——超级厄尔尼诺与大规模动物死亡事件有关",
+      "kind": "research",
+      "status": "open",
+      "created_at": "2026-12-02T08:00:00+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [
+        "linked",
+        "www",
+        "animal",
+        "now",
+        "scared",
+        "offs",
+        "right",
+        "die"
+      ],
+      "articles": [
+        {
+          "id": "d7cd58af65bf",
+          "title": "1. “我们现在非常害怕”——超级厄尔尼诺与大规模动物死亡事件有关",
+          "link": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03917-z/",
+          "source": "Nature 中文",
+          "published_at": "2026-12-02T08:00:00+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "0f7f7bfff8ec",
+          "kind": "claim",
+          "text": "1. “我们现在非常害怕”——超级厄尔尼诺与大规模动物死亡事件有关",
+          "happened_at": "2026-12-02T08:00:00+08:00",
+          "reported_at": "2026-12-02T08:00:00+08:00",
+          "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03917-z/",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "background": "1. “我们现在非常害怕”——超级厄尔尼诺与大规模动物死亡事件有关 ‘We are very scared right now’ — super El Niño linked to mass animal die-offs ( www.nature.com ) 08:00",
+        "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+        "research_question": "1. “我们现在非常害怕”——超级厄尔尼诺与大规模动物死亡事件有关",
+        "objectives": "待 LLM 精修",
+        "contents": "待 LLM 精修",
+        "subjects": "待 LLM 精修",
+        "methods": "待 LLM 精修",
+        "key_points": "待 LLM 精修",
+        "difficulties": "待 LLM 精修",
+        "innovations": "待 LLM 精修",
+        "results": "待 LLM 精修",
+        "conclusions": "待 LLM 精修",
+        "progress": "2026-12-02T08:00:00+08:00",
+        "expected_outputs": "待 LLM 精修",
+        "significance": "待 LLM 精修",
+        "event_anchor": {
+          "subject": "1. “我们现在非常害怕",
+          "keywords": [
+            "linked",
+            "www",
+            "animal",
+            "now",
+            "scared",
+            "offs",
+            "right",
+            "die"
+          ],
+          "start_hint": "2026-12-02T08:00:00+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "1. “我们现在非常害怕”——超级厄尔尼诺与大规模动物死亡事件有关",
+            "happened_at": "2026-12-02T08:00:00+08:00",
+            "reported_at": "2026-12-02T08:00:00+08:00",
+            "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03917-z/"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "research",
+        "article_id": "d7cd58af65bf"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
+    },
+    {
+      "uid": "E-575762971788",
+      "title": "2. 第二道光",
+      "kind": "research",
+      "status": "open",
+      "created_at": "2026-12-02T08:00:00+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [
+        "www",
+        "com",
+        "light",
+        "nature",
+        "Second"
+      ],
+      "articles": [
+        {
+          "id": "575762971788",
+          "title": "2. 第二道光",
+          "link": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03524-y/",
+          "source": "Nature 中文",
+          "published_at": "2026-12-02T08:00:00+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "0dfb7ea56e9a",
+          "kind": "claim",
+          "text": "2. 第二道光",
+          "happened_at": "2026-12-02T08:00:00+08:00",
+          "reported_at": "2026-12-02T08:00:00+08:00",
+          "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03524-y/",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "background": "2. 第二道光 Second light ( www.nature.com ) 08:00",
+        "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+        "research_question": "2. 第二道光",
+        "objectives": "待 LLM 精修",
+        "contents": "待 LLM 精修",
+        "subjects": "待 LLM 精修",
+        "methods": "待 LLM 精修",
+        "key_points": "待 LLM 精修",
+        "difficulties": "待 LLM 精修",
+        "innovations": "待 LLM 精修",
+        "results": "待 LLM 精修",
+        "conclusions": "待 LLM 精修",
+        "progress": "2026-12-02T08:00:00+08:00",
+        "expected_outputs": "待 LLM 精修",
+        "significance": "待 LLM 精修",
+        "event_anchor": {
+          "subject": "2. 第二道光",
+          "keywords": [
+            "www",
+            "com",
+            "light",
+            "nature",
+            "Second"
+          ],
+          "start_hint": "2026-12-02T08:00:00+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "2. 第二道光",
+            "happened_at": "2026-12-02T08:00:00+08:00",
+            "reported_at": "2026-12-02T08:00:00+08:00",
+            "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03524-y/"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "research",
+        "article_id": "575762971788"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
+    },
+    {
+      "uid": "E-8f2ccb6ccf55",
+      "title": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+      "kind": "research",
+      "status": "open",
+      "created_at": "2026-12-02T08:00:00+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [
+        "record",
+        "scientific",
+        "but",
+        "not",
+        "www",
+        "the",
+        "need",
+        "and"
+      ],
+      "articles": [
+        {
+          "id": "8f2ccb6ccf55",
+          "title": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+          "link": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03892-5/",
+          "source": "Nature 中文",
+          "published_at": "2026-12-02T08:00:00+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "8189910e677f",
+          "kind": "claim",
+          "text": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+          "happened_at": "2026-12-02T08:00:00+08:00",
+          "reported_at": "2026-12-02T08:00:00+08:00",
+          "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03892-5/",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "background": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行 Corrections to the scientific record need to be meaningful and timely, but not rushed ( www.nature.com ) 08:00",
+        "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+        "research_question": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+        "objectives": "待 LLM 精修",
+        "contents": "待 LLM 精修",
+        "subjects": "待 LLM 精修",
+        "methods": "待 LLM 精修",
+        "key_points": "待 LLM 精修",
+        "difficulties": "待 LLM 精修",
+        "innovations": "待 LLM 精修",
+        "results": "待 LLM 精修",
+        "conclusions": "待 LLM 精修",
+        "progress": "2026-12-02T08:00:00+08:00",
+        "expected_outputs": "待 LLM 精修",
+        "significance": "待 LLM 精修",
+        "event_anchor": {
+          "subject": "4. 对科学记录的更正需",
+          "keywords": [
+            "record",
+            "scientific",
+            "but",
+            "not",
+            "www",
+            "the",
+            "need",
+            "and"
+          ],
+          "start_hint": "2026-12-02T08:00:00+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+            "happened_at": "2026-12-02T08:00:00+08:00",
+            "reported_at": "2026-12-02T08:00:00+08:00",
+            "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03892-5/"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "research",
+        "article_id": "8f2ccb6ccf55"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
+    },
+    {
+      "uid": "E-3caa85978a06",
+      "title": "5. 预印本激增：科学界将如何应对这股洪流？",
+      "kind": "research",
+      "status": "open",
+      "created_at": "2026-12-02T08:00:00+08:00",
+      "updated_at": "2026-12-02T21:26:46+08:00",
+      "keywords": [
+        "www",
+        "surging",
+        "the",
+        "deluge",
+        "how",
+        "com",
+        "with",
+        "nature"
+      ],
+      "articles": [
+        {
+          "id": "3caa85978a06",
+          "title": "5. 预印本激增：科学界将如何应对这股洪流？",
+          "link": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03881-8/",
+          "source": "Nature 中文",
+          "published_at": "2026-12-02T08:00:00+08:00"
+        }
+      ],
+      "facts": [
+        {
+          "id": "515aeb88785f",
+          "kind": "claim",
+          "text": "5. 预印本激增：科学界将如何应对这股洪流？",
+          "happened_at": "2026-12-02T08:00:00+08:00",
+          "reported_at": "2026-12-02T08:00:00+08:00",
+          "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03881-8/",
+          "first_seen": "2026-12-02T21:26:46+08:00"
+        }
+      ],
+      "analysis": {
+        "background": "5. 预印本激增：科学界将如何应对这股洪流？ Preprints are surging: how will science deal with the deluge? ( www.nature.com ) 08:00",
+        "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+        "research_question": "5. 预印本激增：科学界将如何应对这股洪流？",
+        "objectives": "待 LLM 精修",
+        "contents": "待 LLM 精修",
+        "subjects": "待 LLM 精修",
+        "methods": "待 LLM 精修",
+        "key_points": "待 LLM 精修",
+        "difficulties": "待 LLM 精修",
+        "innovations": "待 LLM 精修",
+        "results": "待 LLM 精修",
+        "conclusions": "待 LLM 精修",
+        "progress": "2026-12-02T08:00:00+08:00",
+        "expected_outputs": "待 LLM 精修",
+        "significance": "待 LLM 精修",
+        "event_anchor": {
+          "subject": "5. 预印本激增：科学界",
+          "keywords": [
+            "www",
+            "surging",
+            "the",
+            "deluge",
+            "how",
+            "com",
+            "with",
+            "nature"
+          ],
+          "start_hint": "2026-12-02T08:00:00+08:00"
+        },
+        "delta": [
+          {
+            "kind": "claim",
+            "text": "5. 预印本激增：科学界将如何应对这股洪流？",
+            "happened_at": "2026-12-02T08:00:00+08:00",
+            "reported_at": "2026-12-02T08:00:00+08:00",
+            "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03881-8/"
+          }
+        ],
+        "analysis_engine": "rule",
+        "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+        "kind": "research",
+        "article_id": "3caa85978a06"
+      },
+      "versions": [
+        {
+          "at": "2026-12-02T21:26:46+08:00",
+          "articles": 1,
+          "facts": 1
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-02T21:17:52+08:00"
+  "updated_at": "2026-12-02T21:26:46+08:00"
 }

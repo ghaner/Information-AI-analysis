@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "8f2ccb6ccf55",
+    "source_id": "buzzing_nature",
+    "source_name": "Nature 中文",
+    "tier": 1,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03892-5",
+    "link": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03892-5/",
+    "original_link": "https://www.nature.com/articles/d41586-026-03892-5",
+    "title": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+    "body": "Corrections to the scientific record need to be meaningful and timely, but not rushed ( www.nature.com ) 08:00",
+    "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03892-5/d41586-026-03892-5_54042290.jpg",
+    "published_at": "2026-12-02T08:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:24:04+08:00",
+    "hot_score": "",
+    "simhash": 18395607025635596200
+  },
+  "analysis": {
+    "background": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行 Corrections to the scientific record need to be meaningful and timely, but not rushed ( www.nature.com ) 08:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T08:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "4. 对科学记录的更正需",
+      "keywords": [
+        "record",
+        "scientific",
+        "but",
+        "not",
+        "www",
+        "the",
+        "need",
+        "and"
+      ],
+      "start_hint": "2026-12-02T08:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 对科学记录的更正需要有意义且及时，但不应仓促进行",
+        "happened_at": "2026-12-02T08:00:00+08:00",
+        "reported_at": "2026-12-02T08:00:00+08:00",
+        "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03892-5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "8f2ccb6ccf55"
+  }
+}

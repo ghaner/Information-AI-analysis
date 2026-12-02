@@ -1,0 +1,62 @@
+{
+  "article": {
+    "id": "575762971788",
+    "source_id": "buzzing_nature",
+    "source_name": "Nature 中文",
+    "tier": 1,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03524-y",
+    "link": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03524-y/",
+    "original_link": "https://www.nature.com/articles/d41586-026-03524-y",
+    "title": "2. 第二道光",
+    "body": "Second light ( www.nature.com ) 08:00",
+    "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03524-y/d41586-026-03524-y_53908098.jpg",
+    "published_at": "2026-12-02T08:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:24:04+08:00",
+    "hot_score": "",
+    "simhash": 15352052225839088634
+  },
+  "analysis": {
+    "background": "2. 第二道光 Second light ( www.nature.com ) 08:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "2. 第二道光",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T08:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "2. 第二道光",
+      "keywords": [
+        "www",
+        "com",
+        "light",
+        "nature",
+        "Second"
+      ],
+      "start_hint": "2026-12-02T08:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 第二道光",
+        "happened_at": "2026-12-02T08:00:00+08:00",
+        "reported_at": "2026-12-02T08:00:00+08:00",
+        "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_02__www-nature-com--articles-d41586-026-03524-y/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "575762971788"
+  }
+}
