@@ -2,12 +2,15 @@
 """发布：把站点产物复制到仓库根并提交推送到 GitHub Pages 源仓库。"""
 # 参数配置区
 import argparse
+import os
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 from common import ROOT, cfg, path
+
+HTTPS_PROXY = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy") or ""
 
 
 # 入口
@@ -43,6 +46,8 @@ def main():
 
 # 代码
 def run(command, check=True):
+    if command[0] == "git" and HTTPS_PROXY:
+        command = ["git", "-c", f"http.https://github.com.proxy={HTTPS_PROXY}"] + command[1:]
     result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if check and result.returncode != 0:
         raise RuntimeError(f"{' '.join(command)} failed: {result.stderr[:500]}")

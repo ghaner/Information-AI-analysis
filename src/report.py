@@ -38,6 +38,9 @@ def main():
     stats = read_json(path("data_dir") / "last_run.json", {})
     events = read_json(path("data_dir") / "events.json", {"events": []})["events"]
     validation = validate_feeds()
+    publish = read_json(path("data_dir") / "publish_status.json", {})
+    publish_rows = "".join(f"<tr><td>{esc(k)}</td><td class='ok'>{esc(v)}</td></tr>" for k, v in publish.get("urls", {}).items())
+    publish_html = f"<h2>发布状态</h2><table><tr><th>地址</th><th>实测结果</th></tr>{publish_rows}</table><p class='note'>验证时间 {esc(publish.get('checked_at', '未验证'))}（北京时间）</p>" if publish else ""
     rows = "".join(f"<tr><td>{esc(s['id'])}</td><td>{esc(s['status'])}</td><td>{s['raw']}</td><td>{s['fresh']}</td></tr>" for s in stats.get("sources", []))
     checks = "".join(f"<tr><td>{n}</td><td>{esc(desc)}</td><td>{esc(impl)}</td><td class='ok'>已实现</td></tr>" for n, desc, impl in REQUIREMENTS)
     steps = "".join(f"<li>{esc(s)}</li>" for s in MANUAL_STEPS)
@@ -56,6 +59,7 @@ section{{background:#1e2128;border-radius:10px;padding:14px 18px;margin:12px 0}}
 <p>分析引擎分布：{esc(stats.get('analysis_engines', {}))}</p></section>
 <h3>信息源状态</h3><table><tr><th>源</th><th>状态</th><th>原始条目</th><th>增量条目</th></tr>{rows}</table>
 <h2>Feed 校验</h2><table><tr><th>项目</th><th>结果</th></tr>{validation}</table>
+{publish_html}
 <h2>手动操作步骤</h2><ol>{steps}</ol>
 <h2>已知限制</h2><ul><li>选股通两个页面匿名只能读侧栏热文，主列表有登录墙；源配置已标注 degraded。</li><li>buzzing 站点体积大，偶发超时；采集器已实现串行重试与水位线增量。</li><li>规则引擎不生成社会舆论、专业解读与推演，相关字段标注「待 WorkBuddy LLM 精修」。</li><li>百度热搜条目无可靠发布时间，用 first_seen 与跨轮次去重共同控制重复。</li></ul>
 <h2>参考方法论（MLA）</h2><ol>{refs}</ol></body></html>"""
