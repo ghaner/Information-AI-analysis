@@ -2,8 +2,9 @@ name: daily-feed-update
 
 on:
   schedule:
-    # GitHub Actions cron 使用 UTC；北京时间每日 08:00 = UTC 00:00，与 WorkBuddy 精修任务一致
-    - cron: '0 0 * * *'
+    # GitHub Actions cron 使用 UTC；WorkBuddy 精修任务为北京时间每日 08:00，
+    # 此处排在 08:30（UTC 00:30），确保先完成 LLM 精修分析，再抓取并发布更新 Feed
+    - cron: '30 0 * * *'
   workflow_dispatch:
 
 permissions:

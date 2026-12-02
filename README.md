@@ -34,7 +34,7 @@
 
 ## 定时与发布
 
-- `.github/workflows/update.yml`：每日北京时间 08:00 抓取并重建 Feed（GitHub Actions 用 UTC，故 `cron: '0 0 * * *'`），与 WorkBuddy 精修任务同时触发；有变更才提交推送。手动触发仍可用 `workflow_dispatch`。
+- `.github/workflows/update.yml`：每日北京时间 08:30 抓取并重建 Feed（GitHub Actions 用 UTC，故 `cron: '30 0 * * *'`），排在 WorkBuddy 08:00 精修任务之后，确保先分析再发布；有变更才提交推送。手动触发仍可用 `workflow_dispatch`。
 - Pages：仓库 Settings → Pages → Source 选 Deploy from a branch，Branch 选 main / root。
 - 首次若推送 403：`python tool/setup_github.py` 开启 workflow 写权限。
 - 订阅地址：
