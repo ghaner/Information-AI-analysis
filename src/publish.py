@@ -39,6 +39,8 @@ def main():
     if changed:
         run(["git", "commit", "-q", "-m", "ci: update feed and event timelines"])
         result = run(["git", "push", "-u", "origin", "main"], check=False)
+        if result.returncode != 0:
+            result = run(["git", "push", "-u", "origin", "main"], check=False)
         print("PUSH_EXIT=", result.returncode)
     else:
         print("NO_CHANGES")
