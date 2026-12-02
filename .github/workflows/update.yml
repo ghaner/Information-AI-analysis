@@ -1,8 +1,9 @@
-name: hourly-feed-update
+name: daily-feed-update
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    # GitHub Actions cron 使用 UTC；北京时间每日 08:00 = UTC 00:00，与 WorkBuddy 精修任务一致
+    - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -39,7 +40,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if ! git diff --cached --quiet; then
-            git commit -m "ci: hourly feed update"
+            git commit -m "ci: daily feed update"
             git push
           else
             echo "NO_CHANGES"

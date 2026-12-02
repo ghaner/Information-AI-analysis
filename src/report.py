@@ -14,7 +14,7 @@ REQUIREMENTS = [
     ("4", "一事件一时间轴，可迭代版本快照", "src/cluster.py + build/data/events.json"),
     ("5", "生成 Feed", "src/feed.py + src/render.py"),
     ("6", "发布到 GitHub Pages", "src/publish.py + tool/setup_github.py"),
-    ("7", "定时更新并同步", ".github/workflows/update.yml（每小时）+ WorkBuddy 定时任务（每日 08:00）"),
+    ("7", "定时更新并同步", ".github/workflows/update.yml（每日北京时间 08:00，UTC cron 0 0 * * *）+ WorkBuddy 定时任务（每日 08:00）"),
 ]
 MANUAL_STEPS = [
     "首次启用 Pages：仓库 Settings → Pages → Source 选 Deploy from a branch，Branch 选 main / root，保存。",
