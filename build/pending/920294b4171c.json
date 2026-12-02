@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "920294b4171c",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_25__www-sciencealert-com---230244",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_25__www-sciencealert-com---230244/",
+    "original_link": "https://www.sciencealert.com/common-skincare-ingredient-lowered-inflammation-markers-in-12-week-clinical-trial",
+    "title": "70. 一项为期12周的临床试验表明，一种广受欢迎的护肤成分可降低炎症标志物水平",
+    "body": "Popular Skincare Ingredient Lowers Inflammation Markers in 12-Week Clinical Trial ( www.sciencealert.com ) 11-26",
+    "image": "https://www.sciencealert.com/images/2026/11/woman-skin-face.jpg",
+    "published_at": "2026-11-26T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 9439601513876211690
+  },
+  "analysis": {
+    "background": "70. 一项为期12周的临床试验表明，一种广受欢迎的护肤成分可降低炎症标志物水平 Popular Skincare Ingredient Lowers Inflammation Markers in 12-Week Clinical Trial ( www.sciencealert.com ) 11-26",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "70. 一项为期12周的临床试验表明，一种广受欢迎的护肤成分可降低炎症标志物水平",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-26T00:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "70. 一项为期12周的",
+      "keywords": [
+        "Markers",
+        "Popular",
+        "Skincare",
+        "Clinical",
+        "Lowers",
+        "Ingredient",
+        "com",
+        "Inflammation"
+      ],
+      "start_hint": "2026-11-26T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 一项为期12周的临床试验表明，一种广受欢迎的护肤成分可降低炎症标志物水平",
+        "happened_at": "2026-11-26T00:00:00+08:00",
+        "reported_at": "2026-11-26T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_25__www-sciencealert-com---230244/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "920294b4171c"
+  }
+}

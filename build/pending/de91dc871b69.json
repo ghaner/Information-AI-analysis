@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "de91dc871b69",
+    "source_id": "buzzing_livescience",
+    "source_name": "Live Science 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__9m5EcCSVZMt3NFBKpNAde9",
+    "link": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__9m5EcCSVZMt3NFBKpNAde9/",
+    "original_link": "https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah",
+    "title": "5. 以色列发现一枚有 2,200 年历史的“邪恶”国王战象硬币——它与第一个光明节有关",
+    "body": "2,200-year-old coin of 'evil' king's war elephant discovered in Israel — and it has a connection to the first Hanukkah ( www.livescience.com ) 17:44",
+    "image": "https://cdn.mos.cms.futurecdn.net/qzEshENcmr9KXe8Gj39gN-1920-80.jpg",
+    "published_at": "2026-12-02T17:44:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:17:42+08:00",
+    "hot_score": "",
+    "simhash": 9676397968515466184
+  },
+  "analysis": {
+    "background": "5. 以色列发现一枚有 2,200 年历史的“邪恶”国王战象硬币——它与第一个光明节有关 2,200-year-old coin of 'evil' king's war elephant discovered in Israel — and it has a connection to the first Hanukkah ( www.livescience.com ) 17:44",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "5. 以色列发现一枚有 2,200 年历史的“邪恶”国王战象硬币——它与第一个光明节有关",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T17:44:14+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "5. 以色列发现一枚有 ",
+      "keywords": [
+        "old",
+        "com",
+        "coin",
+        "connection",
+        "Israel",
+        "discovered",
+        "livescience",
+        "has"
+      ],
+      "start_hint": "2026-12-02T17:44:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 以色列发现一枚有 2,200 年历史的“邪恶”国王战象硬币——它与第一个光明节有关",
+        "happened_at": "2026-12-02T17:44:14+08:00",
+        "reported_at": "2026-12-02T17:44:14+08:00",
+        "source": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__9m5EcCSVZMt3NFBKpNAde9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "de91dc871b69"
+  }
+}

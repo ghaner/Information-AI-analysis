@@ -1,0 +1,113 @@
+{
+  "article": {
+    "id": "60f245eb9c50",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__6eca4d03030bd51d4451cac5ffdf4aa51c515663",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__6eca4d03030bd51d4451cac5ffdf4aa51c515663/",
+    "original_link": "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83",
+    "title": "4. 以色列反对派领导人即将组建新政府 - AP News",
+    "body": "Israeli opposition leader on the verge of forming new government ( apnews.com ) 16:24 #AP News",
+    "image": "",
+    "published_at": "2026-12-02T16:24:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:59+08:00",
+    "hot_score": "",
+    "simhash": 1886262462984415151
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "对派领导人即将组建新政府"
+      ],
+      "what": "4. 以色列反对派领导人即将组建新政府 - AP News",
+      "when": "2026-12-02T16:24:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "4. 以色列反对派领导人即将组建新政府 - AP News Israeli opposition leader on the verge of forming new government ( apnews.com ) 16:24 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 以色列反对派领导人即将组建新政府 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "original_links": [
+        "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "对派领导人即将组建新政府",
+      "keywords": [
+        "News",
+        "Israeli",
+        "verge",
+        "apnews",
+        "government",
+        "opposition",
+        "领导人即将组建新政府",
+        "the",
+        "forming",
+        "new",
+        "leader",
+        "com",
+        "以色列"
+      ],
+      "start_hint": "2026-12-02T16:24:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 以色列反对派领导人即将组建新政府 - AP News",
+        "happened_at": "2026-12-02T16:24:00+08:00",
+        "reported_at": "2026-12-02T16:24:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__6eca4d03030bd51d4451cac5ffdf4aa51c515663/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "60f245eb9c50"
+  }
+}

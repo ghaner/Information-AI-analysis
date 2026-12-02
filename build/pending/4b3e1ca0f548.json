@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "4b3e1ca0f548",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230690",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230690/",
+    "original_link": "https://www.sciencealert.com/well-studied-dinosaurs-spiky-snout-may-have-actually-been-a-giant-beak-that-kept-its-brain-cool",
+    "title": "26. 这种恐龙奇特的喙可能曾为它的大脑调节温度",
+    "body": "This Dinosaur's Bizarre Beak Might Have Air-Conditioned Its Brain ( www.sciencealert.com ) 11-30",
+    "image": "https://www.sciencealert.com/images/2026/11/Tethyshados-1.jpg",
+    "published_at": "2026-11-30T09:11:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 15677131071059543740
+  },
+  "analysis": {
+    "background": "26. 这种恐龙奇特的喙可能曾为它的大脑调节温度 This Dinosaur's Bizarre Beak Might Have Air-Conditioned Its Brain ( www.sciencealert.com ) 11-30",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "26. 这种恐龙奇特的喙可能曾为它的大脑调节温度",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-30T09:11:53+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "26. 这种恐龙奇特的喙",
+      "keywords": [
+        "Might",
+        "This",
+        "Conditioned",
+        "Brain",
+        "Have",
+        "www",
+        "Dinosaur",
+        "Its"
+      ],
+      "start_hint": "2026-11-30T09:11:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 这种恐龙奇特的喙可能曾为它的大脑调节温度",
+        "happened_at": "2026-11-30T09:11:53+08:00",
+        "reported_at": "2026-11-30T09:11:53+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230690/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "4b3e1ca0f548"
+  }
+}

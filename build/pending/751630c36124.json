@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "751630c36124",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230282",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230282/",
+    "original_link": "https://www.sciencealert.com/mammoth-bones-kept-in-a-museum-for-70-years-turned-out-to-be-an-entirely-different-animal",
+    "title": "50. 博物馆收藏了70年的“猛犸象”骨骼，结果竟被证实是另一种动物",
+    "body": "'Mammoth' Bones Kept in a Museum For 70 Years Turned Out to Be an Entirely Different Animal ( www.sciencealert.com ) 11-27",
+    "image": "https://www.sciencealert.com/images/2026/11/not-actually-a-mammoth-1200x675.png",
+    "published_at": "2026-11-27T18:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 4650106975875568104
+  },
+  "analysis": {
+    "background": "50. 博物馆收藏了70年的“猛犸象”骨骼，结果竟被证实是另一种动物 'Mammoth' Bones Kept in a Museum For 70 Years Turned Out to Be an Entirely Different Animal ( www.sciencealert.com ) 11-27",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "50. 博物馆收藏了70年的“猛犸象”骨骼，结果竟被证实是另一种动物",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-27T18:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "50. 博物馆收藏了70",
+      "keywords": [
+        "Museum",
+        "Kept",
+        "Different",
+        "com",
+        "Bones",
+        "Entirely",
+        "Turned",
+        "Animal"
+      ],
+      "start_hint": "2026-11-27T18:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50. 博物馆收藏了70年的“猛犸象”骨骼，结果竟被证实是另一种动物",
+        "happened_at": "2026-11-27T18:00:00+08:00",
+        "reported_at": "2026-11-27T18:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230282/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "751630c36124"
+  }
+}

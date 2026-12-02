@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "8a651dc3bb3d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89",
+    "original_link": "",
+    "title": "“谢娜盗图”引热议 摄影师致歉",
+    "body": "12月2日，“谢娜盗图”登上热搜。1日谢娜发布港风街拍后，摄影师王燃指其中一张未经授权用其作品做AI融图；拍摄方致歉称素材审核不严，已下架争议图片。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a4d0a21d105f9818ebe779d732686a3c",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "6189277",
+    "simhash": 86362549225865232
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“谢娜盗图”引热议 摄影师致歉",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“谢娜盗图”引热议 摄影师致歉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“谢娜盗图”引热议 摄影",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“谢娜盗图”引热议 摄影师致歉",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "8a651dc3bb3d"
+  }
+}

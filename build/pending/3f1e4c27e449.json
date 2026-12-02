@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "3f1e4c27e449",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_29__www-sciencealert-com---230820",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_29__www-sciencealert-com---230820/",
+    "original_link": "https://www.sciencealert.com/putting-strain-on-your-bones-may-help-you-live-longer-study-in-mice-suggests",
+    "title": "37. 一项小鼠研究显示，对骨骼施加压力可能有助于延长寿命",
+    "body": "Putting Strain on Your Bones May Help You Live Longer, Study in Mice Suggests ( www.sciencealert.com ) 11-29",
+    "image": "https://www.sciencealert.com/images/2026/11/BoneXray.jpg",
+    "published_at": "2026-11-29T04:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 10124232317803164650
+  },
+  "analysis": {
+    "background": "37. 一项小鼠研究显示，对骨骼施加压力可能有助于延长寿命 Putting Strain on Your Bones May Help You Live Longer, Study in Mice Suggests ( www.sciencealert.com ) 11-29",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "37. 一项小鼠研究显示，对骨骼施加压力可能有助于延长寿命",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-29T04:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "37. 一项小鼠研究显示",
+      "keywords": [
+        "Strain",
+        "May",
+        "Help",
+        "Suggests",
+        "You",
+        "Longer",
+        "Bones",
+        "Your"
+      ],
+      "start_hint": "2026-11-29T04:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 一项小鼠研究显示，对骨骼施加压力可能有助于延长寿命",
+        "happened_at": "2026-11-29T04:00:00+08:00",
+        "reported_at": "2026-11-29T04:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_29__www-sciencealert-com---230820/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "3f1e4c27e449"
+  }
+}

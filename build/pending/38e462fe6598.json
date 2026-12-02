@@ -1,0 +1,102 @@
+{
+  "article": {
+    "id": "38e462fe6598",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90",
+    "original_link": "",
+    "title": "巴菲特每天喝5罐可乐",
+    "body": "当地时间12月1日，伯克希尔-哈撒韦公司发布讣告称，名誉董事长巴菲特去世，享年96岁。这位积累约1600亿美元财富的“股神”生前以反差强烈的饮食方式闻名：他48年不喝白开水，每天喝5罐可乐，拒吃日料，早餐常吃麦当劳且从不饮酒。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a0301849829f19280b3259e837a58580",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "4684772",
+    "simhash": 2891097428381711944
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "哈撒韦公司"
+      ],
+      "what": "巴菲特每天喝5罐可乐",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴菲特每天喝5罐可乐",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "哈撒韦公司",
+      "keywords": [
+        "哈撒韦公司",
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴菲特每天喝5罐可乐",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "38e462fe6598"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "4bd0663b85bc",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_26__www-sciencealert-com---230110",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_26__www-sciencealert-com---230110/",
+    "original_link": "https://www.sciencealert.com/man-keeps-a-rock-for-years-hoping-its-gold-it-turned-out-to-be-even-more-valuable",
+    "title": "59. 男子珍藏一块石头多年，以为是黄金。结果发现它比黄金更珍贵",
+    "body": "Man Keeps a Rock For Years, Hoping It's Gold. It Turned Out to Be Even More Valuable ( www.sciencealert.com ) 11-27",
+    "image": "https://www.sciencealert.com/images/2026/11/MaryboroughMeteorite2026-1200x675.png",
+    "published_at": "2026-11-27T06:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 14244573257238763696
+  },
+  "analysis": {
+    "background": "59. 男子珍藏一块石头多年，以为是黄金。结果发现它比黄金更珍贵 Man Keeps a Rock For Years, Hoping It's Gold. It Turned Out to Be Even More Valuable ( www.sciencealert.com ) 11-27",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "59. 男子珍藏一块石头多年，以为是黄金。结果发现它比黄金更珍贵",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-27T06:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "59. 男子珍藏一块石头",
+      "keywords": [
+        "Hoping",
+        "Rock",
+        "Valuable",
+        "Even",
+        "com",
+        "Gold",
+        "Man",
+        "Turned"
+      ],
+      "start_hint": "2026-11-27T06:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "59. 男子珍藏一块石头多年，以为是黄金。结果发现它比黄金更珍贵",
+        "happened_at": "2026-11-27T06:00:00+08:00",
+        "reported_at": "2026-11-27T06:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_26__www-sciencealert-com---230110/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "4bd0663b85bc"
+  }
+}

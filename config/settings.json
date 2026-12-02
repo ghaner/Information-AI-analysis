@@ -1,0 +1,42 @@
+{
+  "timezone": "Asia/Shanghai",
+  "fetch": {
+    "timeout_seconds": 60,
+    "max_workers": 8,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (Chrome/131.0.0.0) Safari/537.36",
+    "lookback_hours_first_run": 168,
+    "watermark_fallback_hours": 6
+  },
+  "dedupe": {
+    "title_jaccard": 0.78,
+    "simhash_hamming": 3,
+    "semantic_similarity": 0.85,
+    "event_title_jaccard": 0.35,
+    "event_window_hours": 72,
+    "active_event_days": 30
+  },
+  "analysis": {
+    "mode": "workbuddy",
+    "rule_fallback": true,
+    "min_body_chars": 0,
+    "a_share_watchlist": ["英伟达", "DeepSeek", "昇腾", "美的集团", "立讯精密", "天孚通信"]
+  },
+  "feed": {
+    "repo": "ghaner/Information-AI-analysis",
+    "owner": "ghaner",
+    "base_url": "https://ghaner.github.io/Information-AI-analysis/",
+    "main_file": "main.xml",
+    "updates_file": "updates.xml",
+    "title": "信息 AI 分析 · 事件流",
+    "description": "16 源采集、三层去重、新闻七维/科研十四项分析、一事件一时间轴",
+    "max_items": 100,
+    "updates_lookback_hours": 24
+  },
+  "paths": {
+    "data_dir": "build/data",
+    "pending_dir": "build/pending",
+    "analysis_dir": "build/analysis",
+    "site_dir": "build/site",
+    "report_dir": "report"
+  }
+}

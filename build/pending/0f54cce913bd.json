@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "0f54cce913bd",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__fd96d8e6176926d76527ce1eed3f5163a4c00e55",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__fd96d8e6176926d76527ce1eed3f5163a4c00e55/",
+    "original_link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+    "title": "1. 在马尼拉观看杜特尔特受审：悲伤、愤怒与欢呼 - The New York Times",
+    "body": "Watching Duterte’s Trial From Manila With Sorrow, Anger and Cheer ( www.nytimes.com ) 18:04 #The New York Times",
+    "image": "",
+    "published_at": "2026-12-02T18:04:13+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:59+08:00",
+    "hot_score": "",
+    "simhash": 14381810721966348074
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 在马尼拉观看杜特尔特受审：悲伤、愤怒与欢呼 - The New York Times",
+      "when": "2026-12-02T18:04:13+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "1. 在马尼拉观看杜特尔特受审：悲伤、愤怒与欢呼 - The New York Times Watching Duterte’s Trial From Manila With Sorrow, Anger and Cheer ( www.nytimes.com ) 18:04 #The New York Times"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 在马尼拉观看杜特尔特受审：悲伤、愤怒与欢呼 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 在马尼拉观看杜特尔",
+      "keywords": [
+        "Manila",
+        "Times",
+        "Sorrow",
+        "Anger",
+        "nytimes",
+        "Watching",
+        "Trial",
+        "York",
+        "Cheer",
+        "Duterte",
+        "With",
+        "and",
+        "New",
+        "com",
+        "From",
+        "www",
+        "The"
+      ],
+      "start_hint": "2026-12-02T18:04:13+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 在马尼拉观看杜特尔特受审：悲伤、愤怒与欢呼 - The New York Times",
+        "happened_at": "2026-12-02T18:04:13+08:00",
+        "reported_at": "2026-12-02T18:04:13+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__fd96d8e6176926d76527ce1eed3f5163a4c00e55/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "0f54cce913bd"
+  }
+}

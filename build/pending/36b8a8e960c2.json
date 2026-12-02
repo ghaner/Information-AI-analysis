@@ -1,0 +1,102 @@
+{
+  "article": {
+    "id": "36b8a8e960c2",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%AE%98%E7%BD%91%E9%A6%96%E9%A1%B5%E6%8D%A2%E4%B8%8A%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%82%96%E5%83%8F",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%AE%98%E7%BD%91%E9%A6%96%E9%A1%B5%E6%8D%A2%E4%B8%8A%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%82%96%E5%83%8F",
+    "original_link": "",
+    "title": "苹果官网首页换上巴菲特肖像",
+    "body": "当地时间12月1日，沃伦·巴菲特离世。12月2日，苹果官网首页换上其肖像并附生前名言，缅怀这位享年96岁的传奇投资家。",
+    "image": "http://gips0.baidu.com/it/u=2391328183,186018784&fm=3041&app=3041&f=JPEG?w=690&h=454&s=1E8A74230A1042C43C39A8D60100A0A0",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "2636649",
+    "simhash": 13168965151002543001
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "苹果官网首页换上巴菲特肖像",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "苹果官网首页换上巴菲特肖像",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%AE%98%E7%BD%91%E9%A6%96%E9%A1%B5%E6%8D%A2%E4%B8%8A%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%82%96%E5%83%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "苹果官网首页换上巴菲特肖",
+      "keywords": [
+        "苹果",
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "苹果官网首页换上巴菲特肖像",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%AE%98%E7%BD%91%E9%A6%96%E9%A1%B5%E6%8D%A2%E4%B8%8A%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%82%96%E5%83%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "36b8a8e960c2"
+  }
+}

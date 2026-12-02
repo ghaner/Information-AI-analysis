@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "bc3bc5f63f59",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230902",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230902/",
+    "original_link": "https://www.sciencealert.com/an-ancient-british-king-who-changed-the-course-of-history-may-have-actually-been-a-woman",
+    "title": "35. 一位改变历史进程的古代不列颠国王可能实际上是一名女性",
+    "body": "An Ancient British King Who Changed The Course of History May Have Actually Been a Woman ( www.sciencealert.com ) 11-29",
+    "image": "https://www.sciencealert.com/images/2026/11/silhoutte-queen-king.jpg",
+    "published_at": "2026-11-29T10:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 15961275125575508004
+  },
+  "analysis": {
+    "background": "35. 一位改变历史进程的古代不列颠国王可能实际上是一名女性 An Ancient British King Who Changed The Course of History May Have Actually Been a Woman ( www.sciencealert.com ) 11-29",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "35. 一位改变历史进程的古代不列颠国王可能实际上是一名女性",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-29T10:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "35. 一位改变历史进程",
+      "keywords": [
+        "Ancient",
+        "May",
+        "Course",
+        "Have",
+        "www",
+        "Woman",
+        "British",
+        "Actually"
+      ],
+      "start_hint": "2026-11-29T10:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "35. 一位改变历史进程的古代不列颠国王可能实际上是一名女性",
+        "happened_at": "2026-11-29T10:00:00+08:00",
+        "reported_at": "2026-11-29T10:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230902/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "bc3bc5f63f59"
+  }
+}

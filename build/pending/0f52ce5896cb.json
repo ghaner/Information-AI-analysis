@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "0f52ce5896cb",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%99%8C%E7%97%87%E4%BB%8E%E2%80%9C%E6%84%9F%E6%9F%93%E5%9E%8B%E2%80%9D%E5%90%91%E2%80%9C%E7%94%9F%E6%B4%BB%E5%9E%8B%E2%80%9D%E8%BD%AC%E5%8F%98",
+    "link": "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E4%BB%8E%E2%80%9C%E6%84%9F%E6%9F%93%E5%9E%8B%E2%80%9D%E5%90%91%E2%80%9C%E7%94%9F%E6%B4%BB%E5%9E%8B%E2%80%9D%E8%BD%AC%E5%8F%98",
+    "original_link": "",
+    "title": "癌症从“感染型”向“生活型”转变",
+    "body": "国家癌症中心近日发布数据显示：我国癌症的发病格局正在发生结构性变化——从过去的“感染型癌症”为主，正向“生活型癌症”转变。 换句话说，在防癌的重点上，生活方式正变得越来越关键！",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d91e1c203f991a4d6f12dd8ef24a0aa8",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "5313218",
+    "simhash": 17433884386483081063
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "癌症从“感染型”向“生活型”转变",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "癌症从“感染型”向“生活型”转变",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E4%BB%8E%E2%80%9C%E6%84%9F%E6%9F%93%E5%9E%8B%E2%80%9D%E5%90%91%E2%80%9C%E7%94%9F%E6%B4%BB%E5%9E%8B%E2%80%9D%E8%BD%AC%E5%8F%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "癌症从“感染型”向“生活",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "癌症从“感染型”向“生活型”转变",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E4%BB%8E%E2%80%9C%E6%84%9F%E6%9F%93%E5%9E%8B%E2%80%9D%E5%90%91%E2%80%9C%E7%94%9F%E6%B4%BB%E5%9E%8B%E2%80%9D%E8%BD%AC%E5%8F%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "0f52ce5896cb"
+  }
+}

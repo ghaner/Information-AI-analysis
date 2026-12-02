@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "d52baf826a2c",
+    "source_id": "buzzing_livescience",
+    "source_name": "Live Science 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__C84A2tHPnhi6L33dGSLF7c",
+    "link": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__C84A2tHPnhi6L33dGSLF7c/",
+    "original_link": "https://www.livescience.com/space/mars/nasas-mars-reconnaissance-orbiter-reaches-20th-year-milestone-see-its-amazing-discoveries-in-photos",
+    "title": "3. NASA 的火星勘测轨道飞行器进入绕火星轨道第 20 年：通过照片一览其惊人发现",
+    "body": "NASA's Mars Reconnaissance Orbiter completes 20th year in orbit: See its amazing discoveries in photos ( www.livescience.com ) 18:30",
+    "image": "https://cdn.mos.cms.futurecdn.net/EK6WcWkyJhr2mpKdGs4NHn-1920-80.jpg",
+    "published_at": "2026-12-02T18:30:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:17:42+08:00",
+    "hot_score": "",
+    "simhash": 6638714334553972682
+  },
+  "analysis": {
+    "background": "3. NASA 的火星勘测轨道飞行器进入绕火星轨道第 20 年：通过照片一览其惊人发现 NASA's Mars Reconnaissance Orbiter completes 20th year in orbit: See its amazing discoveries in photos ( www.livescience.com ) 18:30",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "3. NASA 的火星勘测轨道飞行器进入绕火星轨道第 20 年：通过照片一览其惊人发现",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T18:30:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "3. NASA 的火星勘",
+      "keywords": [
+        "Mars",
+        "orbit",
+        "NASA",
+        "its",
+        "www",
+        "Reconnaissance",
+        "amazing",
+        "livescience"
+      ],
+      "start_hint": "2026-12-02T18:30:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. NASA 的火星勘测轨道飞行器进入绕火星轨道第 20 年：通过照片一览其惊人发现",
+        "happened_at": "2026-12-02T18:30:00+08:00",
+        "reported_at": "2026-12-02T18:30:00+08:00",
+        "source": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__C84A2tHPnhi6L33dGSLF7c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "d52baf826a2c"
+  }
+}

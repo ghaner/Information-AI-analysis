@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "5472531a5bd6",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F",
+    "original_link": "",
+    "title": "杨毅硬刚篮协",
+    "body": "12月2日，中国篮协发声明辟谣男篮队内不和等传言。评论员杨毅转发反讽称干部领导有方、教练员工作出色，打不过纯粹是菜，谁说有问题谁有罪。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/58df6f81972dcb57689357f5457f43e8",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "4268246",
+    "simhash": 8924923896794194910
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "杨毅硬刚篮协",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "杨毅硬刚篮协",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "杨毅硬刚篮协",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "杨毅硬刚篮协",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "5472531a5bd6"
+  }
+}

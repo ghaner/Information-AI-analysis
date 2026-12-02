@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "7ff1020b8d19",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B8%82%E7%9B%91%E6%80%BB%E5%B1%80%EF%BC%9A%E4%B8%A5%E6%9F%A5%E9%93%BE%E4%B8%BB%E4%BC%81%E4%B8%9A%E2%80%9C%E4%BB%A5%E5%A4%A7%E6%AC%BA%E5%B0%8F%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%B8%82%E7%9B%91%E6%80%BB%E5%B1%80%EF%BC%9A%E4%B8%A5%E6%9F%A5%E9%93%BE%E4%B8%BB%E4%BC%81%E4%B8%9A%E2%80%9C%E4%BB%A5%E5%A4%A7%E6%AC%BA%E5%B0%8F%E2%80%9D",
+    "original_link": "",
+    "title": "市监总局：严查链主企业“以大欺小”",
+    "body": "12月2日，市场监管总局召开专题新闻发布会，表示面向“十五五”将严查链主企业利用主导地位转嫁成本等“以大欺小”违法行为，并严打医药等领域垄断行为。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c9e200465f0510a30de868310ab54a86",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "4469880",
+    "simhash": 17226464045170884855
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "市监总局：严查链主企业“以大欺小”",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "市监总局：严查链主企业“以大欺小” 12月2日，市场监管总局召开专题新闻发布会，表示面向“十五五”将严查链主企业利用主导地位转嫁成本等“以大欺小”违法行为，并严打医药等领域垄断行为"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "市监总局：严查链主企业“以大欺小”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B8%82%E7%9B%91%E6%80%BB%E5%B1%80%EF%BC%9A%E4%B8%A5%E6%9F%A5%E9%93%BE%E4%B8%BB%E4%BC%81%E4%B8%9A%E2%80%9C%E4%BB%A5%E5%A4%A7%E6%AC%BA%E5%B0%8F%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "市监总局：严查链主企业“",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "市监总局：严查链主企业“以大欺小”",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B8%82%E7%9B%91%E6%80%BB%E5%B1%80%EF%BC%9A%E4%B8%A5%E6%9F%A5%E9%93%BE%E4%B8%BB%E4%BC%81%E4%B8%9A%E2%80%9C%E4%BB%A5%E5%A4%A7%E6%AC%BA%E5%B0%8F%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "7ff1020b8d19"
+  }
+}

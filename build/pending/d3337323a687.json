@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "d3337323a687",
+    "source_id": "buzzing_livescience",
+    "source_name": "Live Science 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__poZvuFRJ4XHCcfKSvwBzrf",
+    "link": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__poZvuFRJ4XHCcfKSvwBzrf/",
+    "original_link": "https://www.livescience.com/health/doctors-and-nurses-fell-ill-while-treating-toxic-lady-with-ammonia-like-smell-and-the-reason-why-is-a-mystery-diagnostic-dilemma",
+    "title": "1. 医生和护士在救治这位有着氨水般气味的“毒女”时病倒，原因至今仍是个谜",
+    "body": "Doctors and nurses fell ill while treating 'Toxic Lady' with ammonia-like smell, and the reason why is a mystery ( www.livescience.com ) 19:00",
+    "image": "https://cdn.mos.cms.futurecdn.net/n4Xvj87NpM5mLJhiivexvA-1920-80.jpg",
+    "published_at": "2026-12-02T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:17:42+08:00",
+    "hot_score": "",
+    "simhash": 5010942481633868480
+  },
+  "analysis": {
+    "background": "1. 医生和护士在救治这位有着氨水般气味的“毒女”时病倒，原因至今仍是个谜 Doctors and nurses fell ill while treating 'Toxic Lady' with ammonia-like smell, and the reason why is a mystery ( www.livescience.com ) 19:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "1. 医生和护士在救治这位有着氨水般气味的“毒女”时病倒，原因至今仍是个谜",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T19:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "1. 医生和护士在救治这",
+      "keywords": [
+        "while",
+        "com",
+        "like",
+        "Doctors",
+        "Toxic",
+        "livescience",
+        "Lady",
+        "with"
+      ],
+      "start_hint": "2026-12-02T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 医生和护士在救治这位有着氨水般气味的“毒女”时病倒，原因至今仍是个谜",
+        "happened_at": "2026-12-02T19:00:00+08:00",
+        "reported_at": "2026-12-02T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__poZvuFRJ4XHCcfKSvwBzrf/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "d3337323a687"
+  }
+}

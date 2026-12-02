@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "11786231b15a",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230513",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230513/",
+    "original_link": "https://www.sciencealert.com/something-in-new-york-citys-soil-kills-lung-cancer-cells",
+    "title": "55. 纽约市土壤中的某种物质能杀死肺癌细胞",
+    "body": "Something in New York City's Soil Kills Lung Cancer Cells ( www.sciencealert.com ) 11-27",
+    "image": "https://www.sciencealert.com/images/2026/11/Central-Park-Grass-Soil.jpg",
+    "published_at": "2026-11-27T11:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 4688282556496704654
+  },
+  "analysis": {
+    "background": "55. 纽约市土壤中的某种物质能杀死肺癌细胞 Something in New York City's Soil Kills Lung Cancer Cells ( www.sciencealert.com ) 11-27",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "55. 纽约市土壤中的某种物质能杀死肺癌细胞",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-27T11:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "55. 纽约市土壤中的某",
+      "keywords": [
+        "Kills",
+        "Cells",
+        "Lung",
+        "Soil",
+        "City",
+        "York",
+        "sciencealert",
+        "Cancer"
+      ],
+      "start_hint": "2026-11-27T11:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "55. 纽约市土壤中的某种物质能杀死肺癌细胞",
+        "happened_at": "2026-11-27T11:00:00+08:00",
+        "reported_at": "2026-11-27T11:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230513/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "11786231b15a"
+  }
+}

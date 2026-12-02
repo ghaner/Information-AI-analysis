@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "e8c6011407a0",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a02e58187eb984f73823cce15bef77407928c235",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a02e58187eb984f73823cce15bef77407928c235/",
+    "original_link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+    "title": "17. 黄仁勋承认英伟达芯片被走私到中国 - Financial Times",
+    "body": "Jensen Huang admits Nvidia chips were smuggled into China ( www.ft.com ) 14:16 #Financial Times",
+    "image": "",
+    "published_at": "2026-12-02T14:16:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:14:02+08:00",
+    "hot_score": "",
+    "simhash": 2564126670570346146
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 黄仁勋承认英伟达芯片被走私到中国 - Financial Times",
+      "when": "2026-12-02T14:16:57+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 黄仁勋承认英伟达芯片被走私到中国 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "original_links": [
+        "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 黄仁勋承认英伟达",
+      "keywords": [
+        "Times",
+        "smuggled",
+        "admits",
+        "Financial",
+        "英伟达",
+        "into",
+        "China",
+        "were",
+        "www",
+        "Jensen",
+        "Nvidia",
+        "Huang",
+        "com",
+        "chips",
+        "中国"
+      ],
+      "start_hint": "2026-12-02T14:16:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 黄仁勋承认英伟达芯片被走私到中国 - Financial Times",
+        "happened_at": "2026-12-02T14:16:57+08:00",
+        "reported_at": "2026-12-02T14:16:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a02e58187eb984f73823cce15bef77407928c235/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "e8c6011407a0"
+  }
+}

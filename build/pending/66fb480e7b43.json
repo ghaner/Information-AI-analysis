@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "66fb480e7b43",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231339",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231339/",
+    "original_link": "https://www.sciencealert.com/scientists-may-have-found-a-surprising-new-explanation-for-why-allergies-begin",
+    "title": "13. 科学家可能找到了过敏开始的一个令人意外的新解释",
+    "body": "Scientists May Have Found a Surprising New Explanation For Why Allergies Begin ( www.sciencealert.com ) 12-01",
+    "image": "https://www.sciencealert.com/images/2026/12/HayfeverReaction-1200x675.jpg",
+    "published_at": "2026-12-01T13:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 5161215496341482298
+  },
+  "analysis": {
+    "background": "13. 科学家可能找到了过敏开始的一个令人意外的新解释 Scientists May Have Found a Surprising New Explanation For Why Allergies Begin ( www.sciencealert.com ) 12-01",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "13. 科学家可能找到了过敏开始的一个令人意外的新解释",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-01T13:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "13. 科学家可能找到了",
+      "keywords": [
+        "May",
+        "Scientists",
+        "Have",
+        "www",
+        "Surprising",
+        "Allergies",
+        "Explanation",
+        "Why"
+      ],
+      "start_hint": "2026-12-01T13:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 科学家可能找到了过敏开始的一个令人意外的新解释",
+        "happened_at": "2026-12-01T13:00:00+08:00",
+        "reported_at": "2026-12-01T13:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231339/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "66fb480e7b43"
+  }
+}

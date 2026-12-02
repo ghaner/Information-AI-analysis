@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0af4520b346e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AC%A7%E5%A7%94%E4%BC%9A%E7%A7%B0%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B7%B2%E8%BE%BE%E6%A0%87%E5%8F%AF%E5%8A%A0%E5%85%A5%E7%94%B3%E6%A0%B9%E5%8C%BA",
+    "link": "https://www.baidu.com/s?wd=%E6%AC%A7%E5%A7%94%E4%BC%9A%E7%A7%B0%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B7%B2%E8%BE%BE%E6%A0%87%E5%8F%AF%E5%8A%A0%E5%85%A5%E7%94%B3%E6%A0%B9%E5%8C%BA",
+    "original_link": "",
+    "title": "欧委会称塞浦路斯已达标可加入申根区",
+    "body": "12月1日，欧盟委员会宣布塞浦路斯已采取全面加入申根区所需的全部措施，落实120项建议。欧盟理事会将在征询欧洲议会意见后作出决定。",
+    "image": "http://t14.baidu.com/it/u=704866337,2745376581&fm=225&app=113&f=JPEG?w=1080&h=1920&s=AF3C6A8603DA0FED4BADA503030070C3",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "1213631",
+    "simhash": 9687214149606632353
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "欧盟委员会"
+      ],
+      "what": "欧委会称塞浦路斯已达标可加入申根区",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "欧委会称塞浦路斯已达标可加入申根区 12月1日，欧盟委员会宣布塞浦路斯已采取全面加入申根区所需的全部措施，落实120项建议",
+        "欧盟理事会将在征询欧洲议会意见后作出决定"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "欧委会称塞浦路斯已达标可加入申根区",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AC%A7%E5%A7%94%E4%BC%9A%E7%A7%B0%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B7%B2%E8%BE%BE%E6%A0%87%E5%8F%AF%E5%8A%A0%E5%85%A5%E7%94%B3%E6%A0%B9%E5%8C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "欧盟委员会",
+      "keywords": [
+        "欧盟委员会",
+        "欧盟",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "欧委会称塞浦路斯已达标可加入申根区",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AC%A7%E5%A7%94%E4%BC%9A%E7%A7%B0%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B7%B2%E8%BE%BE%E6%A0%87%E5%8F%AF%E5%8A%A0%E5%85%A5%E7%94%B3%E6%A0%B9%E5%8C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "0af4520b346e"
+  }
+}

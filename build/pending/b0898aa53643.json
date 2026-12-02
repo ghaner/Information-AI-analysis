@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "b0898aa53643",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%87%BA%E5%B8%AD%E5%90%AC%E8%AF%81%E4%BC%9A%EF%BC%9A%E7%A5%9E%E6%83%85%E4%B8%A5%E8%82%83%E9%80%9A%E8%BF%87%E5%AE%89%E6%A3%80",
+    "link": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%87%BA%E5%B8%AD%E5%90%AC%E8%AF%81%E4%BC%9A%EF%BC%9A%E7%A5%9E%E6%83%85%E4%B8%A5%E8%82%83%E9%80%9A%E8%BF%87%E5%AE%89%E6%A3%80",
+    "original_link": "",
+    "title": "黄仁勋出席听证会：神情严肃通过安检",
+    "body": "12月1日，英伟达CEO黄仁勋赴美国国会接受质询。他穿西装严肃过安检，对记者提问保持沉默。其声明否认公司对美构成国家安全威胁，并就个人错误致歉。",
+    "image": "http://t14.baidu.com/it/u=3882678686,2378113348&fm=225&app=113&f=JPEG?w=720&h=1280&s=2F204B87160546FE8A25B0360300C061",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "447086",
+    "simhash": 13629139629084445756
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "其声明否认公司"
+      ],
+      "what": "黄仁勋出席听证会：神情严肃通过安检",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "黄仁勋出席听证会：神情严肃通过安检 12月1日，英伟达CEO黄仁勋赴美国国会接受质询"
+      ],
+      "how": [
+        "黄仁勋出席听证会：神情严肃通过安检 12月1日，英伟达CEO黄仁勋赴美国国会接受质询"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "黄仁勋出席听证会：神情严肃通过安检",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%87%BA%E5%B8%AD%E5%90%AC%E8%AF%81%E4%BC%9A%EF%BC%9A%E7%A5%9E%E6%83%85%E4%B8%A5%E8%82%83%E9%80%9A%E8%BF%87%E5%AE%89%E6%A3%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "其声明否认公司",
+      "keywords": [
+        "英伟达",
+        "其声明否认公司",
+        "CEO",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "黄仁勋出席听证会：神情严肃通过安检",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%87%BA%E5%B8%AD%E5%90%AC%E8%AF%81%E4%BC%9A%EF%BC%9A%E7%A5%9E%E6%83%85%E4%B8%A5%E8%82%83%E9%80%9A%E8%BF%87%E5%AE%89%E6%A3%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "b0898aa53643"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "article": {
+    "id": "9f30246e7ea9",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%A7%B0%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%A6%82%E7%88%B6%E4%BA%B2%E8%88%AC%E5%AD%98%E5%9C%A8",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%A7%B0%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%A6%82%E7%88%B6%E4%BA%B2%E8%88%AC%E5%AD%98%E5%9C%A8",
+    "original_link": "",
+    "title": "比尔盖茨称巴菲特如父亲般存在",
+    "body": "当地时间12月1日，伯克希尔·哈撒韦公司名誉董事长沃伦·巴菲特去世，享年96岁。随后，比尔·盖茨在社媒平台发文悼念：“沃伦的离世令我心碎。他是我生命中最重要的人之一——既是挚友、良师，也是如父亲般的存在。”",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7aba338ec129c02af019c3866681a196",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "1862042",
+    "simhash": 3638755027212362756
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "哈撒韦公司"
+      ],
+      "what": "比尔盖茨称巴菲特如父亲般存在",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "沃伦的离世令我心碎。他是我生命中最重要的人之一——既是挚友、良师，也是如父亲般的存在。",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%A7%B0%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%A6%82%E7%88%B6%E4%BA%B2%E8%88%AC%E5%AD%98%E5%9C%A8"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "比尔盖茨称巴菲特如父亲般存在",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%A7%B0%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%A6%82%E7%88%B6%E4%BA%B2%E8%88%AC%E5%AD%98%E5%9C%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "哈撒韦公司",
+      "keywords": [
+        "哈撒韦公司",
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "比尔盖茨称巴菲特如父亲般存在",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%A7%B0%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%A6%82%E7%88%B6%E4%BA%B2%E8%88%AC%E5%AD%98%E5%9C%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "9f30246e7ea9"
+  }
+}

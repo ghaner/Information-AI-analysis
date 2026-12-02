@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "e9d598201584",
+    "source_id": "cls_1139",
+    "source_name": "财联社·每日收评",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2550789",
+    "link": "https://www.cls.cn/detail/2550789",
+    "original_link": "",
+    "title": "【每日收评】科创50指数涨近2%，全市场逾百股涨超9%，国产算力链持续爆发",
+    "body": "①今日市场探底回升，三大指数集体收红，科创50指数涨近2%，全市场超3900股上涨，量能萎缩至1.82万亿； ②盘面上，华为算力概念持续爆发，并带动算力芯片板块集体走强，此外PCB、食品饮料方向局部活跃。",
+    "image": "https://image.cls.cn/images/20261202/o2Qwm3K2B4_818x520.png",
+    "published_at": "2026-12-02T16:37:17+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-02T21:13:50+08:00",
+    "hot_score": "",
+    "simhash": 1741283079607239240
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "【每日收评】科创50指数涨近2%，全市场逾百股涨超9%，国产算力链持续爆发",
+      "when": "2026-12-02T16:37:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【每日收评】科创50指数涨近2%，全市场逾百股涨超9%，国产算力链持续爆发",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [
+          "半导体",
+          "算力"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·每日收评",
+      "original_links": [
+        "https://www.cls.cn/detail/2550789"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "【每日收评】科创50指数",
+      "keywords": [
+        "PCB",
+        "华为"
+      ],
+      "start_hint": "2026-12-02T16:37:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【每日收评】科创50指数涨近2%，全市场逾百股涨超9%，国产算力链持续爆发",
+        "happened_at": "2026-12-02T16:37:17+08:00",
+        "reported_at": "2026-12-02T16:37:17+08:00",
+        "source": "https://www.cls.cn/detail/2550789"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "e9d598201584"
+  }
+}

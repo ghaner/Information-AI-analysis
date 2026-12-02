@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "7dd41242c005",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231207",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231207/",
+    "original_link": "https://www.sciencealert.com/nasa-confirms-earths-2026-ozone-hole-was-one-of-the-largest-in-48-years",
+    "title": "7. NASA确认：地球2026年的臭氧空洞是48年来最大的之一",
+    "body": "NASA Confirms: Earth's 2026 Ozone Hole Was One of The Largest in 48 Years ( www.sciencealert.com ) 00:00",
+    "image": "https://www.sciencealert.com/images/2026/11/ozone_geos5_20260918_hires-2560x1440-1.jpg",
+    "published_at": "2026-12-02T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 10125314307798418856
+  },
+  "analysis": {
+    "background": "7. NASA确认：地球2026年的臭氧空洞是48年来最大的之一 NASA Confirms: Earth's 2026 Ozone Hole Was One of The Largest in 48 Years ( www.sciencealert.com ) 00:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "7. NASA确认：地球2026年的臭氧空洞是48年来最大的之一",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T00:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "7. NASA确认：地球",
+      "keywords": [
+        "Earth",
+        "Hole",
+        "NASA",
+        "Ozone",
+        "Was",
+        "com",
+        "Largest",
+        "One"
+      ],
+      "start_hint": "2026-12-02T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. NASA确认：地球2026年的臭氧空洞是48年来最大的之一",
+        "happened_at": "2026-12-02T00:00:00+08:00",
+        "reported_at": "2026-12-02T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231207/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "7dd41242c005"
+  }
+}

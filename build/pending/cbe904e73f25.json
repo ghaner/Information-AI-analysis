@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "cbe904e73f25",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%90%E6%B2%B9-20%E2%80%9C%E9%B2%B2%E2%80%9D%E4%B9%8B%E5%A4%A7+%E4%B8%80%E4%B8%AA%E5%B1%8F%E5%B9%95%E8%A3%85%E4%B8%8D%E4%B8%8B",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%90%E6%B2%B9-20%E2%80%9C%E9%B2%B2%E2%80%9D%E4%B9%8B%E5%A4%A7+%E4%B8%80%E4%B8%AA%E5%B1%8F%E5%B9%95%E8%A3%85%E4%B8%8D%E4%B8%8B",
+    "original_link": "",
+    "title": "运油-20“鲲”之大 一个屏幕装不下",
+    "body": "12月2日，运油-20在珠海开展航展适应性飞行训练。庞大机身滑行时极具视觉冲击力，网友感慨“鲲之大，一个屏幕装不下”，沉浸式画面尽显这款国产大型加油机的震撼气场。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0d601c69f4a75f75f633258ef4a8ebec",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "6465005",
+    "simhash": 18385648271001649616
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "运油-20“鲲”之大 一个屏幕装不下",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "鲲之大，一个屏幕装不下",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%90%E6%B2%B9-20%E2%80%9C%E9%B2%B2%E2%80%9D%E4%B9%8B%E5%A4%A7+%E4%B8%80%E4%B8%AA%E5%B1%8F%E5%B9%95%E8%A3%85%E4%B8%8D%E4%B8%8B"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "运油-20“鲲”之大 一个屏幕装不下",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%90%E6%B2%B9-20%E2%80%9C%E9%B2%B2%E2%80%9D%E4%B9%8B%E5%A4%A7+%E4%B8%80%E4%B8%AA%E5%B1%8F%E5%B9%95%E8%A3%85%E4%B8%8D%E4%B8%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "运油-20“鲲”之大 一",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "运油-20“鲲”之大 一个屏幕装不下",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%90%E6%B2%B9-20%E2%80%9C%E9%B2%B2%E2%80%9D%E4%B9%8B%E5%A4%A7+%E4%B8%80%E4%B8%AA%E5%B1%8F%E5%B9%95%E8%A3%85%E4%B8%8D%E4%B8%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "cbe904e73f25"
+  }
+}

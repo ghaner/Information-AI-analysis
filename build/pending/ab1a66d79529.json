@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "ab1a66d79529",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_28__www-sciencealert-com---230335",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_28__www-sciencealert-com---230335/",
+    "original_link": "https://www.sciencealert.com/at-100-dick-van-dyke-credits-his-longevity-to-one-habit-and-science-supports-it",
+    "title": "42. 100岁的迪克·范·戴克将自己的长寿归功于一个习惯，而科学也证实了这一点",
+    "body": "At 100, Dick Van Dyke Credits His Longevity to One Habit, And Science Supports It ( www.sciencealert.com ) 11-28",
+    "image": "https://www.sciencealert.com/images/2026/11/DickVanDykeIn2024LookingSuperPositive-1200x675.png",
+    "published_at": "2026-11-28T17:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 13367378203915284080
+  },
+  "analysis": {
+    "background": "42. 100岁的迪克·范·戴克将自己的长寿归功于一个习惯，而科学也证实了这一点 At 100, Dick Van Dyke Credits His Longevity to One Habit, And Science Supports It ( www.sciencealert.com ) 11-28",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "42. 100岁的迪克·范·戴克将自己的长寿归功于一个习惯，而科学也证实了这一点",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-28T17:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "42. 100岁的迪克·",
+      "keywords": [
+        "Science",
+        "His",
+        "Habit",
+        "Dick",
+        "Dyke",
+        "Van",
+        "com",
+        "One"
+      ],
+      "start_hint": "2026-11-28T17:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. 100岁的迪克·范·戴克将自己的长寿归功于一个习惯，而科学也证实了这一点",
+        "happened_at": "2026-11-28T17:00:00+08:00",
+        "reported_at": "2026-11-28T17:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_28__www-sciencealert-com---230335/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "ab1a66d79529"
+  }
+}

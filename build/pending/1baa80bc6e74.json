@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "1baa80bc6e74",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231358",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231358/",
+    "original_link": "https://www.sciencealert.com/at-91-julie-andrews-swears-by-one-habit-thats-linked-to-18-lower-dementia-risk",
+    "title": "14. 91岁的朱莉·安德鲁斯坚信这一习惯：它与痴呆风险降低18%有关",
+    "body": "At 91, Julie Andrews Swears by One Habit That's Linked to 18% Lower Dementia Risk ( www.sciencealert.com ) 12-01",
+    "image": "https://www.sciencealert.com/images/2026/10/GettyImages-1402055664-2560x1440-1.jpg",
+    "published_at": "2026-12-01T08:18:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 11326613517964510528
+  },
+  "analysis": {
+    "background": "14. 91岁的朱莉·安德鲁斯坚信这一习惯：它与痴呆风险降低18%有关 At 91, Julie Andrews Swears by One Habit That's Linked to 18% Lower Dementia Risk ( www.sciencealert.com ) 12-01",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "14. 91岁的朱莉·安德鲁斯坚信这一习惯：它与痴呆风险降低18%有关",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-01T08:18:23+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "14. 91岁的朱莉·安",
+      "keywords": [
+        "Dementia",
+        "Andrews",
+        "Swears",
+        "Habit",
+        "com",
+        "One",
+        "Risk",
+        "Julie"
+      ],
+      "start_hint": "2026-12-01T08:18:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 91岁的朱莉·安德鲁斯坚信这一习惯：它与痴呆风险降低18%有关",
+        "happened_at": "2026-12-01T08:18:23+08:00",
+        "reported_at": "2026-12-01T08:18:23+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231358/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "1baa80bc6e74"
+  }
+}

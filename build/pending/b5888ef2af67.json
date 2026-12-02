@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "b5888ef2af67",
+    "source_id": "buzzing_livescience",
+    "source_name": "Live Science 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__cVsZVYXg6excE6qkZkpu7B",
+    "link": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__cVsZVYXg6excE6qkZkpu7B/",
+    "original_link": "https://www.livescience.com/planet-earth/only-the-dinosaur-killing-asteroid-has-destroyed-earths-biosphere-faster-than-humans-have-study-finds",
+    "title": "4. 研究发现，只有导致恐龙灭绝的小行星摧毁地球生物圈的速度超过了人类",
+    "body": "Only the dinosaur-killing asteroid has destroyed Earth's biosphere faster than humans have, study finds ( www.livescience.com ) 18:24",
+    "image": "https://cdn.mos.cms.futurecdn.net/LV4887FQNukA3DEepHAR2L-1920-80.jpg",
+    "published_at": "2026-12-02T18:24:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:17:42+08:00",
+    "hot_score": "",
+    "simhash": 15565732950909134510
+  },
+  "analysis": {
+    "background": "4. 研究发现，只有导致恐龙灭绝的小行星摧毁地球生物圈的速度超过了人类 Only the dinosaur-killing asteroid has destroyed Earth's biosphere faster than humans have, study finds ( www.livescience.com ) 18:24",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "4. 研究发现，只有导致恐龙灭绝的小行星摧毁地球生物圈的速度超过了人类",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T18:24:23+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "4. 研究发现，只有导致",
+      "keywords": [
+        "Earth",
+        "study",
+        "livescience",
+        "humans",
+        "finds",
+        "the",
+        "has",
+        "Only"
+      ],
+      "start_hint": "2026-12-02T18:24:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 研究发现，只有导致恐龙灭绝的小行星摧毁地球生物圈的速度超过了人类",
+        "happened_at": "2026-12-02T18:24:23+08:00",
+        "reported_at": "2026-12-02T18:24:23+08:00",
+        "source": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_02__cVsZVYXg6excE6qkZkpu7B/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "b5888ef2af67"
+  }
+}

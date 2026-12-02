@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "c482f73f1fc9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__b45b603dc65da6cd727fc082bb421f974ad1377d",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__b45b603dc65da6cd727fc082bb421f974ad1377d/",
+    "original_link": "https://www.bbc.com/news/articles/c6j9myvpx1xvo",
+    "title": "15. 金正恩：平壤希望与北京建立“最特殊”的关系 - BBC",
+    "body": "Kim Jong Un: Pyongyang wants 'most special' ties with Beijing ( www.bbc.com ) 13:04 #BBC",
+    "image": "",
+    "published_at": "2026-12-02T13:04:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:59+08:00",
+    "hot_score": "",
+    "simhash": 10934231028982249394
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "15. 金正恩：平壤希望与北京建立“最特殊”的关系 - BBC",
+      "when": "2026-12-02T13:04:02+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "15. 金正恩：平壤希望与北京建立“最特殊”的关系 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "original_links": [
+        "https://www.bbc.com/news/articles/c6j9myvpx1xvo"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "15. 金正恩：平壤希望",
+      "keywords": [
+        "Jong",
+        "Kim",
+        "most",
+        "special",
+        "Beijing",
+        "BBC",
+        "com",
+        "bbc",
+        "Pyongyang",
+        "with",
+        "ties",
+        "wants",
+        "www",
+        "北京"
+      ],
+      "start_hint": "2026-12-02T13:04:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "15. 金正恩：平壤希望与北京建立“最特殊”的关系 - BBC",
+        "happened_at": "2026-12-02T13:04:02+08:00",
+        "reported_at": "2026-12-02T13:04:02+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__b45b603dc65da6cd727fc082bb421f974ad1377d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "c482f73f1fc9"
+  }
+}

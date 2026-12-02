@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "12fc3a584b52",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%B0%86%E5%BB%B6%E9%95%BF%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE%E6%94%BF%E7%AD%96",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%B0%86%E5%BB%B6%E9%95%BF%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE%E6%94%BF%E7%AD%96",
+    "original_link": "",
+    "title": "俄将延长对中国公民免签政策",
+    "body": "12月1日，俄罗斯总统新闻秘书佩斯科夫表示，俄将延长对中国公民免签政策，以回应中方对包括俄在内的49国免签政策延长至2028年底。",
+    "image": "http://gips1.baidu.com/it/u=3568008492,702332894&fm=3041&app=3041&f=JPEG?w=678&h=452&s=F9C31F761375438C06E4F8D50300E0B2",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "1060603",
+    "simhash": 11545304441312600129
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄将延长对中国公民免签政策",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "中国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "俄将延长对中国公民免签政策 12月1日，俄罗斯总统新闻秘书佩斯科夫表示，俄将延长对中国公民免签政策，以回应中方对包括俄在内的49国免签政策延长至2028年底"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄将延长对中国公民免签政策",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "sectors": [
+          "旅游出行"
+        ],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%B0%86%E5%BB%B6%E9%95%BF%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE%E6%94%BF%E7%AD%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄将延长对中国公民免签政",
+      "keywords": [
+        "俄罗斯",
+        "中国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄将延长对中国公民免签政策",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%B0%86%E5%BB%B6%E9%95%BF%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE%E6%94%BF%E7%AD%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "12fc3a584b52"
+  }
+}

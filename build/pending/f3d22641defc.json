@@ -1,0 +1,102 @@
+{
+  "article": {
+    "id": "f3d22641defc",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%8E%B7%E8%B5%A0%E5%8D%B0%E8%87%AA%E5%B7%B1%E5%A4%B4%E5%83%8F%E7%9A%84%E5%9C%B0%E6%AF%AF",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%8E%B7%E8%B5%A0%E5%8D%B0%E8%87%AA%E5%B7%B1%E5%A4%B4%E5%83%8F%E7%9A%84%E5%9C%B0%E6%AF%AF",
+    "original_link": "",
+    "title": "特朗普获赠印自己头像的地毯",
+    "body": "当地时间12月1日，阿塞拜疆总统阿利耶夫向美国总统特朗普赠送印有特朗普肖像的波斯地毯。特朗普盛赞其为“宏伟杰作”，表示不愿脸被踩在脚下，获建议将其挂于墙上展示。",
+    "image": "http://t13.baidu.com/it/u=390973812,3470826204&fm=225&app=113&f=JPEG?w=1088&h=612&s=D8EDB944095434DCC3695C3C03001090",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "4058602",
+    "simhash": 5945143734376608009
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普获赠印自己头像的地毯",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "特朗普盛赞其为“宏伟杰作”，表示不愿脸被踩在脚下，获建议将其挂于墙上展示"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普获赠印自己头像的地毯",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%8E%B7%E8%B5%A0%E5%8D%B0%E8%87%AA%E5%B7%B1%E5%A4%B4%E5%83%8F%E7%9A%84%E5%9C%B0%E6%AF%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普获赠印自己头像的地",
+      "keywords": [
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普获赠印自己头像的地毯",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%8E%B7%E8%B5%A0%E5%8D%B0%E8%87%AA%E5%B7%B1%E5%A4%B4%E5%83%8F%E7%9A%84%E5%9C%B0%E6%AF%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "f3d22641defc"
+  }
+}

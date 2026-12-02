@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "1718d0791862",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%B0%E5%89%8D%E6%80%BB%E7%90%86%E4%BB%96%E4%BF%A1%E5%86%92%E7%8A%AF%E5%90%9B%E4%B8%BB%E7%BD%AA%E6%A1%88%E4%BA%8C%E5%AE%A1%E6%97%A0%E7%BD%AA",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%B0%E5%89%8D%E6%80%BB%E7%90%86%E4%BB%96%E4%BF%A1%E5%86%92%E7%8A%AF%E5%90%9B%E4%B8%BB%E7%BD%AA%E6%A1%88%E4%BA%8C%E5%AE%A1%E6%97%A0%E7%BD%AA",
+    "original_link": "",
+    "title": "泰前总理他信冒犯君主罪案二审无罪",
+    "body": "12月2日，泰国上诉法院二审维持对前总理他信·西那瓦涉嫌冒犯君主罪案的无罪判决，驳回检方上诉。该案源于其2015年在韩国受访言论。",
+    "image": "http://t14.baidu.com/it/u=3723298462,4115846517&fm=225&app=113&f=JPEG?w=658&h=370&s=50350774055E5DCA4CD431DA030050BA",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "2496261",
+    "simhash": 15062351457210286365
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "泰前总理他信冒犯君主罪案二审无罪",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "该案源于其2015年在韩国受访言论"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "泰前总理他信冒犯君主罪案二审无罪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%B0%E5%89%8D%E6%80%BB%E7%90%86%E4%BB%96%E4%BF%A1%E5%86%92%E7%8A%AF%E5%90%9B%E4%B8%BB%E7%BD%AA%E6%A1%88%E4%BA%8C%E5%AE%A1%E6%97%A0%E7%BD%AA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "泰前总理他信冒犯君主罪案",
+      "keywords": [
+        "韩国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "泰前总理他信冒犯君主罪案二审无罪",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%B0%E5%89%8D%E6%80%BB%E7%90%86%E4%BB%96%E4%BF%A1%E5%86%92%E7%8A%AF%E5%90%9B%E4%B8%BB%E7%BD%AA%E6%A1%88%E4%BA%8C%E5%AE%A1%E6%97%A0%E7%BD%AA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "1718d0791862"
+  }
+}

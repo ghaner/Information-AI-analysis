@@ -1,0 +1,102 @@
+{
+  "article": {
+    "id": "0b9d09dafd70",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%8F%91%E6%96%87%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%8F%91%E6%96%87%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9",
+    "original_link": "",
+    "title": "比亚迪发文悼念巴菲特",
+    "body": "12月2日，比亚迪发文悼念巴菲特逝世，致以深切敬意与哀思。此前，当地时间12月1日，美国方面消息称巴菲特去世，终年96岁。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/27b6feea40d502fe0e5af8fc7990b832",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "1689330",
+    "simhash": 16340439206968447752
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "比亚迪发文悼念巴菲特",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "比亚迪发文悼念巴菲特",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%8F%91%E6%96%87%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比亚迪发文悼念巴菲特",
+      "keywords": [
+        "巴菲特",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "比亚迪发文悼念巴菲特",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%8F%91%E6%96%87%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "0b9d09dafd70"
+  }
+}

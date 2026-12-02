@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "3d4e41e5cba1",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB%E7%B3%BB%E4%BA%BA%E4%B8%BA+%E6%B6%89%E4%BA%8B%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8A%93",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB%E7%B3%BB%E4%BA%BA%E4%B8%BA+%E6%B6%89%E4%BA%8B%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8A%93",
+    "original_link": "",
+    "title": "杭州一电车起火系人为 涉事男子被抓",
+    "body": "11月30日凌晨，杭州临平花园路一新能源汽车在路边泊位内起火，车内一男一女逃出求救；女子烧伤送医无生命危险。12月2日当地披露，初查系人为导致，涉事男子已被采取刑事强制措施。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0a2ae22e9d24ea4f27ab0e73956850ff",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "5620189",
+    "simhash": 1033776599321289208
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "杭州一电车起火系人为 涉事男子被抓",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "杭州一电车起火系人为 涉事男子被抓",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB%E7%B3%BB%E4%BA%BA%E4%B8%BA+%E6%B6%89%E4%BA%8B%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8A%93"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "杭州一电车起火系人为 涉",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "杭州一电车起火系人为 涉事男子被抓",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB%E7%B3%BB%E4%BA%BA%E4%B8%BA+%E6%B6%89%E4%BA%8B%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8A%93"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "3d4e41e5cba1"
+  }
+}

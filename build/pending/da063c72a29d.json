@@ -1,0 +1,103 @@
+{
+  "article": {
+    "id": "da063c72a29d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B3%E5%84%BF%E5%9C%A8%E9%83%91%E5%A4%A7%E9%97%A8%E5%8F%A3%E5%92%8C%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%90%8C%E6%AC%BE%E6%89%8B%E5%8A%BF%E6%8B%8D%E7%85%A7",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%84%BF%E5%9C%A8%E9%83%91%E5%A4%A7%E9%97%A8%E5%8F%A3%E5%92%8C%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%90%8C%E6%AC%BE%E6%89%8B%E5%8A%BF%E6%8B%8D%E7%85%A7",
+    "original_link": "",
+    "title": "女儿在郑大门口和张雪峰同款手势拍照",
+    "body": "近日，张雪峰生前设立的助学金再次向郑州大学大一新生发放50万元。其女儿张姩菡在郑州大学门口，摆出和父亲同款手势拍照留念，配文称也许在平行时空里，彼此也算相遇了。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cf9f34b6903cf233aea7b5439dd124ab",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "6569845",
+    "simhash": 14487208723466521502
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "立的助学金再次向郑州大学",
+        "其女儿张姩菡在郑州大学"
+      ],
+      "what": "女儿在郑大门口和张雪峰同款手势拍照",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "女儿在郑大门口和张雪峰同款手势拍照",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B3%E5%84%BF%E5%9C%A8%E9%83%91%E5%A4%A7%E9%97%A8%E5%8F%A3%E5%92%8C%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%90%8C%E6%AC%BE%E6%89%8B%E5%8A%BF%E6%8B%8D%E7%85%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "立的助学金再次向郑州大学",
+      "keywords": [
+        "助学金再次向郑州大学",
+        "女儿张姩菡在郑州大学"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "女儿在郑大门口和张雪峰同款手势拍照",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%84%BF%E5%9C%A8%E9%83%91%E5%A4%A7%E9%97%A8%E5%8F%A3%E5%92%8C%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%90%8C%E6%AC%BE%E6%89%8B%E5%8A%BF%E6%8B%8D%E7%85%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "da063c72a29d"
+  }
+}

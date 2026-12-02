@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "56f8fe4eecee",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%80%E6%96%B0%E5%A3%B0%E6%98%8E",
+    "link": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%80%E6%96%B0%E5%A3%B0%E6%98%8E",
+    "original_link": "",
+    "title": "黄仁勋最新声明",
+    "body": "当地时间12月1日，英伟达CEO黄仁勋赴美国国会参加闭门听证会。书面声明指出，国家安全应为技术出口划定边界，但警示过度限制美方芯片供应或将给对手创造成长空间，形成抗衡美方的技术体系。他强调英伟达已遵守出口管制法律，未出售受限芯片，未泄露机密信息。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1eb53d35faea7b84789e8333adf69143",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "904117",
+    "simhash": 13734853253334669476
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "黄仁勋最新声明",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "他强调英伟达已遵守出口管制法律，未出售受限芯片，未泄露机密信息"
+      ],
+      "how": [
+        "书面声明指出，国家安全应为技术出口划定边界，但警示过度限制美方芯片供应或将给对手创造成长空间，形成抗衡美方的技术体系"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "黄仁勋最新声明",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%80%E6%96%B0%E5%A3%B0%E6%98%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "黄仁勋最新声明",
+      "keywords": [
+        "英伟达",
+        "CEO",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "黄仁勋最新声明",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%80%E6%96%B0%E5%A3%B0%E6%98%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "56f8fe4eecee"
+  }
+}

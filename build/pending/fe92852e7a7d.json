@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "fe92852e7a7d",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230905",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230905/",
+    "original_link": "https://www.sciencealert.com/jwst-discovers-a-strange-time-capsule-galaxy-almost-untouched-by-the-evolution-of-the-universe",
+    "title": "27. 天文学家发现一个几乎未受演化影响的奇特星系",
+    "body": "Astronomers Discover a Strange Galaxy Almost Untouched by Evolution ( www.sciencealert.com ) 11-30",
+    "image": "https://www.sciencealert.com/images/2026/11/pandora-1200x675.png",
+    "published_at": "2026-11-30T06:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 6629364214403843060
+  },
+  "analysis": {
+    "background": "27. 天文学家发现一个几乎未受演化影响的奇特星系 Astronomers Discover a Strange Galaxy Almost Untouched by Evolution ( www.sciencealert.com ) 11-30",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "27. 天文学家发现一个几乎未受演化影响的奇特星系",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-30T06:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "27. 天文学家发现一个",
+      "keywords": [
+        "Evolution",
+        "Astronomers",
+        "Galaxy",
+        "Strange",
+        "Discover",
+        "Untouched",
+        "sciencealert",
+        "Almost"
+      ],
+      "start_hint": "2026-11-30T06:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "27. 天文学家发现一个几乎未受演化影响的奇特星系",
+        "happened_at": "2026-11-30T06:00:00+08:00",
+        "reported_at": "2026-11-30T06:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---230905/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "fe92852e7a7d"
+  }
+}

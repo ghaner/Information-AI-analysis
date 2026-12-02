@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "d8a178c9f940",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9",
+    "link": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9",
+    "original_link": "",
+    "title": "王力宏悼念巴菲特",
+    "body": "12月2日，王力宏发文悼念巴菲特，称“我们会深深怀念您。所幸，您的著作、访谈、隽永的话语，以及独特的幽默感，都将长存于世。”",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e7624a08ef9dbdd8a101453ca0a066ff",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "6079919",
+    "simhash": 5776341579863577605
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "王力宏悼念巴菲特",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "所幸，您的著作、访谈、隽永的话语，以及独特的幽默感，都将长存于世"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "我们会深深怀念您。所幸，您的著作、访谈、隽永的话语，以及独特的幽默感，都将长存于世。",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "王力宏悼念巴菲特",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "王力宏悼念巴菲特",
+      "keywords": [
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "王力宏悼念巴菲特",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%82%BC%E5%BF%B5%E5%B7%B4%E8%8F%B2%E7%89%B9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "d8a178c9f940"
+  }
+}

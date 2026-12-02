@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "4a115bce71ff",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__ad6025a96b05be58c491d5022facd28e7051ec50",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__ad6025a96b05be58c491d5022facd28e7051ec50/",
+    "original_link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+    "title": "8. 德国极右翼势力逼近执政，情报部门负责人着手保护国家机密 - The New York Times",
+    "body": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets ( www.nytimes.com ) 13:01 #The New York Times",
+    "image": "",
+    "published_at": "2026-12-02T13:01:07+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:59+08:00",
+    "hot_score": "",
+    "simhash": 17474661099186091458
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 德国极右翼势力逼近执政，情报部门负责人着手保护国家机密 - The New York Times",
+      "when": "2026-12-02T13:01:07+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 德国极右翼势力逼近执政，情报部门负责人着手保护国家机密 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 德国极右翼势力逼近",
+      "keywords": [
+        "Far",
+        "Power",
+        "nytimes",
+        "Right",
+        "Secrets",
+        "Chiefs",
+        "com",
+        "National",
+        "Spy",
+        "Nears",
+        "York",
+        "German",
+        "Move",
+        "德国",
+        "The",
+        "Times",
+        "New",
+        "Shield",
+        "www"
+      ],
+      "start_hint": "2026-12-02T13:01:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 德国极右翼势力逼近执政，情报部门负责人着手保护国家机密 - The New York Times",
+        "happened_at": "2026-12-02T13:01:07+08:00",
+        "reported_at": "2026-12-02T13:01:07+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__ad6025a96b05be58c491d5022facd28e7051ec50/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "4a115bce71ff"
+  }
+}

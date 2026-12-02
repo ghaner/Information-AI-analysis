@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "c96390ef4d85",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E5%81%9A%E7%A3%81%E6%B3%A2%E5%88%80%E6%B2%BB%E6%8A%91%E9%83%81%E7%97%87%E5%90%8E%E7%97%85%E6%83%85%E5%8A%A0%E9%87%8D%E8%87%AA%E6%9D%80",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E5%81%9A%E7%A3%81%E6%B3%A2%E5%88%80%E6%B2%BB%E6%8A%91%E9%83%81%E7%97%87%E5%90%8E%E7%97%85%E6%83%85%E5%8A%A0%E9%87%8D%E8%87%AA%E6%9D%80",
+    "original_link": "",
+    "title": "女孩做磁波刀治抑郁症后病情加重自杀",
+    "body": "2024年11月，上海22岁女孩花16.5万元做“磁波刀”治抑郁症，术后病情加重，于2025年3月17日在家中自杀离世；家属质疑该术未备案却当收费项目开展，涉事医生孙伯民称其系医闹。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f1d632b1941df467696e5c64cc9583ee",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "3879316",
+    "simhash": 10610703304323723471
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "女孩做磁波刀治抑郁症后病情加重自杀",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "女孩做磁波刀治抑郁症后病情加重自杀",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E5%81%9A%E7%A3%81%E6%B3%A2%E5%88%80%E6%B2%BB%E6%8A%91%E9%83%81%E7%97%87%E5%90%8E%E7%97%85%E6%83%85%E5%8A%A0%E9%87%8D%E8%87%AA%E6%9D%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "女孩做磁波刀治抑郁症后病",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "女孩做磁波刀治抑郁症后病情加重自杀",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E5%81%9A%E7%A3%81%E6%B3%A2%E5%88%80%E6%B2%BB%E6%8A%91%E9%83%81%E7%97%87%E5%90%8E%E7%97%85%E6%83%85%E5%8A%A0%E9%87%8D%E8%87%AA%E6%9D%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "c96390ef4d85"
+  }
+}

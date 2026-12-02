@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "c3cd4820e9ec",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%BA%E5%88%A9%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%90%A6%E8%AE%A4%E9%A3%9E%E6%9C%BA%E4%BE%B5%E7%8A%AF%E9%98%BF%E6%A0%B9%E5%BB%B7%E9%A2%86%E7%A9%BA",
+    "link": "https://www.baidu.com/s?wd=%E6%99%BA%E5%88%A9%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%90%A6%E8%AE%A4%E9%A3%9E%E6%9C%BA%E4%BE%B5%E7%8A%AF%E9%98%BF%E6%A0%B9%E5%BB%B7%E9%A2%86%E7%A9%BA",
+    "original_link": "",
+    "title": "智利国防部长否认飞机侵犯阿根廷领空",
+    "body": "当地时间12月1日，智利国防部长否认飞机侵犯阿根廷领空。此前阿根廷指控飞往马岛的飞机未经批准执飞并启动控告，智方回应称飞机经合恩角飞行，未违规。",
+    "image": "http://t13.baidu.com/it/u=56496732,2461104456&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F743F4A6C4D407E94C90300E0BA",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "2181302",
+    "simhash": 6774619981124515228
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "智利国防部长否认飞机侵犯阿根廷领空",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "此前阿根廷指控飞往马岛的飞机未经批准执飞并启动控告，智方回应称飞机经合恩角飞行，未违规"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "智利国防部长否认飞机侵犯阿根廷领空",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%BA%E5%88%A9%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%90%A6%E8%AE%A4%E9%A3%9E%E6%9C%BA%E4%BE%B5%E7%8A%AF%E9%98%BF%E6%A0%B9%E5%BB%B7%E9%A2%86%E7%A9%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "智利国防部长否认飞机侵犯",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "智利国防部长否认飞机侵犯阿根廷领空",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%BA%E5%88%A9%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%90%A6%E8%AE%A4%E9%A3%9E%E6%9C%BA%E4%BE%B5%E7%8A%AF%E9%98%BF%E6%A0%B9%E5%BB%B7%E9%A2%86%E7%A9%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "c3cd4820e9ec"
+  }
+}

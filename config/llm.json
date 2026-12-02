@@ -1,0 +1,31 @@
+{
+  "active": "auto",
+  "workbuddy": {
+    "enabled": true,
+    "mode": "automation",
+    "automation_name": "信息AI分析 · WorkBuddy LLM 精修与 Feed 同步",
+    "note": "由 WorkBuddy 定时任务调用其自身 LLM，产出 build/analysis/<article_id>.json；代码库负责准备任务包与合并结果"
+  },
+  "rule_engine": {
+    "enabled": true,
+    "fallback": true,
+    "note": "零密钥、零费用兜底；字段完整但语义浅，analysis_engine=rule"
+  },
+  "openai_compatible": {
+    "enabled": true,
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "api_key_env": "LLM_API_KEY",
+    "temperature": 0.2,
+    "max_tokens": 3000,
+    "note": "已开启尝试但无密钥时自动降级规则引擎；填入 LLM_API_KEY 或 config/local_secrets.json 后自动切换深度分析；兼容 OpenAI / 通义 / Moonshot"
+  },
+  "ollama": {
+    "enabled": false,
+    "base_url": "http://localhost:11434/api/chat",
+    "model": "qwen2.5:14b",
+    "note": "占位符：本机模型，云端 GitHub Actions 不可用"
+  },
+  "local_secrets_file": "config/local_secrets.json",
+  "local_secrets_example": "config/local_secrets.json.example"
+}

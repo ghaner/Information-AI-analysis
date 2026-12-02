@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "28478350ee15",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%9B%E9%87%8C%E6%B1%82%E6%96%AF%E5%98%89%E5%AE%BE%E7%94%A8%E4%B8%AD%E6%96%87%E8%B0%88%E4%B8%AD%E5%9B%BD%E8%B0%9A%E8%AF%AD",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%9B%E9%87%8C%E6%B1%82%E6%96%AF%E5%98%89%E5%AE%BE%E7%94%A8%E4%B8%AD%E6%96%87%E8%B0%88%E4%B8%AD%E5%9B%BD%E8%B0%9A%E8%AF%AD",
+    "original_link": "",
+    "title": "毛里求斯嘉宾用中文谈中国谚语",
+    "body": "在“读懂中国”现场，一名毛里求斯嘉宾身穿立领中山装，用流利的中文分享了中国谚语“不管黑猫白猫，捉到老鼠就是好猫”。",
+    "image": "http://t15.baidu.com/it/u=1655754712,3392144039&fm=225&app=113&f=JPEG?w=641&h=360&s=E52290545C5131CA06205E990300908C",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "4684173",
+    "simhash": 2308723847825019582
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "毛里求斯嘉宾用中文谈中国谚语",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "不管黑猫白猫，捉到老鼠就是好猫",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%9B%E9%87%8C%E6%B1%82%E6%96%AF%E5%98%89%E5%AE%BE%E7%94%A8%E4%B8%AD%E6%96%87%E8%B0%88%E4%B8%AD%E5%9B%BD%E8%B0%9A%E8%AF%AD"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "毛里求斯嘉宾用中文谈中国谚语",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%9B%E9%87%8C%E6%B1%82%E6%96%AF%E5%98%89%E5%AE%BE%E7%94%A8%E4%B8%AD%E6%96%87%E8%B0%88%E4%B8%AD%E5%9B%BD%E8%B0%9A%E8%AF%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "毛里求斯嘉宾用中文谈中国",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "毛里求斯嘉宾用中文谈中国谚语",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%9B%E9%87%8C%E6%B1%82%E6%96%AF%E5%98%89%E5%AE%BE%E7%94%A8%E4%B8%AD%E6%96%87%E8%B0%88%E4%B8%AD%E5%9B%BD%E8%B0%9A%E8%AF%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "28478350ee15"
+  }
+}

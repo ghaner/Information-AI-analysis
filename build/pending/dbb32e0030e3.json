@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "dbb32e0030e3",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231188",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231188/",
+    "original_link": "https://www.sciencealert.com/everyone-assumes-cannabis-ages-the-brain-but-a-study-of-almost-24000-people-just-found-something-unexpected",
+    "title": "19. 所有人都认为大麻会让大脑衰老，但一项针对近24,000人的研究却发现了意想不到的结果",
+    "body": "Everyone Assumes Cannabis Ages The Brain, But a Study of Almost 24,000 People Just Found Something Unexpected ( www.sciencealert.com ) 11-30",
+    "image": "https://www.sciencealert.com/images/2026/11/CannabisPlant.jpg",
+    "published_at": "2026-11-30T21:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 9913055962421216184
+  },
+  "analysis": {
+    "background": "19. 所有人都认为大麻会让大脑衰老，但一项针对近24,000人的研究却发现了意想不到的结果 Everyone Assumes Cannabis Ages The Brain, But a Study of Almost 24,000 People Just Found Something Unexpected ( www.sciencealert.com ) 11-30",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "19. 所有人都认为大麻会让大脑衰老，但一项针对近24,000人的研究却发现了意想不到的结果",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-30T21:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "19. 所有人都认为大麻",
+      "keywords": [
+        "Something",
+        "But",
+        "Unexpected",
+        "Assumes",
+        "Ages",
+        "Brain",
+        "People",
+        "Cannabis"
+      ],
+      "start_hint": "2026-11-30T21:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 所有人都认为大麻会让大脑衰老，但一项针对近24,000人的研究却发现了意想不到的结果",
+        "happened_at": "2026-11-30T21:00:00+08:00",
+        "reported_at": "2026-11-30T21:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231188/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "dbb32e0030e3"
+  }
+}

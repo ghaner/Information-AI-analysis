@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "36a1d8329399",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230322",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230322/",
+    "original_link": "https://www.sciencealert.com/scientists-have-sent-an-unblockable-communication-using-gravity",
+    "title": "17. 科学家利用引力发送了无法阻断的通信",
+    "body": "Scientists Have Sent an Unblockable Communication Using Gravity ( www.sciencealert.com ) 12-01",
+    "image": "https://www.sciencealert.com/images/2026/11/DataTransmission-1200x675.jpg",
+    "published_at": "2026-12-01T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 12079026560559047656
+  },
+  "analysis": {
+    "background": "17. 科学家利用引力发送了无法阻断的通信 Scientists Have Sent an Unblockable Communication Using Gravity ( www.sciencealert.com ) 12-01",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "17. 科学家利用引力发送了无法阻断的通信",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-01T00:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "17. 科学家利用引力发",
+      "keywords": [
+        "Using",
+        "Scientists",
+        "Unblockable",
+        "Have",
+        "Communication",
+        "Gravity",
+        "Sent",
+        "sciencealert"
+      ],
+      "start_hint": "2026-12-01T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 科学家利用引力发送了无法阻断的通信",
+        "happened_at": "2026-12-01T00:00:00+08:00",
+        "reported_at": "2026-12-01T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230322/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "36a1d8329399"
+  }
+}

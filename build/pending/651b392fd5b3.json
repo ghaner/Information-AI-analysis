@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "651b392fd5b3",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_29__www-sciencealert-com---230490",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_29__www-sciencealert-com---230490/",
+    "original_link": "https://www.sciencealert.com/after-90-years-missing-a-rare-seaweed-was-just-found-hiding-in-vast-underwater-forests",
+    "title": "38. 失踪90年后，一种稀有海藻刚刚被发现在广阔的海底森林中隐匿生长",
+    "body": "After 90 Years Missing, a Rare Seaweed Was Just Found Hiding in Vast Underwater Forests ( www.sciencealert.com ) 11-29",
+    "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1480562963-2560x1440-1.jpg",
+    "published_at": "2026-11-29T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 4828206019731673824
+  },
+  "analysis": {
+    "background": "38. 失踪90年后，一种稀有海藻刚刚被发现在广阔的海底森林中隐匿生长 After 90 Years Missing, a Rare Seaweed Was Just Found Hiding in Vast Underwater Forests ( www.sciencealert.com ) 11-29",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "38. 失踪90年后，一种稀有海藻刚刚被发现在广阔的海底森林中隐匿生长",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-29T00:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "38. 失踪90年后，一",
+      "keywords": [
+        "Rare",
+        "After",
+        "Missing",
+        "Seaweed",
+        "Forests",
+        "Was",
+        "com",
+        "Underwater"
+      ],
+      "start_hint": "2026-11-29T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. 失踪90年后，一种稀有海藻刚刚被发现在广阔的海底森林中隐匿生长",
+        "happened_at": "2026-11-29T00:00:00+08:00",
+        "reported_at": "2026-11-29T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_29__www-sciencealert-com---230490/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "651b392fd5b3"
+  }
+}

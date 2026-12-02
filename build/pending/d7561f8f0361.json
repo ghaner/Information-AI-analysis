@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "d7561f8f0361",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230880",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230880/",
+    "original_link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+    "title": "10. 大型研究发现，常见疱疹病毒与阿尔茨海默病患病几率高出44%有关",
+    "body": "Common Herpes Virus Linked to 44% Higher Odds of Alzheimer's, Major Study Finds ( www.sciencealert.com ) 12-01",
+    "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
+    "published_at": "2026-12-01T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 14544681563019135867
+  },
+  "analysis": {
+    "background": "10. 大型研究发现，常见疱疹病毒与阿尔茨海默病患病几率高出44%有关 Common Herpes Virus Linked to 44% Higher Odds of Alzheimer's, Major Study Finds ( www.sciencealert.com ) 12-01",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "10. 大型研究发现，常见疱疹病毒与阿尔茨海默病患病几率高出44%有关",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-01T19:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "10. 大型研究发现，常",
+      "keywords": [
+        "Odds",
+        "Study",
+        "Common",
+        "Finds",
+        "com",
+        "Major",
+        "Alzheimer",
+        "Higher"
+      ],
+      "start_hint": "2026-12-01T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 大型研究发现，常见疱疹病毒与阿尔茨海默病患病几率高出44%有关",
+        "happened_at": "2026-12-01T19:00:00+08:00",
+        "reported_at": "2026-12-01T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230880/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "d7561f8f0361"
+  }
+}

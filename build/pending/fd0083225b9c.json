@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "fd0083225b9c",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_28__www-sciencealert-com---229886",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_28__www-sciencealert-com---229886/",
+    "original_link": "https://www.sciencealert.com/men-can-lose-their-y-chromosome-with-age-and-we-may-finally-know-the-cost",
+    "title": "44. 男性随着年龄增长可能会失去Y染色体，而我们或许终于知道了其中的代价",
+    "body": "Men Can Lose Their Y Chromosome With Age, And We May Finally Know The Cost ( www.sciencealert.com ) 11-28",
+    "image": "https://www.sciencealert.com/images/2026/11/ManinBlueRedLight-2560x1440-1.jpg",
+    "published_at": "2026-11-28T10:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 14954286824256890712
+  },
+  "analysis": {
+    "background": "44. 男性随着年龄增长可能会失去Y染色体，而我们或许终于知道了其中的代价 Men Can Lose Their Y Chromosome With Age, And We May Finally Know The Cost ( www.sciencealert.com ) 11-28",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "44. 男性随着年龄增长可能会失去Y染色体，而我们或许终于知道了其中的代价",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-28T10:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "44. 男性随着年龄增长",
+      "keywords": [
+        "Can",
+        "May",
+        "Know",
+        "Cost",
+        "Their",
+        "Age",
+        "Chromosome",
+        "com"
+      ],
+      "start_hint": "2026-11-28T10:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 男性随着年龄增长可能会失去Y染色体，而我们或许终于知道了其中的代价",
+        "happened_at": "2026-11-28T10:00:00+08:00",
+        "reported_at": "2026-11-28T10:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_28__www-sciencealert-com---229886/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "fd0083225b9c"
+  }
+}

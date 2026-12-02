@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "03bfd5d4d096",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E9%98%9F%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E9%98%9F%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7",
+    "original_link": "",
+    "title": "俄罗斯勇士飞行表演队抵达珠海",
+    "body": "12月2日，俄罗斯“勇士”飞行表演队将抵达珠海，参加12月7日至13日的第十六届中国航展。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ce059eb49d42ed9a2981d0989b20fb7b",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "5989169",
+    "simhash": 6006896044116083277
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄罗斯勇士飞行表演队抵达珠海",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "中国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "俄罗斯勇士飞行表演队抵达珠海 12月2日，俄罗斯“勇士”飞行表演队将抵达珠海，参加12月7日至13日的第十六届中国航展"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄罗斯勇士飞行表演队抵达珠海",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E9%98%9F%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄罗斯勇士飞行表演队抵达",
+      "keywords": [
+        "俄罗斯",
+        "中国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄罗斯勇士飞行表演队抵达珠海",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E9%98%9F%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "03bfd5d4d096"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "e76d2b32938f",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230532",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230532/",
+    "original_link": "https://www.sciencealert.com/physicist-finds-a-mathematical-way-to-make-wormholes-safe-for-human-travel",
+    "title": "48. 物理学家发现了一种数学方法，可使虫洞对人类旅行变得安全",
+    "body": "Physicist Finds a Mathematical Way to Make Wormholes Safe For Human Travel ( www.sciencealert.com ) 11-27",
+    "image": "https://www.sciencealert.com/images/2026/11/astronaut-wormhole-1200x675.png",
+    "published_at": "2026-11-27T20:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 15530319903002451930
+  },
+  "analysis": {
+    "background": "48. 物理学家发现了一种数学方法，可使虫洞对人类旅行变得安全 Physicist Finds a Mathematical Way to Make Wormholes Safe For Human Travel ( www.sciencealert.com ) 11-27",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "48. 物理学家发现了一种数学方法，可使虫洞对人类旅行变得安全",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-27T20:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "48. 物理学家发现了一",
+      "keywords": [
+        "Safe",
+        "Make",
+        "Wormholes",
+        "Finds",
+        "com",
+        "www",
+        "Human",
+        "Physicist"
+      ],
+      "start_hint": "2026-11-27T20:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "48. 物理学家发现了一种数学方法，可使虫洞对人类旅行变得安全",
+        "happened_at": "2026-11-27T20:00:00+08:00",
+        "reported_at": "2026-11-27T20:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230532/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "e76d2b32938f"
+  }
+}

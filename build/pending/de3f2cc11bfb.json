@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "de3f2cc11bfb",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%90-20%E6%97%81%E7%A5%9E%E7%A7%98%E6%96%B0%E5%9E%8B%E6%88%98%E8%BD%A6%E4%BA%AE%E7%9B%B8",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%90-20%E6%97%81%E7%A5%9E%E7%A7%98%E6%96%B0%E5%9E%8B%E6%88%98%E8%BD%A6%E4%BA%AE%E7%9B%B8",
+    "original_link": "",
+    "title": "运-20旁神秘新型战车亮相",
+    "body": "12月2日，空军多型战机在广东珠海开展首次适应性飞行训练，运油-20A、运-20B压轴登场。空降步战车、空降迫榴炮、空降运兵车……多款新型战车与运-20“同框”，意味着它们能由运-20投送。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e3077a4c369584c4b807a76049ea2684",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "7234238",
+    "simhash": 2965637754228787638
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "运-20旁神秘新型战车亮相",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "运-20旁神秘新型战车亮相",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%90-20%E6%97%81%E7%A5%9E%E7%A7%98%E6%96%B0%E5%9E%8B%E6%88%98%E8%BD%A6%E4%BA%AE%E7%9B%B8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "运-20旁神秘新型战车亮",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "运-20旁神秘新型战车亮相",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%90-20%E6%97%81%E7%A5%9E%E7%A7%98%E6%96%B0%E5%9E%8B%E6%88%98%E8%BD%A6%E4%BA%AE%E7%9B%B8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "de3f2cc11bfb"
+  }
+}

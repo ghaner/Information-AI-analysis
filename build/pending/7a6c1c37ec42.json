@@ -1,0 +1,103 @@
+{
+  "article": {
+    "id": "7a6c1c37ec42",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E8%A2%AB%E6%9B%9D48%E5%B9%B4%E4%B8%8D%E5%96%9D%E7%99%BD%E5%BC%80%E6%B0%B4",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E8%A2%AB%E6%9B%9D48%E5%B9%B4%E4%B8%8D%E5%96%9D%E7%99%BD%E5%BC%80%E6%B0%B4",
+    "original_link": "",
+    "title": "巴菲特曾被曝48年不喝白开水",
+    "body": "当地时间12月1日，美国伯克希尔·哈撒韦公司前董事长兼首席执行官沃伦·巴菲特去世，终年96岁。此前被曝48年不喝白开水，每天喝五罐可乐，他认为吃热狗、薯条等让他心情愉悦，但从不饮酒。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/bd9fefa15acbd4b34d0c68f8d00e1f8c",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "2492687",
+    "simhash": 1458821350982895360
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "哈撒韦公司"
+      ],
+      "what": "巴菲特曾被曝48年不喝白开水",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴菲特曾被曝48年不喝白开水",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E8%A2%AB%E6%9B%9D48%E5%B9%B4%E4%B8%8D%E5%96%9D%E7%99%BD%E5%BC%80%E6%B0%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "哈撒韦公司",
+      "keywords": [
+        "哈撒韦公司",
+        "巴菲特",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴菲特曾被曝48年不喝白开水",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E8%A2%AB%E6%9B%9D48%E5%B9%B4%E4%B8%8D%E5%96%9D%E7%99%BD%E5%BC%80%E6%B0%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "7a6c1c37ec42"
+  }
+}

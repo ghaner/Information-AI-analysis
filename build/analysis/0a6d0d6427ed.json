@@ -1,0 +1,48 @@
+{
+  "analysis_engine": "workbuddy",
+  "kind": "news",
+  "article_id": "0a6d0d6427ed",
+  "five_w_one_h": {
+    "who": "DeepSeek、昇腾",
+    "what": "DeepSeek 开源昇腾生产级推理代码，宣称国产算力跑通大规模商业推理",
+    "when": "2026-12-01 23:10（北京时间，源站标注）",
+    "where": "未标注",
+    "why": "未证实（源站匿名仅可读标题）",
+    "how": "以开源推理代码方式落地，具体部署规模与性能指标未证实"
+  },
+  "stakeholder_voices": [{"text": "未检索到相关方直接发言", "source": ""}],
+  "social_commentary": [{"text": "未证实", "source": ""}],
+  "professional_interpretation": [{"text": "若属实，意味着国产算力生态在推理侧获得生产级软件支撑；缺乏原文细节，结论置信度低", "source": ""}],
+  "related_research": [],
+  "impact": {
+    "direct": "国产 AI 算力与推理生态",
+    "indirect": "上游芯片、服务器与下游 AI 应用",
+    "scope": ["国产算力"],
+    "a_share": {
+      "sectors": ["国产算力", "半导体"],
+      "stocks": [],
+      "price_effect": "预期/可能：提振国产算力板块情绪；无行情证据",
+      "observed_move": "",
+      "market_note": "以上为事件影响分析，不构成投资建议；个股未获可核查来源，不填标的"
+    }
+  },
+  "source_analysis": {
+    "first_source": "选股通·机会",
+    "original_links": ["https://xuangutong.com.cn/article/1309859"],
+    "cross_checks": [],
+    "reliability": "单一聚合源，tier3，匿名正文不可读"
+  },
+  "forecast": "待跟踪：关注 DeepSeek 或昇腾官方渠道是否发布同等口径的技术说明",
+  "event_anchor": {
+    "subject": "DeepSeek 昇腾推理代码开源",
+    "keywords": ["DeepSeek", "昇腾", "国产算力"],
+    "start_hint": "2026-12-01T23:10:00+08:00"
+  },
+  "delta": [{
+    "kind": "claim",
+    "text": "DeepSeek 开源昇腾生产级推理代码，国产算力跑通大规模商业推理",
+    "happened_at": "2026-12-01T23:10:00+08:00",
+    "reported_at": "2026-12-01T23:10:00+08:00",
+    "source": "https://xuangutong.com.cn/article/1309859"
+  }]
+}

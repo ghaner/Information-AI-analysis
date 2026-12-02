@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "6b752be0b019",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E6%88%90%E7%AB%8B%E6%96%B0%E8%81%94%E5%90%88%E6%8C%87%E6%8C%A5%E4%B8%AD%E5%BF%83%E5%8A%A0%E5%BC%BA%E6%9C%AC%E5%9C%9F%E9%98%B2%E5%BE%A1",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E6%88%90%E7%AB%8B%E6%96%B0%E8%81%94%E5%90%88%E6%8C%87%E6%8C%A5%E4%B8%AD%E5%BF%83%E5%8A%A0%E5%BC%BA%E6%9C%AC%E5%9C%9F%E9%98%B2%E5%BE%A1",
+    "original_link": "",
+    "title": "英国成立新联合指挥中心加强本土防御",
+    "body": "当地时间12月1日，英国国防部成立本土联合指挥部，整合职能保护军事基地与关键设施，防范恐怖主义及网络攻击，加强武装部队协调以应对日益增加的安全威胁。",
+    "image": "http://t9.baidu.com/it/u=4273906784,2930535219&fm=217&app=125&f=JPEG?w=690&h=461&s=57220DE196EDCCFC1614DC080300E0D0",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "259593",
+    "simhash": 5160379946286892305
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "英国成立新联合指挥中心加强本土防御",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英国成立新联合指挥中心加强本土防御",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E6%88%90%E7%AB%8B%E6%96%B0%E8%81%94%E5%90%88%E6%8C%87%E6%8C%A5%E4%B8%AD%E5%BF%83%E5%8A%A0%E5%BC%BA%E6%9C%AC%E5%9C%9F%E9%98%B2%E5%BE%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英国成立新联合指挥中心加",
+      "keywords": [
+        "英国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英国成立新联合指挥中心加强本土防御",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E6%88%90%E7%AB%8B%E6%96%B0%E8%81%94%E5%90%88%E6%8C%87%E6%8C%A5%E4%B8%AD%E5%BF%83%E5%8A%A0%E5%BC%BA%E6%9C%AC%E5%9C%9F%E9%98%B2%E5%BE%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "6b752be0b019"
+  }
+}

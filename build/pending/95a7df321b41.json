@@ -1,0 +1,102 @@
+{
+  "article": {
+    "id": "95a7df321b41",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%BD%99%E6%89%BF%E4%B8%9C%EF%BC%9A%E9%B8%BF%E8%92%99%E8%A6%81%E8%B5%B0%E5%90%91%E4%B8%96%E7%95%8C",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%BD%99%E6%89%BF%E4%B8%9C%EF%BC%9A%E9%B8%BF%E8%92%99%E8%A6%81%E8%B5%B0%E5%90%91%E4%B8%96%E7%95%8C",
+    "original_link": "",
+    "title": "华为余承东：鸿蒙要走向世界",
+    "body": "12月2日，华为在东莞举行鸿蒙生态表彰大会，余承东称将把安全、隐私作为长期能力，打磨流畅、精致、智能、易用等特征，让鸿蒙走向世界，成为源自中国的全球性操作系统生态。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/740ad5d4a57b7cb48255104e38ba1b49",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "3433521",
+    "simhash": 2009488944183871801
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "华为余承东：鸿蒙要走向世界",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "华为余承东：鸿蒙要走向世界 12月2日，华为在东莞举行鸿蒙生态表彰大会，余承东称将把安全、隐私作为长期能力，打磨流畅、精致、智能、易用等特征，让鸿蒙走向世界，成为源自中国的全球性操作系统生态"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "华为余承东：鸿蒙要走向世界",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%BD%99%E6%89%BF%E4%B8%9C%EF%BC%9A%E9%B8%BF%E8%92%99%E8%A6%81%E8%B5%B0%E5%90%91%E4%B8%96%E7%95%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "华为余承东：鸿蒙要走向世",
+      "keywords": [
+        "华为",
+        "中国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "华为余承东：鸿蒙要走向世界",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%BD%99%E6%89%BF%E4%B8%9C%EF%BC%9A%E9%B8%BF%E8%92%99%E8%A6%81%E8%B5%B0%E5%90%91%E4%B8%96%E7%95%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "95a7df321b41"
+  }
+}

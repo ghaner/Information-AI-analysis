@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "86e34f930b5d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%86%E6%8A%8A%E9%81%87%E8%A2%AD%E5%B0%8F%E5%AD%A6%E9%81%97%E5%9D%80%E5%BB%BA%E6%88%90%E7%BA%AA%E5%BF%B5%E5%9C%BA%E6%89%80",
+    "link": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%86%E6%8A%8A%E9%81%87%E8%A2%AD%E5%B0%8F%E5%AD%A6%E9%81%97%E5%9D%80%E5%BB%BA%E6%88%90%E7%BA%AA%E5%BF%B5%E5%9C%BA%E6%89%80",
+    "original_link": "",
+    "title": "伊朗将把遇袭小学遗址建成纪念场所",
+    "body": "当地时间12月1日，伊朗宣布将遇袭的米纳下小学遗址保留原貌，加装玻璃保护设施，建成面向全球的纪念场所。此前今年2月，美以对伊朗发动军事打击致该小学超150人死亡，其中大部分为儿童。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/37ea2e869ca454832d04ea21d5b729c3",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "3423210",
+    "simhash": 6266769801410024091
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "伊朗将把遇袭小学遗址建成纪念场所",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "伊朗将把遇袭小学遗址建成纪念场所 当地时间12月1日，伊朗宣布将遇袭的米纳下小学遗址保留原貌，加装玻璃保护设施，建成面向全球的纪念场所"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "伊朗将把遇袭小学遗址建成纪念场所",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%86%E6%8A%8A%E9%81%87%E8%A2%AD%E5%B0%8F%E5%AD%A6%E9%81%97%E5%9D%80%E5%BB%BA%E6%88%90%E7%BA%AA%E5%BF%B5%E5%9C%BA%E6%89%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "伊朗将把遇袭小学遗址建成",
+      "keywords": [
+        "伊朗"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "伊朗将把遇袭小学遗址建成纪念场所",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%86%E6%8A%8A%E9%81%87%E8%A2%AD%E5%B0%8F%E5%AD%A6%E9%81%97%E5%9D%80%E5%BB%BA%E6%88%90%E7%BA%AA%E5%BF%B5%E5%9C%BA%E6%89%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "86e34f930b5d"
+  }
+}

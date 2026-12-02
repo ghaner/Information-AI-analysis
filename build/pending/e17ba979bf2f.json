@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "e17ba979bf2f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A6%84%E9%A5%A8%E5%BA%97%E7%94%A8%E6%8A%B9%E5%B8%83%E6%93%A6%E7%8B%97%E5%B1%81%E8%82%A1+%E5%93%81%E7%89%8C%E8%A7%A3%E9%99%A4%E6%8E%88%E6%9D%83",
+    "link": "https://www.baidu.com/s?wd=%E9%A6%84%E9%A5%A8%E5%BA%97%E7%94%A8%E6%8A%B9%E5%B8%83%E6%93%A6%E7%8B%97%E5%B1%81%E8%82%A1+%E5%93%81%E7%89%8C%E8%A7%A3%E9%99%A4%E6%8E%88%E6%9D%83",
+    "original_link": "",
+    "title": "馄饨店用抹布擦狗屁股 品牌解除授权",
+    "body": "12月2日，“千里香”方面回应，经核查上海涉事门店经营行为严重违反《食品安全法》，即日起正式解除其品牌使用授权并终止全部合作。此前，有网友发视频称，该“千里香”馄饨店店员用抹布给小狗擦完屁股后，又用同一块抹布擦拭台面，引发关注。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7075307c7a3e07a22ac1a505574db086",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "6949995",
+    "simhash": 11401228399730886055
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "馄饨店用抹布擦狗屁股 品牌解除授权",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "馄饨店用抹布擦狗屁股 品牌解除授权",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A6%84%E9%A5%A8%E5%BA%97%E7%94%A8%E6%8A%B9%E5%B8%83%E6%93%A6%E7%8B%97%E5%B1%81%E8%82%A1+%E5%93%81%E7%89%8C%E8%A7%A3%E9%99%A4%E6%8E%88%E6%9D%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "馄饨店用抹布擦狗屁股 品",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "馄饨店用抹布擦狗屁股 品牌解除授权",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A6%84%E9%A5%A8%E5%BA%97%E7%94%A8%E6%8A%B9%E5%B8%83%E6%93%A6%E7%8B%97%E5%B1%81%E8%82%A1+%E5%93%81%E7%89%8C%E8%A7%A3%E9%99%A4%E6%8E%88%E6%9D%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "e17ba979bf2f"
+  }
+}

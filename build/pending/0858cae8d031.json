@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "0858cae8d031",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%B0%B4%E8%B4%A3%E8%8B%B1%E5%9B%BD%E6%8E%A8%E8%BF%9B%E9%A9%AC%E5%B2%9B%E9%99%84%E8%BF%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91",
+    "link": "https://www.baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%B0%B4%E8%B4%A3%E8%8B%B1%E5%9B%BD%E6%8E%A8%E8%BF%9B%E9%A9%AC%E5%B2%9B%E9%99%84%E8%BF%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91",
+    "original_link": "",
+    "title": "阿根廷谴责英国推进马岛附近石油开发",
+    "body": "当地时间12月1日，阿根廷外交部谴责英国推进马岛附近石油开发，称其违反国际法。阿方表示将运用多种手段维权，并重申愿恢复双边谈判。",
+    "image": "http://t14.baidu.com/it/u=378475797,2114284726&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F740F495D49427694C90300A0BA",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "898818",
+    "simhash": 2295024889449944737
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "阿根廷谴责英国推进马岛附近石油开发",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "阿方表示将运用多种手段维权，并重申愿恢复双边谈判"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "阿根廷谴责英国推进马岛附近石油开发",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%B0%B4%E8%B4%A3%E8%8B%B1%E5%9B%BD%E6%8E%A8%E8%BF%9B%E9%A9%AC%E5%B2%9B%E9%99%84%E8%BF%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "阿根廷谴责英国推进马岛附",
+      "keywords": [
+        "英国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "阿根廷谴责英国推进马岛附近石油开发",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E8%B0%B4%E8%B4%A3%E8%8B%B1%E5%9B%BD%E6%8E%A8%E8%BF%9B%E9%A9%AC%E5%B2%9B%E9%99%84%E8%BF%91%E7%9F%B3%E6%B2%B9%E5%BC%80%E5%8F%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "0858cae8d031"
+  }
+}

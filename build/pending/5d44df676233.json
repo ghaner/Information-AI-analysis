@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "5d44df676233",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_25__www-sciencealert-com---230301",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_25__www-sciencealert-com---230301/",
+    "original_link": "https://www.sciencealert.com/living-at-high-altitude-appears-to-rewire-your-brain-study-finds",
+    "title": "71. 研究发现，高海拔生活似乎会重塑大脑神经网络",
+    "body": "Living at High Altitude Appears to Rewire Your Brain, Study Finds ( www.sciencealert.com ) 11-25",
+    "image": "https://www.sciencealert.com/images/2026/11/tibetan-monk.jpg",
+    "published_at": "2026-11-25T22:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 13839622686070735848
+  },
+  "analysis": {
+    "background": "71. 研究发现，高海拔生活似乎会重塑大脑神经网络 Living at High Altitude Appears to Rewire Your Brain, Study Finds ( www.sciencealert.com ) 11-25",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "71. 研究发现，高海拔生活似乎会重塑大脑神经网络",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-25T22:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "71. 研究发现，高海拔",
+      "keywords": [
+        "Altitude",
+        "Brain",
+        "Finds",
+        "com",
+        "Rewire",
+        "Appears",
+        "Your",
+        "sciencealert"
+      ],
+      "start_hint": "2026-11-25T22:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "71. 研究发现，高海拔生活似乎会重塑大脑神经网络",
+        "happened_at": "2026-11-25T22:00:00+08:00",
+        "reported_at": "2026-11-25T22:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_25__www-sciencealert-com---230301/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "5d44df676233"
+  }
+}

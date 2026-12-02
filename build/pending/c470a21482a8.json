@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "c470a21482a8",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_26__www-sciencealert-com---230381",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_26__www-sciencealert-com---230381/",
+    "original_link": "https://www.sciencealert.com/another-organism-created-gmo-sweet-potatoes-long-before-humans",
+    "title": "65. 早在人类之前，另一种生物就已培育出转基因红薯",
+    "body": "Another Organism Created GMO Sweet Potatoes Long Before Humans ( www.sciencealert.com ) 11-26",
+    "image": "https://www.sciencealert.com/images/2026/11/GettyImages-2227427125-2560x1440-1.jpg",
+    "published_at": "2026-11-26T14:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 72167010452629238
+  },
+  "analysis": {
+    "background": "65. 早在人类之前，另一种生物就已培育出转基因红薯 Another Organism Created GMO Sweet Potatoes Long Before Humans ( www.sciencealert.com ) 11-26",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "65. 早在人类之前，另一种生物就已培育出转基因红薯",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-26T14:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "65. 早在人类之前，另",
+      "keywords": [
+        "Before",
+        "Organism",
+        "Sweet",
+        "Potatoes",
+        "GMO",
+        "Another",
+        "Humans",
+        "Created"
+      ],
+      "start_hint": "2026-11-26T14:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "65. 早在人类之前，另一种生物就已培育出转基因红薯",
+        "happened_at": "2026-11-26T14:00:00+08:00",
+        "reported_at": "2026-11-26T14:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_26__www-sciencealert-com---230381/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "c470a21482a8"
+  }
+}

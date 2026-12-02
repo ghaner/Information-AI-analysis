@@ -1,0 +1,99 @@
+{
+  "article": {
+    "id": "a9d48f8d680e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%BB%E7%BC%96%E5%9B%9E%E5%BA%94%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E6%9C%AA%E5%85%A5%E9%80%89%E5%8D%81%E5%A4%A7%E6%B5%81%E8%A1%8C%E8%AF%AD",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%BB%E7%BC%96%E5%9B%9E%E5%BA%94%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E6%9C%AA%E5%85%A5%E9%80%89%E5%8D%81%E5%A4%A7%E6%B5%81%E8%A1%8C%E8%AF%AD",
+    "original_link": "",
+    "title": "主编回应画地为牢未入选十大流行语",
+    "body": "12月2日，《咬文嚼字》主编黄安靖回应“画地为牢”未入选2026年十大流行语，称其目前更多作为网络热梗传播，还不能称为词汇意义上的“流行语”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/50cbfe5ab97a36b0dfd41a65b161938d",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "4085540",
+    "simhash": 10301163601620062195
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "主编回应画地为牢未入选十大流行语",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "主编回应画地为牢未入选十大流行语",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%BB%E7%BC%96%E5%9B%9E%E5%BA%94%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E6%9C%AA%E5%85%A5%E9%80%89%E5%8D%81%E5%A4%A7%E6%B5%81%E8%A1%8C%E8%AF%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "主编回应画地为牢未入选十",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "主编回应画地为牢未入选十大流行语",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%BB%E7%BC%96%E5%9B%9E%E5%BA%94%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E6%9C%AA%E5%85%A5%E9%80%89%E5%8D%81%E5%A4%A7%E6%B5%81%E8%A1%8C%E8%AF%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "a9d48f8d680e"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "dca32ff8c52d",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230088",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230088/",
+    "original_link": "https://www.sciencealert.com/weird-pulsar-anomaly-hints-at-a-clump-of-dark-matter-lurking-near-the-sun",
+    "title": "24. 奇怪的脉冲星异常暗示太阳附近潜伏着一团暗物质",
+    "body": "Weird Pulsar Anomaly Hints at a Clump of Dark Matter Lurking Near The Sun ( www.sciencealert.com ) 11-30",
+    "image": "https://www.sciencealert.com/images/2026/11/dark-matter-halo-1200x675.png",
+    "published_at": "2026-11-30T14:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 10178503524831314026
+  },
+  "analysis": {
+    "background": "24. 奇怪的脉冲星异常暗示太阳附近潜伏着一团暗物质 Weird Pulsar Anomaly Hints at a Clump of Dark Matter Lurking Near The Sun ( www.sciencealert.com ) 11-30",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "24. 奇怪的脉冲星异常暗示太阳附近潜伏着一团暗物质",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-30T14:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "24. 奇怪的脉冲星异常",
+      "keywords": [
+        "Clump",
+        "Hints",
+        "Near",
+        "Anomaly",
+        "Dark",
+        "Sun",
+        "Matter",
+        "The"
+      ],
+      "start_hint": "2026-11-30T14:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 奇怪的脉冲星异常暗示太阳附近潜伏着一团暗物质",
+        "happened_at": "2026-11-30T14:00:00+08:00",
+        "reported_at": "2026-11-30T14:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---230088/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "dca32ff8c52d"
+  }
+}

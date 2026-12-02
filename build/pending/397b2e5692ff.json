@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "397b2e5692ff",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__186b37025e53274e0355c4165dd6be3e20b10dcd",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__186b37025e53274e0355c4165dd6be3e20b10dcd/",
+    "original_link": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178",
+    "title": "7. 北约：峰会将讨论俄罗斯、乌克兰和美国的驻军规模 - DW.com",
+    "body": "NATO: Russia, Ukraine, US troop levels on agenda at summit ( www.dw.com ) 15:23 #DW.com",
+    "image": "",
+    "published_at": "2026-12-02T15:23:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:59+08:00",
+    "hot_score": "",
+    "simhash": 5694610995293455358
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. 北约：峰会将讨论俄罗斯、乌克兰和美国的驻军规模 - DW.com",
+      "when": "2026-12-02T15:23:31+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "7. 北约：峰会将讨论俄罗斯、乌克兰和美国的驻军规模 - DW.com NATO: Russia, Ukraine, US troop levels on agenda at summit ( www.dw.com ) 15:23 #DW.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. 北约：峰会将讨论俄罗斯、乌克兰和美国的驻军规模 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "original_links": [
+        "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. 北约：峰会将讨论俄",
+      "keywords": [
+        "Russia",
+        "agenda",
+        "NATO",
+        "www",
+        "troop",
+        "乌克兰",
+        "俄罗斯",
+        "summit",
+        "levels",
+        "com",
+        "Ukraine",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T15:23:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 北约：峰会将讨论俄罗斯、乌克兰和美国的驻军规模 - DW.com",
+        "happened_at": "2026-12-02T15:23:31+08:00",
+        "reported_at": "2026-12-02T15:23:31+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__186b37025e53274e0355c4165dd6be3e20b10dcd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "397b2e5692ff"
+  }
+}

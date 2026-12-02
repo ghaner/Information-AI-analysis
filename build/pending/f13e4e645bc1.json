@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "f13e4e645bc1",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230339",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230339/",
+    "original_link": "https://www.sciencealert.com/scientists-cracked-open-a-mars-meteorite-and-found-a-huge-surprise",
+    "title": "56. 科学家们劈开了一块火星陨石，发现了一个巨大的惊喜",
+    "body": "Scientists Cracked Open a Mars Meteorite And Found a Huge Surprise ( www.sciencealert.com ) 11-27",
+    "image": "https://www.sciencealert.com/images/2026/11/GarnetGlowingRed-1200x675.png",
+    "published_at": "2026-11-27T10:01:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 14348569168690043616
+  },
+  "analysis": {
+    "background": "56. 科学家们劈开了一块火星陨石，发现了一个巨大的惊喜 Scientists Cracked Open a Mars Meteorite And Found a Huge Surprise ( www.sciencealert.com ) 11-27",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "56. 科学家们劈开了一块火星陨石，发现了一个巨大的惊喜",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-27T10:01:10+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "56. 科学家们劈开了一",
+      "keywords": [
+        "Mars",
+        "Scientists",
+        "com",
+        "Open",
+        "Huge",
+        "sciencealert",
+        "Surprise",
+        "Meteorite"
+      ],
+      "start_hint": "2026-11-27T10:01:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 科学家们劈开了一块火星陨石，发现了一个巨大的惊喜",
+        "happened_at": "2026-11-27T10:01:10+08:00",
+        "reported_at": "2026-11-27T10:01:10+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/48/en_rss_2026_11_27__www-sciencealert-com---230339/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "f13e4e645bc1"
+  }
+}

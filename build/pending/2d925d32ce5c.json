@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "2d925d32ce5c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__90eb10902e275b3823f03238c28c2b41a15d6eea",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__90eb10902e275b3823f03238c28c2b41a15d6eea/",
+    "original_link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+    "title": "16. Allegiant Air 将安装 Amazon Leo Wi-Fi，成为最后一家增加机上互联网服务的美国大型航空公司 - CNBC",
+    "body": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet ( www.cnbc.com ) 14:00 #CNBC",
+    "image": "",
+    "published_at": "2026-12-02T14:00:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:14:02+08:00",
+    "hot_score": "",
+    "simhash": 6396047462061302384
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "网服务的美国大型航空公司"
+      ],
+      "what": "16. Allegiant Air 将安装 Amazon Leo Wi-Fi，成为最后一家增加机上互联网服务的美国大型航空公司 - CNBC",
+      "when": "2026-12-02T14:00:01+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "16. Allegiant Air 将安装 Amazon Leo Wi-Fi，成为最后一家增加机上互联网服务的美国大型航空公司 - CNBC Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet ( www.cnbc.com ) 14:00 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "16. Allegiant Air 将安装 Amazon Leo Wi-Fi，成为最后一家增加机上互联网服务的美国大型航空公司 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "网服务的美国大型航空公司",
+      "keywords": [
+        "Amazon",
+        "Allegiant",
+        "CNBC",
+        "cnbc",
+        "last",
+        "务的美国大型航空公司",
+        "the",
+        "Air",
+        "flight",
+        "add",
+        "internet",
+        "Leo",
+        "install",
+        "com",
+        "major",
+        "www",
+        "carrier",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T14:00:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "16. Allegiant Air 将安装 Amazon Leo Wi-Fi，成为最后一家增加机上互联网服务的美国大型航空公司 - CNBC",
+        "happened_at": "2026-12-02T14:00:01+08:00",
+        "reported_at": "2026-12-02T14:00:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__90eb10902e275b3823f03238c28c2b41a15d6eea/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "2d925d32ce5c"
+  }
+}

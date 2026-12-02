@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "81f8fd6efb97",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B5%E9%A1%B5%E5%A3%B0%E6%98%8E%E5%85%AC%E5%B8%83",
+    "link": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B5%E9%A1%B5%E5%A3%B0%E6%98%8E%E5%85%AC%E5%B8%83",
+    "original_link": "",
+    "title": "黄仁勋5页声明公布",
+    "body": "近日，黄仁勋出席美国国会闭门听证会，其5页声明对外公布。他否认英伟达违规出口芯片，称限制出口会利好华为，回应间谍风波，同时支持AI开源，并就个人家庭过错致歉。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b68611126a27c862157e5b49eb8db965",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "773694",
+    "simhash": 3478102561464474037
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "黄仁勋5页声明公布",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "黄仁勋5页声明公布",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B5%E9%A1%B5%E5%A3%B0%E6%98%8E%E5%85%AC%E5%B8%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "黄仁勋5页声明公布",
+      "keywords": [
+        "英伟达",
+        "华为",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "黄仁勋5页声明公布",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B5%E9%A1%B5%E5%A3%B0%E6%98%8E%E5%85%AC%E5%B8%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "81f8fd6efb97"
+  }
+}

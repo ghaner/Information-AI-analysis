@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "ad175e80409d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__3bc317387d003579f47ea917378b295bf120eb1f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__3bc317387d003579f47ea917378b295bf120eb1f/",
+    "original_link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026",
+    "title": "6. 今日股市：Jensen Huang 作证后，科技股反弹停滞 - WSJ",
+    "body": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony ( www.wsj.com ) 18:54 #WSJ",
+    "image": "",
+    "published_at": "2026-12-02T18:54:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:14:02+08:00",
+    "hot_score": "",
+    "simhash": 5573295244636015086
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 今日股市：Jensen Huang 作证后，科技股反弹停滞 - WSJ",
+      "when": "2026-12-02T18:54:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 今日股市：Jensen Huang 作证后，科技股反弹停滞 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "original_links": [
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 今日股市：Jens",
+      "keywords": [
+        "Testimony",
+        "After",
+        "WSJ",
+        "Rebound",
+        "Market",
+        "Tech",
+        "com",
+        "wsj",
+        "Stock",
+        "Jensen",
+        "Today",
+        "Huang",
+        "Stalls",
+        "www"
+      ],
+      "start_hint": "2026-12-02T18:54:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 今日股市：Jensen Huang 作证后，科技股反弹停滞 - WSJ",
+        "happened_at": "2026-12-02T18:54:00+08:00",
+        "reported_at": "2026-12-02T18:54:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__3bc317387d003579f47ea917378b295bf120eb1f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "ad175e80409d"
+  }
+}

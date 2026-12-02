@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "af91cbc11aa8",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2550187",
+    "link": "https://www.cls.cn/detail/2550187",
+    "original_link": "",
+    "title": "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行",
+    "body": "①中方决定将对法国等49国单方面免签政策延期至2028年12月31日②英伟达计划在美国生产最高5000亿美元AI基础设施③美股三大指数集体收涨④DeepSeek开源生产级昇腾推理代码⑤美的集团、立讯精密、天孚通信公告回购相关事项。",
+    "image": "https://image.cls.cn/images/20261202/X4hN3NSx9j_1000x800.jpg",
+    "published_at": "2026-12-02T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "",
+    "simhash": 16276400188645946079
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国政府",
+        "美的集团"
+      ],
+      "what": "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行",
+      "when": "2026-12-02T07:00:00+08:00",
+      "where": [
+        "美国",
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行 ①中方决定将对法国等49国单方面免签政策延期至2028年12月31日②英伟达计划在美国生产最高5000亿美元AI基础设施③美股三大指数集体收涨④DeepSeek开源生产级昇腾推理代码⑤美的集团、立讯精密、天孚通信公告回购相关事项"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "法国"
+      ],
+      "a_share": {
+        "sectors": [
+          "国产算力",
+          "光模块",
+          "旅游出行",
+          "石油石化",
+          "贵金属"
+        ],
+        "stocks": [
+          "英伟达",
+          "DeepSeek",
+          "昇腾",
+          "美的集团",
+          "立讯精密"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "original_links": [
+        "https://www.cls.cn/detail/2550187"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国政府",
+      "keywords": [
+        "法国",
+        "英伟达",
+        "昇腾",
+        "美的集团",
+        "DeepSeek",
+        "立讯精密",
+        "美国政府",
+        "天孚通信",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行",
+        "happened_at": "2026-12-02T07:00:00+08:00",
+        "reported_at": "2026-12-02T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2550187"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "af91cbc11aa8"
+  }
+}

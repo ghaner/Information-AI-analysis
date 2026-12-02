@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "366d4761cdd9",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_02__www-sciencealert-com---231347",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_02__www-sciencealert-com---231347/",
+    "original_link": "https://www.sciencealert.com/famous-fossil-thought-to-be-the-worlds-oldest-reptile-turns-out-to-be-something-else-entirely",
+    "title": "2. 曾被认为是世界上最古老爬行动物的著名化石，结果竟是完全不同的东西",
+    "body": "Famous Fossil Thought to Be The World's Oldest Reptile Turns Out to Be Something Else Entirely ( www.sciencealert.com ) 19:00",
+    "image": "https://www.sciencealert.com/images/2026/12/FossilHead.jpg",
+    "published_at": "2026-12-02T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 13592178391275099626
+  },
+  "analysis": {
+    "background": "2. 曾被认为是世界上最古老爬行动物的著名化石，结果竟是完全不同的东西 Famous Fossil Thought to Be The World's Oldest Reptile Turns Out to Be Something Else Entirely ( www.sciencealert.com ) 19:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "2. 曾被认为是世界上最古老爬行动物的著名化石，结果竟是完全不同的东西",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-02T19:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "2. 曾被认为是世界上最",
+      "keywords": [
+        "Else",
+        "Famous",
+        "Reptile",
+        "Turns",
+        "Oldest",
+        "www",
+        "The",
+        "Entirely"
+      ],
+      "start_hint": "2026-12-02T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 曾被认为是世界上最古老爬行动物的著名化石，结果竟是完全不同的东西",
+        "happened_at": "2026-12-02T19:00:00+08:00",
+        "reported_at": "2026-12-02T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_02__www-sciencealert-com---231347/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "366d4761cdd9"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "a1e79b536336",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%90%8E%E4%B8%80%E5%B0%81%E8%82%A1%E4%B8%9C%E4%BF%A1%E7%9A%84%E6%8A%95%E8%B5%84%E5%BF%A0%E5%91%8A",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%90%8E%E4%B8%80%E5%B0%81%E8%82%A1%E4%B8%9C%E4%BF%A1%E7%9A%84%E6%8A%95%E8%B5%84%E5%BF%A0%E5%91%8A",
+    "original_link": "",
+    "title": "巴菲特最后一封股东信的投资忠告",
+    "body": "当地时间12月1日，巴菲特去世，终年96岁。其最后一封股东信提出投资忠告：假设人生只有20次投资机会、坚守能力圈、坚持长期主义、牢记安全边际，核心是少犯错、不亏损、守边界、看长远。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6cc7a7012bd1f92615445d38534fd12d",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "2173348",
+    "simhash": 8519499443924599625
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "巴菲特最后一封股东信的投资忠告",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴菲特最后一封股东信的投资忠告",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%90%8E%E4%B8%80%E5%B0%81%E8%82%A1%E4%B8%9C%E4%BF%A1%E7%9A%84%E6%8A%95%E8%B5%84%E5%BF%A0%E5%91%8A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴菲特最后一封股东信的投",
+      "keywords": [
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴菲特最后一封股东信的投资忠告",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E5%90%8E%E4%B8%80%E5%B0%81%E8%82%A1%E4%B8%9C%E4%BF%A1%E7%9A%84%E6%8A%95%E8%B5%84%E5%BF%A0%E5%91%8A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "a1e79b536336"
+  }
+}

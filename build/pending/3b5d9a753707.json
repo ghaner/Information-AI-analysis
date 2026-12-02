@@ -1,0 +1,103 @@
+{
+  "article": {
+    "id": "3b5d9a753707",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E9%AB%98%E9%93%81%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E2%80%9D%E5%8F%88%E8%A6%81%E6%98%93%E4%B8%BB%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E9%AB%98%E9%93%81%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E2%80%9D%E5%8F%88%E8%A6%81%E6%98%93%E4%B8%BB%E4%BA%86",
+    "original_link": "",
+    "title": "“高铁第一大省”又要易主了",
+    "body": "近日，济滨高铁正式进入试运行阶段，预计年底前开通。届时山东高铁里程将突破3500公里，由于广东今年无计划开通线路，山东或将再度成为“高铁第一大省”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8b6919daf72b6c9f164e8eda8c1b81fc",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "7137335",
+    "simhash": 5849511604085780161
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“高铁第一大省”又要易主了",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "届时山东高铁里程将突破3500公里，由于广东今年无计划开通线路，山东或将再度成为“高铁第一大省”"
+      ],
+      "how": [
+        "届时山东高铁里程将突破3500公里，由于广东今年无计划开通线路，山东或将再度成为“高铁第一大省”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "高铁第一大省",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E9%AB%98%E9%93%81%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E2%80%9D%E5%8F%88%E8%A6%81%E6%98%93%E4%B8%BB%E4%BA%86"
+      },
+      {
+        "text": "高铁第一大省",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E9%AB%98%E9%93%81%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E2%80%9D%E5%8F%88%E8%A6%81%E6%98%93%E4%B8%BB%E4%BA%86"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“高铁第一大省”又要易主了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E9%AB%98%E9%93%81%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E2%80%9D%E5%8F%88%E8%A6%81%E6%98%93%E4%B8%BB%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“高铁第一大省”又要易主",
+      "keywords": [],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“高铁第一大省”又要易主了",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E9%AB%98%E9%93%81%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E2%80%9D%E5%8F%88%E8%A6%81%E6%98%93%E4%B8%BB%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "3b5d9a753707"
+  }
+}

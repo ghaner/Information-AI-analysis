@@ -1,0 +1,101 @@
+{
+  "article": {
+    "id": "7ed0dcdc606e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%BD%93%E9%9D%A2%E5%96%9D%E7%94%B5%E8%A7%A3%E6%B6%B2%E5%BC%95%E6%9D%A5%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%8A%95%E8%B5%84",
+    "link": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%BD%93%E9%9D%A2%E5%96%9D%E7%94%B5%E8%A7%A3%E6%B6%B2%E5%BC%95%E6%9D%A5%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%8A%95%E8%B5%84",
+    "original_link": "",
+    "title": "王传福当面喝电解液引来巴菲特投资",
+    "body": "近日，据报道，2008年伯克希尔考察团走访比亚迪时，王传福为证明自制电解液无毒，当面喝下一杯并称“滋味不怎么样”，打动考察团，经芒格力荐促成伯克希尔以18亿港元入股。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cadf19232d91b6b0f8b5c6aa59b8b3ee",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "3748078",
+    "simhash": 4859713311061624960
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "王传福当面喝电解液引来巴菲特投资",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "滋味不怎么样",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%BD%93%E9%9D%A2%E5%96%9D%E7%94%B5%E8%A7%A3%E6%B6%B2%E5%BC%95%E6%9D%A5%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%8A%95%E8%B5%84"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "王传福当面喝电解液引来巴菲特投资",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%BD%93%E9%9D%A2%E5%96%9D%E7%94%B5%E8%A7%A3%E6%B6%B2%E5%BC%95%E6%9D%A5%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%8A%95%E8%B5%84"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "王传福当面喝电解液引来巴",
+      "keywords": [
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "王传福当面喝电解液引来巴菲特投资",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%BD%93%E9%9D%A2%E5%96%9D%E7%94%B5%E8%A7%A3%E6%B6%B2%E5%BC%95%E6%9D%A5%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%8A%95%E8%B5%84"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "7ed0dcdc606e"
+  }
+}

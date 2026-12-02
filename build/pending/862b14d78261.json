@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "862b14d78261",
+    "source_id": "cls_1161",
+    "source_name": "财联社·盘前题材挖掘",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2550203",
+    "link": "https://www.cls.cn/detail/2550203",
+    "original_link": "",
+    "title": "美股燃料电池龙头两天大涨近40% SOFC有望升级为AI电力供给主流",
+    "body": "①SpaceX计划在其位于得克萨斯州的“星际基地”（Starbase）使用布鲁姆能源的燃料电池系统，为一座大型AIDC（AI数据中心）供电。 ②中泰证券研报指出，SOFC凭借标准化模块化叠加，可在数百MW规模快速复制，正从备选技术升级为AI电力供给的主流选项。",
+    "image": "https://image.cls.cn/img/vcg/VCG31N2287299623_e6d2a90c6cd946c3869f8af6a39f2dbb_1796167470.jpeg",
+    "published_at": "2026-12-02T07:39:19+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "",
+    "simhash": 2058233718858915846
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美股燃料电池龙头两天大涨近40% SOFC有望升级为AI电力供给主流",
+      "when": "2026-12-02T07:39:19+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美股燃料电池龙头两天大涨近40% SOFC有望升级为AI电力供给主流 ①SpaceX计划在其位于得克萨斯州的“星际基地”（Starbase）使用布鲁姆能源的燃料电池系统，为一座大型AIDC（AI数据中心）供电"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美股燃料电池龙头两天大涨近40% SOFC有望升级为AI电力供给主流",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "sectors": [
+          "电力设备"
+        ],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·盘前题材挖掘",
+      "original_links": [
+        "https://www.cls.cn/detail/2550203"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美股燃料电池龙头两天大涨",
+      "keywords": [
+        "AIDC",
+        "Starbase",
+        "SpaceX",
+        "SOFC"
+      ],
+      "start_hint": "2026-12-02T07:39:19+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美股燃料电池龙头两天大涨近40% SOFC有望升级为AI电力供给主流",
+        "happened_at": "2026-12-02T07:39:19+08:00",
+        "reported_at": "2026-12-02T07:39:19+08:00",
+        "source": "https://www.cls.cn/detail/2550203"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "862b14d78261"
+  }
+}

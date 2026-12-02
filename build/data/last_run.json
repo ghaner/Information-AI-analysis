@@ -1,0 +1,115 @@
+{
+  "started_at": "2026-12-02T21:13:48+08:00",
+  "mode": "local",
+  "sources": [
+    {
+      "id": "baidu_internation",
+      "status": "OK",
+      "raw": 27,
+      "fresh": 27
+    },
+    {
+      "id": "baidu_finance",
+      "status": "OK",
+      "raw": 30,
+      "fresh": 30
+    },
+    {
+      "id": "baidu_realtime",
+      "status": "OK",
+      "raw": 51,
+      "fresh": 51
+    },
+    {
+      "id": "xuangutong_jihui",
+      "status": "OK",
+      "raw": 9,
+      "fresh": 2
+    },
+    {
+      "id": "cls_1151",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 1
+    },
+    {
+      "id": "cls_1141",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 1
+    },
+    {
+      "id": "cls_1161",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 3
+    },
+    {
+      "id": "cls_1160",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 1
+    },
+    {
+      "id": "cls_1139",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 1
+    },
+    {
+      "id": "xuangutong_jingxuan",
+      "status": "OK",
+      "raw": 10,
+      "fresh": 1
+    },
+    {
+      "id": "cls_1135",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 1
+    },
+    {
+      "id": "buzzing_sciencealert",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 71
+    },
+    {
+      "id": "buzzing_news",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 8
+    },
+    {
+      "id": "buzzing_finance",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 9
+    },
+    {
+      "id": "buzzing_nature",
+      "status": "FAIL:URLError:<urlopen error _ssl.c:1015: The handshake operation timed out>;RETRY_FAIL:TimeoutError",
+      "raw": 0,
+      "fresh": 0
+    },
+    {
+      "id": "buzzing_livescience",
+      "status": "OK(retry)",
+      "raw": 300,
+      "fresh": 5
+    }
+  ],
+  "fetched": 212,
+  "after_dedupe": 203,
+  "deduped": 9,
+  "analysis_engines": {
+    "rule": 203
+  },
+  "events": 133,
+  "touched": 133,
+  "feed": {
+    "main_items": 100,
+    "update_items": 100
+  },
+  "finished_at": "2026-12-02T21:17:52+08:00"
+}

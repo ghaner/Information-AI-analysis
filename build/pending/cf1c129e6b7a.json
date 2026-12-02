@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "cf1c129e6b7a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%80%E7%94%9F%E6%B2%A1%E6%9C%89%E7%9B%B4%E6%8E%A5%E4%B9%B0%E5%85%A5%E8%BF%87A%E8%82%A1",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%80%E7%94%9F%E6%B2%A1%E6%9C%89%E7%9B%B4%E6%8E%A5%E4%B9%B0%E5%85%A5%E8%BF%87A%E8%82%A1",
+    "original_link": "",
+    "title": "巴菲特一生没有直接买入过A股",
+    "body": "当地时间12月1日，伯克希尔公司宣布沃伦·巴菲特离世，享年96岁。巴菲特一生投资的中国公司股票只有两家，且全部在港股完成：2003年中国石油H股、2008年比亚迪H股，从未直接买入过A股。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f20d4d0b7b06ce2b2313a5630c3af251",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "3900575",
+    "simhash": 3917222341403868103
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "伯克希尔公司",
+        "巴菲特一生投资的中国公司"
+      ],
+      "what": "巴菲特一生没有直接买入过A股",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "巴菲特一生没有直接买入过A股 当地时间12月1日，伯克希尔公司宣布沃伦·巴菲特离世，享年96岁"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴菲特一生没有直接买入过A股",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%80%E7%94%9F%E6%B2%A1%E6%9C%89%E7%9B%B4%E6%8E%A5%E4%B9%B0%E5%85%A5%E8%BF%87A%E8%82%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "伯克希尔公司",
+      "keywords": [
+        "特一生投资的中国公司",
+        "巴菲特",
+        "伯克希尔公司",
+        "中国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴菲特一生没有直接买入过A股",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%80%E7%94%9F%E6%B2%A1%E6%9C%89%E7%9B%B4%E6%8E%A5%E4%B9%B0%E5%85%A5%E8%BF%87A%E8%82%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "cf1c129e6b7a"
+  }
+}

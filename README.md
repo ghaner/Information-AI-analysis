@@ -1,0 +1,47 @@
+# 信息 AI 分析代码库
+
+16 个信息源 → 三层去重 → 新闻/科研分流分析 → 一事件一时间轴 → 双 Feed → GitHub Pages，定时自动更新。
+
+## 目录
+
+- `src/`：采集、去重、分析、聚类、渲染、Feed、发布、编排、报告
+- `config/`：信息源、全局参数、LLM 参数占位符、密钥样例
+- `tool/`：WorkBuddy 桥接、GitHub 初始化、报告打开脚本
+- `test/`：探测脚本、结构检查、单元测试
+- `build/`：运行时数据（articles.jsonl、events.json、pending、analysis、site）
+- `report/`：HTML 交付报告
+- `backup/`：重要文件备份
+- `信息AI分析代码库.bat`：一键跑全流程并打开报告
+
+## 快速开始
+
+1. 双击 `信息AI分析代码库.bat`：采集 → 去重 → 分析 → 建轴 → 生成 Feed → 生成 HTML 报告 → 默认浏览器最大化打开，脚本窗口自动关闭。
+2. 手动分步：`python src/pipeline.py --mode local`、`python src/report.py`、`python src/publish.py`。
+3. 单元测试：`python test/test_core.py`。
+
+## 分析引擎
+
+- 默认 `auto`：`config/llm.json` 的 `openai_compatible.enabled=true`，但无密钥时自动降级规则引擎。
+- 切换深度分析：设置环境变量 `LLM_API_KEY`，或复制 `config/local_secrets.json.example` 为 `local_secrets.json` 填入密钥（该文件已 gitignore）。
+- 兼容协议：`base_url` + `model` 可改为 OpenAI、DeepSeek、通义、Moonshot。
+- WorkBuddy 路径：定时任务「信息AI分析 · WorkBuddy LLM 精修与 Feed 同步」每日 08:00 运行；手动执行 `python tool/workbuddy_prepare.py` → 填 `build/analysis/<id>.json` → `python tool/workbuddy_apply.py`。
+
+## 定时与发布
+
+- `.github/workflows/update.yml`：每小时 `cron: '0 * * * *'` 抓取并重建 Feed，有变更才提交推送。
+- Pages：仓库 Settings → Pages → Source 选 Deploy from a branch，Branch 选 main / root。
+- 首次若推送 403：`python tool/setup_github.py` 开启 workflow 写权限。
+- 订阅地址：
+  - `https://ghaner.github.io/Information-AI-analysis/main.xml`
+  - `https://ghaner.github.io/Information-AI-analysis/updates.xml`
+
+## 已知限制
+
+- 选股通匿名仅可读侧栏热文，主列表有登录墙；配置已标注 `degraded`。
+- buzzing 站点偶发超时，采集器会串行重试一次。
+- 百度热搜无可靠发布时间，按 first_seen + 跨轮次去重控制重复。
+- 规则引擎不生成社会舆论、专业解读与推演，字段标注「待 WorkBuddy LLM 精修」。
+
+## 参考方法论
+
+见 `report/交付报告.html` 末尾 MLA 引用列表。

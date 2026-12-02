@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {"id": "baidu_realtime", "name": "百度热搜·实时", "type": "baidu", "url": "https://top.baidu.com/board?tab=realtime", "tier": 2, "enabled": true},
+    {"id": "baidu_finance", "name": "百度热搜·财经", "type": "baidu", "url": "https://top.baidu.com/board?tab=finance", "tier": 2, "enabled": true},
+    {"id": "baidu_internation", "name": "百度热搜·国际", "type": "baidu", "url": "https://top.baidu.com/board?tab=internation_news", "tier": 2, "enabled": true},
+    {"id": "buzzing_news", "name": "Buzzing·综合新闻", "type": "buzzing", "url": "https://news.buzzing.cc/", "tier": 2, "enabled": true},
+    {"id": "buzzing_finance", "name": "Buzzing·财经", "type": "buzzing", "url": "https://finance.buzzing.cc/", "tier": 2, "enabled": true},
+    {"id": "buzzing_sciencealert", "name": "ScienceAlert 中文", "type": "buzzing", "url": "https://sciencealert.buzzing.cc/", "tier": 2, "kind_hint": "research", "enabled": true},
+    {"id": "buzzing_livescience", "name": "Live Science 中文", "type": "buzzing", "url": "https://livescience.buzzing.cc/", "tier": 2, "kind_hint": "research", "enabled": true},
+    {"id": "buzzing_nature", "name": "Nature 中文", "type": "buzzing", "url": "https://nature.buzzing.cc/", "tier": 1, "kind_hint": "research", "enabled": true},
+    {"id": "xuangutong_jingxuan", "name": "选股通·精选", "type": "xuangutong", "url": "https://xuangutong.com.cn/jingxuan", "tier": 3, "degraded": true, "enabled": true},
+    {"id": "xuangutong_jihui", "name": "选股通·机会", "type": "xuangutong", "url": "https://xuangutong.com.cn/jihui", "tier": 3, "degraded": true, "enabled": true},
+    {"id": "cls_1151", "name": "财联社·有声早报", "type": "cls", "url": "https://www.cls.cn/subject/1151", "tier": 1, "enabled": true},
+    {"id": "cls_1141", "name": "财联社·每日投资预警", "type": "cls", "url": "https://www.cls.cn/subject/1141", "tier": 1, "enabled": true},
+    {"id": "cls_1161", "name": "财联社·盘前题材挖掘", "type": "cls", "url": "https://www.cls.cn/subject/1161", "tier": 1, "enabled": true},
+    {"id": "cls_1160", "name": "财联社·明日主题前瞻", "type": "cls", "url": "https://www.cls.cn/subject/1160", "tier": 1, "enabled": true},
+    {"id": "cls_1139", "name": "财联社·每日收评", "type": "cls", "url": "https://www.cls.cn/subject/1139", "tier": 1, "enabled": true},
+    {"id": "cls_1135", "name": "财联社·焦点复盘", "type": "cls", "url": "https://www.cls.cn/subject/1135", "tier": 1, "enabled": true}
+  ]
+}

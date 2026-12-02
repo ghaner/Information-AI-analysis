@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "def897fdcebc",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231196",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231196/",
+    "original_link": "https://www.sciencealert.com/rare-genetic-variants-linked-to-human-height-differences-of-almost-7-inches-study-finds",
+    "title": "22. 研究发现，罕见遗传变异与近7英寸的人类身高差异有关",
+    "body": "Rare Genetic Variants Linked to Human Height Differences of Almost 7 Inches, Study Finds ( www.sciencealert.com ) 11-30",
+    "image": "https://www.sciencealert.com/images/2026/11/Tall-and-short-businessmen-looking-at-each-other-1200x675.png",
+    "published_at": "2026-11-30T16:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 14390167404374729699
+  },
+  "analysis": {
+    "background": "22. 研究发现，罕见遗传变异与近7英寸的人类身高差异有关 Rare Genetic Variants Linked to Human Height Differences of Almost 7 Inches, Study Finds ( www.sciencealert.com ) 11-30",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "22. 研究发现，罕见遗传变异与近7英寸的人类身高差异有关",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-30T16:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "22. 研究发现，罕见遗",
+      "keywords": [
+        "Rare",
+        "Genetic",
+        "Inches",
+        "Variants",
+        "Height",
+        "Finds",
+        "com",
+        "Human"
+      ],
+      "start_hint": "2026-11-30T16:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "22. 研究发现，罕见遗传变异与近7英寸的人类身高差异有关",
+        "happened_at": "2026-11-30T16:00:00+08:00",
+        "reported_at": "2026-11-30T16:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_01__www-sciencealert-com---231196/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "def897fdcebc"
+  }
+}

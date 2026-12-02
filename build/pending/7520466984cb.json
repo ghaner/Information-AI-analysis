@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "7520466984cb",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---219276",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---219276/",
+    "original_link": "https://www.sciencealert.com/scientists-discover-a-speech-trait-that-can-foreshadow-cognitive-decline",
+    "title": "33. 科学家发现一种可预示认知能力下降的言语特征",
+    "body": "Scientists Discover a Speech Trait That Can Foreshadow Cognitive Decline ( www.sciencealert.com ) 11-29",
+    "image": "https://www.sciencealert.com/images/2026/11/TwoSilhouettedHumanFacesFacingEachOthe.png",
+    "published_at": "2026-11-29T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-02T21:13:54+08:00",
+    "hot_score": "",
+    "simhash": 1238511372408374980
+  },
+  "analysis": {
+    "background": "33. 科学家发现一种可预示认知能力下降的言语特征 Scientists Discover a Speech Trait That Can Foreshadow Cognitive Decline ( www.sciencealert.com ) 11-29",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "33. 科学家发现一种可预示认知能力下降的言语特征",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-11-29T19:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "33. 科学家发现一种可",
+      "keywords": [
+        "Can",
+        "Foreshadow",
+        "Scientists",
+        "Decline",
+        "www",
+        "Speech",
+        "Trait",
+        "Discover"
+      ],
+      "start_hint": "2026-11-29T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "33. 科学家发现一种可预示认知能力下降的言语特征",
+        "happened_at": "2026-11-29T19:00:00+08:00",
+        "reported_at": "2026-11-29T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_11_30__www-sciencealert-com---219276/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "research",
+    "article_id": "7520466984cb"
+  }
+}

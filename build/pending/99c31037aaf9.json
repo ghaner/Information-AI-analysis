@@ -1,0 +1,103 @@
+{
+  "article": {
+    "id": "99c31037aaf9",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E7%9A%84%E7%BC%98%E5%88%86",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E7%9A%84%E7%BC%98%E5%88%86",
+    "original_link": "",
+    "title": "巴菲特与中国商人的缘分",
+    "body": "巴菲特与中国资本市场交集少而精，仅买入两家港股公司。其与中国商人关系分三条线：与王传福因比亚迪深度绑定，持有17年获利超40倍；与段永平等四人通过天价午餐相识；李录是促成比亚迪投资的关键桥梁。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/25a92a589bb9f23ff4cb0f2c3838cad3",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "1376673",
+    "simhash": 5476897253843305165
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "仅买入两家港股公司"
+      ],
+      "what": "巴菲特与中国商人的缘分",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "其与中国商人关系分三条线：与王传福因比亚迪深度绑定，持有17年获利超40倍；与段永平等四人通过天价午餐相识；李录是促成比亚迪投资的关键桥梁"
+      ],
+      "how": [
+        "其与中国商人关系分三条线：与王传福因比亚迪深度绑定，持有17年获利超40倍；与段永平等四人通过天价午餐相识；李录是促成比亚迪投资的关键桥梁"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴菲特与中国商人的缘分",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E7%9A%84%E7%BC%98%E5%88%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "仅买入两家港股公司",
+      "keywords": [
+        "仅买入两家港股公司",
+        "巴菲特",
+        "中国"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴菲特与中国商人的缘分",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E7%9A%84%E7%BC%98%E5%88%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "99c31037aaf9"
+  }
+}

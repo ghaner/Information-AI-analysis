@@ -1,0 +1,8 @@
+test/raw/
+config/local_secrets.json
+backup/
+report/*.tmp
+build/workbuddy_prompt.md
+*.log
+__pycache__/
+*.pyc

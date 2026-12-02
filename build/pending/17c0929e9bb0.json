@@ -1,0 +1,102 @@
+{
+  "article": {
+    "id": "17c0929e9bb0",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B9%BF%E5%B7%9E%E4%B8%80%E5%AE%B6%E9%95%BF%E7%A7%B0%E4%B8%AD%E8%8D%AF%E9%87%8C%E7%96%91%E6%8B%86%E5%87%BA%E5%8D%AB%E7%94%9F%E5%B7%BE",
+    "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E%E4%B8%80%E5%AE%B6%E9%95%BF%E7%A7%B0%E4%B8%AD%E8%8D%AF%E9%87%8C%E7%96%91%E6%8B%86%E5%87%BA%E5%8D%AB%E7%94%9F%E5%B7%BE",
+    "original_link": "",
+    "title": "广州一家长称中药里疑拆出卫生巾",
+    "body": "12月2日，广州家长席女士反映在广州市妇女儿童医疗中心开的中药饮片中，拆出带胶护翼且疑似有血迹的异物。院方回应暂不确定异物为何物，包装时或混入无纺布，已将同批药品退回厂家并要求整改。目前辖区监管部门将介入核实。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0ae1e1e602d734f938b54778133fd601",
+    "published_at": "2026-12-02T21:13:49+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-02T21:13:49+08:00",
+    "hot_score": "4556893",
+    "simhash": 8474309820813134282
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "广州一家长称中药里疑拆出卫生巾",
+      "when": "2026-12-02T21:13:49+08:00",
+      "where": [
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "院方回应暂不确定异物为何物，包装时或混入无纺布，已将同批药品退回厂家并要求整改",
+        "目前辖区监管部门将介入核实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "广州一家长称中药里疑拆出卫生巾",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "广州"
+      ],
+      "a_share": {
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E%E4%B8%80%E5%AE%B6%E9%95%BF%E7%A7%B0%E4%B8%AD%E8%8D%AF%E9%87%8C%E7%96%91%E6%8B%86%E5%87%BA%E5%8D%AB%E7%94%9F%E5%B7%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "广州一家长称中药里疑拆出",
+      "keywords": [
+        "广州"
+      ],
+      "start_hint": "2026-12-02T21:13:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "广州一家长称中药里疑拆出卫生巾",
+        "happened_at": "2026-12-02T21:13:49+08:00",
+        "reported_at": "2026-12-02T21:13:49+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E%E4%B8%80%E5%AE%B6%E9%95%BF%E7%A7%B0%E4%B8%AD%E8%8D%AF%E9%87%8C%E7%96%91%E6%8B%86%E5%87%BA%E5%8D%AB%E7%94%9F%E5%B7%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未启用 OpenAI 兼容通道或调用失败",
+    "kind": "news",
+    "article_id": "17c0929e9bb0"
+  }
+}
