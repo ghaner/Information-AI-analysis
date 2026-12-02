@@ -3,8 +3,8 @@ $reportDir = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\report')
 $report = Get-ChildItem -LiteralPath $reportDir -Filter '*.html' | Sort-Object LastWriteTime -Descending | Select-Object -First 1
 if (-not $report) { Write-Output 'NO_REPORT'; exit 1 }
 
-Start-Process -FilePath $report.FullName -UseShellExecute $true
-Start-Sleep -Milliseconds 1500
+Invoke-Item -LiteralPath $report.FullName
+Start-Sleep -Seconds 3
 
 Add-Type -TypeDefinition @'
 using System;
