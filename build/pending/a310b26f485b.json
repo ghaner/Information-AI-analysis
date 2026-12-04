@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "a310b26f485b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E5%85%AC%E5%8F%B8%E6%8E%92%E9%98%9F%E6%89%BE%E5%AE%81%E5%BE%B7%E6%97%B6%E4%BB%A3%E4%B8%80%E8%B5%B7%E5%81%9A%E6%8D%A2%E7%94%B5",
+    "link": "https://www.baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E5%85%AC%E5%8F%B8%E6%8E%92%E9%98%9F%E6%89%BE%E5%AE%81%E5%BE%B7%E6%97%B6%E4%BB%A3%E4%B8%80%E8%B5%B7%E5%81%9A%E6%8D%A2%E7%94%B5",
+    "original_link": "",
+    "title": "汽车公司排队找宁德时代一起做换电",
+    "body": "近日，多家汽车公司排队找宁德时代一起做换电，不到一周新增奕境、东风奕派、北京现代、五菱华境，因价格战压利润且自建补能成本高。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/66efcfdb25edfb07e62efd53435be9af",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "1523376",
+    "simhash": 6385718112790830808
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "汽车公司",
+        "多家汽车公司"
+      ],
+      "what": "汽车公司排队找宁德时代一起做换电",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "汽车公司排队找宁德时代一起做换电 近日，多家汽车公司排队找宁德时代一起做换电，不到一周新增奕境、东风奕派、北京现代、五菱华境，因价格战压利润且自建补能成本高"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "汽车公司排队找宁德时代一起做换电",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E5%85%AC%E5%8F%B8%E6%8E%92%E9%98%9F%E6%89%BE%E5%AE%81%E5%BE%B7%E6%97%B6%E4%BB%A3%E4%B8%80%E8%B5%B7%E5%81%9A%E6%8D%A2%E7%94%B5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "汽车公司",
+      "keywords": [
+        "多家汽车公司",
+        "汽车公司",
+        "北京"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "汽车公司排队找宁德时代一起做换电",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E5%85%AC%E5%8F%B8%E6%8E%92%E9%98%9F%E6%89%BE%E5%AE%81%E5%BE%B7%E6%97%B6%E4%BB%A3%E4%B8%80%E8%B5%B7%E5%81%9A%E6%8D%A2%E7%94%B5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a310b26f485b"
+  }
+}

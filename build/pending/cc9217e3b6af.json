@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "cc9217e3b6af",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E6%B5%B7%E6%B2%B3%E4%B9%B3%E5%93%81%E5%85%AC%E5%8F%B8%E5%93%81%E5%B0%9D%E7%89%9B%E5%A5%B6",
+    "link": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E6%B5%B7%E6%B2%B3%E4%B9%B3%E5%93%81%E5%85%AC%E5%8F%B8%E5%93%81%E5%B0%9D%E7%89%9B%E5%A5%B6",
+    "original_link": "",
+    "title": "金正恩参观海河乳品公司品尝牛奶",
+    "body": "12月3日，朝鲜劳动党总书记、国务委员长金正恩在天津参观海河乳品公司，当场品尝牛奶，实地了解中国民生产业发展做法和经验。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b8cc4bf8e5af72dd26be8d1360871e88",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "750250",
+    "simhash": 1017978863638036928
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "金正恩参观海河乳品公司",
+        "恩在天津参观海河乳品公司"
+      ],
+      "what": "金正恩参观海河乳品公司品尝牛奶",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "金正恩参观海河乳品公司品尝牛奶",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E6%B5%B7%E6%B2%B3%E4%B9%B3%E5%93%81%E5%85%AC%E5%8F%B8%E5%93%81%E5%B0%9D%E7%89%9B%E5%A5%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金正恩参观海河乳品公司",
+      "keywords": [
+        "正恩参观海河乳品公司",
+        "天津参观海河乳品公司",
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "金正恩参观海河乳品公司品尝牛奶",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E6%B5%B7%E6%B2%B3%E4%B9%B3%E5%93%81%E5%85%AC%E5%8F%B8%E5%93%81%E5%B0%9D%E7%89%9B%E5%A5%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cc9217e3b6af"
+  }
+}

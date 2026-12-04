@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e1818fd62fa4",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA",
+    "link": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA",
+    "original_link": "",
+    "title": "硬气！DeepSeek联手华为",
+    "body": "日前，DeepSeek正式开源在华为昇腾平台上的生产级推理代码。该方案通过国产软硬件协同优化，使大模型推理能力站上全球第一梯队。此前，“中国AI崩溃论”在海外泛起，认为芯片断供将致国内AI停滞。此次突破印证了任正非“外部压力倒逼自力更生”的判断，再次击穿“崩溃论”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e711b003c2df5018a3932b2643ecb7bc",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4368702",
+    "simhash": 2927670661734877372
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "硬气！DeepSeek联手华为",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "该方案通过国产软硬件协同优化，使大模型推理能力站上全球第一梯队",
+        "此前，“中国AI崩溃论”在海外泛起，认为芯片断供将致国内AI停滞"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "中国AI崩溃论",
+        "source": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA"
+      },
+      {
+        "text": "外部压力倒逼自力更生",
+        "source": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "硬气！DeepSeek联手华为",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体",
+          "国产算力"
+        ],
+        "stocks": [
+          "DeepSeek",
+          "昇腾"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "硬气！DeepSeek联",
+      "keywords": [
+        "DeepSeek",
+        "华为",
+        "昇腾",
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "硬气！DeepSeek联手华为",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e1818fd62fa4"
+  }
+}

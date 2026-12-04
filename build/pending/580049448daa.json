@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "580049448daa",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA",
+    "original_link": "",
+    "title": "西部第一大省再迎新机场",
+    "body": "西部第一大省再迎新机场！12月16日，乐山机场将结束34年的漫长等待，正式通航。首航航班由四川航空执飞，早班从杭州起飞，落地乐山后，再飞往武汉。机场将于12月1日启动销售。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/591626f018930f72969d58797c0c6d95",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4946671",
+    "simhash": 7825567996557936452
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "西部第一大省再迎新机场",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "12月16日，乐山机场将结束34年的漫长等待，正式通航",
+        "机场将于12月1日启动销售"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "西部第一大省再迎新机场",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "西部第一大省再迎新机场",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "西部第一大省再迎新机场",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "580049448daa"
+  }
+}

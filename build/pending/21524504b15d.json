@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "21524504b15d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__720a463efe694c81b7b5b85d1fd0374650091809",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__720a463efe694c81b7b5b85d1fd0374650091809/",
+    "original_link": "https://www.politico.com/live-updates/2026/12/03/congress/warren-huang-nvidia-hearing-01191561",
+    "title": "19. 芯片走私交锋中，沃伦令英伟达掌门人不安 - Politico",
+    "body": "Warren rattles Nvidia chief during chip smuggling exchange ( www.politico.com ) 06:12 #Politico",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T06:12:09+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14265162386023564243
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 芯片走私交锋中，沃伦令英伟达掌门人不安 - Politico",
+      "when": "2026-12-04T06:12:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 芯片走私交锋中，沃伦令英伟达掌门人不安 - Politico",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.com/live-updates/2026/12/03/congress/warren-huang-nvidia-hearing-01191561"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 芯片走私交锋中，",
+      "keywords": [
+        "during",
+        "exchange",
+        "Nvidia",
+        "rattles",
+        "smuggling",
+        "Politico",
+        "chip",
+        "www",
+        "英伟达",
+        "chief",
+        "Warren",
+        "politico",
+        "com"
+      ],
+      "start_hint": "2026-12-04T06:12:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 芯片走私交锋中，沃伦令英伟达掌门人不安 - Politico",
+        "happened_at": "2026-12-04T06:12:09+08:00",
+        "reported_at": "2026-12-04T06:12:09+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__720a463efe694c81b7b5b85d1fd0374650091809/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "21524504b15d"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "c009c3e551f9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__c996fd42568044128f6feeb79724e88699b7bd84",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__c996fd42568044128f6feeb79724e88699b7bd84/",
+    "original_link": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+    "title": "135. 两位年长的以色列拉比或将决定内塔尼亚胡是否下台 - The New York Times",
+    "body": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted ( www.nytimes.com ) 12-03 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T04:51:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 16072414371102828362
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "135. 两位年长的以色列拉比或将决定内塔尼亚胡是否下台 - The New York Times",
+      "when": "2026-12-03T04:51:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "135. 两位年长的以色列拉比或将决定内塔尼亚胡是否下台 - The New York Times Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted ( www.nytimes.com ) 12-03 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "135. 两位年长的以色列拉比或将决定内塔尼亚胡是否下台 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "135. 两位年长的以色",
+      "keywords": [
+        "Rabbis",
+        "com",
+        "Ousted",
+        "The",
+        "Decide",
+        "New",
+        "Elderly",
+        "Israeli",
+        "www",
+        "Netanyahu",
+        "以色列",
+        "York",
+        "Times",
+        "Two",
+        "nytimes",
+        "May"
+      ],
+      "start_hint": "2026-12-03T04:51:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "135. 两位年长的以色列拉比或将决定内塔尼亚胡是否下台 - The New York Times",
+        "happened_at": "2026-12-03T04:51:39+08:00",
+        "reported_at": "2026-12-03T04:51:39+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__c996fd42568044128f6feeb79724e88699b7bd84/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c009c3e551f9"
+  }
+}

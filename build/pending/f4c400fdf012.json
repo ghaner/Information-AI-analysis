@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "f4c400fdf012",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9F%91%E6%A9%98%E7%B1%BB%E6%B0%B4%E6%9E%9C%E8%83%BD%E2%80%9C%E5%8A%A9%E7%9C%A0%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%9F%91%E6%A9%98%E7%B1%BB%E6%B0%B4%E6%9E%9C%E8%83%BD%E2%80%9C%E5%8A%A9%E7%9C%A0%E2%80%9D",
+    "original_link": "",
+    "title": "柑橘类水果能“助眠”",
+    "body": "专家指出，冬季大量上市的柑橘类水果放床头可助眠。其果皮香精油含苎烯，香气有助放松舒缓情绪。研究还显示，柑橘类水果具延缓衰老、改善血管、降低中风风险及缓解抑郁等多重养生价值。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/33d6f6ae5d72c03f7bd62a06d935a486",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "3686931",
+    "simhash": 12123857056717606498
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "柑橘类水果能“助眠”",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "柑橘类水果能“助眠”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9F%91%E6%A9%98%E7%B1%BB%E6%B0%B4%E6%9E%9C%E8%83%BD%E2%80%9C%E5%8A%A9%E7%9C%A0%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "柑橘类水果能“助眠”",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "柑橘类水果能“助眠”",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9F%91%E6%A9%98%E7%B1%BB%E6%B0%B4%E6%9E%9C%E8%83%BD%E2%80%9C%E5%8A%A9%E7%9C%A0%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f4c400fdf012"
+  }
+}

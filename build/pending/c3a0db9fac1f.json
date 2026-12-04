@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c3a0db9fac1f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2",
+    "original_link": "",
+    "title": "“八步赶蝉”步法走红",
+    "body": "12月2日，同济大学附属养志康复医院专家孙业青解读近日走红的“八步赶蝉”步法。专家表示，该步法能锻炼下肢肌群和增强心肺功能，但跟练后双腿肿胀可能因过度活动或关节损伤所致。专家提醒，该步法并非人人适合，肌肉力量不足、关节有伤及中老年人等群体需谨慎，建议循序渐进。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d8e3386b0669360e43a6aa997704d005",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "5332915",
+    "simhash": 17573252843062473256
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "同济大学"
+      ],
+      "what": "“八步赶蝉”步法走红",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "专家表示，该步法能锻炼下肢肌群和增强心肺功能，但跟练后双腿肿胀可能因过度活动或关节损伤所致"
+      ],
+      "how": [
+        "专家表示，该步法能锻炼下肢肌群和增强心肺功能，但跟练后双腿肿胀可能因过度活动或关节损伤所致"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“八步赶蝉”步法走红",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "同济大学",
+      "keywords": [
+        "同济大学"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“八步赶蝉”步法走红",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3a0db9fac1f"
+  }
+}

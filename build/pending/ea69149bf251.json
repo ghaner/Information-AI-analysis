@@ -1,0 +1,131 @@
+{
+  "article": {
+    "id": "ea69149bf251",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__6e0ac76d786054bb9717a9cdc5a0be007a88b5cf",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__6e0ac76d786054bb9717a9cdc5a0be007a88b5cf/",
+    "original_link": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407",
+    "title": "203. 消息人士：美国司法部在调查涉嫌向中国走私 AI 芯片案中向 Nvidia 发出传票 - ABC News - 突发新闻、最新消息和视频",
+    "body": "Nvidia subpoenaed by Justice Department as part of investigation into alleged China AI chip smuggling: Sources - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 12-02",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T23:45:09+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 12585811213760545710
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "203. 消息人士：美国司法部在调查涉嫌向中国走私 AI 芯片案中向 Nvidia 发出传票 - ABC News - 突发新闻、最新消息和视频",
+      "when": "2026-12-02T23:45:09+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "203. 消息人士：美国司法部在调查涉嫌向中国走私 AI 芯片案中向 Nvidia 发出传票 - ABC News - 突发新闻、最新消息和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "203. 消息人士：美国",
+      "keywords": [
+        "Nvidia",
+        "Sources",
+        "News",
+        "Videos",
+        "China",
+        "com",
+        "smuggling",
+        "chip",
+        "Breaking",
+        "abcnews",
+        "ABC",
+        "into",
+        "subpoenaed",
+        "alleged",
+        "Justice",
+        "Latest",
+        "and",
+        "investigation",
+        "part",
+        "Department",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T23:45:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "203. 消息人士：美国司法部在调查涉嫌向中国走私 AI 芯片案中向 Nvidia 发出传票 - ABC News - 突发新闻、最新消息和视频",
+        "happened_at": "2026-12-02T23:45:09+08:00",
+        "reported_at": "2026-12-02T23:45:09+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__6e0ac76d786054bb9717a9cdc5a0be007a88b5cf/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ea69149bf251"
+  }
+}

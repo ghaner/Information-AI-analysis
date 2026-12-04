@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f806348fec99",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8F%91%E8%AA%93%E7%BB%88%E7%94%9F%E4%B8%8D%E5%90%83%E6%97%A5%E6%96%99",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8F%91%E8%AA%93%E7%BB%88%E7%94%9F%E4%B8%8D%E5%90%83%E6%97%A5%E6%96%99",
+    "original_link": "",
+    "title": "巴菲特发誓终生不吃日料",
+    "body": "当地时间12月1日，96岁“股神”巴菲特去世。媒体回顾其生前反常识饮食习惯，包括48年不喝白开水、日饮5罐可乐，并因糟糕寿司晚餐发誓终生不吃日料。",
+    "image": "http://t15.baidu.com/it/u=1981799233,2432552624&fm=225&app=113&f=JPEG?w=1080&h=1920&s=53913CC4422694EF508661100300D0DD",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4686007",
+    "simhash": 5989459686574740889
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "巴菲特发誓终生不吃日料",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "媒体回顾其生前反常识饮食习惯，包括48年不喝白开水、日饮5罐可乐，并因糟糕寿司晚餐发誓终生不吃日料"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴菲特发誓终生不吃日料",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8F%91%E8%AA%93%E7%BB%88%E7%94%9F%E4%B8%8D%E5%90%83%E6%97%A5%E6%96%99"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴菲特发誓终生不吃日料",
+      "keywords": [
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴菲特发誓终生不吃日料",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8F%91%E8%AA%93%E7%BB%88%E7%94%9F%E4%B8%8D%E5%90%83%E6%97%A5%E6%96%99"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f806348fec99"
+  }
+}

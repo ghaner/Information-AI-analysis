@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "15255d66b59e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E9%81%AD%E5%9B%B4%E6%AE%B4%E7%98%AB%E7%97%AA",
+    "link": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E9%81%AD%E5%9B%B4%E6%AE%B4%E7%98%AB%E7%97%AA",
+    "original_link": "",
+    "title": "纽约市长回应华裔厨师遭围殴瘫痪",
+    "body": "当地时间11月25日，42岁华裔厨师梁杰才在纽约地铁站遭未成年人围殴致瘫痪。当地时间12月2日，纽约市长马姆达尼发声，强调必须追究肇事者责任。",
+    "image": "http://t13.baidu.com/it/u=1864801507,3723553449&fm=225&app=113&f=JPEG?w=2160&h=3840&s=5A90618C4A72C5EF5C1CF19703005083",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "2473529",
+    "simhash": 6114019924000737177
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "纽约市长回应华裔厨师遭围殴瘫痪",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "纽约市长回应华裔厨师遭围殴瘫痪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E9%81%AD%E5%9B%B4%E6%AE%B4%E7%98%AB%E7%97%AA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "纽约市长回应华裔厨师遭围",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "纽约市长回应华裔厨师遭围殴瘫痪",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E9%81%AD%E5%9B%B4%E6%AE%B4%E7%98%AB%E7%97%AA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "15255d66b59e"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "0c100ba1426a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__3540b55a16852343c19976113d1d045c902de266",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__3540b55a16852343c19976113d1d045c902de266/",
+    "original_link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+    "title": "2. 危地马拉丛林中发现两座保存完好的皇家陵墓 - Ars Technica",
+    "body": "Two intact royal tombs discovered in Guatemalan jungle ( arstechnica.com ) 04:35 #Ars Technica",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T04:35:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 10179400694628960007
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. 危地马拉丛林中发现两座保存完好的皇家陵墓 - Ars Technica",
+      "when": "2026-12-04T04:35:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. 危地马拉丛林中发现两座保存完好的皇家陵墓 - Ars Technica",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. 危地马拉丛林中发现",
+      "keywords": [
+        "intact",
+        "jungle",
+        "Technica",
+        "royal",
+        "arstechnica",
+        "discovered",
+        "Guatemalan",
+        "com",
+        "Two",
+        "Ars",
+        "tombs"
+      ],
+      "start_hint": "2026-12-04T04:35:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 危地马拉丛林中发现两座保存完好的皇家陵墓 - Ars Technica",
+        "happened_at": "2026-12-04T04:35:00+08:00",
+        "reported_at": "2026-12-04T04:35:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__3540b55a16852343c19976113d1d045c902de266/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0c100ba1426a"
+  }
+}

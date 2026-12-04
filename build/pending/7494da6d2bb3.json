@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "7494da6d2bb3",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__66b27022db78bef09ecb9a9fd979ae5b4a8182ab",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__66b27022db78bef09ecb9a9fd979ae5b4a8182ab/",
+    "original_link": "https://www.wsj.com/business/retail/macys-again-lifts-outlook-as-same-store-sales-rise-ahead-of-holiday-season-ebc5ee3f",
+    "title": "172. Macy’s各业务部门增长放缓，股价下跌 - WSJ",
+    "body": "Macy’s Shares Slip as Divisions Post Slower Growth ( www.wsj.com ) 12-03 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T02:02:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 6567465671073186114
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "172. Macy’s各业务部门增长放缓，股价下跌 - WSJ",
+      "when": "2026-12-03T02:02:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "172. Macy’s各业务部门增长放缓，股价下跌 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/retail/macys-again-lifts-outlook-as-same-store-sales-rise-ahead-of-holiday-season-ebc5ee3f"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "172. Macy’s各",
+      "keywords": [
+        "Macy",
+        "WSJ",
+        "wsj",
+        "com",
+        "Slower",
+        "Divisions",
+        "Shares",
+        "www",
+        "Growth",
+        "Slip",
+        "Post"
+      ],
+      "start_hint": "2026-12-03T02:02:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "172. Macy’s各业务部门增长放缓，股价下跌 - WSJ",
+        "happened_at": "2026-12-03T02:02:58+08:00",
+        "reported_at": "2026-12-03T02:02:58+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__66b27022db78bef09ecb9a9fd979ae5b4a8182ab/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7494da6d2bb3"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "63661530dd0d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E4%BA%A725%E5%B9%B4+%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A725%E5%B9%B4+%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE",
+    "original_link": "",
+    "title": "国产25年 一代神车宝来停产停售",
+    "body": "近日，国产25年、累计销量超370万辆的一汽大众宝来已停产停售，多数经销商无库存。曾连续三年销量超速腾的家轿明星车型，2026年前十个月销量同比下滑58.9%，正式退出中国市场。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d89a22b45e72dd40ac5e76d6f989ebc4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "3109616",
+    "simhash": 2261959697151493296
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "国产25年 一代神车宝来停产停售",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国产25年 一代神车宝来停产停售",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A725%E5%B9%B4+%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国产25年 一代神车宝来",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国产25年 一代神车宝来停产停售",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A725%E5%B9%B4+%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "63661530dd0d"
+  }
+}

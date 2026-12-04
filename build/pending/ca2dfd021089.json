@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "ca2dfd021089",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+    "link": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+    "original_link": "",
+    "title": "全球最轻大口径机枪亮相中国航展",
+    "body": "近日，CS/LM23型12.7毫米重型机枪亮相中国航展。该机枪是全球最轻的大口径机枪，且在人能拎得动的重型机枪里精度最高。总台记者现场体验射击后表示，其后坐力感觉就像被人推了一把。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8c48f67c00045ec00685cc7daf38ae0b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "3967153",
+    "simhash": 16229952588266626290
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "全球最轻大口径机枪亮相中国航展",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "总台记者现场体验射击后表示，其后坐力感觉就像被人推了一把"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "全球最轻大口径机枪亮相中国航展",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "全球最轻大口径机枪亮相中",
+      "keywords": [
+        "LM23",
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "全球最轻大口径机枪亮相中国航展",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ca2dfd021089"
+  }
+}

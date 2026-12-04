@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "b1e4422ae86b",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%82%A3%E5%A8%81%E6%98%AF%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%8F%A0%E5%BC%80%E6%8B%93%E8%80%85",
+    "link": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E6%98%AF%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%8F%A0%E5%BC%80%E6%8B%93%E8%80%85",
+    "original_link": "",
+    "title": "那威是中国连珠开拓者",
+    "body": "12月3日晚8点，记者证实主持人那威去世消息属实。此前，社交平台有博主发文悼念。公开资料显示，那威生于1968年，曾主持多档节目，还是中国连珠开拓者，被授予五子棋荣誉九段，对连珠普及与国际交流作出很大贡献。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d7442853844f45f48652b85c09366729",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4094086",
+    "simhash": 15182742858415562782
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "那威是中国连珠开拓者",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "那威是中国连珠开拓者",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E6%98%AF%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%8F%A0%E5%BC%80%E6%8B%93%E8%80%85"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "那威是中国连珠开拓者",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "那威是中国连珠开拓者",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E6%98%AF%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%8F%A0%E5%BC%80%E6%8B%93%E8%80%85"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b1e4422ae86b"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "b25af908431d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__07dd9be1222e5dc7ad8fabd0b69201c70379cc5f",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__07dd9be1222e5dc7ad8fabd0b69201c70379cc5f/",
+    "original_link": "https://www.bbc.com/news/live/c65y195543v8t",
+    "title": "180. 首相问答：安迪·伯纳姆即将接受凯米·巴德诺赫提问——实时更新 - BBC",
+    "body": "PMQs: Andy Burnham about to face questions from Kemi Badenoch - live updates ( www.bbc.com ) 12-02 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T19:51:09+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14681207011436877784
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "180. 首相问答：安迪·伯纳姆即将接受凯米·巴德诺赫提问——实时更新 - BBC",
+      "when": "2026-12-02T19:51:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "180. 首相问答：安迪·伯纳姆即将接受凯米·巴德诺赫提问——实时更新 - BBC PMQs: Andy Burnham about to face questions from Kemi Badenoch - live updates ( www.bbc.com ) 12-02 #BBC"
+      ],
+      "how": [
+        "180. 首相问答：安迪·伯纳姆即将接受凯米·巴德诺赫提问——实时更新 - BBC PMQs: Andy Burnham about to face questions from Kemi Badenoch - live updates ( www.bbc.com ) 12-02 #BBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "180. 首相问答：安迪·伯纳姆即将接受凯米·巴德诺赫提问——实时更新 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/live/c65y195543v8t"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "180. 首相问答：安迪",
+      "keywords": [
+        "Badenoch",
+        "face",
+        "Kemi",
+        "Andy",
+        "from",
+        "updates",
+        "about",
+        "bbc",
+        "www",
+        "live",
+        "Burnham",
+        "BBC",
+        "PMQs",
+        "com",
+        "questions"
+      ],
+      "start_hint": "2026-12-02T19:51:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "180. 首相问答：安迪·伯纳姆即将接受凯米·巴德诺赫提问——实时更新 - BBC",
+        "happened_at": "2026-12-02T19:51:09+08:00",
+        "reported_at": "2026-12-02T19:51:09+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__07dd9be1222e5dc7ad8fabd0b69201c70379cc5f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b25af908431d"
+  }
+}

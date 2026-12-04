@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "2007bda9f574",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__7440bfe5d854928f47e6e01430fe51991431036b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__7440bfe5d854928f47e6e01430fe51991431036b/",
+    "original_link": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+    "title": "135. 美国议员称，英伟达首席律师在闭门作证时“绝对”与黄仁勋的说法相矛盾 - The Guardian",
+    "body": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony ( www.theguardian.com ) 12-03 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T12:45:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 12935683100166516646
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "135. 美国议员称，英伟达首席律师在闭门作证时“绝对”与黄仁勋的说法相矛盾 - The Guardian",
+      "when": "2026-12-03T12:45:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "135. 美国议员称，英伟达首席律师在闭门作证时“绝对”与黄仁勋的说法相矛盾 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "135. 美国议员称，英",
+      "keywords": [
+        "Nvidia",
+        "Guardian",
+        "Huang",
+        "closed",
+        "say",
+        "lawmakers",
+        "The",
+        "www",
+        "contradicted",
+        "door",
+        "theguardian",
+        "英伟达",
+        "absolutely",
+        "top",
+        "com",
+        "testimony",
+        "lawyer",
+        "美国"
+      ],
+      "start_hint": "2026-12-03T12:45:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "135. 美国议员称，英伟达首席律师在闭门作证时“绝对”与黄仁勋的说法相矛盾 - The Guardian",
+        "happened_at": "2026-12-03T12:45:00+08:00",
+        "reported_at": "2026-12-03T12:45:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__7440bfe5d854928f47e6e01430fe51991431036b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2007bda9f574"
+  }
+}

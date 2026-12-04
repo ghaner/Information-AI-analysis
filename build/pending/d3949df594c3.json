@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d3949df594c3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c3d5f7f4509b93680496f8f4da38e91c185ec6fa",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c3d5f7f4509b93680496f8f4da38e91c185ec6fa/",
+    "original_link": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14",
+    "title": "24. 独家鲁比奥告诉北约官员，俄罗斯对乌克兰和平并不认真 - WSJ",
+    "body": "Exclusive Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine ( www.wsj.com ) 01:38 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T01:38:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 4973613080417682393
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "24. 独家鲁比奥告诉北约官员，俄罗斯对乌克兰和平并不认真 - WSJ",
+      "when": "2026-12-04T01:38:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 独家鲁比奥告诉北约官员，俄罗斯对乌克兰和平并不认真 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "24. 独家鲁比奥告诉北",
+      "keywords": [
+        "Russia",
+        "Serious",
+        "WSJ",
+        "wsj",
+        "Rubio",
+        "Peace",
+        "Ukraine",
+        "Isn",
+        "www",
+        "俄罗斯",
+        "Exclusive",
+        "乌克兰",
+        "About",
+        "com",
+        "Told",
+        "NATO",
+        "Officials"
+      ],
+      "start_hint": "2026-12-04T01:38:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 独家鲁比奥告诉北约官员，俄罗斯对乌克兰和平并不认真 - WSJ",
+        "happened_at": "2026-12-04T01:38:00+08:00",
+        "reported_at": "2026-12-04T01:38:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c3d5f7f4509b93680496f8f4da38e91c185ec6fa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d3949df594c3"
+  }
+}

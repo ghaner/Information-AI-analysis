@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "18531fafb0db",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__c145c1d31cb171f8f59176cfcfd33b9a815ddf67",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__c145c1d31cb171f8f59176cfcfd33b9a815ddf67/",
+    "original_link": "https://www.reuters.com/world/middle-east/israeli-troops-demolish-six-settler-outposts-military-says-rare-west-bank-2026-12-02/",
+    "title": "143. 军方称，以军拆除六处定居者前哨据点，此类约旦河西岸打击行动罕见 - Reuters",
+    "body": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown ( www.reuters.com ) 12-02 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T20:40:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14733101399008688054
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "143. 军方称，以军拆除六处定居者前哨据点，此类约旦河西岸打击行动罕见 - Reuters",
+      "when": "2026-12-02T20:40:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "143. 军方称，以军拆除六处定居者前哨据点，此类约旦河西岸打击行动罕见 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/middle-east/israeli-troops-demolish-six-settler-outposts-military-says-rare-west-bank-2026-12-02/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "143. 军方称，以军拆",
+      "keywords": [
+        "rare",
+        "troops",
+        "demolish",
+        "crackdown",
+        "reuters",
+        "military",
+        "six",
+        "www",
+        "Israeli",
+        "outposts",
+        "Reuters",
+        "West",
+        "com",
+        "Bank",
+        "says",
+        "settler"
+      ],
+      "start_hint": "2026-12-02T20:40:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "143. 军方称，以军拆除六处定居者前哨据点，此类约旦河西岸打击行动罕见 - Reuters",
+        "happened_at": "2026-12-02T20:40:37+08:00",
+        "reported_at": "2026-12-02T20:40:37+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__c145c1d31cb171f8f59176cfcfd33b9a815ddf67/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "18531fafb0db"
+  }
+}

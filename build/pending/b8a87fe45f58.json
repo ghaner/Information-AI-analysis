@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "b8a87fe45f58",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__d16323e2e2990da3b0d4368b0dbb03d1d6b36bf6",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__d16323e2e2990da3b0d4368b0dbb03d1d6b36bf6/",
+    "original_link": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046",
+    "title": "43. 美国议员准备将中国汽车挡在门外，直至2042年 - WSJ",
+    "body": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042 ( www.wsj.com ) 02:05 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T02:05:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 15322450148215050188
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "43. 美国议员准备将中国汽车挡在门外，直至2042年 - WSJ",
+      "when": "2026-12-04T02:05:00+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "43. 美国议员准备将中国汽车挡在门外，直至2042年 - WSJ U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042 ( www.wsj.com ) 02:05 #WSJ"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "43. 美国议员准备将中国汽车挡在门外，直至2042年 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "43. 美国议员准备将中",
+      "keywords": [
+        "com",
+        "WSJ",
+        "wsj",
+        "Lawmakers",
+        "Poised",
+        "Chinese",
+        "Out",
+        "Through",
+        "www",
+        "Are",
+        "Cars",
+        "Keep",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T02:05:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "43. 美国议员准备将中国汽车挡在门外，直至2042年 - WSJ",
+        "happened_at": "2026-12-04T02:05:00+08:00",
+        "reported_at": "2026-12-04T02:05:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__d16323e2e2990da3b0d4368b0dbb03d1d6b36bf6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b8a87fe45f58"
+  }
+}

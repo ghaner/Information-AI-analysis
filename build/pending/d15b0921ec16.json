@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "d15b0921ec16",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__90cc24b446c689f1ef7f231a46687c2c0d8c7df5",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__90cc24b446c689f1ef7f231a46687c2c0d8c7df5/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+    "title": "173. 美国警告：俄罗斯对乌克兰的战争可能蔓延至全球 - The Guardian",
+    "body": "Russia’s war against Ukraine could spread across the globe, US warns ( www.theguardian.com ) 12-02 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T21:23:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 9587248322517807026
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "173. 美国警告：俄罗斯对乌克兰的战争可能蔓延至全球 - The Guardian",
+      "when": "2026-12-02T21:23:00+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "173. 美国警告：俄罗斯对乌克兰的战争可能蔓延至全球 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "173. 美国警告：俄罗",
+      "keywords": [
+        "Russia",
+        "against",
+        "across",
+        "Guardian",
+        "warns",
+        "Ukraine",
+        "war",
+        "The",
+        "could",
+        "the",
+        "spread",
+        "俄罗斯",
+        "www",
+        "theguardian",
+        "乌克兰",
+        "com",
+        "globe",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T21:23:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "173. 美国警告：俄罗斯对乌克兰的战争可能蔓延至全球 - The Guardian",
+        "happened_at": "2026-12-02T21:23:00+08:00",
+        "reported_at": "2026-12-02T21:23:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__90cc24b446c689f1ef7f231a46687c2c0d8c7df5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d15b0921ec16"
+  }
+}

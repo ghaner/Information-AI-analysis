@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "10538765e7f2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__8714242d29d05c36a5186328c5eea83a97736c23",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__8714242d29d05c36a5186328c5eea83a97736c23/",
+    "original_link": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951",
+    "title": "84. 法院维持对韩国前第一夫人因奢侈品礼物被判处的5年监禁刑罚 - AP News",
+    "body": "Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts ( apnews.com ) 12-03 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T15:29:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 7365490920239384475
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "84. 法院维持对韩国前第一夫人因奢侈品礼物被判处的5年监禁刑罚 - AP News",
+      "when": "2026-12-03T15:29:06+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "84. 法院维持对韩国前第一夫人因奢侈品礼物被判处的5年监禁刑罚 - AP News Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts ( apnews.com ) 12-03 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "84. 法院维持对韩国前第一夫人因奢侈品礼物被判处的5年监禁刑罚 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "84. 法院维持对韩国前",
+      "keywords": [
+        "prison",
+        "apnews",
+        "year",
+        "gifts",
+        "lady",
+        "South",
+        "Korean",
+        "Court",
+        "News",
+        "first",
+        "upholds",
+        "韩国",
+        "sentence",
+        "for",
+        "over",
+        "luxury",
+        "com",
+        "former"
+      ],
+      "start_hint": "2026-12-03T15:29:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "84. 法院维持对韩国前第一夫人因奢侈品礼物被判处的5年监禁刑罚 - AP News",
+        "happened_at": "2026-12-03T15:29:06+08:00",
+        "reported_at": "2026-12-03T15:29:06+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__8714242d29d05c36a5186328c5eea83a97736c23/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "10538765e7f2"
+  }
+}

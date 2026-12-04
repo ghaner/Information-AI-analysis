@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "a8d64a3455c8",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E7%9A%84%E2%80%9C%E6%8A%97%E8%AE%AE%E2%80%9D%E7%AB%99%E4%B8%8D%E4%BD%8F%E8%84%9A",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E7%9A%84%E2%80%9C%E6%8A%97%E8%AE%AE%E2%80%9D%E7%AB%99%E4%B8%8D%E4%BD%8F%E8%84%9A",
+    "original_link": "",
+    "title": "日本右翼的“抗议”站不住脚",
+    "body": "11月30日东京发生留学生推人致死案。12月2日部分日本右翼赴中国驻日使馆外抗议并煽动排外情绪。此举被指暴露双重标准，将刑案政治化，遭多方批评。",
+    "image": "http://t14.baidu.com/it/u=1301300131,1012368956&fm=225&app=113&f=JPEG?w=658&h=370&s=89D48346CDDA841515E048BA0300A017",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "2018200",
+    "simhash": 16206884031239661487
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本右翼的“抗议”站不住脚",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国",
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "此举被指暴露双重标准，将刑案政治化，遭多方批评"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本右翼的“抗议”站不住脚",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E7%9A%84%E2%80%9C%E6%8A%97%E8%AE%AE%E2%80%9D%E7%AB%99%E4%B8%8D%E4%BD%8F%E8%84%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本右翼的“抗议”站不住",
+      "keywords": [
+        "日本",
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本右翼的“抗议”站不住脚",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E7%9A%84%E2%80%9C%E6%8A%97%E8%AE%AE%E2%80%9D%E7%AB%99%E4%B8%8D%E4%BD%8F%E8%84%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a8d64a3455c8"
+  }
+}

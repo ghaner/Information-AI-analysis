@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "daf20bf3d429",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__dc2d0b400caa1648986f3f13365b252c14b1e969",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__dc2d0b400caa1648986f3f13365b252c14b1e969/",
+    "original_link": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+    "title": "68. 随着人工智能担忧加剧，美国机构和科技巨头敦促升级网络安全 - The New York Times",
+    "body": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow ( www.nytimes.com ) 12-03 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T20:23:38+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14813700056497224488
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国机构和科技"
+      ],
+      "what": "68. 随着人工智能担忧加剧，美国机构和科技巨头敦促升级网络安全 - The New York Times",
+      "when": "2026-12-03T20:23:38+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "68. 随着人工智能担忧加剧，美国机构和科技巨头敦促升级网络安全 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国机构和科技",
+      "keywords": [
+        "Concerns",
+        "com",
+        "Agencies",
+        "Urge",
+        "Grow",
+        "The",
+        "www",
+        "New",
+        "Upgrades",
+        "Giants",
+        "Tech",
+        "Cybersecurity",
+        "York",
+        "Times",
+        "nytimes",
+        "and",
+        "美国机构和科技",
+        "美国"
+      ],
+      "start_hint": "2026-12-03T20:23:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "68. 随着人工智能担忧加剧，美国机构和科技巨头敦促升级网络安全 - The New York Times",
+        "happened_at": "2026-12-03T20:23:38+08:00",
+        "reported_at": "2026-12-03T20:23:38+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__dc2d0b400caa1648986f3f13365b252c14b1e969/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "daf20bf3d429"
+  }
+}

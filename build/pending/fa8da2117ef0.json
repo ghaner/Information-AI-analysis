@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "fa8da2117ef0",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%82%A1%E4%BB%B7%E9%87%8D%E6%8C%AB%E4%BE%9D%E7%84%B6%E6%8B%96%E7%B4%AF%E5%A3%AB%E6%B0%94",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%82%A1%E4%BB%B7%E9%87%8D%E6%8C%AB%E4%BE%9D%E7%84%B6%E6%8B%96%E7%B4%AF%E5%A3%AB%E6%B0%94",
+    "original_link": "",
+    "title": "英伟达股价重挫依然拖累士气",
+    "body": "11月23日，黄仁勋重返英伟达总部获员工欢呼。但受丑闻及股价重挫影响，员工财富缩水且遭竞争对手挖角，公司士气依然低迷。",
+    "image": "http://t15.baidu.com/it/u=3283229930,2704280174&fm=225&app=113&f=JPEG?w=1080&h=1920&s=61743BC2D68434FE9A4C041F0300D0C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "1370341",
+    "simhash": 2606179099121030161
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "英伟达股价重挫依然拖累士气",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "但受丑闻及股价重挫影响，员工财富缩水且遭竞争对手挖角，公司士气依然低迷"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英伟达股价重挫依然拖累士气",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%82%A1%E4%BB%B7%E9%87%8D%E6%8C%AB%E4%BE%9D%E7%84%B6%E6%8B%96%E7%B4%AF%E5%A3%AB%E6%B0%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英伟达股价重挫依然拖累士",
+      "keywords": [
+        "英伟达"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英伟达股价重挫依然拖累士气",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%82%A1%E4%BB%B7%E9%87%8D%E6%8C%AB%E4%BE%9D%E7%84%B6%E6%8B%96%E7%B4%AF%E5%A3%AB%E6%B0%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa8da2117ef0"
+  }
+}

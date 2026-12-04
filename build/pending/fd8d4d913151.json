@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "fd8d4d913151",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__a79377afbf370a7ce0601ee0251b1e874e223a73",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__a79377afbf370a7ce0601ee0251b1e874e223a73/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
+    "title": "62. 假日周美国初请失业金人数降至20世纪60年代以来最低水平 - Bloomberg.com",
+    "body": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week ( www.bloomberg.com ) 12-03 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T21:59:20+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14907022163034920700
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "62. 假日周美国初请失业金人数降至20世纪60年代以来最低水平 - Bloomberg.com",
+      "when": "2026-12-03T21:59:20+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "62. 假日周美国初请失业金人数降至20世纪60年代以来最低水平 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "62. 假日周美国初请失",
+      "keywords": [
+        "Holiday",
+        "Week",
+        "bloomberg",
+        "Drop",
+        "Lowest",
+        "Claims",
+        "Since",
+        "Jobless",
+        "www",
+        "Bloomberg",
+        "com",
+        "美国"
+      ],
+      "start_hint": "2026-12-03T21:59:20+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "62. 假日周美国初请失业金人数降至20世纪60年代以来最低水平 - Bloomberg.com",
+        "happened_at": "2026-12-03T21:59:20+08:00",
+        "reported_at": "2026-12-03T21:59:20+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__a79377afbf370a7ce0601ee0251b1e874e223a73/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fd8d4d913151"
+  }
+}

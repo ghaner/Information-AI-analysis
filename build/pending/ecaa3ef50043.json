@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "ecaa3ef50043",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__d8af9a653a3912e276137ce3848f73e2b23c09d0",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__d8af9a653a3912e276137ce3848f73e2b23c09d0/",
+    "original_link": "https://www.reuters.com/world/middle-east/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag-2026-12-03/",
+    "title": "29. 以色列的艾森科特在联盟短暂受挫后，重回推翻内塔尼亚胡的正轨 - Reuters",
+    "body": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag ( www.reuters.com ) 12-03 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T22:36:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14402262816002567642
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "29. 以色列的艾森科特在联盟短暂受挫后，重回推翻内塔尼亚胡的正轨 - Reuters",
+      "when": "2026-12-03T22:36:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "29. 以色列的艾森科特在联盟短暂受挫后，重回推翻内塔尼亚胡的正轨 - Reuters Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag ( www.reuters.com ) 12-03 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "29. 以色列的艾森科特在联盟短暂受挫后，重回推翻内塔尼亚胡的正轨 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/middle-east/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag-2026-12-03/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "29. 以色列的艾森科特",
+      "keywords": [
+        "reuters",
+        "coalition",
+        "www",
+        "Eisenkot",
+        "track",
+        "bid",
+        "back",
+        "Reuters",
+        "Netanyahu",
+        "以色列",
+        "brief",
+        "com",
+        "oust",
+        "snag",
+        "Israel",
+        "after"
+      ],
+      "start_hint": "2026-12-03T22:36:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "29. 以色列的艾森科特在联盟短暂受挫后，重回推翻内塔尼亚胡的正轨 - Reuters",
+        "happened_at": "2026-12-03T22:36:00+08:00",
+        "reported_at": "2026-12-03T22:36:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__d8af9a653a3912e276137ce3848f73e2b23c09d0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ecaa3ef50043"
+  }
+}

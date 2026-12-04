@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "5bb58a94c3b1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__230b40c4d3f0508cb681f56216705fae3f22b4fa",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__230b40c4d3f0508cb681f56216705fae3f22b4fa/",
+    "original_link": "https://www.nbcnews.com/world/israel/last-minute-turmoil-threatens-israeli-bid-oust-netanyahu-rcna612561",
+    "title": "20. 以色列罢黜内塔尼亚胡的努力克服最后关头的障碍 - NBC News",
+    "body": "Israeli bid to oust Netanyahu pushes past last-minute hurdles ( www.nbcnews.com ) 03:40 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T03:40:55+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 9515212836706895518
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "20. 以色列罢黜内塔尼亚胡的努力克服最后关头的障碍 - NBC News",
+      "when": "2026-12-04T03:40:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "20. 以色列罢黜内塔尼亚胡的努力克服最后关头的障碍 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/israel/last-minute-turmoil-threatens-israeli-bid-oust-netanyahu-rcna612561"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "20. 以色列罢黜内塔尼",
+      "keywords": [
+        "com",
+        "minute",
+        "nbcnews",
+        "pushes",
+        "News",
+        "www",
+        "Israeli",
+        "past",
+        "bid",
+        "Netanyahu",
+        "以色列",
+        "NBC",
+        "last",
+        "oust",
+        "hurdles"
+      ],
+      "start_hint": "2026-12-04T03:40:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "20. 以色列罢黜内塔尼亚胡的努力克服最后关头的障碍 - NBC News",
+        "happened_at": "2026-12-04T03:40:55+08:00",
+        "reported_at": "2026-12-04T03:40:55+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__230b40c4d3f0508cb681f56216705fae3f22b4fa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5bb58a94c3b1"
+  }
+}

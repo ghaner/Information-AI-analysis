@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "d5c7fa640608",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__6769178569dd34d5571d9e5629101c194ab33960",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__6769178569dd34d5571d9e5629101c194ab33960/",
+    "original_link": "https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a",
+    "title": "172. 习近平与金正恩同意深化合作，中朝关系进一步拉近 - AP News",
+    "body": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation ( apnews.com ) 12-02 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T17:52:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 5346142398218051748
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "172. 习近平与金正恩同意深化合作，中朝关系进一步拉近 - AP News",
+      "when": "2026-12-02T17:52:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "172. 习近平与金正恩同意深化合作，中朝关系进一步拉近 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "172. 习近平与金正恩",
+      "keywords": [
+        "closer",
+        "deepen",
+        "apnews",
+        "com",
+        "North",
+        "cooperation",
+        "Korea",
+        "News",
+        "draw",
+        "China",
+        "and",
+        "agree",
+        "Kim"
+      ],
+      "start_hint": "2026-12-02T17:52:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "172. 习近平与金正恩同意深化合作，中朝关系进一步拉近 - AP News",
+        "happened_at": "2026-12-02T17:52:00+08:00",
+        "reported_at": "2026-12-02T17:52:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__6769178569dd34d5571d9e5629101c194ab33960/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d5c7fa640608"
+  }
+}

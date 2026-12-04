@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "dc56e822cfca",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E6%8B%BF%E9%A9%AC%E4%B8%AD%E5%8D%97%E9%83%A8%E5%8F%91%E7%94%9F5.9%E7%BA%A7%E5%9C%B0%E9%9C%87",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E6%8B%BF%E9%A9%AC%E4%B8%AD%E5%8D%97%E9%83%A8%E5%8F%91%E7%94%9F5.9%E7%BA%A7%E5%9C%B0%E9%9C%87",
+    "original_link": "",
+    "title": "巴拿马中南部发生5.9级地震",
+    "body": "当地时间12月3日12时42分，巴拿马洛斯桑托斯省发生5.9级地震，震源深度5公里。据巴拿马大学地球科学研究所报告，尚无人员伤亡和财产损失。",
+    "image": "http://t7.baidu.com/it/u=1813283812,2210948564&fm=3035&app=3035&f=JPEG?w=855&h=570&s=FDC2CB1CA50AD3475C7CF4CE030040B1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "3904369",
+    "simhash": 6786487618361941787
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "据巴拿马大学地球科学研究所"
+      ],
+      "what": "巴拿马中南部发生5.9级地震",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴拿马中南部发生5.9级地震",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E6%8B%BF%E9%A9%AC%E4%B8%AD%E5%8D%97%E9%83%A8%E5%8F%91%E7%94%9F5.9%E7%BA%A7%E5%9C%B0%E9%9C%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "据巴拿马大学地球科学研究所",
+      "keywords": [
+        "地球科学研究所",
+        "据巴拿马大学"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴拿马中南部发生5.9级地震",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E6%8B%BF%E9%A9%AC%E4%B8%AD%E5%8D%97%E9%83%A8%E5%8F%91%E7%94%9F5.9%E7%BA%A7%E5%9C%B0%E9%9C%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dc56e822cfca"
+  }
+}

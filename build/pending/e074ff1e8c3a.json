@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "e074ff1e8c3a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__63fe0e3bdafc8a41977b6d6eb3fcd981ea958b1f",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__63fe0e3bdafc8a41977b6d6eb3fcd981ea958b1f/",
+    "original_link": "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4",
+    "title": "125. 阿联酋退出美国主导的苏丹和平小组，称缺乏共识，而战事仍在持续 - AP News",
+    "body": "United Arab Emirates quits US-led Sudan peace group, citing lack of consensus as war grinds on ( apnews.com ) 12-03 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T02:33:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 16010607477039384042
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "125. 阿联酋退出美国主导的苏丹和平小组，称缺乏共识，而战事仍在持续 - AP News",
+      "when": "2026-12-03T02:33:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "125. 阿联酋退出美国主导的苏丹和平小组，称缺乏共识，而战事仍在持续 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "125. 阿联酋退出美国",
+      "keywords": [
+        "apnews",
+        "lack",
+        "Sudan",
+        "Emirates",
+        "group",
+        "led",
+        "quits",
+        "citing",
+        "News",
+        "peace",
+        "consensus",
+        "war",
+        "United",
+        "grinds",
+        "com",
+        "Arab",
+        "美国"
+      ],
+      "start_hint": "2026-12-03T02:33:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "125. 阿联酋退出美国主导的苏丹和平小组，称缺乏共识，而战事仍在持续 - AP News",
+        "happened_at": "2026-12-03T02:33:00+08:00",
+        "reported_at": "2026-12-03T02:33:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__63fe0e3bdafc8a41977b6d6eb3fcd981ea958b1f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e074ff1e8c3a"
+  }
+}

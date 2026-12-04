@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "a373da831470",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__98eaccad4c38008f78784db11abafb252a265f02",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__98eaccad4c38008f78784db11abafb252a265f02/",
+    "original_link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+    "title": "57. 欧盟指控 Meta 未能保护其网站用户免受诈骗广告侵害 - The Guardian",
+    "body": "EU accuses Meta of failing to protect users of its sites from scam ads ( www.theguardian.com ) 12-03 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T22:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 5447004517461026731
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 欧盟指控 Meta 未能保护其网站用户免受诈骗广告侵害 - The Guardian",
+      "when": "2026-12-03T22:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "57. 欧盟指控 Meta 未能保护其网站用户免受诈骗广告侵害 - The Guardian EU accuses Meta of failing to protect users of its sites from scam ads ( www.theguardian.com ) 12-03 #The Guardian"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 欧盟指控 Meta 未能保护其网站用户免受诈骗广告侵害 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 欧盟指控 Met",
+      "keywords": [
+        "scam",
+        "sites",
+        "accuses",
+        "Guardian",
+        "protect",
+        "from",
+        "ads",
+        "欧盟",
+        "The",
+        "Meta",
+        "users",
+        "its",
+        "www",
+        "theguardian",
+        "com",
+        "failing"
+      ],
+      "start_hint": "2026-12-03T22:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 欧盟指控 Meta 未能保护其网站用户免受诈骗广告侵害 - The Guardian",
+        "happened_at": "2026-12-03T22:51:00+08:00",
+        "reported_at": "2026-12-03T22:51:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__98eaccad4c38008f78784db11abafb252a265f02/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a373da831470"
+  }
+}

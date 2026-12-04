@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "b8872ea69f5b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BA%E4%BD%95%E5%8E%BB%E4%BA%86%E5%A4%A9%E6%B4%A5",
+    "link": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BA%E4%BD%95%E5%8E%BB%E4%BA%86%E5%A4%A9%E6%B4%A5",
+    "original_link": "",
+    "title": "金正恩为何去了天津",
+    "body": "12月2日至3日，朝鲜最高领导人金正恩在王沪宁陪同下访问天津，参观天津规划展览馆、天津港等地，表示中国发展为朝方提供学习典范。天津是朝中友谊特殊地区，朝鲜三代领导人均曾到访。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/80a1f29fad4e0576a36d053f7a723b7c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4686751",
+    "simhash": 7327834462436934210
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "金正恩为何去了天津",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "金正恩为何去了天津 12月2日至3日，朝鲜最高领导人金正恩在王沪宁陪同下访问天津，参观天津规划展览馆、天津港等地，表示中国发展为朝方提供学习典范"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "金正恩为何去了天津",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BA%E4%BD%95%E5%8E%BB%E4%BA%86%E5%A4%A9%E6%B4%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金正恩为何去了天津",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "金正恩为何去了天津",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BA%E4%BD%95%E5%8E%BB%E4%BA%86%E5%A4%A9%E6%B4%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b8872ea69f5b"
+  }
+}

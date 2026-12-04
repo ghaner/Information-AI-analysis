@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "1399d557a525",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%B8%8A%E6%96%B0%EF%BC%81%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%AE%98%E5%AE%A3%E5%BC%80%E5%94%AE",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%B8%8A%E6%96%B0%EF%BC%81%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%AE%98%E5%AE%A3%E5%BC%80%E5%94%AE",
+    "original_link": "",
+    "title": "大额存单上新！多家银行官宣开售",
+    "body": "近日，多家银行加快大额存单上新步伐，北京银行、宁波银行等陆续官宣开售，三年期产品成为发行热点。新规将于明年3月施行，个人及机构认购起点金额均下调一半，转让渠道进一步拓宽。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1cfb21aa637f218ede5557c73fb04c01",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4842076",
+    "simhash": 33956782576939952
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "多家银行",
+        "多家银行",
+        "北京银行",
+        "宁波银行"
+      ],
+      "what": "大额存单上新！多家银行官宣开售",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "新规将于明年3月施行，个人及机构认购起点金额均下调一半，转让渠道进一步拓宽"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "大额存单上新！多家银行官宣开售",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%B8%8A%E6%96%B0%EF%BC%81%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%AE%98%E5%AE%A3%E5%BC%80%E5%94%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "多家银行",
+      "keywords": [
+        "北京银行",
+        "宁波银行",
+        "多家银行",
+        "北京"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "大额存单上新！多家银行官宣开售",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%B8%8A%E6%96%B0%EF%BC%81%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%AE%98%E5%AE%A3%E5%BC%80%E5%94%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1399d557a525"
+  }
+}

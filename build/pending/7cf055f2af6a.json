@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "7cf055f2af6a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__7024ad504082df8db393ebabb02162221c3559cd",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__7024ad504082df8db393ebabb02162221c3559cd/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+    "title": "61. 加沙一名五岁男童溺亡，冬季风暴引发的洪水灾情加剧 - Al Jazeera",
+    "body": "Five-year-old boy drowns in Gaza as winter storm floods worsen ( www.aljazeera.com ) 12-03 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T17:40:41+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 5665620445509403586
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "61. 加沙一名五岁男童溺亡，冬季风暴引发的洪水灾情加剧 - Al Jazeera",
+      "when": "2026-12-03T17:40:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "61. 加沙一名五岁男童溺亡，冬季风暴引发的洪水灾情加剧 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "61. 加沙一名五岁男童",
+      "keywords": [
+        "floods",
+        "year",
+        "Five",
+        "storm",
+        "worsen",
+        "www",
+        "aljazeera",
+        "drowns",
+        "old",
+        "Gaza",
+        "winter",
+        "com",
+        "boy",
+        "Jazeera"
+      ],
+      "start_hint": "2026-12-03T17:40:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "61. 加沙一名五岁男童溺亡，冬季风暴引发的洪水灾情加剧 - Al Jazeera",
+        "happened_at": "2026-12-03T17:40:41+08:00",
+        "reported_at": "2026-12-03T17:40:41+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__7024ad504082df8db393ebabb02162221c3559cd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7cf055f2af6a"
+  }
+}

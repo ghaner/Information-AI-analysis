@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c3eecd04a65e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E6%9C%89%E8%BF%B9%E5%8F%AF%E5%BE%AA+%E6%9B%BE%E7%AA%81%E7%84%B6%E6%9A%B4%E7%98%A6",
+    "link": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E6%9C%89%E8%BF%B9%E5%8F%AF%E5%BE%AA+%E6%9B%BE%E7%AA%81%E7%84%B6%E6%9A%B4%E7%98%A6",
+    "original_link": "",
+    "title": "那威离世有迹可循 曾突然暴瘦",
+    "body": "12月3日，著名主持人那威因心血管疾病离世，享年58岁，好友英达确认消息。此前他患严重糖尿病，5月起憔悴、6月暴瘦，半月前演话剧累到需人搀扶。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/419ccbb185721198597b66229b9595db",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4192618",
+    "simhash": 11903820156941283786
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "那威离世有迹可循 曾突然暴瘦",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "那威离世有迹可循 曾突然暴瘦 12月3日，著名主持人那威因心血管疾病离世，享年58岁，好友英达确认消息"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "那威离世有迹可循 曾突然暴瘦",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E6%9C%89%E8%BF%B9%E5%8F%AF%E5%BE%AA+%E6%9B%BE%E7%AA%81%E7%84%B6%E6%9A%B4%E7%98%A6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "那威离世有迹可循 曾突然",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "那威离世有迹可循 曾突然暴瘦",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E6%9C%89%E8%BF%B9%E5%8F%AF%E5%BE%AA+%E6%9B%BE%E7%AA%81%E7%84%B6%E6%9A%B4%E7%98%A6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3eecd04a65e"
+  }
+}

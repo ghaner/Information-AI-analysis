@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "d96625e83d5d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%AC%E8%A7%81%E8%8B%B1%E6%B3%95%E4%B8%A4%E5%9B%BD%E9%A9%BB%E4%BF%84%E5%A4%A7%E4%BD%BF",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%AC%E8%A7%81%E8%8B%B1%E6%B3%95%E4%B8%A4%E5%9B%BD%E9%A9%BB%E4%BF%84%E5%A4%A7%E4%BD%BF",
+    "original_link": "",
+    "title": "俄外交部召见英法两国驻俄大使",
+    "body": "当地时间12月3日，俄外交部就网传英法领导人涉俄通话记录召见两国大使。俄方指责其密谋延长冲突及封锁通道，英国否认，法国未表态。",
+    "image": "http://t15.baidu.com/it/u=3115973041,3364069548&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778B744F4A5D4D105EB4C90300E0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "3577544",
+    "simhash": 3845287511320958747
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄外交部召见英法两国驻俄大使",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "英国",
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄外交部召见英法两国驻俄大使",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国",
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%AC%E8%A7%81%E8%8B%B1%E6%B3%95%E4%B8%A4%E5%9B%BD%E9%A9%BB%E4%BF%84%E5%A4%A7%E4%BD%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄外交部召见英法两国驻俄",
+      "keywords": [
+        "法国",
+        "英国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄外交部召见英法两国驻俄大使",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%AC%E8%A7%81%E8%8B%B1%E6%B3%95%E4%B8%A4%E5%9B%BD%E9%A9%BB%E4%BF%84%E5%A4%A7%E4%BD%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d96625e83d5d"
+  }
+}

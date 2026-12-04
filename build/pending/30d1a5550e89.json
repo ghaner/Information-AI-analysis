@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "30d1a5550e89",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__1335caafe3320d7f2f5092eca1de4573a0bcc175",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__1335caafe3320d7f2f5092eca1de4573a0bcc175/",
+    "original_link": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council",
+    "title": "144. 黎巴嫩政府将爆炸物案件提交法院，真主党承压 - Al Jazeera",
+    "body": "Hezbollah under pressure as Lebanon gov’t refers explosives case to court ( www.aljazeera.com ) 12-02 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T20:30:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 8764672717680072426
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "黎巴嫩政府"
+      ],
+      "what": "144. 黎巴嫩政府将爆炸物案件提交法院，真主党承压 - Al Jazeera",
+      "when": "2026-12-02T20:30:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "144. 黎巴嫩政府将爆炸物案件提交法院，真主党承压 - Al Jazeera Hezbollah under pressure as Lebanon gov’t refers explosives case to court ( www.aljazeera.com ) 12-02 #Al Jazeera"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "144. 黎巴嫩政府将爆炸物案件提交法院，真主党承压 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "黎巴嫩政府",
+      "keywords": [
+        "Lebanon",
+        "case",
+        "黎巴嫩政府",
+        "under",
+        "pressure",
+        "gov",
+        "Hezbollah",
+        "refers",
+        "court",
+        "www",
+        "aljazeera",
+        "explosives",
+        "com",
+        "Jazeera"
+      ],
+      "start_hint": "2026-12-02T20:30:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "144. 黎巴嫩政府将爆炸物案件提交法院，真主党承压 - Al Jazeera",
+        "happened_at": "2026-12-02T20:30:33+08:00",
+        "reported_at": "2026-12-02T20:30:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__1335caafe3320d7f2f5092eca1de4573a0bcc175/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "30d1a5550e89"
+  }
+}

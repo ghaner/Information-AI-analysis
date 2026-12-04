@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "007be48fb737",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%AF%BC%E5%BC%B9%E5%A8%81%E8%83%81%E5%9C%B0%E5%8C%BA%E7%A8%B3%E5%AE%9A",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%AF%BC%E5%BC%B9%E5%A8%81%E8%83%81%E5%9C%B0%E5%8C%BA%E7%A8%B3%E5%AE%9A",
+    "original_link": "",
+    "title": "日本在北海道部署导弹威胁地区稳定",
+    "body": "12月3日，日本防卫省宣布11日向北海道部署“25式高速滑翔弹”。该导弹用于攻击敌方基地，与西南诸岛导弹形成南北呼应，威胁地区稳定。",
+    "image": "http://t15.baidu.com/it/u=3606882757,1159958095&fm=225&app=113&f=JPEG?w=800&h=450&s=7FA5A4440BE8BB4D140FA49C0300808B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "3435454",
+    "simhash": 12411910771301536
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本在北海道部署导弹威胁地区稳定",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日本在北海道部署导弹威胁地区稳定 12月3日，日本防卫省宣布11日向北海道部署“25式高速滑翔弹”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "25式高速滑翔弹",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%AF%BC%E5%BC%B9%E5%A8%81%E8%83%81%E5%9C%B0%E5%8C%BA%E7%A8%B3%E5%AE%9A"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本在北海道部署导弹威胁地区稳定",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%AF%BC%E5%BC%B9%E5%A8%81%E8%83%81%E5%9C%B0%E5%8C%BA%E7%A8%B3%E5%AE%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本在北海道部署导弹威胁",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本在北海道部署导弹威胁地区稳定",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E5%AF%BC%E5%BC%B9%E5%A8%81%E8%83%81%E5%9C%B0%E5%8C%BA%E7%A8%B3%E5%AE%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "007be48fb737"
+  }
+}

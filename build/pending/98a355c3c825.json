@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "98a355c3c825",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=18%E4%B8%87%E4%B8%AA%E8%B4%A6%E6%88%B7%E7%88%86%E4%BB%93+%E6%AF%94%E7%89%B9%E5%B8%81%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97",
+    "link": "https://www.baidu.com/s?wd=18%E4%B8%87%E4%B8%AA%E8%B4%A6%E6%88%B7%E7%88%86%E4%BB%93+%E6%AF%94%E7%89%B9%E5%B8%81%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97",
+    "original_link": "",
+    "title": "18万个账户爆仓 比特币还安全吗",
+    "body": "12月3日，比特币大跌超13%，超18万账户爆仓。起因是沉睡17年的地址被激活及AI破解密码传闻引发恐慌。此前，有传闻称AI公司破解密码体系，美政府及八大科技巨头声明加速迁移后量子密码。专家表示，目前比特币未被攻破，恐慌被过度渲染，但密码安全倒计时已被压缩。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d80c505830b54931d0f20f1ade19a62a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "2330573",
+    "simhash": 16984573219267426628
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美政府及八大科技"
+      ],
+      "what": "18万个账户爆仓 比特币还安全吗",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "起因是沉睡17年的地址被激活及AI破解密码传闻引发恐慌"
+      ],
+      "how": [
+        "专家表示，目前比特币未被攻破，恐慌被过度渲染，但密码安全倒计时已被压缩"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18万个账户爆仓 比特币还安全吗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=18%E4%B8%87%E4%B8%AA%E8%B4%A6%E6%88%B7%E7%88%86%E4%BB%93+%E6%AF%94%E7%89%B9%E5%B8%81%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美政府及八大科技",
+      "keywords": [
+        "美政府及八大科技"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18万个账户爆仓 比特币还安全吗",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=18%E4%B8%87%E4%B8%AA%E8%B4%A6%E6%88%B7%E7%88%86%E4%BB%93+%E6%AF%94%E7%89%B9%E5%B8%81%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "98a355c3c825"
+  }
+}

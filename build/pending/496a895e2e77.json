@@ -1,0 +1,113 @@
+{
+  "article": {
+    "id": "496a895e2e77",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%A6%E8%AE%A4%E7%99%BD%E5%AE%AB%E6%89%BF%E8%AF%BA%E2%80%9C%E4%BF%9D%E6%8A%A4%E2%80%9D%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+    "link": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%A6%E8%AE%A4%E7%99%BD%E5%AE%AB%E6%89%BF%E8%AF%BA%E2%80%9C%E4%BF%9D%E6%8A%A4%E2%80%9D%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+    "original_link": "",
+    "title": "黄仁勋否认白宫承诺“保护”英伟达",
+    "body": "12月3日，英伟达CEO黄仁勋出席美国参议院听证会时称，知晓公司与SEC存在沟通，但不了解调查细节，并否认特朗普、万斯或白宫人士曾承诺保护英伟达免受调查。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d3111e03791295988fcf169d7ad144bb",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "1688283",
+    "simhash": 1736147319199174932
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "知晓公司"
+      ],
+      "what": "黄仁勋否认白宫承诺“保护”英伟达",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "黄仁勋否认白宫承诺“保护”英伟达 12月3日，英伟达CEO黄仁勋出席美国参议院听证会时称，知晓公司与SEC存在沟通，但不了解调查细节，并否认特朗普、万斯或白宫人士曾承诺保护英伟达免受调查"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "黄仁勋否认白宫承诺“保护”英伟达",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%A6%E8%AE%A4%E7%99%BD%E5%AE%AB%E6%89%BF%E8%AF%BA%E2%80%9C%E4%BF%9D%E6%8A%A4%E2%80%9D%E8%8B%B1%E4%BC%9F%E8%BE%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "知晓公司",
+      "keywords": [
+        "知晓公司",
+        "特朗普",
+        "SEC",
+        "CEO",
+        "英伟达",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "黄仁勋否认白宫承诺“保护”英伟达",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%A6%E8%AE%A4%E7%99%BD%E5%AE%AB%E6%89%BF%E8%AF%BA%E2%80%9C%E4%BF%9D%E6%8A%A4%E2%80%9D%E8%8B%B1%E4%BC%9F%E8%BE%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "496a895e2e77"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "35d453a3f7ba",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__5947d2a42fee4b263132bdf4f86ced30f6d7d56a",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__5947d2a42fee4b263132bdf4f86ced30f6d7d56a/",
+    "original_link": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+    "title": "66. 俄罗斯袭击造成基辅四人死亡，乌克兰发动大规模无人机袭击 - France 24",
+    "body": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack ( www.france24.com ) 12-03 #France 24",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T15:02:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 1091407840081559950
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "66. 俄罗斯袭击造成基辅四人死亡，乌克兰发动大规模无人机袭击 - France 24",
+      "when": "2026-12-03T15:02:53+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "66. 俄罗斯袭击造成基辅四人死亡，乌克兰发动大规模无人机袭击 - France 24",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "66. 俄罗斯袭击造成基",
+      "keywords": [
+        "strike",
+        "kills",
+        "Kyiv",
+        "four",
+        "massive",
+        "Ukraine",
+        "Russian",
+        "www",
+        "俄罗斯",
+        "launches",
+        "乌克兰",
+        "france24",
+        "com",
+        "attack",
+        "France",
+        "drone"
+      ],
+      "start_hint": "2026-12-03T15:02:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "66. 俄罗斯袭击造成基辅四人死亡，乌克兰发动大规模无人机袭击 - France 24",
+        "happened_at": "2026-12-03T15:02:53+08:00",
+        "reported_at": "2026-12-03T15:02:53+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__5947d2a42fee4b263132bdf4f86ced30f6d7d56a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "35d453a3f7ba"
+  }
+}

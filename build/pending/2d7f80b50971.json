@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "2d7f80b50971",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__a002174374dd543299cd6b290abd2aadb1f39cd3",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__a002174374dd543299cd6b290abd2aadb1f39cd3/",
+    "original_link": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/",
+    "title": "160. 俄罗斯发动多轮无人机袭击乌克兰，造成至少17人死亡 - Reuters",
+    "body": "Russia pounds Ukraine with waves of drones, kills at least 17 ( www.reuters.com ) 12-03 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T00:22:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 9459024459783887795
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "160. 俄罗斯发动多轮无人机袭击乌克兰，造成至少17人死亡 - Reuters",
+      "when": "2026-12-03T00:22:24+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "160. 俄罗斯发动多轮无人机袭击乌克兰，造成至少17人死亡 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "160. 俄罗斯发动多轮",
+      "keywords": [
+        "waves",
+        "Russia",
+        "kills",
+        "com",
+        "pounds",
+        "reuters",
+        "Ukraine",
+        "www",
+        "drones",
+        "俄罗斯",
+        "Reuters",
+        "乌克兰",
+        "least",
+        "with"
+      ],
+      "start_hint": "2026-12-03T00:22:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "160. 俄罗斯发动多轮无人机袭击乌克兰，造成至少17人死亡 - Reuters",
+        "happened_at": "2026-12-03T00:22:24+08:00",
+        "reported_at": "2026-12-03T00:22:24+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__a002174374dd543299cd6b290abd2aadb1f39cd3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2d7f80b50971"
+  }
+}

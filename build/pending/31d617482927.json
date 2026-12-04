@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "31d617482927",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__3913fcd558793f45b689b18dd6b249327e043b68",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__3913fcd558793f45b689b18dd6b249327e043b68/",
+    "original_link": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first",
+    "title": "43. 挪威执政党罢免诺贝尔和平奖委员会主席，开创历史先例 - Euronews.com",
+    "body": "Norway's ruling party axes Nobel Peace Prize committee chief in historic first ( www.euronews.com ) 12-03 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T20:49:11+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14318388764041495534
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "政党罢免诺贝尔和平奖委员会"
+      ],
+      "what": "43. 挪威执政党罢免诺贝尔和平奖委员会主席，开创历史先例 - Euronews.com",
+      "when": "2026-12-03T20:49:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "43. 挪威执政党罢免诺贝尔和平奖委员会主席，开创历史先例 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "政党罢免诺贝尔和平奖委员会",
+      "keywords": [
+        "historic",
+        "诺贝尔",
+        "Nobel",
+        "Peace",
+        "party",
+        "罢免诺贝尔和平奖委员会",
+        "Euronews",
+        "first",
+        "Norway",
+        "www",
+        "euronews",
+        "chief",
+        "axes",
+        "ruling",
+        "com",
+        "committee",
+        "Prize"
+      ],
+      "start_hint": "2026-12-03T20:49:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "43. 挪威执政党罢免诺贝尔和平奖委员会主席，开创历史先例 - Euronews.com",
+        "happened_at": "2026-12-03T20:49:11+08:00",
+        "reported_at": "2026-12-03T20:49:11+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__3913fcd558793f45b689b18dd6b249327e043b68/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "31d617482927"
+  }
+}

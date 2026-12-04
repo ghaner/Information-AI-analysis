@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "a5e00234115e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a40387987dcf003cc2d71a15e41c1dcbd2d0c879",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a40387987dcf003cc2d71a15e41c1dcbd2d0c879/",
+    "original_link": "https://www.usatoday.com/story/cars/research/2026/12/02/trump-gas-prices-below-3-50-credit/93054315007/",
+    "title": "177. 特朗普想把汽油价格跌破3.50美元的功劳归于自己。他配得上吗？ - USA Today",
+    "body": "Trump wants credit for gas falling below 3.50. Does he deserve it? ( www.usatoday.com ) 12-03 #USA Today",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T05:08:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 4666969342941010698
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "177. 特朗普想把汽油价格跌破3.50美元的功劳归于自己。他配得上吗？ - USA Today",
+      "when": "2026-12-03T05:08:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "177. 特朗普想把汽油价格跌破3.50美元的功劳归于自己。他配得上吗？ - USA Today",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.usatoday.com/story/cars/research/2026/12/02/trump-gas-prices-below-3-50-credit/93054315007/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "177. 特朗普想把汽油",
+      "keywords": [
+        "falling",
+        "gas",
+        "Does",
+        "deserve",
+        "特朗普",
+        "credit",
+        "below",
+        "www",
+        "Trump",
+        "for",
+        "usatoday",
+        "wants",
+        "Today",
+        "com",
+        "USA"
+      ],
+      "start_hint": "2026-12-03T05:08:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "177. 特朗普想把汽油价格跌破3.50美元的功劳归于自己。他配得上吗？ - USA Today",
+        "happened_at": "2026-12-03T05:08:00+08:00",
+        "reported_at": "2026-12-03T05:08:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__a40387987dcf003cc2d71a15e41c1dcbd2d0c879/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a5e00234115e"
+  }
+}

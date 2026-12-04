@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "1f89e02e21ad",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__4452b7e8f08fc001763cc37553dd9d429a9b9a85",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__4452b7e8f08fc001763cc37553dd9d429a9b9a85/",
+    "original_link": "https://www.politico.com/news/2026/12/03/prediction-market-rule-white-house-review-01191221",
+    "title": "32. 具有里程碑意义的预测市场规则接近完成，为与民主党人的冲突埋下伏笔 - Politico",
+    "body": "Landmark prediction market rule nears completion, setting up clash with Democrats ( www.politico.com ) 01:15 #Politico",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T01:15:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 16125166509428262854
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 具有里程碑意义的预测市场规则接近完成，为与民主党人的冲突埋下伏笔 - Politico",
+      "when": "2026-12-04T01:15:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 具有里程碑意义的预测市场规则接近完成，为与民主党人的冲突埋下伏笔 - Politico",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.com/news/2026/12/03/prediction-market-rule-white-house-review-01191221"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 具有里程碑意义的",
+      "keywords": [
+        "market",
+        "Democrats",
+        "Politico",
+        "setting",
+        "prediction",
+        "completion",
+        "rule",
+        "www",
+        "nears",
+        "clash",
+        "politico",
+        "com",
+        "Landmark",
+        "with"
+      ],
+      "start_hint": "2026-12-04T01:15:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 具有里程碑意义的预测市场规则接近完成，为与民主党人的冲突埋下伏笔 - Politico",
+        "happened_at": "2026-12-04T01:15:00+08:00",
+        "reported_at": "2026-12-04T01:15:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__4452b7e8f08fc001763cc37553dd9d429a9b9a85/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1f89e02e21ad"
+  }
+}

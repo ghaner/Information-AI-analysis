@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "0041eb34b6ef",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__b13ff3a9e87f6f866b567a7437eb8d9e70441709",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__b13ff3a9e87f6f866b567a7437eb8d9e70441709/",
+    "original_link": "https://m.rediff.com/news/report/stalin-warns-of-retaliation-after-yc-workers-vandalise-kanimozhi-residence/20261202.htm",
+    "title": "164. 斯大林警告称，YC工作人员破坏卡尼莫日住所后将采取报复行动 - Rediff.com",
+    "body": "Stalin warns of retaliation after YC workers vandalise Kanimozhi residence ( m.rediff.com ) 12-02 #Rediff.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T21:37:16+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 537637560956510828
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "164. 斯大林警告称，YC工作人员破坏卡尼莫日住所后将采取报复行动 - Rediff.com",
+      "when": "2026-12-02T21:37:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "164. 斯大林警告称，YC工作人员破坏卡尼莫日住所后将采取报复行动 - Rediff.com Stalin warns of retaliation after YC workers vandalise Kanimozhi residence ( m.rediff.com ) 12-02 #Rediff.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "164. 斯大林警告称，YC工作人员破坏卡尼莫日住所后将采取报复行动 - Rediff.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://m.rediff.com/news/report/stalin-warns-of-retaliation-after-yc-workers-vandalise-kanimozhi-residence/20261202.htm"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "164. 斯大林警告称，",
+      "keywords": [
+        "retaliation",
+        "rediff",
+        "workers",
+        "warns",
+        "vandalise",
+        "Rediff",
+        "Stalin",
+        "Kanimozhi",
+        "residence",
+        "com",
+        "after"
+      ],
+      "start_hint": "2026-12-02T21:37:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "164. 斯大林警告称，YC工作人员破坏卡尼莫日住所后将采取报复行动 - Rediff.com",
+        "happened_at": "2026-12-02T21:37:16+08:00",
+        "reported_at": "2026-12-02T21:37:16+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__b13ff3a9e87f6f866b567a7437eb8d9e70441709/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0041eb34b6ef"
+  }
+}

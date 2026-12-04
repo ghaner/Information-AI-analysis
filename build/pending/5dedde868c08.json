@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "5dedde868c08",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__61299a45f0786a627055d3ad5c3f1881b30eb834",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__61299a45f0786a627055d3ad5c3f1881b30eb834/",
+    "original_link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+    "title": "179. Salesforce股价因盈利和营收预期疲软下跌10% - CNBC",
+    "body": "Salesforce stock sinks 10% on weak earnings and revenue forecast ( www.cnbc.com ) 12-03 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T05:03:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14403130183617028984
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "179. Salesforce股价因盈利和营收预期疲软下跌10% - CNBC",
+      "when": "2026-12-03T05:03:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "179. Salesforce股价因盈利和营收预期疲软下跌10% - CNBC Salesforce stock sinks 10% on weak earnings and revenue forecast ( www.cnbc.com ) 12-03 #CNBC"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "179. Salesforce股价因盈利和营收预期疲软下跌10% - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "179. Salesfo",
+      "keywords": [
+        "com",
+        "stock",
+        "revenue",
+        "Salesforce",
+        "sinks",
+        "CNBC",
+        "www",
+        "weak",
+        "and",
+        "forecast",
+        "cnbc",
+        "earnings"
+      ],
+      "start_hint": "2026-12-03T05:03:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "179. Salesforce股价因盈利和营收预期疲软下跌10% - CNBC",
+        "happened_at": "2026-12-03T05:03:40+08:00",
+        "reported_at": "2026-12-03T05:03:40+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__61299a45f0786a627055d3ad5c3f1881b30eb834/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5dedde868c08"
+  }
+}

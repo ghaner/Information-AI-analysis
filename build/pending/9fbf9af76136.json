@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "9fbf9af76136",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__6f1dd54e2f7cc434cc43db6995a1dc94c6bcf53d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__6f1dd54e2f7cc434cc43db6995a1dc94c6bcf53d/",
+    "original_link": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+    "title": "206. 司法部向 Nvidia 发出与 Megaspeed 相关的传票；该公司此前由 Alice Huang 经营 - NBC News",
+    "body": "Justice Dept. served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang ( www.nbcnews.com ) 12-03 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T00:37:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 3690987523596735275
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "206. 司法部向 Nvidia 发出与 Megaspeed 相关的传票；该公司此前由 Alice Huang 经营 - NBC News",
+      "when": "2026-12-03T00:37:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "206. 司法部向 Nvidia 发出与 Megaspeed 相关的传票；该公司此前由 Alice Huang 经营 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "206. 司法部向 Nv",
+      "keywords": [
+        "Nvidia",
+        "Huang",
+        "related",
+        "formerly",
+        "run",
+        "Dept",
+        "nbcnews",
+        "subpoenas",
+        "News",
+        "www",
+        "Justice",
+        "Alice",
+        "NBC",
+        "served",
+        "com",
+        "Megaspeed"
+      ],
+      "start_hint": "2026-12-03T00:37:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "206. 司法部向 Nvidia 发出与 Megaspeed 相关的传票；该公司此前由 Alice Huang 经营 - NBC News",
+        "happened_at": "2026-12-03T00:37:00+08:00",
+        "reported_at": "2026-12-03T00:37:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__6f1dd54e2f7cc434cc43db6995a1dc94c6bcf53d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9fbf9af76136"
+  }
+}

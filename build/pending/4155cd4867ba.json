@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "4155cd4867ba",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_03__www-sciencealert-com---231671",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_03__www-sciencealert-com---231671/",
+    "original_link": "https://www.sciencealert.com/testosterone-levels-among-men-in-the-us-have-actually-gone-up-study-finds",
+    "title": "7. 研究发现，美国男性的睾酮水平实际上有所上升",
+    "body": "Testosterone Levels Among Men in The US Have Actually Gone Up, Study Finds ( www.sciencealert.com ) 12-03",
+    "image": "https://www.sciencealert.com/images/2026/12/GettyImages-1836095577-2560x1440-1.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T13:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 9733712207033919480
+  },
+  "analysis": {
+    "background": "7. 研究发现，美国男性的睾酮水平实际上有所上升 Testosterone Levels Among Men in The US Have Actually Gone Up, Study Finds ( www.sciencealert.com ) 12-03",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "7. 研究发现，美国男性的睾酮水平实际上有所上升",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-03T13:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "7. 研究发现，美国男性",
+      "keywords": [
+        "Gone",
+        "Actually",
+        "Finds",
+        "Men",
+        "Have",
+        "The",
+        "www",
+        "sciencealert"
+      ],
+      "start_hint": "2026-12-03T13:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 研究发现，美国男性的睾酮水平实际上有所上升",
+        "happened_at": "2026-12-03T13:00:00+08:00",
+        "reported_at": "2026-12-03T13:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_03__www-sciencealert-com---231671/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "4155cd4867ba"
+  }
+}

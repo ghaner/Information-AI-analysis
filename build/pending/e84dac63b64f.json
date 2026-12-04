@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "e84dac63b64f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__b5e45624c94bc7e2b943c9e42c0c18cbfe7a24a5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__b5e45624c94bc7e2b943c9e42c0c18cbfe7a24a5/",
+    "original_link": "https://www.forbes.com/sites/rashishrivastava/2026/12/02/ais-baby-billionaires-brawl-over-selling-training-data-to-china/",
+    "title": "157. Mercor 和 Micro1 亿万富翁 CEO 因向中国出售 AI 数据发生冲突 - Forbes",
+    "body": "Mercor and Micro1 Billionaire CEOs Clash Over AI Data Sales to China ( www.forbes.com ) 12-03 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T05:14:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 6174734711112540722
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "157. Mercor 和 Micro1 亿万富翁 CEO 因向中国出售 AI 数据发生冲突 - Forbes",
+      "when": "2026-12-03T05:14:36+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "157. Mercor 和 Micro1 亿万富翁 CEO 因向中国出售 AI 数据发生冲突 - Forbes Mercor and Micro1 Billionaire CEOs Clash Over AI Data Sales to China ( www.forbes.com ) 12-03 #Forbes"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "157. Mercor 和 Micro1 亿万富翁 CEO 因向中国出售 AI 数据发生冲突 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/rashishrivastava/2026/12/02/ais-baby-billionaires-brawl-over-selling-training-data-to-china/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "157. Mercor ",
+      "keywords": [
+        "Clash",
+        "com",
+        "www",
+        "Over",
+        "CEO",
+        "Sales",
+        "Forbes",
+        "Micro1",
+        "forbes",
+        "CEOs",
+        "China",
+        "Data",
+        "and",
+        "Billionaire",
+        "Mercor",
+        "中国"
+      ],
+      "start_hint": "2026-12-03T05:14:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "157. Mercor 和 Micro1 亿万富翁 CEO 因向中国出售 AI 数据发生冲突 - Forbes",
+        "happened_at": "2026-12-03T05:14:36+08:00",
+        "reported_at": "2026-12-03T05:14:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__b5e45624c94bc7e2b943c9e42c0c18cbfe7a24a5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e84dac63b64f"
+  }
+}

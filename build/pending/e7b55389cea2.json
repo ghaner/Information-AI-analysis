@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "e7b55389cea2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__2e3db41e30c52b88cf01b0572022f476d14d840a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__2e3db41e30c52b88cf01b0572022f476d14d840a/",
+    "original_link": "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1",
+    "title": "168. 福特因车厢内可能发生一氧化碳泄漏，在美国召回逾70.4万辆汽车 - AP News",
+    "body": "Ford recalling more than 704,000 vehicles in US due to potential carbon monoxide leak in the cabin ( apnews.com ) 12-03 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T02:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 11450928845211985390
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "168. 福特因车厢内可能发生一氧化碳泄漏，在美国召回逾70.4万辆汽车 - AP News",
+      "when": "2026-12-03T02:00:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "168. 福特因车厢内可能发生一氧化碳泄漏，在美国召回逾70.4万辆汽车 - AP News Ford recalling more than 704,000 vehicles in US due to potential carbon monoxide leak in the cabin ( apnews.com ) 12-03 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "168. 福特因车厢内可能发生一氧化碳泄漏，在美国召回逾70.4万辆汽车 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "168. 福特因车厢内可",
+      "keywords": [
+        "apnews",
+        "leak",
+        "than",
+        "the",
+        "recalling",
+        "News",
+        "carbon",
+        "monoxide",
+        "due",
+        "potential",
+        "Ford",
+        "com",
+        "cabin",
+        "more",
+        "vehicles",
+        "美国"
+      ],
+      "start_hint": "2026-12-03T02:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "168. 福特因车厢内可能发生一氧化碳泄漏，在美国召回逾70.4万辆汽车 - AP News",
+        "happened_at": "2026-12-03T02:00:00+08:00",
+        "reported_at": "2026-12-03T02:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__2e3db41e30c52b88cf01b0572022f476d14d840a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e7b55389cea2"
+  }
+}

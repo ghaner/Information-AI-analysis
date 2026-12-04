@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "6dcbe9b29b2f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__477ec208a456d1dcbd9857a3ee42002bf6cfd0e6",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__477ec208a456d1dcbd9857a3ee42002bf6cfd0e6/",
+    "original_link": "https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/",
+    "title": "14. 英伟达黄仁勋在参议院遭遇猛烈质询：“你出卖了自己的国家” - The Washington Post",
+    "body": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ ( www.washingtonpost.com ) 06:48 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T06:48:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14971134792256680939
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 英伟达黄仁勋在参议院遭遇猛烈质询：“你出卖了自己的国家” - The Washington Post",
+      "when": "2026-12-04T06:48:52+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "你出卖了自己的国家",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__477ec208a456d1dcbd9857a3ee42002bf6cfd0e6/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 英伟达黄仁勋在参议院遭遇猛烈质询：“你出卖了自己的国家” - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 英伟达黄仁勋在参",
+      "keywords": [
+        "Washington",
+        "Nvidia",
+        "Huang",
+        "Senate",
+        "grilling",
+        "your",
+        "country",
+        "washingtonpost",
+        "blistering",
+        "com",
+        "The",
+        "www",
+        "英伟达",
+        "out",
+        "faces",
+        "sold",
+        "Post",
+        "You"
+      ],
+      "start_hint": "2026-12-04T06:48:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 英伟达黄仁勋在参议院遭遇猛烈质询：“你出卖了自己的国家” - The Washington Post",
+        "happened_at": "2026-12-04T06:48:52+08:00",
+        "reported_at": "2026-12-04T06:48:52+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__477ec208a456d1dcbd9857a3ee42002bf6cfd0e6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6dcbe9b29b2f"
+  }
+}

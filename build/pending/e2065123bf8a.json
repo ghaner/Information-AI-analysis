@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "e2065123bf8a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=50%E5%B2%81%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E5%9C%A8%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%81%AD%E6%9D%80%E5%AE%B3",
+    "link": "https://www.baidu.com/s?wd=50%E5%B2%81%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E5%9C%A8%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%81%AD%E6%9D%80%E5%AE%B3",
+    "original_link": "",
+    "title": "50岁中国商人在菲律宾遭杀害",
+    "body": "12月3日，福建晋江兴业厨具发布讣告确认，遇害的50岁中国籍男子为该公司创始人陈亚孟，其亲属初步怀疑系雇凶杀人。此前11月30日，陈亚孟在菲律宾邦板牙省墨西哥镇一建材城遭持枪歹徒枪杀，一名保安拦截时亦遇害，菲律宾警方已发紧急拦截通报。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/90c2979e652f298a29b7d4a0cb7c46da",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4529488",
+    "simhash": 2477760311532208164
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "岁中国籍男子为该公司"
+      ],
+      "what": "50岁中国商人在菲律宾遭杀害",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "50岁中国商人在菲律宾遭杀害",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=50%E5%B2%81%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E5%9C%A8%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%81%AD%E6%9D%80%E5%AE%B3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "岁中国籍男子为该公司",
+      "keywords": [
+        "岁中国籍男子为该公司",
+        "中国"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50岁中国商人在菲律宾遭杀害",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=50%E5%B2%81%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E5%9C%A8%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%81%AD%E6%9D%80%E5%AE%B3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e2065123bf8a"
+  }
+}

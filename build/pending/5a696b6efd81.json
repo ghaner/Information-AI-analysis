@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "5a696b6efd81",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__51baec289ac174ef039c4c87f495b53eacbf66d5",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__51baec289ac174ef039c4c87f495b53eacbf66d5/",
+    "original_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHpFRGZwSk45SG8wUnQxb25NRnhHQUp4OHd0UjA5dmtacE94RTRMUmJWZGlQQWFEVGw2RHMyMFdsZHk3VENNeG40bHQtQmx5NU1OaXgtNzdEdFl4QlV6T3BtZlY3Skh6eDhETk5wWFQwV0ZzSVdZSVVtVDlaTUZsbzVZMERlbzg1UHlLbDBnU3U5SkRsdXEtRGFEUExTREtJN1ZQc01Oa00zMEhMakpOR0ZiSTBvQQ?oc=5",
+    "title": "42. 英国警方保护受挫后，哈里王子面临艰难抉择 - Newsweek",
+    "body": "Prince Harry Faces Difficult Choice After UK Police Protection Blow ( news.google.com ) 12-03 #Newsweek",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T10:47:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 7395824153362589356
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. 英国警方保护受挫后，哈里王子面临艰难抉择 - Newsweek",
+      "when": "2026-12-03T10:47:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "42. 英国警方保护受挫后，哈里王子面临艰难抉择 - Newsweek Prince Harry Faces Difficult Choice After UK Police Protection Blow ( news.google.com ) 12-03 #Newsweek"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. 英国警方保护受挫后，哈里王子面临艰难抉择 - Newsweek",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHpFRGZwSk45SG8wUnQxb25NRnhHQUp4OHd0UjA5dmtacE94RTRMUmJWZGlQQWFEVGw2RHMyMFdsZHk3VENNeG40bHQtQmx5NU1OaXgtNzdEdFl4QlV6T3BtZlY3Skh6eDhETk5wWFQwV0ZzSVdZSVVtVDlaTUZsbzVZMERlbzg1UHlLbDBnU3U5SkRsdXEtRGFEUExTREtJN1ZQc01Oa00zMEhMakpOR0ZiSTBvQQ?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. 英国警方保护受挫",
+      "keywords": [
+        "Faces",
+        "Difficult",
+        "Blow",
+        "Police",
+        "Protection",
+        "Prince",
+        "After",
+        "google",
+        "news",
+        "Choice",
+        "Harry",
+        "Newsweek",
+        "com",
+        "英国"
+      ],
+      "start_hint": "2026-12-03T10:47:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. 英国警方保护受挫后，哈里王子面临艰难抉择 - Newsweek",
+        "happened_at": "2026-12-03T10:47:00+08:00",
+        "reported_at": "2026-12-03T10:47:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__51baec289ac174ef039c4c87f495b53eacbf66d5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5a696b6efd81"
+  }
+}

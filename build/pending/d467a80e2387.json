@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d467a80e2387",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__fc4b3b4e612bd172fea0c565dc0bec595321f8f9",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__fc4b3b4e612bd172fea0c565dc0bec595321f8f9/",
+    "original_link": "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd",
+    "title": "127. 陆军称，已“尽一切努力”防止科威特遭“未被发现”的伊朗无人机造成伤亡 - AP News",
+    "body": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone in Kuwait, Army says ( apnews.com ) 12-03 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T06:21:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 2049406969230902670
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "127. 陆军称，已“尽一切努力”防止科威特遭“未被发现”的伊朗无人机造成伤亡 - AP News",
+      "when": "2026-12-03T06:21:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "127. 陆军称，已“尽一切努力”防止科威特遭“未被发现”的伊朗无人机造成伤亡 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "127. 陆军称，已“尽",
+      "keywords": [
+        "was",
+        "apnews",
+        "prevent",
+        "effort",
+        "from",
+        "News",
+        "伊朗",
+        "Iranian",
+        "Kuwait",
+        "undetected",
+        "Every",
+        "Army",
+        "com",
+        "casualties",
+        "says",
+        "made",
+        "drone"
+      ],
+      "start_hint": "2026-12-03T06:21:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "127. 陆军称，已“尽一切努力”防止科威特遭“未被发现”的伊朗无人机造成伤亡 - AP News",
+        "happened_at": "2026-12-03T06:21:00+08:00",
+        "reported_at": "2026-12-03T06:21:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__fc4b3b4e612bd172fea0c565dc0bec595321f8f9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d467a80e2387"
+  }
+}

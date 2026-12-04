@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "79201711e981",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__19a7a829743e8066c4ee719c2cbeec4c1d835a68",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__19a7a829743e8066c4ee719c2cbeec4c1d835a68/",
+    "original_link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+    "title": "55. 排气泄漏致两人死亡，福特发布大规模召回 - Ars Technica",
+    "body": "Ford issues massive recall after exhaust leaks kill two ( arstechnica.com ) 12-03 #Ars Technica",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T23:00:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 10091817791070029261
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "55. 排气泄漏致两人死亡，福特发布大规模召回 - Ars Technica",
+      "when": "2026-12-03T23:00:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "55. 排气泄漏致两人死亡，福特发布大规模召回 - Ars Technica",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "55. 排气泄漏致两人死",
+      "keywords": [
+        "com",
+        "recall",
+        "issues",
+        "Technica",
+        "massive",
+        "arstechnica",
+        "exhaust",
+        "kill",
+        "two",
+        "Ford",
+        "leaks",
+        "Ars",
+        "after"
+      ],
+      "start_hint": "2026-12-03T23:00:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "55. 排气泄漏致两人死亡，福特发布大规模召回 - Ars Technica",
+        "happened_at": "2026-12-03T23:00:02+08:00",
+        "reported_at": "2026-12-03T23:00:02+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__19a7a829743e8066c4ee719c2cbeec4c1d835a68/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "79201711e981"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "13b802d1e228",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__eef807537aa1dd2b62bc3de0a278f194f4257e9c",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__eef807537aa1dd2b62bc3de0a278f194f4257e9c/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+    "title": "18. 报告发现，犯罪贩毒集团正在加强对巴西亚马逊地区的控制 - The Guardian",
+    "body": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds ( www.theguardian.com ) 01:44 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T01:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14643040481611771682
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "犯罪贩毒集团"
+      ],
+      "what": "18. 报告发现，犯罪贩毒集团正在加强对巴西亚马逊地区的控制 - The Guardian",
+      "when": "2026-12-04T01:44:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 报告发现，犯罪贩毒集团正在加强对巴西亚马逊地区的控制 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "犯罪贩毒集团",
+      "keywords": [
+        "drug",
+        "Guardian",
+        "strengthening",
+        "finds",
+        "Amazon",
+        "The",
+        "groups",
+        "www",
+        "Criminal",
+        "hold",
+        "theguardian",
+        "亚马逊",
+        "犯罪贩毒集团",
+        "com",
+        "Brazilian",
+        "report"
+      ],
+      "start_hint": "2026-12-04T01:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 报告发现，犯罪贩毒集团正在加强对巴西亚马逊地区的控制 - The Guardian",
+        "happened_at": "2026-12-04T01:44:00+08:00",
+        "reported_at": "2026-12-04T01:44:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__eef807537aa1dd2b62bc3de0a278f194f4257e9c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "13b802d1e228"
+  }
+}

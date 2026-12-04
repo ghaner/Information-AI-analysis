@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "2d17126044c9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__fc3f7fdad140f75ade06474c9f8eb208db7f4146",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__fc3f7fdad140f75ade06474c9f8eb208db7f4146/",
+    "original_link": "https://apnews.com/article/warren-buffett-berkshire-hathaway-investors-shareholder-obituary-237034929c723a14cd316efc484007d6",
+    "title": "3. 他6岁时见到了沃伦·巴菲特。此后每年参加伯克希尔·哈撒韦股东大会的旅程，帮助塑造了他的人生 - AP News",
+    "body": "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life ( apnews.com ) 05:51 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T05:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 4088574494832379846
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 他6岁时见到了沃伦·巴菲特。此后每年参加伯克希尔·哈撒韦股东大会的旅程，帮助塑造了他的人生 - AP News",
+      "when": "2026-12-04T05:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 他6岁时见到了沃伦·巴菲特。此后每年参加伯克希尔·哈撒韦股东大会的旅程，帮助塑造了他的人生 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/warren-buffett-berkshire-hathaway-investors-shareholder-obituary-237034929c723a14cd316efc484007d6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 他6岁时见到了沃伦",
+      "keywords": [
+        "met",
+        "annual",
+        "apnews",
+        "Hathaway",
+        "com",
+        "meeting",
+        "his",
+        "News",
+        "shape",
+        "Buffett",
+        "Warren",
+        "trips",
+        "巴菲特",
+        "Berkshire",
+        "Then",
+        "life",
+        "helped"
+      ],
+      "start_hint": "2026-12-04T05:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 他6岁时见到了沃伦·巴菲特。此后每年参加伯克希尔·哈撒韦股东大会的旅程，帮助塑造了他的人生 - AP News",
+        "happened_at": "2026-12-04T05:51:00+08:00",
+        "reported_at": "2026-12-04T05:51:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__fc3f7fdad140f75ade06474c9f8eb208db7f4146/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2d17126044c9"
+  }
+}

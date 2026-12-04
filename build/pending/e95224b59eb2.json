@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "e95224b59eb2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c5547f98b730705e68bfc21bcec749b67be36e4c",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c5547f98b730705e68bfc21bcec749b67be36e4c/",
+    "original_link": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/",
+    "title": "124. 陆军调查为致命伊朗无人机袭击事件的处置方式辩护，此前金星家属提出批评 - CBS News",
+    "body": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families ( www.cbsnews.com ) 12-03 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T06:28:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 3251166813991885990
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "124. 陆军调查为致命伊朗无人机袭击事件的处置方式辩护，此前金星家属提出批评 - CBS News",
+      "when": "2026-12-03T06:28:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "124. 陆军调查为致命伊朗无人机袭击事件的处置方式辩护，此前金星家属提出批评 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "124. 陆军调查为致命",
+      "keywords": [
+        "News",
+        "Army",
+        "com",
+        "from",
+        "CBS",
+        "criticism",
+        "drone",
+        "strike",
+        "Star",
+        "www",
+        "deadly",
+        "Gold",
+        "handling",
+        "investigation",
+        "伊朗",
+        "defends",
+        "families",
+        "cbsnews",
+        "Iranian",
+        "after"
+      ],
+      "start_hint": "2026-12-03T06:28:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "124. 陆军调查为致命伊朗无人机袭击事件的处置方式辩护，此前金星家属提出批评 - CBS News",
+        "happened_at": "2026-12-03T06:28:00+08:00",
+        "reported_at": "2026-12-03T06:28:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c5547f98b730705e68bfc21bcec749b67be36e4c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e95224b59eb2"
+  }
+}

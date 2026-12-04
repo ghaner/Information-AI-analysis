@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a03a12c58697",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A51%E6%AF%946%E6%83%A8%E8%B4%A5%E5%BC%A0%E5%AE%89%E8%BE%BE%E6%97%A0%E7%BC%988%E5%BC%BA",
+    "link": "https://www.baidu.com/s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A51%E6%AF%946%E6%83%A8%E8%B4%A5%E5%BC%A0%E5%AE%89%E8%BE%BE%E6%97%A0%E7%BC%988%E5%BC%BA",
+    "original_link": "",
+    "title": "赵心童1比6惨败张安达无缘8强",
+    "body": "北京时间12月4日，斯诺克英锦赛16进8轮次，张安达6-1战胜赵心童，连续三年晋级八强。全场比赛，张安达打出一杆破百（115）和四杆50+（95、62、60、55），赵心童打出单杆60分。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c254efd5640cf3beb662d89145724609",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4273177",
+    "simhash": 7918547253971206971
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "赵心童1比6惨败张安达无缘8强",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "赵心童1比6惨败张安达无缘8强",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A51%E6%AF%946%E6%83%A8%E8%B4%A5%E5%BC%A0%E5%AE%89%E8%BE%BE%E6%97%A0%E7%BC%988%E5%BC%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "赵心童1比6惨败张安达无",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "赵心童1比6惨败张安达无缘8强",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A51%E6%AF%946%E6%83%A8%E8%B4%A5%E5%BC%A0%E5%AE%89%E8%BE%BE%E6%97%A0%E7%BC%988%E5%BC%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a03a12c58697"
+  }
+}

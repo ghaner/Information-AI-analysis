@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "46ee04ad2f5f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__dff2a03d958443361bd8d7b0241be3aea13c2961",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__dff2a03d958443361bd8d7b0241be3aea13c2961/",
+    "original_link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+    "title": "132. BTC 新闻：50 个基点的美联储加息讨论再起，价格跌破 58,000 美元 - CoinDesk",
+    "body": "BTC news: Below 58,000 as 50-basis-point Fed rate hike talk returns ( www.coindesk.com ) 12-03 #CoinDesk",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T13:45:09+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14424882359665482479
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "132. BTC 新闻：50 个基点的美联储加息讨论再起，价格跌破 58,000 美元 - CoinDesk",
+      "when": "2026-12-03T13:45:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "132. BTC 新闻：50 个基点的美联储加息讨论再起，价格跌破 58,000 美元 - CoinDesk",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "132. BTC 新闻：",
+      "keywords": [
+        "Fed",
+        "returns",
+        "point",
+        "com",
+        "CoinDesk",
+        "美联储",
+        "Below",
+        "www",
+        "news",
+        "rate",
+        "coindesk",
+        "hike",
+        "basis",
+        "BTC",
+        "talk"
+      ],
+      "start_hint": "2026-12-03T13:45:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "132. BTC 新闻：50 个基点的美联储加息讨论再起，价格跌破 58,000 美元 - CoinDesk",
+        "happened_at": "2026-12-03T13:45:09+08:00",
+        "reported_at": "2026-12-03T13:45:09+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__dff2a03d958443361bd8d7b0241be3aea13c2961/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "46ee04ad2f5f"
+  }
+}

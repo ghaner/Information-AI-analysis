@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "df8558911e21",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%90%90%E6%A7%BD%E7%BF%BB%E7%9B%96%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%AE%BE%E8%AE%A1%E5%8F%8D%E4%BA%BA%E7%B1%BB",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%90%90%E6%A7%BD%E7%BF%BB%E7%9B%96%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%AE%BE%E8%AE%A1%E5%8F%8D%E4%BA%BA%E7%B1%BB",
+    "original_link": "",
+    "title": "男子吐槽翻盖垃圾桶设计反人类",
+    "body": "近日，一男子吐槽便利店翻盖垃圾桶设计“反人类”。视频中，男子表示每次扔垃圾都需用手按脏盖子，犹如与脏盖拼手速。该吐槽引发网友共鸣，有网友直言此类垃圾桶本不该出现，甚至评论称“等这条视频等了十几年”，认为脚踩翻盖式才最方便。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/44c1973844cbad0b1ab5d69c2d4f23c6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "7329970",
+    "simhash": 16721420237346108990
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "男子吐槽翻盖垃圾桶设计反人类",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "视频中，男子表示每次扔垃圾都需用手按脏盖子，犹如与脏盖拼手速"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "等这条视频等了十几年",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%90%90%E6%A7%BD%E7%BF%BB%E7%9B%96%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%AE%BE%E8%AE%A1%E5%8F%8D%E4%BA%BA%E7%B1%BB"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "男子吐槽翻盖垃圾桶设计反人类",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%90%90%E6%A7%BD%E7%BF%BB%E7%9B%96%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%AE%BE%E8%AE%A1%E5%8F%8D%E4%BA%BA%E7%B1%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "男子吐槽翻盖垃圾桶设计反",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "男子吐槽翻盖垃圾桶设计反人类",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%90%90%E6%A7%BD%E7%BF%BB%E7%9B%96%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%AE%BE%E8%AE%A1%E5%8F%8D%E4%BA%BA%E7%B1%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "df8558911e21"
+  }
+}

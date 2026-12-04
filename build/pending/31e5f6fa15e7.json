@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "31e5f6fa15e7",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E7%AA%81%E7%84%B6+%E6%9C%89%E5%AE%B6%E5%B1%9E%E6%B2%A1%E8%A7%81%E5%88%B0%E6%9C%80%E5%90%8E%E4%B8%80%E9%9D%A2",
+    "link": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E7%AA%81%E7%84%B6+%E6%9C%89%E5%AE%B6%E5%B1%9E%E6%B2%A1%E8%A7%81%E5%88%B0%E6%9C%80%E5%90%8E%E4%B8%80%E9%9D%A2",
+    "original_link": "",
+    "title": "那威离世突然 有家属没见到最后一面",
+    "body": "12月3日，著名主持人、五子棋棋手那威去世。其友王纲透露，此前那威因摔跤已住院半个月，3日下午病情突然急转直下离世，甚至有家属没来得及见最后一面。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4e8d6a75f48577d7ecc8bd9c6a68a1e5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "5904287",
+    "simhash": 9259982620482745577
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "那威离世突然 有家属没见到最后一面",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "其友王纲透露，此前那威因摔跤已住院半个月，3日下午病情突然急转直下离世，甚至有家属没来得及见最后一面"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "那威离世突然 有家属没见到最后一面",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E7%AA%81%E7%84%B6+%E6%9C%89%E5%AE%B6%E5%B1%9E%E6%B2%A1%E8%A7%81%E5%88%B0%E6%9C%80%E5%90%8E%E4%B8%80%E9%9D%A2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "那威离世突然 有家属没见",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "那威离世突然 有家属没见到最后一面",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E7%A6%BB%E4%B8%96%E7%AA%81%E7%84%B6+%E6%9C%89%E5%AE%B6%E5%B1%9E%E6%B2%A1%E8%A7%81%E5%88%B0%E6%9C%80%E5%90%8E%E4%B8%80%E9%9D%A2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "31e5f6fa15e7"
+  }
+}

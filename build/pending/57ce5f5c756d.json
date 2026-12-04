@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "57ce5f5c756d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__4351c0f9b41e61e2ea09fae0e689dc72be6a9892",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__4351c0f9b41e61e2ea09fae0e689dc72be6a9892/",
+    "original_link": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+    "title": "110. ATALANTA行动首次登上俄罗斯影子船队油轮 - Naval News",
+    "body": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker ( www.navalnews.com ) 12-02 #Naval News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T18:32:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 18272606407236208083
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "110. ATALANTA行动首次登上俄罗斯影子船队油轮 - Naval News",
+      "when": "2026-12-02T18:32:10+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "110. ATALANTA行动首次登上俄罗斯影子船队油轮 - Naval News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "110. ATALANT",
+      "keywords": [
+        "navalnews",
+        "Boards",
+        "Tanker",
+        "ATALANTA",
+        "Fleet",
+        "News",
+        "Russian",
+        "www",
+        "俄罗斯",
+        "First",
+        "Operation",
+        "com",
+        "Shadow",
+        "Naval"
+      ],
+      "start_hint": "2026-12-02T18:32:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "110. ATALANTA行动首次登上俄罗斯影子船队油轮 - Naval News",
+        "happened_at": "2026-12-02T18:32:10+08:00",
+        "reported_at": "2026-12-02T18:32:10+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__4351c0f9b41e61e2ea09fae0e689dc72be6a9892/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "57ce5f5c756d"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "34756e392241",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__d41333ec4d71a20d3fa8e56d7b0b547b408d75a2",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__d41333ec4d71a20d3fa8e56d7b0b547b408d75a2/",
+    "original_link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+    "title": "163. 众议员马斯特称，Nvidia律师蒂姆·泰特在作证时反驳了CEO黄仁勋 - CNBC",
+    "body": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says ( www.cnbc.com ) 12-03 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T07:49:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 1706907789276924746
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "163. 众议员马斯特称，Nvidia律师蒂姆·泰特在作证时反驳了CEO黄仁勋 - CNBC",
+      "when": "2026-12-03T07:49:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "163. 众议员马斯特称，Nvidia律师蒂姆·泰特在作证时反驳了CEO黄仁勋 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "163. 众议员马斯特称",
+      "keywords": [
+        "Teter",
+        "Nvidia",
+        "Huang",
+        "Tim",
+        "says",
+        "CNBC",
+        "contradicted",
+        "CEO",
+        "Jensen",
+        "Rep",
+        "www",
+        "com",
+        "testimony",
+        "lawyer",
+        "Mast",
+        "cnbc"
+      ],
+      "start_hint": "2026-12-03T07:49:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "163. 众议员马斯特称，Nvidia律师蒂姆·泰特在作证时反驳了CEO黄仁勋 - CNBC",
+        "happened_at": "2026-12-03T07:49:08+08:00",
+        "reported_at": "2026-12-03T07:49:08+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__d41333ec4d71a20d3fa8e56d7b0b547b408d75a2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "34756e392241"
+  }
+}

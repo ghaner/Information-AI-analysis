@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "ea900bb27a99",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__20cdf6c10bb11b308b8d45f09861514a9b83b759",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__20cdf6c10bb11b308b8d45f09861514a9b83b759/",
+    "original_link": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+    "title": "133. 亚洲市场反弹进入第六天，英伟达和美联储的影响备受关注 - Reuters",
+    "body": "Asian market rebound battles into sixth day as Nvidia and Fed loom large ( www.reuters.com ) 12-03 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T09:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 9752282953596076483
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "133. 亚洲市场反弹进入第六天，英伟达和美联储的影响备受关注 - Reuters",
+      "when": "2026-12-03T09:44:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "133. 亚洲市场反弹进入第六天，英伟达和美联储的影响备受关注 - Reuters Asian market rebound battles into sixth day as Nvidia and Fed loom large ( www.reuters.com ) 12-03 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "133. 亚洲市场反弹进入第六天，英伟达和美联储的影响备受关注 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "133. 亚洲市场反弹进",
+      "keywords": [
+        "Fed",
+        "com",
+        "Nvidia",
+        "market",
+        "large",
+        "美联储",
+        "into",
+        "reuters",
+        "loom",
+        "Asian",
+        "www",
+        "英伟达",
+        "day",
+        "Reuters",
+        "rebound",
+        "battles",
+        "and",
+        "sixth"
+      ],
+      "start_hint": "2026-12-03T09:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "133. 亚洲市场反弹进入第六天，英伟达和美联储的影响备受关注 - Reuters",
+        "happened_at": "2026-12-03T09:44:00+08:00",
+        "reported_at": "2026-12-03T09:44:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__20cdf6c10bb11b308b8d45f09861514a9b83b759/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ea900bb27a99"
+  }
+}

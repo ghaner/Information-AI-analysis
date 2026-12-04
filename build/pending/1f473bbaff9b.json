@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "1f473bbaff9b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__65eb63175d0129a70107695be8fddec9ae5eeaaa",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__65eb63175d0129a70107695be8fddec9ae5eeaaa/",
+    "original_link": "https://www.reuters.com/business/energy/gulf-oil-exports-edge-down-november-ship-attacks-stay-near-record-high-2026-12-02/",
+    "title": "112. 船只遇袭仍接近历史高位，海湾地区11月石油出口小幅下降 - Reuters",
+    "body": "Gulf oil exports edge down in November as ship attacks stay near record high ( www.reuters.com ) 12-03 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T02:37:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 11625951866205652341
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "112. 船只遇袭仍接近历史高位，海湾地区11月石油出口小幅下降 - Reuters",
+      "when": "2026-12-03T02:37:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "112. 船只遇袭仍接近历史高位，海湾地区11月石油出口小幅下降 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/energy/gulf-oil-exports-edge-down-november-ship-attacks-stay-near-record-high-2026-12-02/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "112. 船只遇袭仍接近",
+      "keywords": [
+        "record",
+        "com",
+        "ship",
+        "reuters",
+        "oil",
+        "edge",
+        "down",
+        "stay",
+        "www",
+        "near",
+        "exports",
+        "November",
+        "Reuters",
+        "high",
+        "Gulf",
+        "attacks"
+      ],
+      "start_hint": "2026-12-03T02:37:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "112. 船只遇袭仍接近历史高位，海湾地区11月石油出口小幅下降 - Reuters",
+        "happened_at": "2026-12-03T02:37:36+08:00",
+        "reported_at": "2026-12-03T02:37:36+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__65eb63175d0129a70107695be8fddec9ae5eeaaa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1f473bbaff9b"
+  }
+}

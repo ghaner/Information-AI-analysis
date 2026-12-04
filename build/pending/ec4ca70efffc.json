@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "ec4ca70efffc",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__42b1ec0de8d4a1bc5b562ddba4c47732f6e2346c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__42b1ec0de8d4a1bc5b562ddba4c47732f6e2346c/",
+    "original_link": "https://nypost.com/2026/12/02/us-news/gas-set-to-soar-up-to-0-75-per-gallon-in-5-states-as-iran-war-tax-breaks-expire/",
+    "title": "155. 伊朗战争税收优惠到期，5个州的汽油价格可能每加仑再涨0.75美元 - New York Post",
+    "body": "Gas could surge an extra 0.75 per gallon in 5 states as Iran War tax breaks expire ( nypost.com ) 12-03 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T06:06:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 16334117134812377454
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "155. 伊朗战争税收优惠到期，5个州的汽油价格可能每加仑再涨0.75美元 - New York Post",
+      "when": "2026-12-03T06:06:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "155. 伊朗战争税收优惠到期，5个州的汽油价格可能每加仑再涨0.75美元 - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/02/us-news/gas-set-to-soar-up-to-0-75-per-gallon-in-5-states-as-iran-war-tax-breaks-expire/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "155. 伊朗战争税收优",
+      "keywords": [
+        "surge",
+        "breaks",
+        "per",
+        "War",
+        "Gas",
+        "tax",
+        "nypost",
+        "com",
+        "expire",
+        "could",
+        "New",
+        "伊朗",
+        "extra",
+        "gallon",
+        "states",
+        "Iran",
+        "York",
+        "Post"
+      ],
+      "start_hint": "2026-12-03T06:06:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "155. 伊朗战争税收优惠到期，5个州的汽油价格可能每加仑再涨0.75美元 - New York Post",
+        "happened_at": "2026-12-03T06:06:00+08:00",
+        "reported_at": "2026-12-03T06:06:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__42b1ec0de8d4a1bc5b562ddba4c47732f6e2346c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ec4ca70efffc"
+  }
+}

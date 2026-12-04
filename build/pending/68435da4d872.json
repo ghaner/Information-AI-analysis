@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "68435da4d872",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__58f63f616bb04ee252de4e668bb862a0afa5dd0b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__58f63f616bb04ee252de4e668bb862a0afa5dd0b/",
+    "original_link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+    "title": "7. 特朗普支持国会调查英伟达首席执行官黄仁勋 - TechCrunch",
+    "body": "Trump backs congressional investigation into Nvidia CEO Jensen Huang ( techcrunch.com ) 06:46 #TechCrunch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T06:46:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 2497600406983739274
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. 特朗普支持国会调查英伟达首席执行官黄仁勋 - TechCrunch",
+      "when": "2026-12-04T06:46:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. 特朗普支持国会调查英伟达首席执行官黄仁勋 - TechCrunch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. 特朗普支持国会调查",
+      "keywords": [
+        "TechCrunch",
+        "com",
+        "Nvidia",
+        "Huang",
+        "特朗普",
+        "investigation",
+        "into",
+        "Jensen",
+        "CEO",
+        "英伟达",
+        "Trump",
+        "congressional",
+        "backs",
+        "techcrunch"
+      ],
+      "start_hint": "2026-12-04T06:46:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 特朗普支持国会调查英伟达首席执行官黄仁勋 - TechCrunch",
+        "happened_at": "2026-12-04T06:46:02+08:00",
+        "reported_at": "2026-12-04T06:46:02+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__58f63f616bb04ee252de4e668bb862a0afa5dd0b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "68435da4d872"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1fa699128579",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%80%92%E8%AE%A1%E6%97%B63%E5%A4%A9%EF%BC%81%E8%BF%99%E4%BA%9B%E7%A5%9E%E7%A7%98%E8%A3%85%E5%A4%87%E5%8D%B3%E5%B0%86%E6%8F%AD%E6%99%93",
+    "link": "https://www.baidu.com/s?wd=%E5%80%92%E8%AE%A1%E6%97%B63%E5%A4%A9%EF%BC%81%E8%BF%99%E4%BA%9B%E7%A5%9E%E7%A7%98%E8%A3%85%E5%A4%87%E5%8D%B3%E5%B0%86%E6%8F%AD%E6%99%93",
+    "original_link": "",
+    "title": "倒计时3天！这些神秘装备即将揭晓",
+    "body": "",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7928250e61265cfc6e115512631e4046",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "3791089",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "倒计时3天！这些神秘装备即将揭晓",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "这些神秘装备即将揭晓 "
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "倒计时3天！这些神秘装备即将揭晓",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%80%92%E8%AE%A1%E6%97%B63%E5%A4%A9%EF%BC%81%E8%BF%99%E4%BA%9B%E7%A5%9E%E7%A7%98%E8%A3%85%E5%A4%87%E5%8D%B3%E5%B0%86%E6%8F%AD%E6%99%93"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "倒计时3天！这些神秘装备",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "倒计时3天！这些神秘装备即将揭晓",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%80%92%E8%AE%A1%E6%97%B63%E5%A4%A9%EF%BC%81%E8%BF%99%E4%BA%9B%E7%A5%9E%E7%A7%98%E8%A3%85%E5%A4%87%E5%8D%B3%E5%B0%86%E6%8F%AD%E6%99%93"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1fa699128579"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "f27f931432e5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c4cc949e98664f524db9eced36a870f049f43024",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c4cc949e98664f524db9eced36a870f049f43024/",
+    "original_link": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+    "title": "113. 波兰寻求在北约范围内击落导弹之际，鲁比奥警告不要扩大乌克兰战争 - PBS",
+    "body": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO ( www.pbs.org ) 12-03 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T06:02:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 1246957842702468258
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "113. 波兰寻求在北约范围内击落导弹之际，鲁比奥警告不要扩大乌克兰战争 - PBS",
+      "when": "2026-12-03T06:02:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "113. 波兰寻求在北约范围内击落导弹之际，鲁比奥警告不要扩大乌克兰战争 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "113. 波兰寻求在北约",
+      "keywords": [
+        "Poland",
+        "against",
+        "PBS",
+        "Rubio",
+        "warns",
+        "Ukraine",
+        "the",
+        "war",
+        "www",
+        "seeks",
+        "missile",
+        "pbs",
+        "乌克兰",
+        "widening",
+        "shootdowns",
+        "NATO",
+        "org"
+      ],
+      "start_hint": "2026-12-03T06:02:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "113. 波兰寻求在北约范围内击落导弹之际，鲁比奥警告不要扩大乌克兰战争 - PBS",
+        "happened_at": "2026-12-03T06:02:06+08:00",
+        "reported_at": "2026-12-03T06:02:06+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c4cc949e98664f524db9eced36a870f049f43024/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f27f931432e5"
+  }
+}

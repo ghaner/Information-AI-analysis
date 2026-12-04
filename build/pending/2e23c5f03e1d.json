@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "2e23c5f03e1d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c9accb6931d5b5f158b614d41c0425ec3e3d1eab",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c9accb6931d5b5f158b614d41c0425ec3e3d1eab/",
+    "original_link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+    "title": "80. 俄罗斯敦促外国外交官离开基辅，此前袭击导致德国大使馆和英国特使官邸受损 - CNBC",
+    "body": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence ( www.cnbc.com ) 12-03 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T18:25:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 6296124515334896499
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "80. 俄罗斯敦促外国外交官离开基辅，此前袭击导致德国大使馆和英国特使官邸受损 - CNBC",
+      "when": "2026-12-03T18:25:06+08:00",
+      "where": [
+        "俄罗斯",
+        "英国",
+        "德国"
+      ],
+      "why": [
+        "80. 俄罗斯敦促外国外交官离开基辅，此前袭击导致德国大使馆和英国特使官邸受损 - CNBC Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence ( www.cnbc.com ) 12-03 #CNBC"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "80. 俄罗斯敦促外国外交官离开基辅，此前袭击导致德国大使馆和英国特使官邸受损 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯",
+        "英国",
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "80. 俄罗斯敦促外国外",
+      "keywords": [
+        "foreign",
+        "diplomats",
+        "com",
+        "英国",
+        "Russia",
+        "German",
+        "俄罗斯",
+        "cnbc",
+        "strikes",
+        "residence",
+        "Kyiv",
+        "urges",
+        "leave",
+        "CNBC",
+        "www",
+        "德国",
+        "envoy",
+        "embassy",
+        "damage",
+        "after"
+      ],
+      "start_hint": "2026-12-03T18:25:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "80. 俄罗斯敦促外国外交官离开基辅，此前袭击导致德国大使馆和英国特使官邸受损 - CNBC",
+        "happened_at": "2026-12-03T18:25:06+08:00",
+        "reported_at": "2026-12-03T18:25:06+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__c9accb6931d5b5f158b614d41c0425ec3e3d1eab/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2e23c5f03e1d"
+  }
+}

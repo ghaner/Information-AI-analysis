@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "3dfdd682a471",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__8ab9d5cf1aee1d7f3d0dd0b5e898b42e0fa98f34",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__8ab9d5cf1aee1d7f3d0dd0b5e898b42e0fa98f34/",
+    "original_link": "https://www.yahoo.com/news/politics/articles/prince-harry-meghan-markle-break-113547399.html",
+    "title": "34. 哈里王子与梅根·马克尔在安全保护申请遭拒后打破沉默 - Yahoo",
+    "body": "Prince Harry & Meghan Markle Break Silence After Security Protection Bid Is Denied ( www.yahoo.com ) 12-03 #Yahoo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T19:35:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 11991229477282926242
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "34. 哈里王子与梅根·马克尔在安全保护申请遭拒后打破沉默 - Yahoo",
+      "when": "2026-12-03T19:35:47+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "34. 哈里王子与梅根·马克尔在安全保护申请遭拒后打破沉默 - Yahoo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.yahoo.com/news/politics/articles/prince-harry-meghan-markle-break-113547399.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "34. 哈里王子与梅根·",
+      "keywords": [
+        "Silence",
+        "Protection",
+        "Prince",
+        "After",
+        "Denied",
+        "www",
+        "Security",
+        "Yahoo",
+        "yahoo",
+        "Meghan",
+        "Break",
+        "Bid",
+        "Harry",
+        "com",
+        "Markle"
+      ],
+      "start_hint": "2026-12-03T19:35:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "34. 哈里王子与梅根·马克尔在安全保护申请遭拒后打破沉默 - Yahoo",
+        "happened_at": "2026-12-03T19:35:47+08:00",
+        "reported_at": "2026-12-03T19:35:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__8ab9d5cf1aee1d7f3d0dd0b5e898b42e0fa98f34/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3dfdd682a471"
+  }
+}

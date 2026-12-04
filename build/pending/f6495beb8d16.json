@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "f6495beb8d16",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__5fec4c1c0b3b948afd1c3380034fdaf330d31dba",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__5fec4c1c0b3b948afd1c3380034fdaf330d31dba/",
+    "original_link": "https://www.detroitnews.com/story/business/autos/ford/2026/12/02/ford-recalls-704000-us-suvs-carbon-monoxide-leaks-after-two-deaths/93047772007/",
+    "title": "150. 俄亥俄州一对情侣死亡，福特随后因一氧化碳泄漏召回汽车 - The Detroit News",
+    "body": "Ohio sweethearts' deaths precede Ford recall for carbon monoxide leaks ( www.detroitnews.com ) 12-03 #The Detroit News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-03T09:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14115934766371112238
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "150. 俄亥俄州一对情侣死亡，福特随后因一氧化碳泄漏召回汽车 - The Detroit News",
+      "when": "2026-12-03T09:44:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "150. 俄亥俄州一对情侣死亡，福特随后因一氧化碳泄漏召回汽车 - The Detroit News Ohio sweethearts' deaths precede Ford recall for carbon monoxide leaks ( www.detroitnews.com ) 12-03 #The Detroit News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "150. 俄亥俄州一对情侣死亡，福特随后因一氧化碳泄漏召回汽车 - The Detroit News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.detroitnews.com/story/business/autos/ford/2026/12/02/ford-recalls-704000-us-suvs-carbon-monoxide-leaks-after-two-deaths/93047772007/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "150. 俄亥俄州一对情",
+      "keywords": [
+        "Detroit",
+        "com",
+        "sweethearts",
+        "The",
+        "News",
+        "carbon",
+        "deaths",
+        "monoxide",
+        "precede",
+        "for",
+        "www",
+        "detroitnews",
+        "Ohio",
+        "Ford",
+        "leaks",
+        "recall"
+      ],
+      "start_hint": "2026-12-03T09:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "150. 俄亥俄州一对情侣死亡，福特随后因一氧化碳泄漏召回汽车 - The Detroit News",
+        "happened_at": "2026-12-03T09:44:00+08:00",
+        "reported_at": "2026-12-03T09:44:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_03__5fec4c1c0b3b948afd1c3380034fdaf330d31dba/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f6495beb8d16"
+  }
+}

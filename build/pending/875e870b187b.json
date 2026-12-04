@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "875e870b187b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__dcc78d3174b82ad44b922cca72ec1c41093b68f0",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__dcc78d3174b82ad44b922cca72ec1c41093b68f0/",
+    "original_link": "https://apnews.com/article/vatican-pope-mideast-christian-2078293cf2f434a08ba4c15ddf85213c",
+    "title": "137. 教皇谴责以色列定居者袭击约旦河西岸教堂，称其具有种族主义和反基督教性质 - AP News",
+    "body": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian ( apnews.com ) 12-02 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T18:28:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 7941768827004548494
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "137. 教皇谴责以色列定居者袭击约旦河西岸教堂，称其具有种族主义和反基督教性质 - AP News",
+      "when": "2026-12-02T18:28:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "137. 教皇谴责以色列定居者袭击约旦河西岸教堂，称其具有种族主义和反基督教性质 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/vatican-pope-mideast-christian-2078293cf2f434a08ba4c15ddf85213c"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "137. 教皇谴责以色列",
+      "keywords": [
+        "apnews",
+        "com",
+        "churches",
+        "News",
+        "Israeli",
+        "anti",
+        "settler",
+        "以色列",
+        "West",
+        "racist",
+        "Pope",
+        "Bank",
+        "Christian",
+        "attacks",
+        "and",
+        "condemns"
+      ],
+      "start_hint": "2026-12-02T18:28:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "137. 教皇谴责以色列定居者袭击约旦河西岸教堂，称其具有种族主义和反基督教性质 - AP News",
+        "happened_at": "2026-12-02T18:28:00+08:00",
+        "reported_at": "2026-12-02T18:28:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__dcc78d3174b82ad44b922cca72ec1c41093b68f0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "875e870b187b"
+  }
+}

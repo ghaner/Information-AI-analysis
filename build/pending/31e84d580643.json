@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "31e84d580643",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%90%8C%E4%B8%80%E6%97%B6%E5%88%BB%E5%8D%97%E5%8C%97%E6%B0%94%E6%B8%A9%E7%9B%B8%E5%B7%AE50%E5%A4%9A%E5%BA%A6",
+    "link": "https://www.baidu.com/s?wd=%E5%90%8C%E4%B8%80%E6%97%B6%E5%88%BB%E5%8D%97%E5%8C%97%E6%B0%94%E6%B8%A9%E7%9B%B8%E5%B7%AE50%E5%A4%9A%E5%BA%A6",
+    "original_link": "",
+    "title": "同一时刻南北气温相差50多度",
+    "body": "近日，我国南北气温出现巨大反差，部分地区气温零下20多度，部分地区气温零上30多度，同一时刻南北气温相差50多度。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/05c1269e980bd67537630251d6600790",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "4459956",
+    "simhash": 6529807976338300077
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "同一时刻南北气温相差50多度",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "同一时刻南北气温相差50多度",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%90%8C%E4%B8%80%E6%97%B6%E5%88%BB%E5%8D%97%E5%8C%97%E6%B0%94%E6%B8%A9%E7%9B%B8%E5%B7%AE50%E5%A4%9A%E5%BA%A6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "同一时刻南北气温相差50",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "同一时刻南北气温相差50多度",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%90%8C%E4%B8%80%E6%97%B6%E5%88%BB%E5%8D%97%E5%8C%97%E6%B0%94%E6%B8%A9%E7%9B%B8%E5%B7%AE50%E5%A4%9A%E5%BA%A6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "31e84d580643"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "fe1c77940142",
+    "source_id": "buzzing_livescience",
+    "source_name": "Live Science 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_03__LEaraRfa8wJqXhRHbB6LEU",
+    "link": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_03__LEaraRfa8wJqXhRHbB6LEU/",
+    "original_link": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
+    "title": "2. 研究发现，幼年鱿鱼的脑细胞在一个意想不到的地方生长",
+    "body": "The brain cells of baby squid grow in an unexpected place, study finds ( www.livescience.com ) 04:41",
+    "image": "https://cdn.mos.cms.futurecdn.net/oKUSH4TVF6bTJ5i8eGnyfL-1920-80.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T04:41:30+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 14958239891999626218
+  },
+  "analysis": {
+    "background": "2. 研究发现，幼年鱿鱼的脑细胞在一个意想不到的地方生长 The brain cells of baby squid grow in an unexpected place, study finds ( www.livescience.com ) 04:41",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "2. 研究发现，幼年鱿鱼的脑细胞在一个意想不到的地方生长",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-04T04:41:30+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "2. 研究发现，幼年鱿鱼",
+      "keywords": [
+        "grow",
+        "brain",
+        "baby",
+        "squid",
+        "finds",
+        "The",
+        "unexpected",
+        "www"
+      ],
+      "start_hint": "2026-12-04T04:41:30+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 研究发现，幼年鱿鱼的脑细胞在一个意想不到的地方生长",
+        "happened_at": "2026-12-04T04:41:30+08:00",
+        "reported_at": "2026-12-04T04:41:30+08:00",
+        "source": "https://i.buzzing.cc/livescience/posts/2026/49/en_rss_2026_12_03__LEaraRfa8wJqXhRHbB6LEU/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "fe1c77940142"
+  }
+}

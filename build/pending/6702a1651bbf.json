@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "6702a1651bbf",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%B7%E6%9A%96%E5%A4%A7%E9%80%86%E8%BD%AC%EF%BC%81%E5%87%A0%E5%A4%A9%E5%86%85%E2%80%9C%E5%A4%8F%E5%A4%A9%E5%8F%98%E5%86%AC%E5%A4%A9%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%86%B7%E6%9A%96%E5%A4%A7%E9%80%86%E8%BD%AC%EF%BC%81%E5%87%A0%E5%A4%A9%E5%86%85%E2%80%9C%E5%A4%8F%E5%A4%A9%E5%8F%98%E5%86%AC%E5%A4%A9%E2%80%9D",
+    "original_link": "",
+    "title": "冷暖大逆转！几天内“夏天变冬天”",
+    "body": "近日，南方多地气温持续偏高，周末湖南、江西等地最高气温将超30℃，福州、长沙、南昌迎来12月首个30℃。下周冷空气南下，长沙两天内最高气温骤降超20℃，夏冬感快速切换。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b4b2d64fac6318fcd98e7fa2ea1e0348",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "6186631",
+    "simhash": 8565336053643666354
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "冷暖大逆转！几天内“夏天变冬天”",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "几天内“夏天变冬天” 近日，南方多地气温持续偏高，周末湖南、江西等地最高气温将超30℃，福州、长沙、南昌迎来12月首个30℃"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "冷暖大逆转！几天内“夏天变冬天”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%B7%E6%9A%96%E5%A4%A7%E9%80%86%E8%BD%AC%EF%BC%81%E5%87%A0%E5%A4%A9%E5%86%85%E2%80%9C%E5%A4%8F%E5%A4%A9%E5%8F%98%E5%86%AC%E5%A4%A9%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "冷暖大逆转！几天内“夏天",
+      "keywords": [],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "冷暖大逆转！几天内“夏天变冬天”",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%B7%E6%9A%96%E5%A4%A7%E9%80%86%E8%BD%AC%EF%BC%81%E5%87%A0%E5%A4%A9%E5%86%85%E2%80%9C%E5%A4%8F%E5%A4%A9%E5%8F%98%E5%86%AC%E5%A4%A9%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6702a1651bbf"
+  }
+}

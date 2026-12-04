@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "30df024197ae",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__d78a6469510f8736c72b5f930c44eb163d229d5a",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__d78a6469510f8736c72b5f930c44eb163d229d5a/",
+    "original_link": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news",
+    "title": "5. 美国将军称，60天内可能向加沙部署500名士兵，及其他中东新闻 - PBS",
+    "body": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news ( www.pbs.org ) 04:55 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T04:55:17+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 15060697432155882148
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 美国将军称，60天内可能向加沙部署500名士兵，及其他中东新闻 - PBS",
+      "when": "2026-12-04T04:55:17+08:00",
+      "where": [
+        "美国",
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "5. 美国将军称，60天内可能向加沙部署500名士兵，及其他中东新闻 - PBS U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news ( www.pbs.org ) 04:55 #PBS"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 美国将军称，60天内可能向加沙部署500名士兵，及其他中东新闻 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 美国将军称，60天",
+      "keywords": [
+        "East",
+        "troops",
+        "days",
+        "PBS",
+        "general",
+        "could",
+        "Middle",
+        "www",
+        "news",
+        "org",
+        "pbs",
+        "Gaza",
+        "within",
+        "other",
+        "and",
+        "deploy",
+        "says",
+        "美国",
+        "中东"
+      ],
+      "start_hint": "2026-12-04T04:55:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 美国将军称，60天内可能向加沙部署500名士兵，及其他中东新闻 - PBS",
+        "happened_at": "2026-12-04T04:55:17+08:00",
+        "reported_at": "2026-12-04T04:55:17+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__d78a6469510f8736c72b5f930c44eb163d229d5a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "30df024197ae"
+  }
+}

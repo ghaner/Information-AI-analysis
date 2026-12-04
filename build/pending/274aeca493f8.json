@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "274aeca493f8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__40e34b5e999ee56efc81dc5eaf3cbf0e5f65a037",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__40e34b5e999ee56efc81dc5eaf3cbf0e5f65a037/",
+    "original_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRC1DY3ZMUE1rdm9kZG1fcXRZNzZWSmFXNng0QkJ0X0RMRXdHTjJKM2VqUDcyTFk3alUyaWlUQWxqNUNFYmVBSDN5Mm5uaE9NUkptZlJ0WkgxZ3AtTGIwWFJEMTVTdGNhR2FkVWd0N3VIbVZlSXFiSVBINTRMZUhuenRoMjZ4eFl0YWc?oc=5",
+    "title": "192. 两人死亡后，福特因可能发生一氧化碳泄漏召回逾70万辆汽车 - CBS News",
+    "body": "Ford recalls more than 700,000 cars over possible carbon monoxide leaks after 2 deaths ( news.google.com ) 12-02 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T22:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 15917360375340165119
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "192. 两人死亡后，福特因可能发生一氧化碳泄漏召回逾70万辆汽车 - CBS News",
+      "when": "2026-12-02T22:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "192. 两人死亡后，福特因可能发生一氧化碳泄漏召回逾70万辆汽车 - CBS News Ford recalls more than 700,000 cars over possible carbon monoxide leaks after 2 deaths ( news.google.com ) 12-02 #CBS News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "192. 两人死亡后，福特因可能发生一氧化碳泄漏召回逾70万辆汽车 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRC1DY3ZMUE1rdm9kZG1fcXRZNzZWSmFXNng0QkJ0X0RMRXdHTjJKM2VqUDcyTFk3alUyaWlUQWxqNUNFYmVBSDN5Mm5uaE9NUkptZlJ0WkgxZ3AtTGIwWFJEMTVTdGNhR2FkVWd0N3VIbVZlSXFiSVBINTRMZUhuenRoMjZ4eFl0YWc?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "192. 两人死亡后，福",
+      "keywords": [
+        "com",
+        "cars",
+        "than",
+        "possible",
+        "google",
+        "News",
+        "carbon",
+        "monoxide",
+        "deaths",
+        "CBS",
+        "news",
+        "recalls",
+        "over",
+        "Ford",
+        "leaks",
+        "more",
+        "after"
+      ],
+      "start_hint": "2026-12-02T22:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "192. 两人死亡后，福特因可能发生一氧化碳泄漏召回逾70万辆汽车 - CBS News",
+        "happened_at": "2026-12-02T22:51:00+08:00",
+        "reported_at": "2026-12-02T22:51:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_02__40e34b5e999ee56efc81dc5eaf3cbf0e5f65a037/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "274aeca493f8"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "891ba0785722",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__3f70ad1fe2766b81a4fee39ff8b59d24efa797a5",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__3f70ad1fe2766b81a4fee39ff8b59d24efa797a5/",
+    "original_link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+    "title": "161. 规模更大的议会，重新划分的选区：莫迪的计划对印度意味着什么 - NPR",
+    "body": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India ( www.npr.org ) 12-02 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T20:59:13+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 17391900901046019455
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "161. 规模更大的议会，重新划分的选区：莫迪的计划对印度意味着什么 - NPR",
+      "when": "2026-12-02T20:59:13+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "161. 规模更大的议会，重新划分的选区：莫迪的计划对印度意味着什么 - NPR A bigger Parliament, redrawn districts: What Modi's plan could mean for India ( www.npr.org ) 12-02 #NPR"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "161. 规模更大的议会，重新划分的选区：莫迪的计划对印度意味着什么 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "161. 规模更大的议会",
+      "keywords": [
+        "redrawn",
+        "bigger",
+        "districts",
+        "India",
+        "npr",
+        "could",
+        "www",
+        "NPR",
+        "mean",
+        "for",
+        "plan",
+        "What",
+        "Parliament",
+        "Modi",
+        "org",
+        "印度"
+      ],
+      "start_hint": "2026-12-02T20:59:13+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "161. 规模更大的议会，重新划分的选区：莫迪的计划对印度意味着什么 - NPR",
+        "happened_at": "2026-12-02T20:59:13+08:00",
+        "reported_at": "2026-12-02T20:59:13+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_02__3f70ad1fe2766b81a4fee39ff8b59d24efa797a5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "891ba0785722"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "183a0ba6f260",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E6%96%B9%EF%BC%9A%E8%8B%B1%E6%B3%95%E7%AD%89%E5%9B%BD%E6%AC%B2%E5%80%9F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%96%BD%E5%8E%8B",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E6%96%B9%EF%BC%9A%E8%8B%B1%E6%B3%95%E7%AD%89%E5%9B%BD%E6%AC%B2%E5%80%9F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%96%BD%E5%8E%8B",
+    "original_link": "",
+    "title": "俄方：英法等国欲借波罗的海局势施压",
+    "body": "当地时间12月3日，俄罗斯国防部通报称，英国和法国等国正试图加剧波罗的海地区紧张局势，企图迫使俄方在乌克兰问题上作出有利于欧洲方面的让步。",
+    "image": "http://t13.baidu.com/it/u=2093455653,4283914359&fm=225&app=113&f=JPEG?w=720&h=1280&s=E1778F740F4A5D49105EB4C90300E0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T09:18:31+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-04T09:18:31+08:00",
+    "hot_score": "1056910",
+    "simhash": 7067298009769345417
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄方：英法等国欲借波罗的海局势施压",
+      "when": "2026-12-04T09:18:31+08:00",
+      "where": [
+        "欧洲",
+        "俄罗斯",
+        "英国",
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄方：英法等国欲借波罗的海局势施压",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲",
+        "俄罗斯",
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E6%96%B9%EF%BC%9A%E8%8B%B1%E6%B3%95%E7%AD%89%E5%9B%BD%E6%AC%B2%E5%80%9F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%96%BD%E5%8E%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄方：英法等国欲借波罗的",
+      "keywords": [
+        "俄罗斯",
+        "法国",
+        "英国",
+        "乌克兰",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-04T09:18:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄方：英法等国欲借波罗的海局势施压",
+        "happened_at": "2026-12-04T09:18:31+08:00",
+        "reported_at": "2026-12-04T09:18:31+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E6%96%B9%EF%BC%9A%E8%8B%B1%E6%B3%95%E7%AD%89%E5%9B%BD%E6%AC%B2%E5%80%9F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%96%BD%E5%8E%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "183a0ba6f260"
+  }
+}

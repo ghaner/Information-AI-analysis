@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "fa801fec897d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__e203860c6150ae182283180be1b413ded7954e94",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__e203860c6150ae182283180be1b413ded7954e94/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+    "title": "109. 阿联酋退出旨在结束战争的四方集团之际，美国敦促苏丹停火 - Al Jazeera",
+    "body": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war ( www.aljazeera.com ) 12-02 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-02T23:19:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-04T09:18:30+08:00",
+    "hot_score": "",
+    "simhash": 7325236232826901477
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "出旨在结束战争的四方集团"
+      ],
+      "what": "109. 阿联酋退出旨在结束战争的四方集团之际，美国敦促苏丹停火 - Al Jazeera",
+      "when": "2026-12-02T23:19:21+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "109. 阿联酋退出旨在结束战争的四方集团之际，美国敦促苏丹停火 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "出旨在结束战争的四方集团",
+      "keywords": [
+        "set",
+        "com",
+        "Sudan",
+        "from",
+        "group",
+        "end",
+        "war",
+        "withdraws",
+        "www",
+        "在结束战争的四方集团",
+        "aljazeera",
+        "ceasefire",
+        "UAE",
+        "Jazeera",
+        "Quad",
+        "urges",
+        "美国"
+      ],
+      "start_hint": "2026-12-02T23:19:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "109. 阿联酋退出旨在结束战争的四方集团之际，美国敦促苏丹停火 - Al Jazeera",
+        "happened_at": "2026-12-02T23:19:21+08:00",
+        "reported_at": "2026-12-02T23:19:21+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_03__e203860c6150ae182283180be1b413ded7954e94/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa801fec897d"
+  }
+}
