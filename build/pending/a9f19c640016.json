@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "a9f19c640016",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__33b74cec943e13e12cc4d43e8506807027d983e0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__33b74cec943e13e12cc4d43e8506807027d983e0/",
+    "original_link": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/",
+    "title": "180. 特朗普称他与美联储主席沃什谈过美国经济强劲一事 - Reuters",
+    "body": "Trump says he spoke with Fed Chair Warsh about strong US economy ( www.reuters.com ) 12-04 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T06:22:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 9625369590661011834
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "180. 特朗普称他与美联储主席沃什谈过美国经济强劲一事 - Reuters",
+      "when": "2026-12-04T06:22:36+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "180. 特朗普称他与美联储主席沃什谈过美国经济强劲一事 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "180. 特朗普称他与美",
+      "keywords": [
+        "Warsh",
+        "about",
+        "Reuters",
+        "com",
+        "特朗普",
+        "says",
+        "Chair",
+        "reuters",
+        "strong",
+        "economy",
+        "Fed",
+        "www",
+        "美联储",
+        "Trump",
+        "spoke",
+        "with",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T06:22:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "180. 特朗普称他与美联储主席沃什谈过美国经济强劲一事 - Reuters",
+        "happened_at": "2026-12-04T06:22:36+08:00",
+        "reported_at": "2026-12-04T06:22:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__33b74cec943e13e12cc4d43e8506807027d983e0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a9f19c640016"
+  }
+}

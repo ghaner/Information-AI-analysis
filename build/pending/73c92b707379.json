@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "73c92b707379",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80",
+    "original_link": "",
+    "title": "日常接触购物小票会致癌？谣言",
+    "body": "近日，专家表示网传购物小票含双酚A致癌实为误解，日常接触不会达到有害剂量。双酚A在热敏纸中起显色作用且涂层有封闭性，仅在潮湿环境或汗手长时间握持时才有少量迁移，正常触摸不会对身体产生伤害，公众无需恐慌。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5116697bd8c5d8dc4744bfae4b751c9d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "6852696",
+    "simhash": 14945450292941591020
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日常接触购物小票会致癌？谣言",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "谣言 近日，专家表示网传购物小票含双酚A致癌实为误解，日常接触不会达到有害剂量"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日常接触购物小票会致癌？谣言",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日常接触购物小票会致癌？",
+      "keywords": [],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日常接触购物小票会致癌？谣言",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "73c92b707379"
+  }
+}

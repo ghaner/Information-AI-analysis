@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "e0afa50c32d2",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%B6%85%E5%85%AD%E6%88%90AI%E8%AF%8D%E5%85%83%E7%94%A8%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%80%E6%BA%90AI%E6%A8%A1%E5%9E%8B%E4%B8%8A",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%B6%85%E5%85%AD%E6%88%90AI%E8%AF%8D%E5%85%83%E7%94%A8%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%80%E6%BA%90AI%E6%A8%A1%E5%9E%8B%E4%B8%8A",
+    "original_link": "",
+    "title": "美超六成AI词元用在中国开源AI模型上",
+    "body": "五角大楼首席技术官埃米尔·迈克尔透露，美国超60%的AI词元用于中国开源模型。他呼吁发展本土开源模型，并强调与英伟达等企业合作对国家安全至关重要。",
+    "image": "http://t7.baidu.com/it/u=3116147886,3555650313&fm=217&app=125&f=JPEG?w=800&h=533&s=E7C044AF44A2D4EA5021853003005093",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "2329676",
+    "simhash": 2671304313212863502
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美超六成AI词元用在中国开源AI模型上",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美超六成AI词元用在中国开源AI模型上",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%B6%85%E5%85%AD%E6%88%90AI%E8%AF%8D%E5%85%83%E7%94%A8%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%80%E6%BA%90AI%E6%A8%A1%E5%9E%8B%E4%B8%8A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美超六成AI词元用在中国",
+      "keywords": [
+        "英伟达",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美超六成AI词元用在中国开源AI模型上",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%B6%85%E5%85%AD%E6%88%90AI%E8%AF%8D%E5%85%83%E7%94%A8%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%80%E6%BA%90AI%E6%A8%A1%E5%9E%8B%E4%B8%8A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e0afa50c32d2"
+  }
+}

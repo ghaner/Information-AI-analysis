@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "15474b0c663d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E5%8D%8A%E5%B9%B4%E6%8A%A5%E6%83%8A%E7%8E%B0%E2%80%9C%E5%93%A6%E5%93%A6%E6%B2%A1%E4%BA%8B%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E5%8D%8A%E5%B9%B4%E6%8A%A5%E6%83%8A%E7%8E%B0%E2%80%9C%E5%93%A6%E5%93%A6%E6%B2%A1%E4%BA%8B%E2%80%9D",
+    "original_link": "",
+    "title": "上市公司半年报惊现“哦哦没事”",
+    "body": "多家上市公司财报频现低级错误：金埔园林半年报混入“哦哦，没事”挂了97天，值得买把2026年写成1016年，华安证券回购金额放大万倍，均以“疏忽”搪塞，暴露审核失守。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/36e2207663f4e6185b239555201efd50",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "4370430",
+    "simhash": 2884138240054685603
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "上市公司",
+        "多家上市公司"
+      ],
+      "what": "上市公司半年报惊现“哦哦没事”",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "上市公司半年报惊现“哦哦没事”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E5%8D%8A%E5%B9%B4%E6%8A%A5%E6%83%8A%E7%8E%B0%E2%80%9C%E5%93%A6%E5%93%A6%E6%B2%A1%E4%BA%8B%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上市公司",
+      "keywords": [
+        "多家上市公司",
+        "上市公司"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "上市公司半年报惊现“哦哦没事”",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E5%8D%8A%E5%B9%B4%E6%8A%A5%E6%83%8A%E7%8E%B0%E2%80%9C%E5%93%A6%E5%93%A6%E6%B2%A1%E4%BA%8B%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "15474b0c663d"
+  }
+}

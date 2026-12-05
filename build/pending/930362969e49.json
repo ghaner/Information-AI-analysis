@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "930362969e49",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E5%90%91%E5%91%98%E5%B7%A5%E8%87%B4%E6%AD%89",
+    "link": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E5%90%91%E5%91%98%E5%B7%A5%E8%87%B4%E6%AD%89",
+    "original_link": "",
+    "title": "腾讯向员工致歉",
+    "body": "12月4日，腾讯发帖宣布自12月7日起取消对外部模型额度比例的限制，并向员工致歉。此前，腾讯曾通知称自2027年1月1日起限制员工使用外部模型额度。腾讯承认此次试点方案前期调研论证不够充分，不够尊重员工选择权，对给日常工作带来的干扰真诚道歉。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/da2ef6f48120c81e2f5cedb11e358cd4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "4842456",
+    "simhash": 5382300478107590838
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "腾讯向员工致歉",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "腾讯向员工致歉 12月4日，腾讯发帖宣布自12月7日起取消对外部模型额度比例的限制，并向员工致歉"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "腾讯向员工致歉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E5%90%91%E5%91%98%E5%B7%A5%E8%87%B4%E6%AD%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "腾讯向员工致歉",
+      "keywords": [
+        "腾讯"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "腾讯向员工致歉",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E5%90%91%E5%91%98%E5%B7%A5%E8%87%B4%E6%AD%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "930362969e49"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d3d85a10a686",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__3435b6a83cdbf5407828083b984741d0bbcc01eb",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__3435b6a83cdbf5407828083b984741d0bbcc01eb/",
+    "original_link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+    "title": "196. 特斯拉董事长罗宾·丹霍姆表示，公司尚未与 SpaceX 达成合并协议 - CNBC",
+    "body": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX ( www.cnbc.com ) 12-04 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T05:36:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 9502614598670533210
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "196. 特斯拉董事长罗宾·丹霍姆表示，公司尚未与 SpaceX 达成合并协议 - CNBC",
+      "when": "2026-12-04T05:36:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "196. 特斯拉董事长罗宾·丹霍姆表示，公司尚未与 SpaceX 达成合并协议 - CNBC Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX ( www.cnbc.com ) 12-04 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "196. 特斯拉董事长罗宾·丹霍姆表示，公司尚未与 SpaceX 达成合并协议 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "196. 特斯拉董事长罗",
+      "keywords": [
+        "com",
+        "Denholm",
+        "merger",
+        "says",
+        "Chair",
+        "Robyn",
+        "SpaceX",
+        "cnbc",
+        "Tesla",
+        "www",
+        "特斯拉",
+        "hasn",
+        "agreement",
+        "reached",
+        "company",
+        "CNBC",
+        "with"
+      ],
+      "start_hint": "2026-12-04T05:36:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "196. 特斯拉董事长罗宾·丹霍姆表示，公司尚未与 SpaceX 达成合并协议 - CNBC",
+        "happened_at": "2026-12-04T05:36:46+08:00",
+        "reported_at": "2026-12-04T05:36:46+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__3435b6a83cdbf5407828083b984741d0bbcc01eb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d3d85a10a686"
+  }
+}

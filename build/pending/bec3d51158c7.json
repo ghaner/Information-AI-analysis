@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "bec3d51158c7",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E6%B3%95%E6%96%B9%E8%AF%AC%E8%94%91%E6%88%91%E5%A4%96%E4%BA%A4%E5%AE%98%E6%B6%89%E8%B0%8D",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E6%B3%95%E6%96%B9%E8%AF%AC%E8%94%91%E6%88%91%E5%A4%96%E4%BA%A4%E5%AE%98%E6%B6%89%E8%B0%8D",
+    "original_link": "",
+    "title": "中方强烈谴责法方诬蔑我外交官涉谍",
+    "body": "12月4日，针对法国《费加罗报》称中国驻法外交官涉间谍活动，中国驻法使馆表示该言论纯属无中生有，中方坚决反对并已提出严正交涉与抗议。",
+    "image": "http://t13.baidu.com/it/u=1639510224,527424930&fm=225&app=113&f=JPEG?w=480&h=853&s=F282E5AE1AF6A7ED5C25348603005093",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "1065864",
+    "simhash": 5197971753654140613
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方强烈谴责法方诬蔑我外交官涉谍",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "中国",
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中方强烈谴责法方诬蔑我外交官涉谍 12月4日，针对法国《费加罗报》称中国驻法外交官涉间谍活动，中国驻法使馆表示该言论纯属无中生有，中方坚决反对并已提出严正交涉与抗议"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方强烈谴责法方诬蔑我外交官涉谍",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E6%B3%95%E6%96%B9%E8%AF%AC%E8%94%91%E6%88%91%E5%A4%96%E4%BA%A4%E5%AE%98%E6%B6%89%E8%B0%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方强烈谴责法方诬蔑我外",
+      "keywords": [
+        "法国",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方强烈谴责法方诬蔑我外交官涉谍",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E6%B3%95%E6%96%B9%E8%AF%AC%E8%94%91%E6%88%91%E5%A4%96%E4%BA%A4%E5%AE%98%E6%B6%89%E8%B0%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bec3d51158c7"
+  }
+}

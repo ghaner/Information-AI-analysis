@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "a27a9146a403",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__327dfdfa87b1c3351ad309edc1020dc11b6558c7",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__327dfdfa87b1c3351ad309edc1020dc11b6558c7/",
+    "original_link": "https://patch.com/california/los-angeles/trumps-la-visit-could-throw-fridays-commute-chaos",
+    "title": "76. 特朗普访问洛杉矶可能导致周五通勤陷入混乱 - Patch",
+    "body": "Trump's LA Visit Could Throw Friday's Commute Into Chaos ( patch.com ) 12-04 #Patch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T04:46:05+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 17805924850783473537
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "76. 特朗普访问洛杉矶可能导致周五通勤陷入混乱 - Patch",
+      "when": "2026-12-04T04:46:05+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "76. 特朗普访问洛杉矶可能导致周五通勤陷入混乱 - Patch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://patch.com/california/los-angeles/trumps-la-visit-could-throw-fridays-commute-chaos"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "76. 特朗普访问洛杉矶",
+      "keywords": [
+        "特朗普",
+        "Visit",
+        "Patch",
+        "Chaos",
+        "Throw",
+        "Commute",
+        "Into",
+        "Could",
+        "Trump",
+        "patch",
+        "Friday",
+        "com"
+      ],
+      "start_hint": "2026-12-04T04:46:05+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "76. 特朗普访问洛杉矶可能导致周五通勤陷入混乱 - Patch",
+        "happened_at": "2026-12-04T04:46:05+08:00",
+        "reported_at": "2026-12-04T04:46:05+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__327dfdfa87b1c3351ad309edc1020dc11b6558c7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a27a9146a403"
+  }
+}

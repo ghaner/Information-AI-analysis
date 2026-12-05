@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "f2e4b3be1408",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__0f14a010998a38b2e59553dacd29ac397d3c5f35",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__0f14a010998a38b2e59553dacd29ac397d3c5f35/",
+    "original_link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+    "title": "129. 今日股市：就业报告即将公布，OpenAI报告再度引发对人工智能的担忧，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
+    "body": "Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck ( finance.yahoo.com ) 12-04 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T17:04:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 7593933933292687142
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "129. 今日股市：就业报告即将公布，OpenAI报告再度引发对人工智能的担忧，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
+      "when": "2026-12-04T17:04:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "129. 今日股市：就业报告即将公布，OpenAI报告再度引发对人工智能的担忧，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck ( finance.yahoo.com ) 12-04 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "129. 今日股市：就业报告即将公布，OpenAI报告再度引发对人工智能的担忧，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "129. 今日股市：就业",
+      "keywords": [
+        "jobs",
+        "OpenAI",
+        "waver",
+        "yahoo",
+        "finance",
+        "market",
+        "Dow",
+        "Stock",
+        "Yahoo",
+        "Finance",
+        "Nasdaq",
+        "fears",
+        "revives",
+        "today",
+        "deck",
+        "com",
+        "with",
+        "report"
+      ],
+      "start_hint": "2026-12-04T17:04:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "129. 今日股市：就业报告即将公布，OpenAI报告再度引发对人工智能的担忧，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
+        "happened_at": "2026-12-04T17:04:32+08:00",
+        "reported_at": "2026-12-04T17:04:32+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__0f14a010998a38b2e59553dacd29ac397d3c5f35/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f2e4b3be1408"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "f02c5468921b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E8%B4%A7%E7%BE%8E%E5%A6%86%E8%B5%B0%E8%BF%9B%E2%80%9C%E5%88%A9%E6%B6%A6%E4%BD%8E%E8%B0%B7%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%B4%A7%E7%BE%8E%E5%A6%86%E8%B5%B0%E8%BF%9B%E2%80%9C%E5%88%A9%E6%B6%A6%E4%BD%8E%E8%B0%B7%E2%80%9D",
+    "original_link": "",
+    "title": "国货美妆走进“利润低谷”",
+    "body": "2026年第三季度，国货美妆上市公司交出了一份颇为矛盾的成绩单：一边是仍在扩张的市场规模，另一边，利润并没有同步跟上。第三季度，8家国货美妆上市公司营收同比增长10.76%，扣非净利润却同比下降44.58%。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d82be63a11b3d68d8dd386d7d394cc90",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "4053861",
+    "simhash": 3241157125617483669
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "国货美妆上市公司",
+        "家国货美妆上市公司"
+      ],
+      "what": "国货美妆走进“利润低谷”",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国货美妆走进“利润低谷”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E8%B4%A7%E7%BE%8E%E5%A6%86%E8%B5%B0%E8%BF%9B%E2%80%9C%E5%88%A9%E6%B6%A6%E4%BD%8E%E8%B0%B7%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国货美妆上市公司",
+      "keywords": [
+        "家国货美妆上市公司",
+        "国货美妆上市公司"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国货美妆走进“利润低谷”",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%B4%A7%E7%BE%8E%E5%A6%86%E8%B5%B0%E8%BF%9B%E2%80%9C%E5%88%A9%E6%B6%A6%E4%BD%8E%E8%B0%B7%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f02c5468921b"
+  }
+}

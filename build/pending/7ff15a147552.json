@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "7ff15a147552",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__c2fc8aca62c43ac172997a91899419e771dfecde",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__c2fc8aca62c43ac172997a91899419e771dfecde/",
+    "original_link": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
+    "title": "158. 在经历一周关于 Nvidia 的负面新闻后，特朗普前往亚利桑那州，强调 AI 热潮带来的就业机会 - AP News",
+    "body": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines ( apnews.com ) 12-04 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T13:19:55+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 16205431731803573741
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "158. 在经历一周关于 Nvidia 的负面新闻后，特朗普前往亚利桑那州，强调 AI 热潮带来的就业机会 - AP News",
+      "when": "2026-12-04T13:19:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "158. 在经历一周关于 Nvidia 的负面新闻后，特朗普前往亚利桑那州，强调 AI 热潮带来的就业机会 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "158. 在经历一周关于",
+      "keywords": [
+        "jobs",
+        "heads",
+        "com",
+        "Nvidia",
+        "apnews",
+        "特朗普",
+        "week",
+        "Trump",
+        "boom",
+        "bruising",
+        "headlines",
+        "tied",
+        "News",
+        "highlight",
+        "Arizona",
+        "after"
+      ],
+      "start_hint": "2026-12-04T13:19:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "158. 在经历一周关于 Nvidia 的负面新闻后，特朗普前往亚利桑那州，强调 AI 热潮带来的就业机会 - AP News",
+        "happened_at": "2026-12-04T13:19:55+08:00",
+        "reported_at": "2026-12-04T13:19:55+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__c2fc8aca62c43ac172997a91899419e771dfecde/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7ff15a147552"
+  }
+}

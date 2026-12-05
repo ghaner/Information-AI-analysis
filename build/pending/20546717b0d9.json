@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "20546717b0d9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__717a6dfca9c6ce62986c44b7cc9a90f5e44f4a0a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__717a6dfca9c6ce62986c44b7cc9a90f5e44f4a0a/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+    "title": "185. 亚洲股市将跟随美国芯片股涨势，比特币下跌：市场综述 - Bloomberg.com",
+    "body": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap ( www.bloomberg.com ) 12-04 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T10:47:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 4945904194830959042
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "185. 亚洲股市将跟随美国芯片股涨势，比特币下跌：市场综述 - Bloomberg.com",
+      "when": "2026-12-04T10:47:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "185. 亚洲股市将跟随美国芯片股涨势，比特币下跌：市场综述 - Bloomberg.com Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap ( www.bloomberg.com ) 12-04 #Bloomberg.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "185. 亚洲股市将跟随美国芯片股涨势，比特币下跌：市场综述 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "185. 亚洲股市将跟随",
+      "keywords": [
+        "Asian",
+        "com",
+        "Bloomberg",
+        "Chip",
+        "Wrap",
+        "Rally",
+        "Track",
+        "bloomberg",
+        "Markets",
+        "Bitcoin",
+        "Stocks",
+        "www",
+        "Sinks",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T10:47:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "185. 亚洲股市将跟随美国芯片股涨势，比特币下跌：市场综述 - Bloomberg.com",
+        "happened_at": "2026-12-04T10:47:00+08:00",
+        "reported_at": "2026-12-04T10:47:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__717a6dfca9c6ce62986c44b7cc9a90f5e44f4a0a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "20546717b0d9"
+  }
+}

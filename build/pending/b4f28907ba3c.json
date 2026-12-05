@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "b4f28907ba3c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__4750cefa3a1852f5c419f8bb1588d99b592a8e4e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__4750cefa3a1852f5c419f8bb1588d99b592a8e4e/",
+    "original_link": "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995",
+    "title": "130. GPT-6.2增长放缓之际，OpenAI未能达到第四季度营收目标 - WSJ - Investing.com",
+    "body": "OpenAI falls short of Q4 revenue targets amid GPT-6.2 slowdown- WSJ ( www.investing.com ) 12-04 #Investing.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T10:48:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 10966673875735168994
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "130. GPT-6.2增长放缓之际，OpenAI未能达到第四季度营收目标 - WSJ - Investing.com",
+      "when": "2026-12-04T10:48:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "130. GPT-6.2增长放缓之际，OpenAI未能达到第四季度营收目标 - WSJ - Investing.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "130. GPT-6.2",
+      "keywords": [
+        "GPT",
+        "falls",
+        "revenue",
+        "investing",
+        "OpenAI",
+        "amid",
+        "slowdown",
+        "targets",
+        "Investing",
+        "WSJ",
+        "short",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-04T10:48:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "130. GPT-6.2增长放缓之际，OpenAI未能达到第四季度营收目标 - WSJ - Investing.com",
+        "happened_at": "2026-12-04T10:48:10+08:00",
+        "reported_at": "2026-12-04T10:48:10+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__4750cefa3a1852f5c419f8bb1588d99b592a8e4e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b4f28907ba3c"
+  }
+}

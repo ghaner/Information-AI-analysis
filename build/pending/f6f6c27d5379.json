@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "f6f6c27d5379",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e487d373ad55b8883f2386c9f2a0fba4997f54d6",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e487d373ad55b8883f2386c9f2a0fba4997f54d6/",
+    "original_link": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+    "title": "11. 随着与欧洲的紧张关系加剧，俄罗斯扩大芬兰附近的军事设施 - Defense News",
+    "body": "Russia expands military sites near Finland as tensions with Europe mount ( www.defensenews.com ) 03:04 #Defense News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T03:04:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 14965309484677339000
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 随着与欧洲的紧张关系加剧，俄罗斯扩大芬兰附近的军事设施 - Defense News",
+      "when": "2026-12-05T03:04:15+08:00",
+      "where": [
+        "欧洲",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 随着与欧洲的紧张关系加剧，俄罗斯扩大芬兰附近的军事设施 - Defense News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 随着与欧洲的紧张",
+      "keywords": [
+        "Europe",
+        "expands",
+        "sites",
+        "俄罗斯",
+        "mount",
+        "defensenews",
+        "www",
+        "military",
+        "Finland",
+        "Defense",
+        "near",
+        "with",
+        "News",
+        "tensions",
+        "com",
+        "Russia",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-05T03:04:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 随着与欧洲的紧张关系加剧，俄罗斯扩大芬兰附近的军事设施 - Defense News",
+        "happened_at": "2026-12-05T03:04:15+08:00",
+        "reported_at": "2026-12-05T03:04:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e487d373ad55b8883f2386c9f2a0fba4997f54d6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f6f6c27d5379"
+  }
+}

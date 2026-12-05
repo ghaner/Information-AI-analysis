@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "3cf1b121e052",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__fdfea2af88345f300eeaaa16692af7e2d30b4e7a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__fdfea2af88345f300eeaaa16692af7e2d30b4e7a/",
+    "original_link": "https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425.html",
+    "title": "30. 美国上月就业岗位减少，失业率小幅下降 - Yahoo Finance",
+    "body": "The US lost jobs last month, unemployment ticked down ( finance.yahoo.com ) 12-04 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T21:36:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 11607538405853318164
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "30. 美国上月就业岗位减少，失业率小幅下降 - Yahoo Finance",
+      "when": "2026-12-04T21:36:29+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. 美国上月就业岗位减少，失业率小幅下降 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "30. 美国上月就业岗位",
+      "keywords": [
+        "jobs",
+        "unemployment",
+        "ticked",
+        "yahoo",
+        "lost",
+        "The",
+        "finance",
+        "Yahoo",
+        "Finance",
+        "month",
+        "last",
+        "com",
+        "down",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T21:36:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. 美国上月就业岗位减少，失业率小幅下降 - Yahoo Finance",
+        "happened_at": "2026-12-04T21:36:29+08:00",
+        "reported_at": "2026-12-04T21:36:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__fdfea2af88345f300eeaaa16692af7e2d30b4e7a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3cf1b121e052"
+  }
+}

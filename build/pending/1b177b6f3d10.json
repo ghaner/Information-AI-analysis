@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "1b177b6f3d10",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__cf32edb68231e0823045c2d0717dc0199580ec44",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__cf32edb68231e0823045c2d0717dc0199580ec44/",
+    "original_link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/",
+    "title": "65. OpenAI、Nvidia消息冲击科技股；就业报告令人震惊（实时） - Investor's Business Daily",
+    "body": "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) ( www.investors.com ) 03:15 #Investor's Business Daily",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T03:15:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 5580905101850445803
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "消息冲击科技"
+      ],
+      "what": "65. OpenAI、Nvidia消息冲击科技股；就业报告令人震惊（实时） - Investor's Business Daily",
+      "when": "2026-12-05T03:15:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "65. OpenAI、Nvidia消息冲击科技股；就业报告令人震惊（实时） - Investor's Business Daily",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "消息冲击科技",
+      "keywords": [
+        "Daily",
+        "Investor",
+        "Nvidia",
+        "OpenAI",
+        "Tumble",
+        "Business",
+        "Stuns",
+        "investors",
+        "Report",
+        "Jobs",
+        "消息冲击科技",
+        "News",
+        "Techs",
+        "Live",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-05T03:15:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "65. OpenAI、Nvidia消息冲击科技股；就业报告令人震惊（实时） - Investor's Business Daily",
+        "happened_at": "2026-12-05T03:15:00+08:00",
+        "reported_at": "2026-12-05T03:15:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__cf32edb68231e0823045c2d0717dc0199580ec44/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1b177b6f3d10"
+  }
+}

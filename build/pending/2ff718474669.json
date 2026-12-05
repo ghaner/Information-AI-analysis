@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "2ff718474669",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__10196f4d5359474fef17dbffd1a4afd4bd6e9ea5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__10196f4d5359474fef17dbffd1a4afd4bd6e9ea5/",
+    "original_link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "title": "93. OECD警告称，AI抛售潮可能抑制全球增长，世界经济的“缓冲空间正在变薄” - CNBC",
+    "body": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth ( www.cnbc.com ) 12-04 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T21:57:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 15755410361036284314
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "93. OECD警告称，AI抛售潮可能抑制全球增长，世界经济的“缓冲空间正在变薄” - CNBC",
+      "when": "2026-12-04T21:57:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "缓冲空间正在变薄",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__10196f4d5359474fef17dbffd1a4afd4bd6e9ea5/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "93. OECD警告称，AI抛售潮可能抑制全球增长，世界经济的“缓冲空间正在变薄” - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "93. OECD警告称，",
+      "keywords": [
+        "World",
+        "global",
+        "com",
+        "sell",
+        "hamper",
+        "thin",
+        "wearing",
+        "cnbc",
+        "buffers",
+        "economy",
+        "could",
+        "growth",
+        "off",
+        "warns",
+        "CNBC",
+        "www",
+        "OECD"
+      ],
+      "start_hint": "2026-12-04T21:57:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "93. OECD警告称，AI抛售潮可能抑制全球增长，世界经济的“缓冲空间正在变薄” - CNBC",
+        "happened_at": "2026-12-04T21:57:27+08:00",
+        "reported_at": "2026-12-04T21:57:27+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__10196f4d5359474fef17dbffd1a4afd4bd6e9ea5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2ff718474669"
+  }
+}

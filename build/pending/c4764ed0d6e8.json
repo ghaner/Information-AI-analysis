@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c4764ed0d6e8",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BB%A5%E6%89%80%E8%B0%93%E2%80%9C%E5%86%9B%E6%8F%B4%E2%80%9D%E4%B9%8B%E5%90%8D%E8%A1%8C%E6%89%A9%E5%BC%A0%E4%B9%8B%E5%AE%9E",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BB%A5%E6%89%80%E8%B0%93%E2%80%9C%E5%86%9B%E6%8F%B4%E2%80%9D%E4%B9%8B%E5%90%8D%E8%A1%8C%E6%89%A9%E5%BC%A0%E4%B9%8B%E5%AE%9E",
+    "original_link": "",
+    "title": "日本以所谓“军援”之名行扩张之实",
+    "body": "12月3日，日澳菲三国防长举行视频会谈。同日日本敲定多项“政府安全保障能力强化支援”项目，大幅增加对外军备援助，被指以“军援”之名行军事扩张之实。",
+    "image": "http://t9.baidu.com/it/u=3489833177,919647720&fm=3035&app=3035&f=JPEG?w=900&h=600&s=88008D50D4E75B0934602D65030050B3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "1680675",
+    "simhash": 319691630112738625
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本以所谓“军援”之名行扩张之实",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "政府安全保障能力强化支援",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BB%A5%E6%89%80%E8%B0%93%E2%80%9C%E5%86%9B%E6%8F%B4%E2%80%9D%E4%B9%8B%E5%90%8D%E8%A1%8C%E6%89%A9%E5%BC%A0%E4%B9%8B%E5%AE%9E"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本以所谓“军援”之名行扩张之实",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BB%A5%E6%89%80%E8%B0%93%E2%80%9C%E5%86%9B%E6%8F%B4%E2%80%9D%E4%B9%8B%E5%90%8D%E8%A1%8C%E6%89%A9%E5%BC%A0%E4%B9%8B%E5%AE%9E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本以所谓“军援”之名行",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本以所谓“军援”之名行扩张之实",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BB%A5%E6%89%80%E8%B0%93%E2%80%9C%E5%86%9B%E6%8F%B4%E2%80%9D%E4%B9%8B%E5%90%8D%E8%A1%8C%E6%89%A9%E5%BC%A0%E4%B9%8B%E5%AE%9E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c4764ed0d6e8"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "68f02771d6c8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__a146fd379e7b43707b915a504baa6d8b2fe0ef9c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__a146fd379e7b43707b915a504baa6d8b2fe0ef9c/",
+    "original_link": "https://kdvr.com/news/local/longmont-factory-cannot-keep-up-as-uncrustables-sell-out-across-the-u-s/",
+    "title": "148. 随着 Uncrustables 在美国各地售罄，Longmont 工厂已供不应求 - KDVR",
+    "body": "Longmont factory cannot keep up as Uncrustables sell out across the U.S. ( kdvr.com ) 12-04 #KDVR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T01:11:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 6549391862207529404
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "148. 随着 Uncrustables 在美国各地售罄，Longmont 工厂已供不应求 - KDVR",
+      "when": "2026-12-04T01:11:24+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "148. 随着 Uncrustables 在美国各地售罄，Longmont 工厂已供不应求 - KDVR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://kdvr.com/news/local/longmont-factory-cannot-keep-up-as-uncrustables-sell-out-across-the-u-s/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "148. 随着 Uncr",
+      "keywords": [
+        "sell",
+        "KDVR",
+        "keep",
+        "out",
+        "kdvr",
+        "across",
+        "cannot",
+        "Longmont",
+        "factory",
+        "com",
+        "the",
+        "Uncrustables",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T01:11:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "148. 随着 Uncrustables 在美国各地售罄，Longmont 工厂已供不应求 - KDVR",
+        "happened_at": "2026-12-04T01:11:24+08:00",
+        "reported_at": "2026-12-04T01:11:24+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__a146fd379e7b43707b915a504baa6d8b2fe0ef9c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "68f02771d6c8"
+  }
+}

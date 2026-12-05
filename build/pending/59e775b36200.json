@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "59e775b36200",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__f4a42dd4a233c23d54422d5d3efc252b1815166f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__f4a42dd4a233c23d54422d5d3efc252b1815166f/",
+    "original_link": "https://www.forbes.com/sites/siladityaray/2026/12/04/musk-mocks-senate-grilling-of-jensen-huang-as-nvidia-ceo-draws-some-support-from-tech-leaders/",
+    "title": "164. 马斯克称黄仁勋参议院听证会“作秀”——少数科技界人士为这位英伟达CEO辩护 - Forbes",
+    "body": "Musk Calls Huang Senate Hearing ‘Fake’—As Handful Of Tech Figures Defend Nvidia CEO ( www.forbes.com ) 12-04 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T14:57:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 410181690655444840
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "少数科技"
+      ],
+      "what": "164. 马斯克称黄仁勋参议院听证会“作秀”——少数科技界人士为这位英伟达CEO辩护 - Forbes",
+      "when": "2026-12-04T14:57:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "164. 马斯克称黄仁勋参议院听证会“作秀”——少数科技界人士为这位英伟达CEO辩护 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/04/musk-mocks-senate-grilling-of-jensen-huang-as-nvidia-ceo-draws-some-support-from-tech-leaders/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "少数科技",
+      "keywords": [
+        "Defend",
+        "马斯克",
+        "Hearing",
+        "Huang",
+        "少数科技",
+        "Tech",
+        "Calls",
+        "com",
+        "英伟达",
+        "Senate",
+        "Nvidia",
+        "Fake",
+        "CEO",
+        "www",
+        "Figures",
+        "Handful",
+        "Musk",
+        "Forbes",
+        "forbes"
+      ],
+      "start_hint": "2026-12-04T14:57:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "164. 马斯克称黄仁勋参议院听证会“作秀”——少数科技界人士为这位英伟达CEO辩护 - Forbes",
+        "happened_at": "2026-12-04T14:57:39+08:00",
+        "reported_at": "2026-12-04T14:57:39+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__f4a42dd4a233c23d54422d5d3efc252b1815166f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "59e775b36200"
+  }
+}

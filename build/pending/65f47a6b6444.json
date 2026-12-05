@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "65f47a6b6444",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E6%81%8B%E7%88%B1%E4%B8%89%E5%B9%B4%E5%88%86%E6%89%8B%E8%A2%AB%E2%80%9C%E4%BB%85%E9%80%80%E6%AC%BE%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E6%81%8B%E7%88%B1%E4%B8%89%E5%B9%B4%E5%88%86%E6%89%8B%E8%A2%AB%E2%80%9C%E4%BB%85%E9%80%80%E6%AC%BE%E2%80%9D",
+    "original_link": "",
+    "title": "女孩恋爱三年分手被“仅退款”",
+    "body": "最近，广东女孩小梅恋爱3年分手后遭前男友起诉，被索回2.6万元。男方称微信转账备注“工资缴存”系代管。小梅称两人共同开销及亲密付已超额支出。律师解读，转账备注属重要证据，日常情感赠与无需返还，但附婚姻条件的大额支出法院支持返还。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c84d20a1086c3d572a5e844fb102475e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "7333187",
+    "simhash": 15599824772865216709
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "女孩恋爱三年分手被“仅退款”",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "女孩恋爱三年分手被“仅退款”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E6%81%8B%E7%88%B1%E4%B8%89%E5%B9%B4%E5%88%86%E6%89%8B%E8%A2%AB%E2%80%9C%E4%BB%85%E9%80%80%E6%AC%BE%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "女孩恋爱三年分手被“仅退",
+      "keywords": [],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "女孩恋爱三年分手被“仅退款”",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E6%81%8B%E7%88%B1%E4%B8%89%E5%B9%B4%E5%88%86%E6%89%8B%E8%A2%AB%E2%80%9C%E4%BB%85%E9%80%80%E6%AC%BE%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "65f47a6b6444"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "067a45d95f21",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=VOGUE%E4%B8%80%E6%B3%A2%E6%9C%AA%E5%B9%B3%E4%B8%80%E6%B3%A2%E5%8F%88%E8%B5%B7",
+    "link": "https://www.baidu.com/s?wd=VOGUE%E4%B8%80%E6%B3%A2%E6%9C%AA%E5%B9%B3%E4%B8%80%E6%B3%A2%E5%8F%88%E8%B5%B7",
+    "original_link": "",
+    "title": "VOGUE一波未平一波又起",
+    "body": "12月4日，时尚杂志《VOGUE》一名编辑在回复大学生的求职咨询时，将邮件截图公开发布至社交平台，并配文“扶贫中”，引发网络争议。随后VOGUE又一个编辑聊天记录被曝光，态度很mean很傲慢。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ae1829250d86f411f69250529eec4ade",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "5232730",
+    "simhash": 9904225136187798855
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "一名编辑在回复大学"
+      ],
+      "what": "VOGUE一波未平一波又起",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "VOGUE一波未平一波又起 12月4日，时尚杂志《VOGUE》一名编辑在回复大学生的求职咨询时，将邮件截图公开发布至社交平台，并配文“扶贫中”，引发网络争议"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "VOGUE一波未平一波又起",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=VOGUE%E4%B8%80%E6%B3%A2%E6%9C%AA%E5%B9%B3%E4%B8%80%E6%B3%A2%E5%8F%88%E8%B5%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "一名编辑在回复大学",
+      "keywords": [
+        "VOGUE",
+        "一名编辑在回复大学",
+        "mean"
+      ],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "VOGUE一波未平一波又起",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=VOGUE%E4%B8%80%E6%B3%A2%E6%9C%AA%E5%B9%B3%E4%B8%80%E6%B3%A2%E5%8F%88%E8%B5%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "067a45d95f21"
+  }
+}

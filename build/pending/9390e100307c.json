@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "9390e100307c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__89d19a8601079fe9dd7db5a289d60ab7dcb5040d",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__89d19a8601079fe9dd7db5a289d60ab7dcb5040d/",
+    "original_link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+    "title": "96. 突发前夫及两名前姻亲被判谋杀蔡天凤罪名成立 - South China Morning Post",
+    "body": "Breaking Ex-husband, 2 former in-laws found guilty of murdering Abby Choi ( www.scmp.com ) 12-04 #South China Morning Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T12:04:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 5125141058890732219
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "96. 突发前夫及两名前姻亲被判谋杀蔡天凤罪名成立 - South China Morning Post",
+      "when": "2026-12-04T12:04:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "96. 突发前夫及两名前姻亲被判谋杀蔡天凤罪名成立 - South China Morning Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "96. 突发前夫及两名前",
+      "keywords": [
+        "husband",
+        "murdering",
+        "Breaking",
+        "Choi",
+        "com",
+        "laws",
+        "Morning",
+        "Post",
+        "scmp",
+        "South",
+        "former",
+        "guilty",
+        "Abby",
+        "China",
+        "found",
+        "www"
+      ],
+      "start_hint": "2026-12-04T12:04:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "96. 突发前夫及两名前姻亲被判谋杀蔡天凤罪名成立 - South China Morning Post",
+        "happened_at": "2026-12-04T12:04:23+08:00",
+        "reported_at": "2026-12-04T12:04:23+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__89d19a8601079fe9dd7db5a289d60ab7dcb5040d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9390e100307c"
+  }
+}

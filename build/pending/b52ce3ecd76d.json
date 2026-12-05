@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "b52ce3ecd76d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__781c15e5a115db3fd9d87474a18eda3acecd1d44",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__781c15e5a115db3fd9d87474a18eda3acecd1d44/",
+    "original_link": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
+    "title": "60. 俄罗斯主要核武器研究中心发生爆炸，造成5人死亡，但官员称没有发生辐射泄漏 - AP News",
+    "body": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked ( apnews.com ) 12-04 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T23:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 8075362007329326363
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. 俄罗斯主要核武器研究中心发生爆炸，造成5人死亡，但官员称没有发生辐射泄漏 - AP News",
+      "when": "2026-12-04T23:00:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 俄罗斯主要核武器研究中心发生爆炸，造成5人死亡，但官员称没有发生辐射泄漏 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. 俄罗斯主要核武器",
+      "keywords": [
+        "kills",
+        "俄罗斯",
+        "apnews",
+        "main",
+        "officials",
+        "say",
+        "but",
+        "radiation",
+        "leaked",
+        "arms",
+        "center",
+        "nuclear",
+        "News",
+        "Blast",
+        "research",
+        "com",
+        "Russia"
+      ],
+      "start_hint": "2026-12-04T23:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 俄罗斯主要核武器研究中心发生爆炸，造成5人死亡，但官员称没有发生辐射泄漏 - AP News",
+        "happened_at": "2026-12-04T23:00:00+08:00",
+        "reported_at": "2026-12-04T23:00:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__781c15e5a115db3fd9d87474a18eda3acecd1d44/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b52ce3ecd76d"
+  }
+}

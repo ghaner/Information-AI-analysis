@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "d64856faea1d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__b7925657ca1f2274b3dd7b6eb48ee83a944d7c03",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__b7925657ca1f2274b3dd7b6eb48ee83a944d7c03/",
+    "original_link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+    "title": "78. 俄罗斯飞地加里宁格勒为何再度成为北约紧张焦点 - CNBC",
+    "body": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint ( www.cnbc.com ) 12-04 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T18:57:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 13962099646298056498
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "78. 俄罗斯飞地加里宁格勒为何再度成为北约紧张焦点 - CNBC",
+      "when": "2026-12-04T18:57:47+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "78. 俄罗斯飞地加里宁格勒为何再度成为北约紧张焦点 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "78. 俄罗斯飞地加里宁",
+      "keywords": [
+        "com",
+        "俄罗斯",
+        "cnbc",
+        "Russian",
+        "NATO",
+        "CNBC",
+        "spotlight",
+        "www",
+        "exclave",
+        "Kaliningrad",
+        "flashpoint",
+        "Why",
+        "the",
+        "back"
+      ],
+      "start_hint": "2026-12-04T18:57:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "78. 俄罗斯飞地加里宁格勒为何再度成为北约紧张焦点 - CNBC",
+        "happened_at": "2026-12-04T18:57:47+08:00",
+        "reported_at": "2026-12-04T18:57:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__b7925657ca1f2274b3dd7b6eb48ee83a944d7c03/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d64856faea1d"
+  }
+}

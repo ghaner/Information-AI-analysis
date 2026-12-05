@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "37966c02a94a",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD",
+    "link": "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD",
+    "original_link": "",
+    "title": "福建宁德福鼎隧道火情已扑灭",
+    "body": "2026年12月5日0时许，一辆重型半挂牵引车在沈海高速吉坑隧道内起火产生大量浓烟致人员被困。经搜救，共发现26名人员被困，其中22人确认无生命体征，4人被送医救治。目前火情已扑灭，事故调查等善后工作正有序开展，事故路段暂未恢复通行。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "5995996",
+    "simhash": 10304359793822549516
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "福建宁德福鼎隧道火情已扑灭",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "福建宁德福鼎隧道火情已扑灭",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "福建宁德福鼎隧道火情已扑",
+      "keywords": [],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "福建宁德福鼎隧道火情已扑灭",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "37966c02a94a"
+  }
+}

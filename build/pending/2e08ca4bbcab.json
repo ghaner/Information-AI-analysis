@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "2e08ca4bbcab",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%B7%B2%E4%B8%8B%E8%91%AC+%E5%9C%B0%E7%82%B9%E6%9C%AA%E7%9F%A5",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%B7%B2%E4%B8%8B%E8%91%AC+%E5%9C%B0%E7%82%B9%E6%9C%AA%E7%9F%A5",
+    "original_link": "",
+    "title": "巴菲特已下葬 地点未知",
+    "body": "",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/226c451ca8078a3024827f3fd95dd9c2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "4953984",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "巴菲特已下葬 地点未知",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴菲特已下葬 地点未知",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%B7%B2%E4%B8%8B%E8%91%AC+%E5%9C%B0%E7%82%B9%E6%9C%AA%E7%9F%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴菲特已下葬 地点未知",
+      "keywords": [
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴菲特已下葬 地点未知",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%B7%B2%E4%B8%8B%E8%91%AC+%E5%9C%B0%E7%82%B9%E6%9C%AA%E7%9F%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2e08ca4bbcab"
+  }
+}

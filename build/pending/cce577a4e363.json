@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "cce577a4e363",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__3162de316a3f901d8f80ebd091a02594ae00ad65",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__3162de316a3f901d8f80ebd091a02594ae00ad65/",
+    "original_link": "https://apnews.com/article/trump-warsh-federal-reserve-economy-e6ada1024664f4efe9366444b61c0cac",
+    "title": "177. 特朗普称美联储主席沃什主动联系他，称赞经济增长 - AP News",
+    "body": "Trump says Federal Reserve chair Warsh reached out to praise economic growth ( apnews.com ) 12-04 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T07:00:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 15345196208681566588
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "177. 特朗普称美联储主席沃什主动联系他，称赞经济增长 - AP News",
+      "when": "2026-12-04T07:00:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "177. 特朗普称美联储主席沃什主动联系他，称赞经济增长 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-warsh-federal-reserve-economy-e6ada1024664f4efe9366444b61c0cac"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "177. 特朗普称美联储",
+      "keywords": [
+        "Warsh",
+        "praise",
+        "apnews",
+        "特朗普",
+        "says",
+        "Federal",
+        "out",
+        "economic",
+        "Trump",
+        "chair",
+        "growth",
+        "Reserve",
+        "reached",
+        "美联储",
+        "News",
+        "com"
+      ],
+      "start_hint": "2026-12-04T07:00:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "177. 特朗普称美联储主席沃什主动联系他，称赞经济增长 - AP News",
+        "happened_at": "2026-12-04T07:00:12+08:00",
+        "reported_at": "2026-12-04T07:00:12+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__3162de316a3f901d8f80ebd091a02594ae00ad65/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cce577a4e363"
+  }
+}

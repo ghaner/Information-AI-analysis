@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "34e0676a863d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__0ded7f0c9b0d3a7beaa162c9f115cacbd7135d8c",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__0ded7f0c9b0d3a7beaa162c9f115cacbd7135d8c/",
+    "original_link": "https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/",
+    "title": "31. 俄罗斯称“通话”表明英法领导人想要战争，英法领导人则抨击“虚假信息” - Reuters",
+    "body": "UK and French leaders slam 'disinformation' as Russia says 'call' shows they want war ( www.reuters.com ) 01:18 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T01:18:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 17704836246400032624
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "31. 俄罗斯称“通话”表明英法领导人想要战争，英法领导人则抨击“虚假信息” - Reuters",
+      "when": "2026-12-05T01:18:15+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. 俄罗斯称“通话”表明英法领导人想要战争，英法领导人则抨击“虚假信息” - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "31. 俄罗斯称“通话”",
+      "keywords": [
+        "shows",
+        "French",
+        "war",
+        "Reuters",
+        "want",
+        "俄罗斯",
+        "com",
+        "says",
+        "reuters",
+        "www",
+        "disinformation",
+        "and",
+        "call",
+        "they",
+        "leaders",
+        "slam",
+        "Russia"
+      ],
+      "start_hint": "2026-12-05T01:18:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. 俄罗斯称“通话”表明英法领导人想要战争，英法领导人则抨击“虚假信息” - Reuters",
+        "happened_at": "2026-12-05T01:18:15+08:00",
+        "reported_at": "2026-12-05T01:18:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__0ded7f0c9b0d3a7beaa162c9f115cacbd7135d8c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "34e0676a863d"
+  }
+}

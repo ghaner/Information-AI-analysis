@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "12e4ec9ff56e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E8%A3%81%E7%BC%9D%E5%BA%97%E7%81%AB%E4%BA%86+%E4%BF%AE%E8%A1%A3%E6%9C%8D%E4%B9%9F%E8%A6%81%E6%8E%92%E9%98%9F",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E8%A3%81%E7%BC%9D%E5%BA%97%E7%81%AB%E4%BA%86+%E4%BF%AE%E8%A1%A3%E6%9C%8D%E4%B9%9F%E8%A6%81%E6%8E%92%E9%98%9F",
+    "original_link": "",
+    "title": "河南一裁缝店火了 修衣服也要排队",
+    "body": "近日，河南一老裁缝店因技术好且平价爆火，修衣服需排队。店主表示，目前暂不收新活，先把手上订单赶完，订单已排到10天以后。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/96110c9f87bb26811e5ba2027bf251e5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "7136788",
+    "simhash": 9410272694621063248
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "河南一裁缝店火了 修衣服也要排队",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "河南一裁缝店火了 修衣服也要排队 近日，河南一老裁缝店因技术好且平价爆火，修衣服需排队"
+      ],
+      "how": [
+        "店主表示，目前暂不收新活，先把手上订单赶完，订单已排到10天以后"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "河南一裁缝店火了 修衣服也要排队",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E8%A3%81%E7%BC%9D%E5%BA%97%E7%81%AB%E4%BA%86+%E4%BF%AE%E8%A1%A3%E6%9C%8D%E4%B9%9F%E8%A6%81%E6%8E%92%E9%98%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "河南一裁缝店火了 修衣服",
+      "keywords": [],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "河南一裁缝店火了 修衣服也要排队",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E8%A3%81%E7%BC%9D%E5%BA%97%E7%81%AB%E4%BA%86+%E4%BF%AE%E8%A1%A3%E6%9C%8D%E4%B9%9F%E8%A6%81%E6%8E%92%E9%98%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "12e4ec9ff56e"
+  }
+}

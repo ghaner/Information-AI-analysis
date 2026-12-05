@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "a22fae4901fb",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B2%A1%E6%9C%89%E2%80%9C%E5%8F%8D%E6%97%A5%E6%95%99%E8%82%B2%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B2%A1%E6%9C%89%E2%80%9C%E5%8F%8D%E6%97%A5%E6%95%99%E8%82%B2%E2%80%9D",
+    "original_link": "",
+    "title": "环球时报：中国没有“反日教育”",
+    "body": "12月5日，环球时报发文正告日本右翼：中国只有历史教育，没有“反日教育”。此前，日本右翼及东京都知事借东京地铁推人案大做文章，要求中国中止所谓“反日教育”。文章批评称，这是日右翼篡改历史、逃脱罪责的话术，旨在掩盖其搞反华宣传、煽动排外仇恨并为复活军国主义扫清障碍的真实目的。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0f2fb157630b9e82d6b864dfa595bc84",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "4052477",
+    "simhash": 14252190660767902660
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "环球时报：中国没有“反日教育”",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "中国",
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "环球时报：中国没有“反日教育”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B2%A1%E6%9C%89%E2%80%9C%E5%8F%8D%E6%97%A5%E6%95%99%E8%82%B2%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "环球时报：中国没有“反日",
+      "keywords": [
+        "日本",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "环球时报：中国没有“反日教育”",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B2%A1%E6%9C%89%E2%80%9C%E5%8F%8D%E6%97%A5%E6%95%99%E8%82%B2%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a22fae4901fb"
+  }
+}

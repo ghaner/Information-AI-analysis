@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "bdb6adc227ad",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E5%85%89%E8%BF%9C%EF%BC%9A%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E7%88%86%E5%A4%A7%E5%86%B7",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%85%89%E8%BF%9C%EF%BC%9A%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E7%88%86%E5%A4%A7%E5%86%B7",
+    "original_link": "",
+    "title": "马光远：美国11月非农数据爆大冷",
+    "body": "马光远指出，美国11月非农数据就业人数骤降爆冷，但不影响美联储12月加息。他建议结合通胀态势解读，并提示机构或借此引发风险资产波动。",
+    "image": "http://t15.baidu.com/it/u=3467319108,776951560&fm=225&app=113&f=JPEG?w=1076&h=608&s=9271E920DD918DE91298B5140300D099",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "1209603",
+    "simhash": 11795073908593837879
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马光远：美国11月非农数据爆大冷",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马光远：美国11月非农数据爆大冷",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E5%85%89%E8%BF%9C%EF%BC%9A%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E7%88%86%E5%A4%A7%E5%86%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马光远：美国11月非农数",
+      "keywords": [
+        "美联储",
+        "美国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马光远：美国11月非农数据爆大冷",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%85%89%E8%BF%9C%EF%BC%9A%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E7%88%86%E5%A4%A7%E5%86%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bdb6adc227ad"
+  }
+}

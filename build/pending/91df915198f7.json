@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "91df915198f7",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A711%E6%9C%88%E5%A4%B1%E4%B8%9A%E7%8E%87%E9%99%8D%E8%87%B36.4%25",
+    "link": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A711%E6%9C%88%E5%A4%B1%E4%B8%9A%E7%8E%87%E9%99%8D%E8%87%B36.4%25",
+    "original_link": "",
+    "title": "加拿大11月失业率降至6.4%",
+    "body": "加拿大11月失业率降至6.4%，就业人数增加2.39万人，结束此前连续三个月的负增长态势。",
+    "image": "http://t8.baidu.com/it/u=3698150640,1890553746&fm=3035&app=3035&f=JPEG?w=642&h=372&s=16D7887A4E9138CA5D0FAFEB0300701E",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "600447",
+    "simhash": 14238029426738618221
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "加拿大11月失业率降至6.4%",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "加拿大11月失业率降至6.4%",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A711%E6%9C%88%E5%A4%B1%E4%B8%9A%E7%8E%87%E9%99%8D%E8%87%B36.4%25"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "加拿大11月失业率降至6",
+      "keywords": [],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "加拿大11月失业率降至6.4%",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A711%E6%9C%88%E5%A4%B1%E4%B8%9A%E7%8E%87%E9%99%8D%E8%87%B36.4%25"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "91df915198f7"
+  }
+}

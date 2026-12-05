@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "01b27753aa1b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__71ad82b7cbbe362ff8a22afe21ea09e15764092d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__71ad82b7cbbe362ff8a22afe21ea09e15764092d/",
+    "original_link": "https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-10q-8c94c0fb",
+    "title": "106. 据报道，Nvidia 将推迟提交 10-Q，股价暴跌 - Barron's",
+    "body": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q ( www.barrons.com ) 12-04 #Barron's",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T22:24:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 18091068164093926058
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "106. 据报道，Nvidia 将推迟提交 10-Q，股价暴跌 - Barron's",
+      "when": "2026-12-04T22:24:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "106. 据报道，Nvidia 将推迟提交 10-Q，股价暴跌 - Barron's Nvidia Stock Plummets on Report It Is Delaying Its 10-Q ( www.barrons.com ) 12-04 #Barron's"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "106. 据报道，Nvidia 将推迟提交 10-Q，股价暴跌 - Barron's",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-10q-8c94c0fb"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "106. 据报道，Nvi",
+      "keywords": [
+        "Its",
+        "com",
+        "Nvidia",
+        "Report",
+        "barrons",
+        "Delaying",
+        "Stock",
+        "Plummets",
+        "Barron",
+        "www"
+      ],
+      "start_hint": "2026-12-04T22:24:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "106. 据报道，Nvidia 将推迟提交 10-Q，股价暴跌 - Barron's",
+        "happened_at": "2026-12-04T22:24:00+08:00",
+        "reported_at": "2026-12-04T22:24:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__71ad82b7cbbe362ff8a22afe21ea09e15764092d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "01b27753aa1b"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "9bcb73552be1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A5%B3%E6%80%A7%E7%AD%89%E8%BD%A6%E7%B4%A7%E8%B4%B4%E5%A2%99%E4%B8%8D%E8%AE%A9%E7%AB%99%E8%BA%AB%E5%90%8E",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A5%B3%E6%80%A7%E7%AD%89%E8%BD%A6%E7%B4%A7%E8%B4%B4%E5%A2%99%E4%B8%8D%E8%AE%A9%E7%AB%99%E8%BA%AB%E5%90%8E",
+    "original_link": "",
+    "title": "日本女性等车紧贴墙不让站身后",
+    "body": "当地时间11月30日晚，东京JR马喰町站发生中国籍男子将女大学生推下站台致死事件。受此影响，该站及总武线部分车站女性乘客候车时集体紧贴墙壁。",
+    "image": "http://t13.baidu.com/it/u=2216125646,83272262&fm=225&app=113&f=JPEG?w=1920&h=1080&s=2A826D875E3291C84A09E48303007081",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "264503",
+    "simhash": 14029227454577318417
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "站发生中国籍男子将女大学"
+      ],
+      "what": "日本女性等车紧贴墙不让站身后",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "中国",
+        "日本"
+      ],
+      "why": [
+        "受此影响，该站及总武线部分车站女性乘客候车时集体紧贴墙壁"
+      ],
+      "how": [
+        "日本女性等车紧贴墙不让站身后 当地时间11月30日晚，东京JR马喰町站发生中国籍男子将女大学生推下站台致死事件"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本女性等车紧贴墙不让站身后",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A5%B3%E6%80%A7%E7%AD%89%E8%BD%A6%E7%B4%A7%E8%B4%B4%E5%A2%99%E4%B8%8D%E8%AE%A9%E7%AB%99%E8%BA%AB%E5%90%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "站发生中国籍男子将女大学",
+      "keywords": [
+        "日本",
+        "生中国籍男子将女大学",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本女性等车紧贴墙不让站身后",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A5%B3%E6%80%A7%E7%AD%89%E8%BD%A6%E7%B4%A7%E8%B4%B4%E5%A2%99%E4%B8%8D%E8%AE%A9%E7%AB%99%E8%BA%AB%E5%90%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9bcb73552be1"
+  }
+}

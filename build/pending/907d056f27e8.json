@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "907d056f27e8",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__bd5dc251891b81fc7f0d6fb46c0119926a666c4b",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__bd5dc251891b81fc7f0d6fb46c0119926a666c4b/",
+    "original_link": "https://www.nbcnews.com/world/lebanon/hezbollah-supporters-block-beirut-roads-tension-rises-weapons-case-rcna612889",
+    "title": "6. 紧张局势因武器案件升级，真主党支持者封锁贝鲁特道路 - NBC News",
+    "body": "Hezbollah supporters block Beirut roads as tension rises over weapons case ( www.nbcnews.com ) 05:32 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T05:32:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 8368344143579186825
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 紧张局势因武器案件升级，真主党支持者封锁贝鲁特道路 - NBC News",
+      "when": "2026-12-05T05:32:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "6. 紧张局势因武器案件升级，真主党支持者封锁贝鲁特道路 - NBC News Hezbollah supporters block Beirut roads as tension rises over weapons case ( www.nbcnews.com ) 05:32 #NBC News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 紧张局势因武器案件升级，真主党支持者封锁贝鲁特道路 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/lebanon/hezbollah-supporters-block-beirut-roads-tension-rises-weapons-case-rcna612889"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 紧张局势因武器案件",
+      "keywords": [
+        "Hezbollah",
+        "weapons",
+        "NBC",
+        "rises",
+        "case",
+        "nbcnews",
+        "roads",
+        "supporters",
+        "tension",
+        "News",
+        "Beirut",
+        "block",
+        "com",
+        "www",
+        "over"
+      ],
+      "start_hint": "2026-12-05T05:32:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 紧张局势因武器案件升级，真主党支持者封锁贝鲁特道路 - NBC News",
+        "happened_at": "2026-12-05T05:32:01+08:00",
+        "reported_at": "2026-12-05T05:32:01+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__bd5dc251891b81fc7f0d6fb46c0119926a666c4b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "907d056f27e8"
+  }
+}

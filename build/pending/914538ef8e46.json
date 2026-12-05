@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "914538ef8e46",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__b2550a505298478120300da4c08455f74168784a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__b2550a505298478120300da4c08455f74168784a/",
+    "original_link": "https://www.forbes.com/sites/mattdurot/2026/12/04/anthropic-cfo-krishna-rao-just-became-a-billionaire-as-stock-hit-all-time-high/",
+    "title": "53. 股价飙升至历史新高，Anthropic诞生第九位亿万富翁 - Forbes",
+    "body": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High ( www.forbes.com ) 12-04 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T23:34:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 15281030822322423603
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "53. 股价飙升至历史新高，Anthropic诞生第九位亿万富翁 - Forbes",
+      "when": "2026-12-04T23:34:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "53. 股价飙升至历史新高，Anthropic诞生第九位亿万富翁 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/mattdurot/2026/12/04/anthropic-cfo-krishna-rao-just-became-a-billionaire-as-stock-hit-all-time-high/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "53. 股价飙升至历史新",
+      "keywords": [
+        "Its",
+        "Surge",
+        "Anthropic",
+        "forbes",
+        "Billionaire",
+        "Shares",
+        "www",
+        "Mints",
+        "Forbes",
+        "All",
+        "High",
+        "com",
+        "Time",
+        "Ninth"
+      ],
+      "start_hint": "2026-12-04T23:34:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "53. 股价飙升至历史新高，Anthropic诞生第九位亿万富翁 - Forbes",
+        "happened_at": "2026-12-04T23:34:39+08:00",
+        "reported_at": "2026-12-04T23:34:39+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__b2550a505298478120300da4c08455f74168784a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "914538ef8e46"
+  }
+}

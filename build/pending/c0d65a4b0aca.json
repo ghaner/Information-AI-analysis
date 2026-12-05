@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "c0d65a4b0aca",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__89765f0b7b1b6a5d6ea6c8f8d37cdbd05e833ba3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__89765f0b7b1b6a5d6ea6c8f8d37cdbd05e833ba3/",
+    "original_link": "https://nypost.com/2026/12/04/us-news/cpuc-approves-sdge-electricity-and-gas-rate-hikes-starting-jan-1/",
+    "title": "5. 加州一座城市不顾抗议上调电价：“不管怎样都得被迫支付这个价格” - New York Post",
+    "body": "California city hikes electric rates despite protests: ‘Forced to pay this price no matter what’ ( nypost.com ) 08:04 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T08:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 6976850111601071402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 加州一座城市不顾抗议上调电价：“不管怎样都得被迫支付这个价格” - New York Post",
+      "when": "2026-12-05T08:04:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "不管怎样都得被迫支付这个价格",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__89765f0b7b1b6a5d6ea6c8f8d37cdbd05e833ba3/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 加州一座城市不顾抗议上调电价：“不管怎样都得被迫支付这个价格” - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/04/us-news/cpuc-approves-sdge-electricity-and-gas-rate-hikes-starting-jan-1/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 加州一座城市不顾抗",
+      "keywords": [
+        "despite",
+        "Forced",
+        "New",
+        "matter",
+        "nypost",
+        "rates",
+        "what",
+        "city",
+        "Post",
+        "York",
+        "this",
+        "price",
+        "hikes",
+        "electric",
+        "protests",
+        "pay",
+        "California",
+        "com"
+      ],
+      "start_hint": "2026-12-05T08:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 加州一座城市不顾抗议上调电价：“不管怎样都得被迫支付这个价格” - New York Post",
+        "happened_at": "2026-12-05T08:04:00+08:00",
+        "reported_at": "2026-12-05T08:04:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__89765f0b7b1b6a5d6ea6c8f8d37cdbd05e833ba3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c0d65a4b0aca"
+  }
+}

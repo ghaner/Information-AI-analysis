@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "98f997bdf69c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__753584f06784f5ae741ca2ccc1a9170e9385d85e",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__753584f06784f5ae741ca2ccc1a9170e9385d85e/",
+    "original_link": "https://www.bbc.com/news/live/cmqx52y077r2t",
+    "title": "55. Benjamin Day因以《Dexter》式手法谋杀Maria Saceanu被判处25年监禁 - BBC",
+    "body": "Benjamin Day sentenced to 25 years for murdering Maria Saceanu in Dexter-style attack ( www.bbc.com ) 12-04 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T23:06:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 16608727510097805794
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "55. Benjamin Day因以《Dexter》式手法谋杀Maria Saceanu被判处25年监禁 - BBC",
+      "when": "2026-12-04T23:06:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "55. Benjamin Day因以《Dexter》式手法谋杀Maria Saceanu被判处25年监禁 - BBC Benjamin Day sentenced to 25 years for murdering Maria Saceanu in Dexter-style attack ( www.bbc.com ) 12-04 #BBC"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "55. Benjamin Day因以《Dexter》式手法谋杀Maria Saceanu被判处25年监禁 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/live/cmqx52y077r2t"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "55. Benjamin",
+      "keywords": [
+        "murdering",
+        "for",
+        "Day",
+        "BBC",
+        "Maria",
+        "attack",
+        "www",
+        "bbc",
+        "Saceanu",
+        "Benjamin",
+        "Dexter",
+        "style",
+        "com",
+        "years",
+        "sentenced"
+      ],
+      "start_hint": "2026-12-04T23:06:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "55. Benjamin Day因以《Dexter》式手法谋杀Maria Saceanu被判处25年监禁 - BBC",
+        "happened_at": "2026-12-04T23:06:46+08:00",
+        "reported_at": "2026-12-04T23:06:46+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__753584f06784f5ae741ca2ccc1a9170e9385d85e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "98f997bdf69c"
+  }
+}

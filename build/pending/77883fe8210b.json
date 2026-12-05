@@ -1,0 +1,133 @@
+{
+  "article": {
+    "id": "77883fe8210b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__f47e724b9f1e24be745fe8359c63d06b01c5c5aa",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__f47e724b9f1e24be745fe8359c63d06b01c5c5aa/",
+    "original_link": "https://meduza.io/en/feature/2026/12/04/a-fake-transcript-had-macron-and-burnham-plotting-to-blockade-kaliningrad-and-crimea-now-russian-state-tv-is-threatening-france-and-britain-with-nuclear-annihilation",
+    "title": "29. 一份伪造的文字记录称，马克龙和伯纳姆密谋封锁加里宁格勒和克里米亚。如今，俄罗斯国家电视台威胁要用核武器彻底摧毁法国和英国。 - Meduza",
+    "body": "A fake transcript had Macron and Burnham plotting to blockade Kaliningrad and Crimea. Now Russian state TV is threatening France and Britain with nuclear annihilation. ( meduza.io ) 12-04 #Meduza",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T16:05:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 16850905764950218272
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "29. 一份伪造的文字记录称，马克龙和伯纳姆密谋封锁加里宁格勒和克里米亚。如今，俄罗斯国家电视台威胁要用核武器彻底摧毁法国和英国。 - Meduza",
+      "when": "2026-12-04T16:05:00+08:00",
+      "where": [
+        "俄罗斯",
+        "英国",
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "29. 一份伪造的文字记录称，马克龙和伯纳姆密谋封锁加里宁格勒和克里米亚。如今，俄罗斯国家电视台威胁要用核武器彻底摧毁法国和英国。 - Meduza",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯",
+        "英国",
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://meduza.io/en/feature/2026/12/04/a-fake-transcript-had-macron-and-burnham-plotting-to-blockade-kaliningrad-and-crimea-now-russian-state-tv-is-threatening-france-and-britain-with-nuclear-annihilation"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "29. 一份伪造的文字记",
+      "keywords": [
+        "had",
+        "plotting",
+        "Burnham",
+        "and",
+        "nuclear",
+        "fake",
+        "Britain",
+        "Kaliningrad",
+        "英国",
+        "Macron",
+        "法国",
+        "with",
+        "Meduza",
+        "俄罗斯",
+        "Russian",
+        "annihilation",
+        "Now",
+        "state",
+        "transcript",
+        "Crimea",
+        "blockade",
+        "France",
+        "threatening",
+        "meduza"
+      ],
+      "start_hint": "2026-12-04T16:05:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "29. 一份伪造的文字记录称，马克龙和伯纳姆密谋封锁加里宁格勒和克里米亚。如今，俄罗斯国家电视台威胁要用核武器彻底摧毁法国和英国。 - Meduza",
+        "happened_at": "2026-12-04T16:05:00+08:00",
+        "reported_at": "2026-12-04T16:05:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__f47e724b9f1e24be745fe8359c63d06b01c5c5aa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "77883fe8210b"
+  }
+}

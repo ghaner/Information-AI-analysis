@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "9c6832f2b735",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__704eaf1a5e288c4c033380bd545206a442159456",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__704eaf1a5e288c4c033380bd545206a442159456/",
+    "original_link": "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d",
+    "title": "88. 一名美国将军称，500名士兵可能在60天内部署到加沙，其他中东新闻 - AP News",
+    "body": "A US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news ( apnews.com ) 12-04 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T05:24:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 15307832979922560687
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "88. 一名美国将军称，500名士兵可能在60天内部署到加沙，其他中东新闻 - AP News",
+      "when": "2026-12-04T05:24:00+08:00",
+      "where": [
+        "美国",
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "88. 一名美国将军称，500名士兵可能在60天内部署到加沙，其他中东新闻 - AP News A US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news ( apnews.com ) 12-04 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "88. 一名美国将军称，500名士兵可能在60天内部署到加沙，其他中东新闻 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "88. 一名美国将军称，",
+      "keywords": [
+        "Gaza",
+        "news",
+        "apnews",
+        "says",
+        "other",
+        "general",
+        "Mideast",
+        "could",
+        "and",
+        "deploy",
+        "within",
+        "troops",
+        "News",
+        "com",
+        "days",
+        "美国",
+        "中东"
+      ],
+      "start_hint": "2026-12-04T05:24:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "88. 一名美国将军称，500名士兵可能在60天内部署到加沙，其他中东新闻 - AP News",
+        "happened_at": "2026-12-04T05:24:00+08:00",
+        "reported_at": "2026-12-04T05:24:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__704eaf1a5e288c4c033380bd545206a442159456/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9c6832f2b735"
+  }
+}

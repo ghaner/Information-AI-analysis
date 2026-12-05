@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "420c72786c0e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E8%AF%81%E5%AE%9E%E5%9D%A0%E6%AF%81F-16%E6%88%98%E6%9C%BA%E9%A3%9E%E8%A1%8C%E5%91%98%E8%8E%B7%E6%95%91",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E8%AF%81%E5%AE%9E%E5%9D%A0%E6%AF%81F-16%E6%88%98%E6%9C%BA%E9%A3%9E%E8%A1%8C%E5%91%98%E8%8E%B7%E6%95%91",
+    "original_link": "",
+    "title": "美军证实坠毁F-16战机飞行员获救",
+    "body": "当地时间12月4日，美军F-16在霍尔木兹海峡坠毁，飞行员被无人艇救起。美国总统特朗普证实人员获救且状态良好，原因正调查中。",
+    "image": "http://t15.baidu.com/it/u=4192221527,770734173&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F746F4A6E4D005EB4C90300E0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "1849995",
+    "simhash": 5772566475955538176
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美军证实坠毁F-16战机飞行员获救",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "美国总统特朗普证实人员获救且状态良好，原因正调查中"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美军证实坠毁F-16战机飞行员获救",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E8%AF%81%E5%AE%9E%E5%9D%A0%E6%AF%81F-16%E6%88%98%E6%9C%BA%E9%A3%9E%E8%A1%8C%E5%91%98%E8%8E%B7%E6%95%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美军证实坠毁F-16战机",
+      "keywords": [
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美军证实坠毁F-16战机飞行员获救",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E8%AF%81%E5%AE%9E%E5%9D%A0%E6%AF%81F-16%E6%88%98%E6%9C%BA%E9%A3%9E%E8%A1%8C%E5%91%98%E8%8E%B7%E6%95%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "420c72786c0e"
+  }
+}

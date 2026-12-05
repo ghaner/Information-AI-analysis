@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "51e7567438d1",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=183%E8%88%B0%E4%BA%AE%E7%9B%B8+%E7%8E%B0%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BB%AC+%E2%80%9C%E5%93%87%E5%A3%B0%E4%B8%80%E7%89%87%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=183%E8%88%B0%E4%BA%AE%E7%9B%B8+%E7%8E%B0%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BB%AC+%E2%80%9C%E5%93%87%E5%A3%B0%E4%B8%80%E7%89%87%E2%80%9D",
+    "original_link": "",
+    "title": "183舰亮相 现场记者们 “哇声一片”",
+    "body": "12月5日上午，海军舷号183的055型导弹驱逐舰，靠泊珠海高栏港，正式亮相本届中国航展，开展舰艇开放活动，现场记者们 “哇声一片”！",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e5e2d4bd4aabf135830fc72e43107f50",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "4253112",
+    "simhash": 3228377438741539718
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "183舰亮相 现场记者们 “哇声一片”",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "183舰亮相 现场记者们 “哇声一片”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=183%E8%88%B0%E4%BA%AE%E7%9B%B8+%E7%8E%B0%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BB%AC+%E2%80%9C%E5%93%87%E5%A3%B0%E4%B8%80%E7%89%87%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "183舰亮相 现场记者们",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "183舰亮相 现场记者们 “哇声一片”",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=183%E8%88%B0%E4%BA%AE%E7%9B%B8+%E7%8E%B0%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BB%AC+%E2%80%9C%E5%93%87%E5%A3%B0%E4%B8%80%E7%89%87%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "51e7567438d1"
+  }
+}

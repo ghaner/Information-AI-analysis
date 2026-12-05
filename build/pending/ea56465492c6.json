@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "ea56465492c6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__0e8759300aa8b9e3e2c7df97bea9911aaff2513b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__0e8759300aa8b9e3e2c7df97bea9911aaff2513b/",
+    "original_link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "title": "14. 由于人人都渴望芯片，TSMC为亚利桑那工厂追加1000亿美元 - TechCrunch",
+    "body": "TSMC adds 100B to Arizona factory because everyone is thirsty for chips ( techcrunch.com ) 06:07 #TechCrunch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T06:07:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 2559869457316908574
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 由于人人都渴望芯片，TSMC为亚利桑那工厂追加1000亿美元 - TechCrunch",
+      "when": "2026-12-05T06:07:35+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "14. 由于人人都渴望芯片，TSMC为亚利桑那工厂追加1000亿美元 - TechCrunch TSMC adds 100B to Arizona factory because everyone is thirsty for chips ( techcrunch.com ) 06:07 #TechCrunch"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 由于人人都渴望芯片，TSMC为亚利桑那工厂追加1000亿美元 - TechCrunch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 由于人人都渴望芯",
+      "keywords": [
+        "com",
+        "everyone",
+        "for",
+        "chips",
+        "techcrunch",
+        "thirsty",
+        "TechCrunch",
+        "adds",
+        "because",
+        "TSMC",
+        "factory",
+        "Arizona"
+      ],
+      "start_hint": "2026-12-05T06:07:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 由于人人都渴望芯片，TSMC为亚利桑那工厂追加1000亿美元 - TechCrunch",
+        "happened_at": "2026-12-05T06:07:35+08:00",
+        "reported_at": "2026-12-05T06:07:35+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__0e8759300aa8b9e3e2c7df97bea9911aaff2513b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ea56465492c6"
+  }
+}

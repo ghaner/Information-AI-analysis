@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "aeac1c2c5e86",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__92acf9a9df5a9703f5e78432af8c469c40ac2201",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__92acf9a9df5a9703f5e78432af8c469c40ac2201/",
+    "original_link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+    "title": "118. 特朗普称他在黄的证词中“没看到任何犯罪行为”，希望国会结束听证会 - CNBC",
+    "body": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings ( www.cnbc.com ) 12-04 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T21:37:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 15123702344866048878
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "118. 特朗普称他在黄的证词中“没看到任何犯罪行为”，希望国会结束听证会 - CNBC",
+      "when": "2026-12-04T21:37:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "没看到任何犯罪行为",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__92acf9a9df5a9703f5e78432af8c469c40ac2201/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "118. 特朗普称他在黄的证词中“没看到任何犯罪行为”，希望国会结束听证会 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "118. 特朗普称他在黄",
+      "keywords": [
+        "criminal",
+        "Huang",
+        "com",
+        "特朗普",
+        "says",
+        "cnbc",
+        "nothing",
+        "wants",
+        "Congress",
+        "wrap",
+        "saw",
+        "testimony",
+        "Trump",
+        "hearings",
+        "CNBC",
+        "www"
+      ],
+      "start_hint": "2026-12-04T21:37:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "118. 特朗普称他在黄的证词中“没看到任何犯罪行为”，希望国会结束听证会 - CNBC",
+        "happened_at": "2026-12-04T21:37:06+08:00",
+        "reported_at": "2026-12-04T21:37:06+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__92acf9a9df5a9703f5e78432af8c469c40ac2201/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aeac1c2c5e86"
+  }
+}

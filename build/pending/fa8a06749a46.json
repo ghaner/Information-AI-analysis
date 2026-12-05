@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "fa8a06749a46",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__735f90e618f514d5a0bd03579a78ba690437265c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__735f90e618f514d5a0bd03579a78ba690437265c/",
+    "original_link": "https://www.pbs.org/newshour/economy/there-are-now-more-than-3000-billionaires-around-the-world-as-their-combined-wealth-hits-nearly-20-trillion",
+    "title": "147. 如今，全球亿万富翁人数已超过3,000人，他们的总财富接近20万亿美元 - PBS",
+    "body": "There are now more than 3,000 billionaires around the world, as their combined wealth hits nearly 20 trillion ( www.pbs.org ) 12-04 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T04:27:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 15925880599293335460
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "147. 如今，全球亿万富翁人数已超过3,000人，他们的总财富接近20万亿美元 - PBS",
+      "when": "2026-12-04T04:27:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "147. 如今，全球亿万富翁人数已超过3,000人，他们的总财富接近20万亿美元 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/economy/there-are-now-more-than-3000-billionaires-around-the-world-as-their-combined-wealth-hits-nearly-20-trillion"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "147. 如今，全球亿万",
+      "keywords": [
+        "more",
+        "around",
+        "nearly",
+        "combined",
+        "hits",
+        "the",
+        "billionaires",
+        "than",
+        "their",
+        "org",
+        "world",
+        "www",
+        "trillion",
+        "are",
+        "There",
+        "pbs",
+        "wealth",
+        "now",
+        "PBS"
+      ],
+      "start_hint": "2026-12-04T04:27:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "147. 如今，全球亿万富翁人数已超过3,000人，他们的总财富接近20万亿美元 - PBS",
+        "happened_at": "2026-12-04T04:27:46+08:00",
+        "reported_at": "2026-12-04T04:27:46+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__735f90e618f514d5a0bd03579a78ba690437265c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa8a06749a46"
+  }
+}

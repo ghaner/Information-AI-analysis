@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "4e5bef581163",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__59a0f37314b532fd0b9c779d909e5bddfd30929a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__59a0f37314b532fd0b9c779d909e5bddfd30929a/",
+    "original_link": "https://www.bbc.com/news/articles/cqgm340l8x41o",
+    "title": "36. 对人工智能的持续担忧拖累 Nvidia 股价大跌，美国市场走低 - BBC",
+    "body": "Nvidia shares tumble and US markets slide on ongoing AI concerns ( www.bbc.com ) 01:01 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T01:01:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 5744942212756768688
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "36. 对人工智能的持续担忧拖累 Nvidia 股价大跌，美国市场走低 - BBC",
+      "when": "2026-12-05T01:01:21+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "36. 对人工智能的持续担忧拖累 Nvidia 股价大跌，美国市场走低 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/cqgm340l8x41o"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "36. 对人工智能的持续",
+      "keywords": [
+        "tumble",
+        "slide",
+        "Nvidia",
+        "shares",
+        "BBC",
+        "concerns",
+        "bbc",
+        "and",
+        "ongoing",
+        "markets",
+        "com",
+        "www",
+        "美国"
+      ],
+      "start_hint": "2026-12-05T01:01:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "36. 对人工智能的持续担忧拖累 Nvidia 股价大跌，美国市场走低 - BBC",
+        "happened_at": "2026-12-05T01:01:21+08:00",
+        "reported_at": "2026-12-05T01:01:21+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__59a0f37314b532fd0b9c779d909e5bddfd30929a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4e5bef581163"
+  }
+}

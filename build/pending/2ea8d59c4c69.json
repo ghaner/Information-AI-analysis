@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "2ea8d59c4c69",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__b5e613758b92e4d5f8895ef383b28d64ebf62888",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__b5e613758b92e4d5f8895ef383b28d64ebf62888/",
+    "original_link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+    "title": "12. Huang的通话记录显示，Nvidia首席执行官不了解公司关键细节，也不确定Megaspeed为何被列入黑名单 - CNBC",
+    "body": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted ( www.cnbc.com ) 11:02 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T11:02:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 12803737399257594857
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "首席执行官不了解公司"
+      ],
+      "what": "12. Huang的通话记录显示，Nvidia首席执行官不了解公司关键细节，也不确定Megaspeed为何被列入黑名单 - CNBC",
+      "when": "2026-12-05T11:02:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. Huang的通话记录显示，Nvidia首席执行官不了解公司关键细节，也不确定Megaspeed为何被列入黑名单 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "首席执行官不了解公司",
+      "keywords": [
+        "cnbc",
+        "CNBC",
+        "首席执行官不了解公司",
+        "Huang",
+        "unsure",
+        "key",
+        "unaware",
+        "com",
+        "transcript",
+        "Nvidia",
+        "company",
+        "CEO",
+        "Megaspeed",
+        "shows",
+        "www",
+        "blacklisted",
+        "why",
+        "details",
+        "was"
+      ],
+      "start_hint": "2026-12-05T11:02:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. Huang的通话记录显示，Nvidia首席执行官不了解公司关键细节，也不确定Megaspeed为何被列入黑名单 - CNBC",
+        "happened_at": "2026-12-05T11:02:00+08:00",
+        "reported_at": "2026-12-05T11:02:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__b5e613758b92e4d5f8895ef383b28d64ebf62888/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2ea8d59c4c69"
+  }
+}

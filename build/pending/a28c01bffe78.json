@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "a28c01bffe78",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E6%9C%88%E7%90%83%E8%BD%A6%E8%BD%A6%E8%BD%AE%E5%A4%B1%E7%AA%83",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%9C%88%E7%90%83%E8%BD%A6%E8%BD%A6%E8%BD%AE%E5%A4%B1%E7%AA%83",
+    "original_link": "",
+    "title": "美月球车车轮失窃",
+    "body": "据美国检方3日消息，美航空航天局一前承包商承认盗窃政府财产罪。此前，他于2025年6月试图以2000美元在网上出售该机构月球车车轮，被员工发现报告。被盗车轮价值超4万美元，他最高面临10年监禁及25万美元罚款，定于2027年2月量刑。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a7f1472d70fd666e32ac909f0fe02339",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "3738718",
+    "simhash": 894387959770437710
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "局一前承包商承认盗窃政府"
+      ],
+      "what": "美月球车车轮失窃",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美月球车车轮失窃",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E6%9C%88%E7%90%83%E8%BD%A6%E8%BD%A6%E8%BD%AE%E5%A4%B1%E7%AA%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "局一前承包商承认盗窃政府",
+      "keywords": [
+        "前承包商承认盗窃政府",
+        "美国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美月球车车轮失窃",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%9C%88%E7%90%83%E8%BD%A6%E8%BD%A6%E8%BD%AE%E5%A4%B1%E7%AA%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a28c01bffe78"
+  }
+}

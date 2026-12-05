@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "d63948f38b91",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__b0bd1d9e34eaa2fd643ef1458e0c0f27ffc5d217",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__b0bd1d9e34eaa2fd643ef1458e0c0f27ffc5d217/",
+    "original_link": "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html",
+    "title": "159. 科技股上涨带动亚洲股市走高，比特币因加密担忧继续下跌 - Yahoo Finance",
+    "body": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear ( finance.yahoo.com ) 12-04 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T14:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 16531352651268389940
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "159. 科技股上涨带动亚洲股市走高，比特币因加密担忧继续下跌 - Yahoo Finance",
+      "when": "2026-12-04T14:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "159. 科技股上涨带动亚洲股市走高，比特币因加密担忧继续下跌 - Yahoo Finance Asian shares rise on tech rally, bitcoin extends fall on encryption fear ( finance.yahoo.com ) 12-04 #Yahoo Finance"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "159. 科技股上涨带动亚洲股市走高，比特币因加密担忧继续下跌 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "159. 科技股上涨带动",
+      "keywords": [
+        "rise",
+        "Asian",
+        "fall",
+        "rally",
+        "shares",
+        "yahoo",
+        "fear",
+        "finance",
+        "Yahoo",
+        "Finance",
+        "bitcoin",
+        "extends",
+        "tech",
+        "com",
+        "encryption"
+      ],
+      "start_hint": "2026-12-04T14:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "159. 科技股上涨带动亚洲股市走高，比特币因加密担忧继续下跌 - Yahoo Finance",
+        "happened_at": "2026-12-04T14:00:00+08:00",
+        "reported_at": "2026-12-04T14:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__b0bd1d9e34eaa2fd643ef1458e0c0f27ffc5d217/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d63948f38b91"
+  }
+}

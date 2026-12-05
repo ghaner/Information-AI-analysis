@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "a4c186a98d16",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__e04278ce776af207395b35d5de6474b37cf31bdd",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__e04278ce776af207395b35d5de6474b37cf31bdd/",
+    "original_link": "https://www.fool.com/investing/2026/12/04/jensen-huang-credibility-problem-could-weigh-on-nvidia-stock/",
+    "title": "70. 黄仁勋的信誉问题可能拖累英伟达股价。 - The Motley Fool",
+    "body": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. ( www.fool.com ) 12-04 #The Motley Fool",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T23:01:11+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 3541195023211185962
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "70. 黄仁勋的信誉问题可能拖累英伟达股价。 - The Motley Fool",
+      "when": "2026-12-04T23:01:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "70. 黄仁勋的信誉问题可能拖累英伟达股价。 - The Motley Fool",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.fool.com/investing/2026/12/04/jensen-huang-credibility-problem-could-weigh-on-nvidia-stock/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "70. 黄仁勋的信誉问题",
+      "keywords": [
+        "英伟达",
+        "Fool",
+        "Huang",
+        "Nvidia",
+        "Jensen",
+        "fool",
+        "www",
+        "The",
+        "Motley",
+        "Problem",
+        "Weigh",
+        "Stock",
+        "Could",
+        "com",
+        "Credibility"
+      ],
+      "start_hint": "2026-12-04T23:01:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 黄仁勋的信誉问题可能拖累英伟达股价。 - The Motley Fool",
+        "happened_at": "2026-12-04T23:01:11+08:00",
+        "reported_at": "2026-12-04T23:01:11+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__e04278ce776af207395b35d5de6474b37cf31bdd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a4c186a98d16"
+  }
+}

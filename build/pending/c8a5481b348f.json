@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "c8a5481b348f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__266b85255d070bda7ce41254ee4c1785ed4a6dd5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__266b85255d070bda7ce41254ee4c1785ed4a6dd5/",
+    "original_link": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/",
+    "title": "109. 美国芯片新限制促使银行加强对亚洲人工智能数据中心融资的审查 - Reuters",
+    "body": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing ( www.reuters.com ) 12-04 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T18:41:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 16255238905252174962
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国芯片新限制促使银行"
+      ],
+      "what": "109. 美国芯片新限制促使银行加强对亚洲人工智能数据中心融资的审查 - Reuters",
+      "when": "2026-12-04T18:41:01+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "109. 美国芯片新限制促使银行加强对亚洲人工智能数据中心融资的审查 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国芯片新限制促使银行",
+      "keywords": [
+        "prompt",
+        "New",
+        "Reuters",
+        "scrutiny",
+        "Asia",
+        "国芯片新限制促使银行",
+        "reuters",
+        "data",
+        "www",
+        "bank",
+        "centre",
+        "financing",
+        "curbs",
+        "tighter",
+        "com",
+        "chip",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T18:41:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "109. 美国芯片新限制促使银行加强对亚洲人工智能数据中心融资的审查 - Reuters",
+        "happened_at": "2026-12-04T18:41:01+08:00",
+        "reported_at": "2026-12-04T18:41:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__266b85255d070bda7ce41254ee4c1785ed4a6dd5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c8a5481b348f"
+  }
+}

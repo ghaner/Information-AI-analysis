@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "a0b7ee262540",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__7168ea93482e9b3bdd71a6f2c9a3bf6662442bfa",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__7168ea93482e9b3bdd71a6f2c9a3bf6662442bfa/",
+    "original_link": "https://www.foxnews.com/travel/crocodile-attacks-tourist-near-popular-oceanfront-resort-crowd-hurls-chairs",
+    "title": "14. 鳄鱼在热门海滨度假村附近袭击游客，人群向其投掷椅子 - Fox News",
+    "body": "Crocodile attacks tourist near popular oceanfront resort as crowd hurls chairs ( www.foxnews.com ) 04:08 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T04:08:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 15980625869976587407
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 鳄鱼在热门海滨度假村附近袭击游客，人群向其投掷椅子 - Fox News",
+      "when": "2026-12-05T04:08:25+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 鳄鱼在热门海滨度假村附近袭击游客，人群向其投掷椅子 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/travel/crocodile-attacks-tourist-near-popular-oceanfront-resort-crowd-hurls-chairs"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 鳄鱼在热门海滨度",
+      "keywords": [
+        "Crocodile",
+        "Fox",
+        "chairs",
+        "com",
+        "tourist",
+        "oceanfront",
+        "foxnews",
+        "www",
+        "attacks",
+        "near",
+        "crowd",
+        "News",
+        "popular",
+        "hurls",
+        "resort"
+      ],
+      "start_hint": "2026-12-05T04:08:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 鳄鱼在热门海滨度假村附近袭击游客，人群向其投掷椅子 - Fox News",
+        "happened_at": "2026-12-05T04:08:25+08:00",
+        "reported_at": "2026-12-05T04:08:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__7168ea93482e9b3bdd71a6f2c9a3bf6662442bfa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a0b7ee262540"
+  }
+}

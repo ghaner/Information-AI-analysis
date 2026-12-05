@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "d6c722c2b4fa",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%88%98%E5%86%B2%E5%B0%B1%E3%80%8AVOGUE%E3%80%8B%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89",
+    "link": "https://www.baidu.com/s?wd=%E5%88%98%E5%86%B2%E5%B0%B1%E3%80%8AVOGUE%E3%80%8B%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89",
+    "original_link": "",
+    "title": "刘冲就《VOGUE》编辑挂人事件道歉",
+    "body": "12月5日，《VOGUE》中国版主编刘冲发文，就旗下编辑将一名大三学生的求职邮件公开挂网、并配文“扶贫中”引众怒一事道歉，称将严肃处理相关问题、整改团队管理，并邀请涉事学生前来实习，涉事编辑也已道歉。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5925280ff2b667f1d536477d1c502dbe",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "6659556",
+    "simhash": 17308147162691257541
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "刘冲就《VOGUE》编辑挂人事件道歉",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "刘冲就《VOGUE》编辑挂人事件道歉 12月5日，《VOGUE》中国版主编刘冲发文，就旗下编辑将一名大三学生的求职邮件公开挂网、并配文“扶贫中”引众怒一事道歉，称将严肃处理相关问题、整改团队管理，并邀请涉事学生前来实习，涉事编辑也已道歉"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "刘冲就《VOGUE》编辑挂人事件道歉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%88%98%E5%86%B2%E5%B0%B1%E3%80%8AVOGUE%E3%80%8B%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "刘冲就《VOGUE》编辑",
+      "keywords": [
+        "VOGUE",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "刘冲就《VOGUE》编辑挂人事件道歉",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%88%98%E5%86%B2%E5%B0%B1%E3%80%8AVOGUE%E3%80%8B%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d6c722c2b4fa"
+  }
+}

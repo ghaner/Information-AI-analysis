@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "645d2620ddb6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__175d8a298b4044abeb56817f7736c9e0e3da3c69",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__175d8a298b4044abeb56817f7736c9e0e3da3c69/",
+    "original_link": "https://www.benzinga.com/markets/tech/26/12/63861175/mike-pence-jensen-huang-nvidia-polymarket",
+    "title": "169. 迈克·彭斯称英伟达首席执行官黄仁勋复职后“早该继续离开”，加密货币投注者A - Benzinga",
+    "body": "Mike Pence Says Nvidia CEO Jensen Huang ‘Should’ve Stayed Gone’ After Reinstatement, and Crypto Bettors A ( www.benzinga.com ) 12-04 #Benzinga",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T11:25:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 9653689876606100010
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "169. 迈克·彭斯称英伟达首席执行官黄仁勋复职后“早该继续离开”，加密货币投注者A - Benzinga",
+      "when": "2026-12-04T11:25:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "早该继续离开",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__175d8a298b4044abeb56817f7736c9e0e3da3c69/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "169. 迈克·彭斯称英伟达首席执行官黄仁勋复职后“早该继续离开”，加密货币投注者A - Benzinga",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.benzinga.com/markets/tech/26/12/63861175/mike-pence-jensen-huang-nvidia-polymarket"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "169. 迈克·彭斯称英",
+      "keywords": [
+        "Bettors",
+        "and",
+        "Reinstatement",
+        "Huang",
+        "Says",
+        "Mike",
+        "Should",
+        "Stayed",
+        "com",
+        "英伟达",
+        "Nvidia",
+        "Pence",
+        "benzinga",
+        "CEO",
+        "Crypto",
+        "www",
+        "After",
+        "Jensen",
+        "Benzinga",
+        "Gone"
+      ],
+      "start_hint": "2026-12-04T11:25:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "169. 迈克·彭斯称英伟达首席执行官黄仁勋复职后“早该继续离开”，加密货币投注者A - Benzinga",
+        "happened_at": "2026-12-04T11:25:10+08:00",
+        "reported_at": "2026-12-04T11:25:10+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__175d8a298b4044abeb56817f7736c9e0e3da3c69/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "645d2620ddb6"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "d21513b67f0d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__0a3f29972a29b21bf774156c650074fabe238d13",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__0a3f29972a29b21bf774156c650074fabe238d13/",
+    "original_link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "title": "25. 据报道，Trump Media因以比特币作抵押的2亿美元贷款遭遇追加保证金通知 - CoinDesk",
+    "body": "Trump Media reportedly hit by margin call on bitcoin-backed 200 million loan ( www.coindesk.com ) 07:52 #CoinDesk",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T07:52:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 17920784016848191180
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 据报道，Trump Media因以比特币作抵押的2亿美元贷款遭遇追加保证金通知 - CoinDesk",
+      "when": "2026-12-05T07:52:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "25. 据报道，Trump Media因以比特币作抵押的2亿美元贷款遭遇追加保证金通知 - CoinDesk Trump Media reportedly hit by margin call on bitcoin-backed 200 million loan ( www.coindesk.com ) 07:52 #CoinDesk"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 据报道，Trump Media因以比特币作抵押的2亿美元贷款遭遇追加保证金通知 - CoinDesk",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 据报道，Trum",
+      "keywords": [
+        "backed",
+        "million",
+        "CoinDesk",
+        "hit",
+        "Media",
+        "loan",
+        "call",
+        "bitcoin",
+        "reportedly",
+        "margin",
+        "Trump",
+        "coindesk",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-05T07:52:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 据报道，Trump Media因以比特币作抵押的2亿美元贷款遭遇追加保证金通知 - CoinDesk",
+        "happened_at": "2026-12-05T07:52:40+08:00",
+        "reported_at": "2026-12-05T07:52:40+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__0a3f29972a29b21bf774156c650074fabe238d13/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d21513b67f0d"
+  }
+}

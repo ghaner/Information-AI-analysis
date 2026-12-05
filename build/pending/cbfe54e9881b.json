@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "cbfe54e9881b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__a620dcc5738d1ff74250f29f2208cca24f8dd969",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__a620dcc5738d1ff74250f29f2208cca24f8dd969/",
+    "original_link": "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/",
+    "title": "141. AI 对加密技术构成威胁，投资者转向抗量子资产，比特币跌向 50,000 美元 - Reuters",
+    "body": "Bitcoin slides towards 50,000 as AI threat to encryption sends investors into quantum-safe assets ( www.reuters.com ) 12-04 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T18:26:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 9733796830079440338
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "141. AI 对加密技术构成威胁，投资者转向抗量子资产，比特币跌向 50,000 美元 - Reuters",
+      "when": "2026-12-04T18:26:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "141. AI 对加密技术构成威胁，投资者转向抗量子资产，比特币跌向 50,000 美元 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "141. AI 对加密技",
+      "keywords": [
+        "quantum",
+        "safe",
+        "Reuters",
+        "assets",
+        "reuters",
+        "threat",
+        "investors",
+        "sends",
+        "towards",
+        "into",
+        "slides",
+        "Bitcoin",
+        "com",
+        "www",
+        "encryption"
+      ],
+      "start_hint": "2026-12-04T18:26:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "141. AI 对加密技术构成威胁，投资者转向抗量子资产，比特币跌向 50,000 美元 - Reuters",
+        "happened_at": "2026-12-04T18:26:59+08:00",
+        "reported_at": "2026-12-04T18:26:59+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__a620dcc5738d1ff74250f29f2208cca24f8dd969/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cbfe54e9881b"
+  }
+}

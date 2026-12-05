@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "54e771d216ec",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E8%AE%BF%E5%8D%8E%E4%BC%9A%E5%90%A6%E8%B0%88%E4%B9%8C%E9%97%AE%E9%A2%98",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E8%AE%BF%E5%8D%8E%E4%BC%9A%E5%90%A6%E8%B0%88%E4%B9%8C%E9%97%AE%E9%A2%98",
+    "original_link": "",
+    "title": "中方回应波兰总理访华会否谈乌问题",
+    "body": "12月4日，外交部宣布波兰总理图斯克将于12月7日至9日对中国进行正式访问。中方领导人将会见图斯克，就两国关系及共同关心的问题交换意见。",
+    "image": "http://t13.baidu.com/it/u=17672741,3036144768&fm=225&app=113&f=JPEG?w=381&h=508&s=5FA5B4445AA680DE1E28759803008099",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "3579485",
+    "simhash": 17401412115417219892
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方回应波兰总理访华会否谈乌问题",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中方回应波兰总理访华会否谈乌问题 12月4日，外交部宣布波兰总理图斯克将于12月7日至9日对中国进行正式访问",
+        "中方领导人将会见图斯克，就两国关系及共同关心的问题交换意见"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方回应波兰总理访华会否谈乌问题",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E8%AE%BF%E5%8D%8E%E4%BC%9A%E5%90%A6%E8%B0%88%E4%B9%8C%E9%97%AE%E9%A2%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方回应波兰总理访华会否",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方回应波兰总理访华会否谈乌问题",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E8%AE%BF%E5%8D%8E%E4%BC%9A%E5%90%A6%E8%B0%88%E4%B9%8C%E9%97%AE%E9%A2%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "54e771d216ec"
+  }
+}

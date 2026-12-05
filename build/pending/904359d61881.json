@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "904359d61881",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__9db9eafff63dc9b162df968b8578d7dfa7fa3e96",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__9db9eafff63dc9b162df968b8578d7dfa7fa3e96/",
+    "original_link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+    "title": "78. 美国证券交易委员会（SEC）指控 Freedom Holding Corp. 及其首席执行官 Timur Turlov 欺诈 - SEC.gov",
+    "body": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud ( www.sec.gov ) 12-04 #SEC.gov",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T21:32:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 9946804419324825396
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国证券交易委员会"
+      ],
+      "what": "78. 美国证券交易委员会（SEC）指控 Freedom Holding Corp. 及其首席执行官 Timur Turlov 欺诈 - SEC.gov",
+      "when": "2026-12-04T21:32:59+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "78. 美国证券交易委员会（SEC）指控 Freedom Holding Corp. 及其首席执行官 Timur Turlov 欺诈 - SEC.gov",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国证券交易委员会",
+      "keywords": [
+        "Holding",
+        "gov",
+        "Freedom",
+        "Fraud",
+        "Charges",
+        "www",
+        "SEC",
+        "and",
+        "sec",
+        "美国证券交易委员会",
+        "Turlov",
+        "CEO",
+        "Timur",
+        "with",
+        "Corp",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T21:32:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "78. 美国证券交易委员会（SEC）指控 Freedom Holding Corp. 及其首席执行官 Timur Turlov 欺诈 - SEC.gov",
+        "happened_at": "2026-12-04T21:32:59+08:00",
+        "reported_at": "2026-12-04T21:32:59+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__9db9eafff63dc9b162df968b8578d7dfa7fa3e96/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "904359d61881"
+  }
+}

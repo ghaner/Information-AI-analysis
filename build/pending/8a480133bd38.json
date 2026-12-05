@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "8a480133bd38",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BB%B4%E5%AF%86%E7%9A%84%E7%94%9F%E6%84%8F%E5%9C%A8%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%BA%86%E8%B5%B7%E8%89%B2",
+    "link": "https://www.baidu.com/s?wd=%E7%BB%B4%E5%AF%86%E7%9A%84%E7%94%9F%E6%84%8F%E5%9C%A8%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%BA%86%E8%B5%B7%E8%89%B2",
+    "original_link": "",
+    "title": "维密的生意在中国有了起色",
+    "body": "12月3日，维密发布2026财年第三季度财报，全球销售额同比增长11%至16.37亿美元，连续六季度实现可比销售额增长。其中中国市场表现强劲，合资公司收入大增。此前自2022年起，维密中国业务转由合资公司运营。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d7ff74c1853a88467af9a96a27dd037d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "3745073",
+    "simhash": 12520502870678997624
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "合资公司",
+        "维密中国业务转由合资公司"
+      ],
+      "what": "维密的生意在中国有了起色",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "维密的生意在中国有了起色",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BB%B4%E5%AF%86%E7%9A%84%E7%94%9F%E6%84%8F%E5%9C%A8%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%BA%86%E8%B5%B7%E8%89%B2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "合资公司",
+      "keywords": [
+        "中国业务转由合资公司",
+        "合资公司",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "维密的生意在中国有了起色",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BB%B4%E5%AF%86%E7%9A%84%E7%94%9F%E6%84%8F%E5%9C%A8%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%BA%86%E8%B5%B7%E8%89%B2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8a480133bd38"
+  }
+}

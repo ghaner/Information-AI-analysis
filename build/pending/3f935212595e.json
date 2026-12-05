@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "3f935212595e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E6%B1%BD%E8%BD%A6%E2%80%9C%E9%99%86%E5%9C%B0%E8%88%AA%E6%AF%8D%E2%80%9D%E9%A6%96%E9%A3%9E%E4%B8%9C%E5%8D%97%E4%BA%9A",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E6%B1%BD%E8%BD%A6%E2%80%9C%E9%99%86%E5%9C%B0%E8%88%AA%E6%AF%8D%E2%80%9D%E9%A6%96%E9%A3%9E%E4%B8%9C%E5%8D%97%E4%BA%9A",
+    "original_link": "",
+    "title": "中国飞行汽车“陆地航母”首飞东南亚",
+    "body": "近日，中国小鹏汇天“陆地航母”飞行汽车在印尼巴厘岛完成东南亚首飞，从海岸平稳飞抵首届新亚洲论坛会场，印尼交通部长现场见证并上机体验。此次首飞标志着中国低空科技加速走向全球市场。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0e294260daafb70c1566884cab2f1cbe",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "3424831",
+    "simhash": 3242205365517846259
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "次首飞标志着中国低空科技"
+      ],
+      "what": "中国飞行汽车“陆地航母”首飞东南亚",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国飞行汽车“陆地航母”首飞东南亚",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E6%B1%BD%E8%BD%A6%E2%80%9C%E9%99%86%E5%9C%B0%E8%88%AA%E6%AF%8D%E2%80%9D%E9%A6%96%E9%A3%9E%E4%B8%9C%E5%8D%97%E4%BA%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "次首飞标志着中国低空科技",
+      "keywords": [
+        "飞标志着中国低空科技",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国飞行汽车“陆地航母”首飞东南亚",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E6%B1%BD%E8%BD%A6%E2%80%9C%E9%99%86%E5%9C%B0%E8%88%AA%E6%AF%8D%E2%80%9D%E9%A6%96%E9%A3%9E%E4%B8%9C%E5%8D%97%E4%BA%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3f935212595e"
+  }
+}

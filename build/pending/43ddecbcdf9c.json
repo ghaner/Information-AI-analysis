@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "43ddecbcdf9c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__17d83c4b241c8ae490417db4c5aea9202b479a3c",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__17d83c4b241c8ae490417db4c5aea9202b479a3c/",
+    "original_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHlzdkdtTE1PUXVQTmphVGdnaGRtWVlVcWh4QU5yNEM5ZWhOSktsWlVaTXBIOWFMN2dfQWN3LTRObkNLRW45T3lJbG5FZk5CUlR0bXlGNl9QNlV2RjNDMGhlNWF6QWg5ejFtYld4a2dneXJFTEo0NUJGQ2x0NG5EU1ZB?oc=5",
+    "title": "74. 美国军方收紧非执勤时间饮酒规定，并在驻日军人接连发生违法行为后实施宵禁 - CNN",
+    "body": "US military tightens off-duty drinking rules and imposes curfew after string of criminal conduct by servicemen in Japan ( news.google.com ) 12-04 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T15:25:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 14911797343005389758
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "74. 美国军方收紧非执勤时间饮酒规定，并在驻日军人接连发生违法行为后实施宵禁 - CNN",
+      "when": "2026-12-04T15:25:24+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "74. 美国军方收紧非执勤时间饮酒规定，并在驻日军人接连发生违法行为后实施宵禁 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHlzdkdtTE1PUXVQTmphVGdnaGRtWVlVcWh4QU5yNEM5ZWhOSktsWlVaTXBIOWFMN2dfQWN3LTRObkNLRW45T3lJbG5FZk5CUlR0bXlGNl9QNlV2RjNDMGhlNWF6QWg5ejFtYld4a2dneXJFTEo0NUJGQ2x0NG5EU1ZB?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "74. 美国军方收紧非执",
+      "keywords": [
+        "curfew",
+        "military",
+        "and",
+        "google",
+        "conduct",
+        "imposes",
+        "Japan",
+        "string",
+        "drinking",
+        "off",
+        "com",
+        "after",
+        "criminal",
+        "servicemen",
+        "news",
+        "rules",
+        "tightens",
+        "duty",
+        "CNN",
+        "美国"
+      ],
+      "start_hint": "2026-12-04T15:25:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "74. 美国军方收紧非执勤时间饮酒规定，并在驻日军人接连发生违法行为后实施宵禁 - CNN",
+        "happened_at": "2026-12-04T15:25:24+08:00",
+        "reported_at": "2026-12-04T15:25:24+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__17d83c4b241c8ae490417db4c5aea9202b479a3c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "43ddecbcdf9c"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "4a8e9734f00a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%88%90%E6%B8%9D%E7%BB%8F%E6%B5%8E%E5%9C%88%E5%85%AD%E5%B9%B4%E5%A4%96%E8%B4%B8%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%BF%9112%E4%B8%87%E4%BA%BF",
+    "link": "https://www.baidu.com/s?wd=%E6%88%90%E6%B8%9D%E7%BB%8F%E6%B5%8E%E5%9C%88%E5%85%AD%E5%B9%B4%E5%A4%96%E8%B4%B8%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%BF%9112%E4%B8%87%E4%BA%BF",
+    "original_link": "",
+    "title": "成渝经济圈六年外贸进出口近12万亿",
+    "body": "海关数据显示，成渝双城经济圈六年来外贸进出口达11.92万亿元，占西部超四成，年均增速6.5%。两地建成四个万亿级产业集群，成外贸主力军。",
+    "image": "http://t15.baidu.com/it/u=551374016,1331705235&fm=225&app=113&f=JPEG?w=800&h=450&s=F384DB05A20A2343468959860300A092",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "3106440",
+    "simhash": 6232927501706990524
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "成渝经济圈六年外贸进出口近12万亿",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "成渝经济圈六年外贸进出口近12万亿",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%88%90%E6%B8%9D%E7%BB%8F%E6%B5%8E%E5%9C%88%E5%85%AD%E5%B9%B4%E5%A4%96%E8%B4%B8%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%BF%9112%E4%B8%87%E4%BA%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "成渝经济圈六年外贸进出口",
+      "keywords": [],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "成渝经济圈六年外贸进出口近12万亿",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%88%90%E6%B8%9D%E7%BB%8F%E6%B5%8E%E5%9C%88%E5%85%AD%E5%B9%B4%E5%A4%96%E8%B4%B8%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%BF%9112%E4%B8%87%E4%BA%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4a8e9734f00a"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "64c292d84112",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%8B%B1%E5%AF%B9%E4%B9%8C%E7%AD%96%E7%95%A5%E8%B5%B7%E4%BA%89%E6%89%A7",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%8B%B1%E5%AF%B9%E4%B9%8C%E7%AD%96%E7%95%A5%E8%B5%B7%E4%BA%89%E6%89%A7",
+    "original_link": "",
+    "title": "美英对乌策略起争执",
+    "body": "12月1日，美副防长科尔比与英防大臣斯特里廷在华盛顿就对乌策略争执，焦点为乌能否打击俄纵深目标。美方指其无效益，英方反驳称乌战事无需他国指导。",
+    "image": "http://t14.baidu.com/it/u=236420521,844680362&fm=225&app=113&f=JPEG?w=800&h=450&s=3E84C404421079CC529814C3030030BC",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "775737",
+    "simhash": 6257303785471769653
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美英对乌策略起争执",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美英对乌策略起争执",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%8B%B1%E5%AF%B9%E4%B9%8C%E7%AD%96%E7%95%A5%E8%B5%B7%E4%BA%89%E6%89%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美英对乌策略起争执",
+      "keywords": [],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美英对乌策略起争执",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%8B%B1%E5%AF%B9%E4%B9%8C%E7%AD%96%E7%95%A5%E8%B5%B7%E4%BA%89%E6%89%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "64c292d84112"
+  }
+}

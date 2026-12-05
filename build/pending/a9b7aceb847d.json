@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "a9b7aceb847d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__5a3250ac811fd5c6c32dde3f2875e109e84e9f67",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__5a3250ac811fd5c6c32dde3f2875e109e84e9f67/",
+    "original_link": "https://www.cnn.com/2026/12/03/china/hong-kong-crime-abby-choi-murder-trial-intl-hnk",
+    "title": "92. 年轻的爱情、金钱与贪婪如何导致一名网红被谋杀 - CNN",
+    "body": "How young love, money and greed led to an influencer’s murder ( www.cnn.com ) 12-04 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T12:05:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 14957389701393628034
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "92. 年轻的爱情、金钱与贪婪如何导致一名网红被谋杀 - CNN",
+      "when": "2026-12-04T12:05:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "92. 年轻的爱情、金钱与贪婪如何导致一名网红被谋杀 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/03/china/hong-kong-crime-abby-choi-murder-trial-intl-hnk"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "92. 年轻的爱情、金钱",
+      "keywords": [
+        "cnn",
+        "money",
+        "murder",
+        "love",
+        "influencer",
+        "greed",
+        "and",
+        "www",
+        "young",
+        "led",
+        "CNN",
+        "com",
+        "How"
+      ],
+      "start_hint": "2026-12-04T12:05:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "92. 年轻的爱情、金钱与贪婪如何导致一名网红被谋杀 - CNN",
+        "happened_at": "2026-12-04T12:05:00+08:00",
+        "reported_at": "2026-12-04T12:05:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__5a3250ac811fd5c6c32dde3f2875e109e84e9f67/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a9b7aceb847d"
+  }
+}

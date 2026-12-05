@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "cd2ad70c4ba8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__988f417ffca56b085cab53d965803967326655d6",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__988f417ffca56b085cab53d965803967326655d6/",
+    "original_link": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
+    "title": "19. 消息人士称，Trump Media 转账2500万美元以应对 Blockchain.com 的追加保证金要求 - Reuters",
+    "body": "Trump Media transfers 25 million to cover Blockchain.com margin call, source says ( www.reuters.com ) 07:30 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T07:30:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 17488923104522722278
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 消息人士称，Trump Media 转账2500万美元以应对 Blockchain.com 的追加保证金要求 - Reuters",
+      "when": "2026-12-05T07:30:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 消息人士称，Trump Media 转账2500万美元以应对 Blockchain.com 的追加保证金要求 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 消息人士称，Tr",
+      "keywords": [
+        "transfers",
+        "Reuters",
+        "Blockchain",
+        "million",
+        "says",
+        "reuters",
+        "Media",
+        "source",
+        "cover",
+        "call",
+        "margin",
+        "Trump",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-05T07:30:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 消息人士称，Trump Media 转账2500万美元以应对 Blockchain.com 的追加保证金要求 - Reuters",
+        "happened_at": "2026-12-05T07:30:01+08:00",
+        "reported_at": "2026-12-05T07:30:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__988f417ffca56b085cab53d965803967326655d6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cd2ad70c4ba8"
+  }
+}

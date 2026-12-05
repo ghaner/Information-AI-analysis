@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "aebded7512e2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__5600dd2135d739f378e4e4018f43a2c8f691246a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__5600dd2135d739f378e4e4018f43a2c8f691246a/",
+    "original_link": "https://www.ksl.com/article/51649554/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves",
+    "title": "145. 比特币大幅下跌，Nvidia动态令美股震荡 - KSL News",
+    "body": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves ( www.ksl.com ) 12-04 #KSL News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T03:36:55+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 970462758870185722
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "145. 比特币大幅下跌，Nvidia动态令美股震荡 - KSL News",
+      "when": "2026-12-04T03:36:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "145. 比特币大幅下跌，Nvidia动态令美股震荡 - KSL News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ksl.com/article/51649554/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "145. 比特币大幅下跌",
+      "keywords": [
+        "moves",
+        "falls",
+        "swing",
+        "while",
+        "Nvidia",
+        "KSL",
+        "www",
+        "stocks",
+        "wake",
+        "sharply",
+        "ksl",
+        "News",
+        "Bitcoin",
+        "com",
+        "the"
+      ],
+      "start_hint": "2026-12-04T03:36:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "145. 比特币大幅下跌，Nvidia动态令美股震荡 - KSL News",
+        "happened_at": "2026-12-04T03:36:55+08:00",
+        "reported_at": "2026-12-04T03:36:55+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__5600dd2135d739f378e4e4018f43a2c8f691246a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aebded7512e2"
+  }
+}

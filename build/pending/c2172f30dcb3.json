@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "c2172f30dcb3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__4abdbd53217198f6fb5fad5e41bd525b4a33d0b5",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__4abdbd53217198f6fb5fad5e41bd525b4a33d0b5/",
+    "original_link": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+    "title": "25. 胡塞武装在多年战争中首次袭击利雅得市中心 - France 24",
+    "body": "Houthi rebels strike central Riyadh for first time in years-long war ( www.france24.com ) 12-04 #France 24",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T06:39:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 7475689232539403962
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 胡塞武装在多年战争中首次袭击利雅得市中心 - France 24",
+      "when": "2026-12-04T06:39:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 胡塞武装在多年战争中首次袭击利雅得市中心 - France 24",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 胡塞武装在多年战",
+      "keywords": [
+        "rebels",
+        "war",
+        "strike",
+        "years",
+        "france24",
+        "for",
+        "www",
+        "Riyadh",
+        "Houthi",
+        "long",
+        "central",
+        "first",
+        "time",
+        "com",
+        "France"
+      ],
+      "start_hint": "2026-12-04T06:39:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 胡塞武装在多年战争中首次袭击利雅得市中心 - France 24",
+        "happened_at": "2026-12-04T06:39:23+08:00",
+        "reported_at": "2026-12-04T06:39:23+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__4abdbd53217198f6fb5fad5e41bd525b4a33d0b5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c2172f30dcb3"
+  }
+}

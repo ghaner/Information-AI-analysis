@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "79c80a8412e5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__01d84b6e1a8173757dbdc8438f9af34e52ce8f2d",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__01d84b6e1a8173757dbdc8438f9af34e52ce8f2d/",
+    "original_link": "https://www.reuters.com/business/aerospace-defense/china-showcase-stealth-jets-robot-soldiers-its-biggest-air-show-2026-12-04/",
+    "title": "68. 中国将在规模最大的航展上展示隐形战机和机器人士兵 - Reuters",
+    "body": "China to showcase stealth jets, robot soldiers at its biggest air show ( www.reuters.com ) 12-04 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T13:54:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 10597867266932088374
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "68. 中国将在规模最大的航展上展示隐形战机和机器人士兵 - Reuters",
+      "when": "2026-12-04T13:54:59+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "68. 中国将在规模最大的航展上展示隐形战机和机器人士兵 - Reuters China to showcase stealth jets, robot soldiers at its biggest air show ( www.reuters.com ) 12-04 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "68. 中国将在规模最大的航展上展示隐形战机和机器人士兵 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/aerospace-defense/china-showcase-stealth-jets-robot-soldiers-its-biggest-air-show-2026-12-04/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "68. 中国将在规模最大",
+      "keywords": [
+        "Reuters",
+        "robot",
+        "stealth",
+        "reuters",
+        "biggest",
+        "air",
+        "www",
+        "its",
+        "jets",
+        "soldiers",
+        "showcase",
+        "China",
+        "com",
+        "show",
+        "中国"
+      ],
+      "start_hint": "2026-12-04T13:54:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "68. 中国将在规模最大的航展上展示隐形战机和机器人士兵 - Reuters",
+        "happened_at": "2026-12-04T13:54:59+08:00",
+        "reported_at": "2026-12-04T13:54:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_04__01d84b6e1a8173757dbdc8438f9af34e52ce8f2d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "79c80a8412e5"
+  }
+}

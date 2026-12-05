@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "c41bfc5c7908",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E7%8E%B0%E8%BA%AB%E4%B8%8A%E6%B5%B7%E8%B7%B3%E9%97%AA%E8%BA%AB%E6%AD%A5",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E7%8E%B0%E8%BA%AB%E4%B8%8A%E6%B5%B7%E8%B7%B3%E9%97%AA%E8%BA%AB%E6%AD%A5",
+    "original_link": "",
+    "title": "甲亢哥现身上海跳闪身步",
+    "body": "12月5日，美国博主“甲亢哥”发布视频显示其已落地上海，并在街头跳起“闪身步”“狗熊哆嗦毛”等中国网络热梗舞步，引发外国网友点赞互动。此前，他曾宣布即将开启亚洲行并用中文表示“我来了”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2ebca8e7b269628037b216c80286bb78",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:46+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:46+08:00",
+    "hot_score": "4765418",
+    "simhash": 16860003337399167444
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "甲亢哥现身上海跳闪身步",
+      "when": "2026-12-05T16:10:46+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "此前，他曾宣布即将开启亚洲行并用中文表示“我来了”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "甲亢哥现身上海跳闪身步",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E7%8E%B0%E8%BA%AB%E4%B8%8A%E6%B5%B7%E8%B7%B3%E9%97%AA%E8%BA%AB%E6%AD%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "甲亢哥现身上海跳闪身步",
+      "keywords": [
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-05T16:10:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "甲亢哥现身上海跳闪身步",
+        "happened_at": "2026-12-05T16:10:46+08:00",
+        "reported_at": "2026-12-05T16:10:46+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E7%8E%B0%E8%BA%AB%E4%B8%8A%E6%B5%B7%E8%B7%B3%E9%97%AA%E8%BA%AB%E6%AD%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c41bfc5c7908"
+  }
+}

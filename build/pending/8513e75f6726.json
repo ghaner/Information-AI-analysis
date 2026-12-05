@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "8513e75f6726",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__535edaa6e87497cc8ef085dfe2dc027b5fea2080",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__535edaa6e87497cc8ef085dfe2dc027b5fea2080/",
+    "original_link": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+    "title": "57. 特朗普将为台积电亚利桑那州扩建项目奠基，该项目是美国推动芯片制造的核心 - Reuters",
+    "body": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push ( www.reuters.com ) 02:59 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T02:59:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 16399345266898902642
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 特朗普将为台积电亚利桑那州扩建项目奠基，该项目是美国推动芯片制造的核心 - Reuters",
+      "when": "2026-12-05T02:59:23+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "57. 特朗普将为台积电亚利桑那州扩建项目奠基，该项目是美国推动芯片制造的核心 - Reuters Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push ( www.reuters.com ) 02:59 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 特朗普将为台积电亚利桑那州扩建项目奠基，该项目是美国推动芯片制造的核心 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 特朗普将为台积电",
+      "keywords": [
+        "break",
+        "push",
+        "Reuters",
+        "com",
+        "特朗普",
+        "reuters",
+        "ground",
+        "www",
+        "expansion",
+        "TSMC",
+        "Trump",
+        "heart",
+        "Arizona",
+        "chipmaking",
+        "美国"
+      ],
+      "start_hint": "2026-12-05T02:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 特朗普将为台积电亚利桑那州扩建项目奠基，该项目是美国推动芯片制造的核心 - Reuters",
+        "happened_at": "2026-12-05T02:59:23+08:00",
+        "reported_at": "2026-12-05T02:59:23+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__535edaa6e87497cc8ef085dfe2dc027b5fea2080/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8513e75f6726"
+  }
+}

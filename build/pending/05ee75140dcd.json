@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "05ee75140dcd",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B",
+    "original_link": "",
+    "title": "比尔盖茨炮轰马斯克",
+    "body": "当地时间12月3日，比尔·盖茨接受采访批评马斯克关于“美国国际开发署解散未致人死亡”的说法是谎言，称其团队误将莫桑比克“加沙”省认作中东加沙地带并切断HIV药物供应，导致数十万人死亡。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e6e0630bb695d70832fa6b46a619a0ac",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:10:45+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-05T16:10:45+08:00",
+    "hot_score": "2964324",
+    "simhash": 5113066606867507075
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "比尔盖茨炮轰马斯克",
+      "when": "2026-12-05T16:10:45+08:00",
+      "where": [
+        "美国",
+        "中东"
+      ],
+      "why": [
+        "比尔盖茨炮轰马斯克 当地时间12月3日，比尔·盖茨接受采访批评马斯克关于“美国国际开发署解散未致人死亡”的说法是谎言，称其团队误将莫桑比克“加沙”省认作中东加沙地带并切断HIV药物供应，导致数十万人死亡"
+      ],
+      "how": [
+        "比尔盖茨炮轰马斯克 当地时间12月3日，比尔·盖茨接受采访批评马斯克关于“美国国际开发署解散未致人死亡”的说法是谎言，称其团队误将莫桑比克“加沙”省认作中东加沙地带并切断HIV药物供应，导致数十万人死亡"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "美国国际开发署解散未致人死亡",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "比尔盖茨炮轰马斯克",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比尔盖茨炮轰马斯克",
+      "keywords": [
+        "马斯克",
+        "HIV",
+        "美国",
+        "中东"
+      ],
+      "start_hint": "2026-12-05T16:10:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "比尔盖茨炮轰马斯克",
+        "happened_at": "2026-12-05T16:10:45+08:00",
+        "reported_at": "2026-12-05T16:10:45+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "05ee75140dcd"
+  }
+}

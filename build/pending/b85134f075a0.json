@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "b85134f075a0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__302f66407328e96db7032ec9d9d998914c00f9d9",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__302f66407328e96db7032ec9d9d998914c00f9d9/",
+    "original_link": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+    "title": "17. 特朗普称，是否击落俄罗斯导弹由波兰决定 - Euronews.com",
+    "body": "Trump says it's up to Poland whether to shoot down Russian missiles ( www.euronews.com ) 02:56 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T02:56:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 6174512807744848812
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 特朗普称，是否击落俄罗斯导弹由波兰决定 - Euronews.com",
+      "when": "2026-12-05T02:56:44+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 特朗普称，是否击落俄罗斯导弹由波兰决定 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 特朗普称，是否击",
+      "keywords": [
+        "俄罗斯",
+        "特朗普",
+        "says",
+        "whether",
+        "Russian",
+        "Poland",
+        "Euronews",
+        "missiles",
+        "euronews",
+        "Trump",
+        "shoot",
+        "com",
+        "www",
+        "down"
+      ],
+      "start_hint": "2026-12-05T02:56:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 特朗普称，是否击落俄罗斯导弹由波兰决定 - Euronews.com",
+        "happened_at": "2026-12-05T02:56:44+08:00",
+        "reported_at": "2026-12-05T02:56:44+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__302f66407328e96db7032ec9d9d998914c00f9d9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b85134f075a0"
+  }
+}

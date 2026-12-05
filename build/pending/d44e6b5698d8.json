@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "d44e6b5698d8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__081b8191c44ddb7b98876d83030a3a25d867ac49",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__081b8191c44ddb7b98876d83030a3a25d867ac49/",
+    "original_link": "https://www.businessinsider.com/who-is-tim-teter-nvidia-lawyer-jensen-huang-capitol-hill-2026-12",
+    "title": "136. 英伟达的蒂姆·泰特打破了担任总法律顾问的黄金法则：别上头版新闻 - Business Insider",
+    "body": "Nvidia's Tim Teter broke the golden rule of being general counsel: Don't be front-page news ( www.businessinsider.com ) 12-04 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-04T18:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-05T16:10:42+08:00",
+    "hot_score": "",
+    "simhash": 4571232476549537576
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "136. 英伟达的蒂姆·泰特打破了担任总法律顾问的黄金法则：别上头版新闻 - Business Insider",
+      "when": "2026-12-04T18:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "136. 英伟达的蒂姆·泰特打破了担任总法律顾问的黄金法则：别上头版新闻 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/who-is-tim-teter-nvidia-lawyer-jensen-huang-capitol-hill-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "136. 英伟达的蒂姆·",
+      "keywords": [
+        "Business",
+        "general",
+        "the",
+        "Tim",
+        "businessinsider",
+        "rule",
+        "com",
+        "英伟达",
+        "news",
+        "Nvidia",
+        "Insider",
+        "golden",
+        "counsel",
+        "www",
+        "front",
+        "Teter",
+        "page",
+        "Don",
+        "broke",
+        "being"
+      ],
+      "start_hint": "2026-12-04T18:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "136. 英伟达的蒂姆·泰特打破了担任总法律顾问的黄金法则：别上头版新闻 - Business Insider",
+        "happened_at": "2026-12-04T18:00:00+08:00",
+        "reported_at": "2026-12-04T18:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_04__081b8191c44ddb7b98876d83030a3a25d867ac49/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d44e6b5698d8"
+  }
+}
