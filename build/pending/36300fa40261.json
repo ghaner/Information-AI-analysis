@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "36300fa40261",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D",
+    "original_link": "",
+    "title": "“梁杰财就是我们”",
+    "body": "当地时间12月5日，美国纽约数千名民众举行抗议游行，高喊“梁杰财就是我们！”要求为遭殴打致死的华人厨师梁杰财伸张正义，芝加哥等地华人也举行声援。CNN报道因略去死者华裔身份及凶手肤色遭网友质疑。作家海蒂发文称“华人的命也是命”，马斯克留言赞同。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0150776e4eba6461dfcdf4263c8de5d7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "4060268",
+    "simhash": 1988640137657624465
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“梁杰财就是我们”",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "CNN报道因略去死者华裔身份及凶手肤色遭网友质疑"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "梁杰财就是我们",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D"
+      },
+      {
+        "text": "梁杰财就是我们！",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D"
+      },
+      {
+        "text": "华人的命也是命",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“梁杰财就是我们”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“梁杰财就是我们”",
+      "keywords": [
+        "马斯克",
+        "CNN",
+        "美国"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“梁杰财就是我们”",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%AC%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "36300fa40261"
+  }
+}

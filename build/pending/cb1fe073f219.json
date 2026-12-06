@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "cb1fe073f219",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e682baafdfaa1412b56ea4ad390c34e12c332646",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e682baafdfaa1412b56ea4ad390c34e12c332646/",
+    "original_link": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration",
+    "title": "20. 伊朗称与美国的战争仍局势动荡，多哈论坛与会领导人表达不满 - PBS",
+    "body": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration ( www.pbs.org ) 01:03 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T01:03:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 6317558114072299320
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "20. 伊朗称与美国的战争仍局势动荡，多哈论坛与会领导人表达不满 - PBS",
+      "when": "2026-12-06T01:03:49+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "20. 伊朗称与美国的战争仍局势动荡，多哈论坛与会领导人表达不满 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "20. 伊朗称与美国的战",
+      "keywords": [
+        "with",
+        "Forum",
+        "org",
+        "Iran",
+        "voice",
+        "leaders",
+        "Doha",
+        "says",
+        "www",
+        "伊朗",
+        "PBS",
+        "remains",
+        "frustration",
+        "war",
+        "volatile",
+        "pbs",
+        "美国"
+      ],
+      "start_hint": "2026-12-06T01:03:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "20. 伊朗称与美国的战争仍局势动荡，多哈论坛与会领导人表达不满 - PBS",
+        "happened_at": "2026-12-06T01:03:49+08:00",
+        "reported_at": "2026-12-06T01:03:49+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e682baafdfaa1412b56ea4ad390c34e12c332646/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cb1fe073f219"
+  }
+}

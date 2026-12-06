@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "44b0733e0bd2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__afc360b1170c97afc0564fb4ee97057b132d5cd0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__afc360b1170c97afc0564fb4ee97057b132d5cd0/",
+    "original_link": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock",
+    "title": "71. 英伟达股价暴跌，黄仁勋仍受审视 - Axios",
+    "body": "Jensen Huang scrutiny lingers as Nvidia stock plunges ( www.axios.com ) 12-05 #Axios",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T06:24:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 4735933160614139818
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "71. 英伟达股价暴跌，黄仁勋仍受审视 - Axios",
+      "when": "2026-12-05T06:24:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "71. 英伟达股价暴跌，黄仁勋仍受审视 - Axios Jensen Huang scrutiny lingers as Nvidia stock plunges ( www.axios.com ) 12-05 #Axios"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "71. 英伟达股价暴跌，黄仁勋仍受审视 - Axios",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "71. 英伟达股价暴跌，",
+      "keywords": [
+        "axios",
+        "Nvidia",
+        "stock",
+        "Huang",
+        "lingers",
+        "www",
+        "com",
+        "Jensen",
+        "英伟达",
+        "scrutiny",
+        "Axios",
+        "plunges"
+      ],
+      "start_hint": "2026-12-05T06:24:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "71. 英伟达股价暴跌，黄仁勋仍受审视 - Axios",
+        "happened_at": "2026-12-05T06:24:49+08:00",
+        "reported_at": "2026-12-05T06:24:49+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__afc360b1170c97afc0564fb4ee97057b132d5cd0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "44b0733e0bd2"
+  }
+}

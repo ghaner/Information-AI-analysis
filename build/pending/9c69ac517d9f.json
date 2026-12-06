@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "9c69ac517d9f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%B0%86%E5%90%AF%E5%8A%A823%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93%E6%9C%BA%E5%88%B6",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%B0%86%E5%90%AF%E5%8A%A823%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93%E6%9C%BA%E5%88%B6",
+    "original_link": "",
+    "title": "美股将启动23小时交易机制",
+    "body": "北京时间12月7日起，纳斯达克等五家美国交易所启动每天23小时交易机制。此举旨在争夺全球流动性并满足亚洲投资者需求，但华尔街机构对流动性风险持谨慎态度。",
+    "image": "http://t7.baidu.com/it/u=3234872209,1749962020&fm=3035&app=3035&f=JPEG?w=1122&h=1402&s=4003D81A09DCCDE90ECC55DA0300D0B0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "4217553",
+    "simhash": 8593765346347327552
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美股将启动23小时交易机制",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "美国",
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美股将启动23小时交易机制 北京时间12月7日起，纳斯达克等五家美国交易所启动每天23小时交易机制"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美股将启动23小时交易机制",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%B0%86%E5%90%AF%E5%8A%A823%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93%E6%9C%BA%E5%88%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美股将启动23小时交易机",
+      "keywords": [
+        "美国",
+        "北京"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美股将启动23小时交易机制",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%B0%86%E5%90%AF%E5%8A%A823%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93%E6%9C%BA%E5%88%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9c69ac517d9f"
+  }
+}

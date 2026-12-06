@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "e115e325f024",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__bbbcf7fbb140e8bd48f29ec1869668e99c0c8549",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__bbbcf7fbb140e8bd48f29ec1869668e99c0c8549/",
+    "original_link": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl",
+    "title": "38. MI6局长在罕见演讲中称，超过60万名俄罗斯士兵在乌克兰战争中阵亡 - CNN",
+    "body": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech ( www.cnn.com ) 12-05 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T21:06:38+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 14170708770228807863
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. MI6局长在罕见演讲中称，超过60万名俄罗斯士兵在乌克兰战争中阵亡 - CNN",
+      "when": "2026-12-05T21:06:38+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. MI6局长在罕见演讲中称，超过60万名俄罗斯士兵在乌克兰战争中阵亡 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. MI6局长在罕见",
+      "keywords": [
+        "chief",
+        "俄罗斯",
+        "than",
+        "rare",
+        "troops",
+        "www",
+        "乌克兰",
+        "Russian",
+        "CNN",
+        "More",
+        "says",
+        "com",
+        "speech",
+        "cnn",
+        "war",
+        "Ukraine",
+        "MI6",
+        "killed"
+      ],
+      "start_hint": "2026-12-05T21:06:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. MI6局长在罕见演讲中称，超过60万名俄罗斯士兵在乌克兰战争中阵亡 - CNN",
+        "happened_at": "2026-12-05T21:06:38+08:00",
+        "reported_at": "2026-12-05T21:06:38+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__bbbcf7fbb140e8bd48f29ec1869668e99c0c8549/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e115e325f024"
+  }
+}

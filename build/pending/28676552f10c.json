@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "28676552f10c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%95%85%E5%AE%AB%E7%BA%A2%E5%A2%99%E7%99%BD%E9%9B%AA%E7%BE%8E%E5%A6%82%E7%94%BB",
+    "link": "https://www.baidu.com/s?wd=%E6%95%85%E5%AE%AB%E7%BA%A2%E5%A2%99%E7%99%BD%E9%9B%AA%E7%BE%8E%E5%A6%82%E7%94%BB",
+    "original_link": "",
+    "title": "故宫红墙白雪美如画",
+    "body": "12月6日，北京出现明显雨雪天气过程。中午前后降雪明显增强，城区雪花漫天飞舞，多地出现明显积雪。有网友拍下雪中故宫美景，红墙映白雪宛如水墨画，提醒市民出行注意安全。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c69ae498d29b15e64f6a787cccff1e36",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "7236673",
+    "simhash": 366096333729778993
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "故宫红墙白雪美如画",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "故宫红墙白雪美如画",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%95%85%E5%AE%AB%E7%BA%A2%E5%A2%99%E7%99%BD%E9%9B%AA%E7%BE%8E%E5%A6%82%E7%94%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "故宫红墙白雪美如画",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "故宫红墙白雪美如画",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%95%85%E5%AE%AB%E7%BA%A2%E5%A2%99%E7%99%BD%E9%9B%AA%E7%BE%8E%E5%A6%82%E7%94%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "28676552f10c"
+  }
+}

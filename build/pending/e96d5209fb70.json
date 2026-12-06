@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "e96d5209fb70",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__76bf875425d0d634a05d41ebc8bb0e428d55473c",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__76bf875425d0d634a05d41ebc8bb0e428d55473c/",
+    "original_link": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
+    "title": "7. CIA局长称俄罗斯今冬不会结束乌克兰战争，称赞特朗普对伊朗的“战略耐心” - AP News",
+    "body": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran ( apnews.com ) 10:36 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T10:36:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 5809675259139474774
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. CIA局长称俄罗斯今冬不会结束乌克兰战争，称赞特朗普对伊朗的“战略耐心” - AP News",
+      "when": "2026-12-06T10:36:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. CIA局长称俄罗斯今冬不会结束乌克兰战争，称赞特朗普对伊朗的“战略耐心” - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. CIA局长称俄罗斯",
+      "keywords": [
+        "says",
+        "特朗普",
+        "war",
+        "apnews",
+        "俄罗斯",
+        "Trump",
+        "end",
+        "won",
+        "Russia",
+        "touts",
+        "this",
+        "com",
+        "Ukraine",
+        "chief",
+        "Iran",
+        "乌克兰",
+        "伊朗",
+        "winter",
+        "CIA",
+        "strategic",
+        "News",
+        "patience"
+      ],
+      "start_hint": "2026-12-06T10:36:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. CIA局长称俄罗斯今冬不会结束乌克兰战争，称赞特朗普对伊朗的“战略耐心” - AP News",
+        "happened_at": "2026-12-06T10:36:00+08:00",
+        "reported_at": "2026-12-06T10:36:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__76bf875425d0d634a05d41ebc8bb0e428d55473c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e96d5209fb70"
+  }
+}

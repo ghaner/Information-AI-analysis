@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "23d8e996f82e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__1231bac298d94d93cd04ac10c29571ec2b9a8b0a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__1231bac298d94d93cd04ac10c29571ec2b9a8b0a/",
+    "original_link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+    "title": "3. 华尔街准备通宵进行股票交易 - Financial Times",
+    "body": "Wall Street prepares to pull an all-nighter on stock trading ( www.ft.com ) 13:01 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T13:01:09+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 14498447314750951586
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 华尔街准备通宵进行股票交易 - Financial Times",
+      "when": "2026-12-06T13:01:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 华尔街准备通宵进行股票交易 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 华尔街准备通宵进行",
+      "keywords": [
+        "stock",
+        "prepares",
+        "www",
+        "com",
+        "Times",
+        "Wall",
+        "trading",
+        "Street",
+        "all",
+        "nighter",
+        "Financial",
+        "pull"
+      ],
+      "start_hint": "2026-12-06T13:01:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 华尔街准备通宵进行股票交易 - Financial Times",
+        "happened_at": "2026-12-06T13:01:09+08:00",
+        "reported_at": "2026-12-06T13:01:09+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__1231bac298d94d93cd04ac10c29571ec2b9a8b0a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "23d8e996f82e"
+  }
+}

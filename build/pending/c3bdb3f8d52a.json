@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c3bdb3f8d52a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E6%B8%B8%E8%A1%8C%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%AE%A8%E5%85%AC%E9%81%93",
+    "link": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E6%B8%B8%E8%A1%8C%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%AE%A8%E5%85%AC%E9%81%93",
+    "original_link": "",
+    "title": "纽约万人游行为遇害华人厨师讨公道",
+    "body": "当地时间5日，逾万名民众在纽约布鲁克林游行至曼哈顿市政厅，要求严惩凶手改善治安。此前，华人厨师梁杰财11月25日搭地铁返家时遭少年围殴，延至4日伤重不治。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c27aa8b139e65554f5a2b03cb231f17b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "4373201",
+    "simhash": 924738310795041291
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "纽约万人游行为遇害华人厨师讨公道",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "纽约万人游行为遇害华人厨师讨公道",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E6%B8%B8%E8%A1%8C%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%AE%A8%E5%85%AC%E9%81%93"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "纽约万人游行为遇害华人厨",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "纽约万人游行为遇害华人厨师讨公道",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E6%B8%B8%E8%A1%8C%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%AE%A8%E5%85%AC%E9%81%93"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3bdb3f8d52a"
+  }
+}

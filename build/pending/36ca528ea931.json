@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "36ca528ea931",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__938b17170196733c12f3db32be34421dcb437d61",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__938b17170196733c12f3db32be34421dcb437d61/",
+    "original_link": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+    "title": "62. 英伟达股价抹去黄仁勋回归以来的大部分涨幅，Polymarket 离职概率升至 40% - Yahoo Finance",
+    "body": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% ( finance.yahoo.com ) 12-05 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T20:27:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 14203617649782834475
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "62. 英伟达股价抹去黄仁勋回归以来的大部分涨幅，Polymarket 离职概率升至 40% - Yahoo Finance",
+      "when": "2026-12-05T20:27:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "62. 英伟达股价抹去黄仁勋回归以来的大部分涨幅，Polymarket 离职概率升至 40% - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "62. 英伟达股价抹去黄",
+      "keywords": [
+        "gains",
+        "exit",
+        "Polymarket",
+        "erases",
+        "Nvidia",
+        "stock",
+        "Huang",
+        "finance",
+        "yahoo",
+        "Yahoo",
+        "com",
+        "Jensen",
+        "most",
+        "英伟达",
+        "Finance",
+        "return",
+        "odds",
+        "hit"
+      ],
+      "start_hint": "2026-12-05T20:27:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "62. 英伟达股价抹去黄仁勋回归以来的大部分涨幅，Polymarket 离职概率升至 40% - Yahoo Finance",
+        "happened_at": "2026-12-05T20:27:45+08:00",
+        "reported_at": "2026-12-05T20:27:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__938b17170196733c12f3db32be34421dcb437d61/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "36ca528ea931"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "3998a1c4a398",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__d7fa7f05aa9b0be78472ce20ecb88dfac37df292",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__d7fa7f05aa9b0be78472ce20ecb88dfac37df292/",
+    "original_link": "https://www.bbc.com/news/articles/cmlywz07290po",
+    "title": "13. 黄仁勋在参议院遭盘问，或许只是大型科技公司即将面临的局面的预演 - BBC",
+    "body": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming ( www.bbc.com ) 09:04 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T09:04:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 14240011439332598706
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "或许只是大型科技公司"
+      ],
+      "what": "13. 黄仁勋在参议院遭盘问，或许只是大型科技公司即将面临的局面的预演 - BBC",
+      "when": "2026-12-06T09:04:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "13. 黄仁勋在参议院遭盘问，或许只是大型科技公司即将面临的局面的预演 - BBC Jensen Huang's Senate grilling may be just a preview for what big tech has coming ( www.bbc.com ) 09:04 #BBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 黄仁勋在参议院遭盘问，或许只是大型科技公司即将面临的局面的预演 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/cmlywz07290po"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "或许只是大型科技公司",
+      "keywords": [
+        "coming",
+        "或许只是大型科技公司",
+        "Senate",
+        "grilling",
+        "may",
+        "Huang",
+        "BBC",
+        "for",
+        "www",
+        "com",
+        "Jensen",
+        "has",
+        "just",
+        "preview",
+        "big",
+        "what",
+        "tech",
+        "bbc"
+      ],
+      "start_hint": "2026-12-06T09:04:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 黄仁勋在参议院遭盘问，或许只是大型科技公司即将面临的局面的预演 - BBC",
+        "happened_at": "2026-12-06T09:04:36+08:00",
+        "reported_at": "2026-12-06T09:04:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__d7fa7f05aa9b0be78472ce20ecb88dfac37df292/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3998a1c4a398"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "f0a854ce8213",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__ab2bcda6229c2f05a03cf90b705c7e3189a615d2",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__ab2bcda6229c2f05a03cf90b705c7e3189a615d2/",
+    "original_link": "https://fortune.com/2026/12/05/welders-vs-rocket-scientists-spacex-skilled-trades-workers-pay-starting-engineers-labor-shortage/",
+    "title": "14. SpaceX 总裁表示，公司熟练技工的收入高于初级工程师 - Fortune",
+    "body": "SpaceX president says the company's skilled tradespeople earn more money than starting engineers ( fortune.com ) 05:50 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T05:50:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 16055432749606157402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. SpaceX 总裁表示，公司熟练技工的收入高于初级工程师 - Fortune",
+      "when": "2026-12-06T05:50:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "14. SpaceX 总裁表示，公司熟练技工的收入高于初级工程师 - Fortune SpaceX president says the company's skilled tradespeople earn more money than starting engineers ( fortune.com ) 05:50 #Fortune"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. SpaceX 总裁表示，公司熟练技工的收入高于初级工程师 - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/05/welders-vs-rocket-scientists-spacex-skilled-trades-workers-pay-starting-engineers-labor-shortage/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. SpaceX 总",
+      "keywords": [
+        "company",
+        "than",
+        "the",
+        "engineers",
+        "Fortune",
+        "money",
+        "earn",
+        "SpaceX",
+        "more",
+        "says",
+        "president",
+        "fortune",
+        "com",
+        "skilled",
+        "tradespeople",
+        "starting"
+      ],
+      "start_hint": "2026-12-06T05:50:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. SpaceX 总裁表示，公司熟练技工的收入高于初级工程师 - Fortune",
+        "happened_at": "2026-12-06T05:50:00+08:00",
+        "reported_at": "2026-12-06T05:50:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__ab2bcda6229c2f05a03cf90b705c7e3189a615d2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f0a854ce8213"
+  }
+}

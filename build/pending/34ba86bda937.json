@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "34ba86bda937",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__e7fcf5175d35e1832ca6e6e6984cb1480f36ccd4",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__e7fcf5175d35e1832ca6e6e6984cb1480f36ccd4/",
+    "original_link": "https://www.morningbrew.com/stories/nasdaq-launches-23-hour-per-day-stock-trading",
+    "title": "65. 每天23小时的股票交易将于明天开始 - Morning Brew",
+    "body": "23-hour-per-day stock trading starts tomorrow ( www.morningbrew.com ) 12-05 #Morning Brew",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T14:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 9739041410855862506
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "65. 每天23小时的股票交易将于明天开始 - Morning Brew",
+      "when": "2026-12-05T14:01:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "65. 每天23小时的股票交易将于明天开始 - Morning Brew 23-hour-per-day stock trading starts tomorrow ( www.morningbrew.com ) 12-05 #Morning Brew"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "65. 每天23小时的股票交易将于明天开始 - Morning Brew",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.morningbrew.com/stories/nasdaq-launches-23-hour-per-day-stock-trading"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "65. 每天23小时的股",
+      "keywords": [
+        "hour",
+        "stock",
+        "tomorrow",
+        "trading",
+        "www",
+        "morningbrew",
+        "com",
+        "Brew",
+        "Morning",
+        "day",
+        "starts",
+        "per"
+      ],
+      "start_hint": "2026-12-05T14:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "65. 每天23小时的股票交易将于明天开始 - Morning Brew",
+        "happened_at": "2026-12-05T14:01:00+08:00",
+        "reported_at": "2026-12-05T14:01:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__e7fcf5175d35e1832ca6e6e6984cb1480f36ccd4/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "34ba86bda937"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "b105656b9859",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__0106c826b93b81bef59b6b440b6bb6d0d223f922",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__0106c826b93b81bef59b6b440b6bb6d0d223f922/",
+    "original_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
+    "title": "21. 英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
+    "body": "British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\" ( news.google.com ) 12-05 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T22:23:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 4387346807598047743
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
+      "when": "2026-12-05T22:23:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "接下来我们所有人的行动都至关重要",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__0106c826b93b81bef59b6b440b6bb6d0d223f922/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 英国间谍机构负责",
+      "keywords": [
+        "global",
+        "warns",
+        "What",
+        "British",
+        "calls",
+        "agreement",
+        "英国",
+        "for",
+        "com",
+        "risks",
+        "really",
+        "google",
+        "CBS",
+        "all",
+        "counts",
+        "spy",
+        "chief",
+        "next",
+        "news",
+        "News"
+      ],
+      "start_hint": "2026-12-05T22:23:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
+        "happened_at": "2026-12-05T22:23:00+08:00",
+        "reported_at": "2026-12-05T22:23:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__0106c826b93b81bef59b6b440b6bb6d0d223f922/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b105656b9859"
+  }
+}

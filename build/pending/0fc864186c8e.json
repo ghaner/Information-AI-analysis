@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "0fc864186c8e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__13ca8700e6cff77210bf1ad0befd0b54d1180738",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__13ca8700e6cff77210bf1ad0befd0b54d1180738/",
+    "original_link": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833",
+    "title": "58. 中国：卡车在隧道内起火，数十人遇难 - DW.com",
+    "body": "China: Dozens killed as truck catches fire inside tunnel ( www.dw.com ) 12-05 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T17:07:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 9125791105920620266
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "58. 中国：卡车在隧道内起火，数十人遇难 - DW.com",
+      "when": "2026-12-05T17:07:53+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "58. 中国：卡车在隧道内起火，数十人遇难 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "58. 中国：卡车在隧道",
+      "keywords": [
+        "catches",
+        "inside",
+        "Dozens",
+        "tunnel",
+        "fire",
+        "www",
+        "com",
+        "truck",
+        "China",
+        "killed",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T17:07:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "58. 中国：卡车在隧道内起火，数十人遇难 - DW.com",
+        "happened_at": "2026-12-05T17:07:53+08:00",
+        "reported_at": "2026-12-05T17:07:53+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__13ca8700e6cff77210bf1ad0befd0b54d1180738/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0fc864186c8e"
+  }
+}

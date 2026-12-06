@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1de4c7284de7",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%EF%BC%9A%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B%E3%80%81%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%88%91%E9%83%BD%E6%9C%89%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%EF%BC%9A%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B%E3%80%81%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%88%91%E9%83%BD%E6%9C%89%E4%BA%86",
+    "original_link": "",
+    "title": "吴宜泽：世锦赛冠军、世界第一我都有了",
+    "body": "北京时间12月6日，2026斯诺克英锦赛半决赛，吴宜泽6-4逆转张安达首进英锦赛决赛，并确定将登顶斯诺克世界第一。赛后，吴宜泽回应称，儿时世锦赛冠军和世界第一的目标现已实现，未来需更自律。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fe148e83d94f3f67b6e22e7e87d5087b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "7040182",
+    "simhash": 2369831906670813728
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "吴宜泽：世锦赛冠军、世界第一我都有了",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "吴宜泽：世锦赛冠军、世界第一我都有了 北京时间12月6日，2026斯诺克英锦赛半决赛，吴宜泽6-4逆转张安达首进英锦赛决赛，并确定将登顶斯诺克世界第一"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "吴宜泽：世锦赛冠军、世界第一我都有了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%EF%BC%9A%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B%E3%80%81%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%88%91%E9%83%BD%E6%9C%89%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "吴宜泽：世锦赛冠军、世界",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "吴宜泽：世锦赛冠军、世界第一我都有了",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%EF%BC%9A%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B%E3%80%81%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%88%91%E9%83%BD%E6%9C%89%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1de4c7284de7"
+  }
+}

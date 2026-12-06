@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "1d5eaf67a31c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__3c326ebd45700017146ef841d42ed34a0674111b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__3c326ebd45700017146ef841d42ed34a0674111b/",
+    "original_link": "https://www.businessinsider.com/microsoft-layoffs-big-tech-job-search-retirement-savings-hiring-economy-2026-11",
+    "title": "46. 他已经被裁员6次，其中两次来自微软。如今，他正苦于找不到工作，积蓄也快花光了。 - Business Insider",
+    "body": "He's been laid off 6 times, including twice by Microsoft. Now he's struggling to find work and running out of savings. ( www.businessinsider.com ) 12-05 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 15101777584323305698
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 他已经被裁员6次，其中两次来自微软。如今，他正苦于找不到工作，积蓄也快花光了。 - Business Insider",
+      "when": "2026-12-05T19:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 他已经被裁员6次，其中两次来自微软。如今，他正苦于找不到工作，积蓄也快花光了。 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/microsoft-layoffs-big-tech-job-search-retirement-savings-hiring-economy-2026-11"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 他已经被裁员6次",
+      "keywords": [
+        "been",
+        "and",
+        "laid",
+        "Business",
+        "including",
+        "Now",
+        "Microsoft",
+        "out",
+        "Insider",
+        "off",
+        "com",
+        "微软",
+        "running",
+        "twice",
+        "struggling",
+        "savings",
+        "work",
+        "businessinsider",
+        "www",
+        "times",
+        "find"
+      ],
+      "start_hint": "2026-12-05T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 他已经被裁员6次，其中两次来自微软。如今，他正苦于找不到工作，积蓄也快花光了。 - Business Insider",
+        "happened_at": "2026-12-05T19:00:00+08:00",
+        "reported_at": "2026-12-05T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__3c326ebd45700017146ef841d42ed34a0674111b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1d5eaf67a31c"
+  }
+}

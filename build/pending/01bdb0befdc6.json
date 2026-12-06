@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "01bdb0befdc6",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E6%8F%AD%E9%9C%B2%E6%97%A5%E5%86%9B%E4%BA%8C%E6%88%98%E7%BD%AA%E8%A1%8C",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E6%8F%AD%E9%9C%B2%E6%97%A5%E5%86%9B%E4%BA%8C%E6%88%98%E7%BD%AA%E8%A1%8C",
+    "original_link": "",
+    "title": "日本民间团体揭露日军二战罪行",
+    "body": "12月5日，日本民间团体在横滨市举办演讲会，邀请国际学者揭露日军二战侵略行径，涵盖生化战及经济侵略等罪行，呼吁铭记历史与共创和平。",
+    "image": "http://t15.baidu.com/it/u=1395353355,2082677090&fm=225&app=113&f=JPEG?w=658&h=370&s=9B997385DCD2B6C20E88B10F030030C0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "3584345",
+    "simhash": 11867127965651307784
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本民间团体揭露日军二战罪行",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本民间团体揭露日军二战罪行",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E6%8F%AD%E9%9C%B2%E6%97%A5%E5%86%9B%E4%BA%8C%E6%88%98%E7%BD%AA%E8%A1%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本民间团体揭露日军二战",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本民间团体揭露日军二战罪行",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E6%8F%AD%E9%9C%B2%E6%97%A5%E5%86%9B%E4%BA%8C%E6%88%98%E7%BD%AA%E8%A1%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "01bdb0befdc6"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "be28a5f80112",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%89%8E%E6%B3%A2%E7%BD%97%E7%83%AD%E6%A0%B8%E7%94%B5%E7%AB%99%E6%81%A2%E5%A4%8D%E5%A4%96%E9%83%A8%E4%BE%9B%E7%94%B5",
+    "link": "https://www.baidu.com/s?wd=%E6%89%8E%E6%B3%A2%E7%BD%97%E7%83%AD%E6%A0%B8%E7%94%B5%E7%AB%99%E6%81%A2%E5%A4%8D%E5%A4%96%E9%83%A8%E4%BE%9B%E7%94%B5",
+    "original_link": "",
+    "title": "扎波罗热核电站恢复外部供电",
+    "body": "当地时间12月5日，经国际原子能机构斡旋俄乌达成第九次局部停火，扎波罗热核电站恢复外部供电，但仍面临柴油储备不足难题。",
+    "image": "http://gips1.baidu.com/it/u=2076902987,1059908294&fm=3041&app=3041&f=JPEG?w=690&h=388&s=F384DB01C4964FCA1E108CD4030080B3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "893652",
+    "simhash": 4805367809780582328
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "扎波罗热核电站恢复外部供电",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "扎波罗热核电站恢复外部供电",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%89%8E%E6%B3%A2%E7%BD%97%E7%83%AD%E6%A0%B8%E7%94%B5%E7%AB%99%E6%81%A2%E5%A4%8D%E5%A4%96%E9%83%A8%E4%BE%9B%E7%94%B5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "扎波罗热核电站恢复外部供",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "扎波罗热核电站恢复外部供电",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%89%8E%E6%B3%A2%E7%BD%97%E7%83%AD%E6%A0%B8%E7%94%B5%E7%AB%99%E6%81%A2%E5%A4%8D%E5%A4%96%E9%83%A8%E4%BE%9B%E7%94%B5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "be28a5f80112"
+  }
+}

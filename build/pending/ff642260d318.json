@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ff642260d318",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%BD%95%E8%87%B4%E6%AD%89",
+    "link": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%BD%95%E8%87%B4%E6%AD%89",
+    "original_link": "",
+    "title": "腾讯为何致歉",
+    "body": "12月4日，腾讯就限制员工使用外部模型引发争议致歉，称前期调研不够充分，决定暂停相关试点，自12月7日起取消对外部模型额度比例限制。此前12月2日，腾讯被曝要求部分员工使用自研模型混元，非技术岗外部模型额度降至10%。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c8aeaa2113c0a045064392dd878644ef",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "1689824",
+    "simhash": 280201703145533012
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "腾讯为何致歉",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "腾讯为何致歉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%BD%95%E8%87%B4%E6%AD%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "腾讯为何致歉",
+      "keywords": [
+        "腾讯"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "腾讯为何致歉",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%BD%95%E8%87%B4%E6%AD%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ff642260d318"
+  }
+}

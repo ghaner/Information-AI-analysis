@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "5b883b1a12a6",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E9%98%9F%E6%99%A8%E5%85%89%E4%B8%AD%E5%88%97%E9%98%9F",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E9%98%9F%E6%99%A8%E5%85%89%E4%B8%AD%E5%88%97%E9%98%9F",
+    "original_link": "",
+    "title": "俄罗斯勇士飞行队晨光中列队",
+    "body": "12月6日日出时分，俄罗斯“勇士”飞行表演队的表演机在晨光中列阵。环球时报记者零距离实拍了战机整齐排列的画面，展现其严整阵容。",
+    "image": "http://t15.baidu.com/it/u=1958658985,1366187216&fm=225&app=113&f=JPEG?w=381&h=508&s=07204CA4C85C1FCE4E983931030010C0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "3425398",
+    "simhash": 10774941325985059338
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄罗斯勇士飞行队晨光中列队",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄罗斯勇士飞行队晨光中列队",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E9%98%9F%E6%99%A8%E5%85%89%E4%B8%AD%E5%88%97%E9%98%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄罗斯勇士飞行队晨光中列",
+      "keywords": [
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄罗斯勇士飞行队晨光中列队",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E9%98%9F%E6%99%A8%E5%85%89%E4%B8%AD%E5%88%97%E9%98%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5b883b1a12a6"
+  }
+}

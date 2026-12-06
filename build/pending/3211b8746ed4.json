@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "3211b8746ed4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__57d19dc9fece882e14135d86dd53f9ac31f3f1bd",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__57d19dc9fece882e14135d86dd53f9ac31f3f1bd/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+    "title": "60. 武装人员在巴基斯坦铜金矿劫持人质，至少5人死亡 - Al Jazeera",
+    "body": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine ( www.aljazeera.com ) 12-05 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T17:19:38+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 2142998942146943959
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. 武装人员在巴基斯坦铜金矿劫持人质，至少5人死亡 - Al Jazeera",
+      "when": "2026-12-05T17:19:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 武装人员在巴基斯坦铜金矿劫持人质，至少5人死亡 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. 武装人员在巴基斯",
+      "keywords": [
+        "copper",
+        "www",
+        "com",
+        "Jazeera",
+        "least",
+        "gold",
+        "mine",
+        "Pakistani",
+        "fighters",
+        "aljazeera",
+        "take",
+        "killed",
+        "hostages"
+      ],
+      "start_hint": "2026-12-05T17:19:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 武装人员在巴基斯坦铜金矿劫持人质，至少5人死亡 - Al Jazeera",
+        "happened_at": "2026-12-05T17:19:38+08:00",
+        "reported_at": "2026-12-05T17:19:38+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__57d19dc9fece882e14135d86dd53f9ac31f3f1bd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3211b8746ed4"
+  }
+}

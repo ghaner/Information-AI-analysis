@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "8bd9c684a9a1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%8B%92%E7%BB%9D%E2%80%9C%E9%9D%9E%E6%88%98%E9%9D%9E%E5%92%8C%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%8B%92%E7%BB%9D%E2%80%9C%E9%9D%9E%E6%88%98%E9%9D%9E%E5%92%8C%E2%80%9D",
+    "original_link": "",
+    "title": "伊朗拒绝“非战非和”",
+    "body": "5日，伊朗称俘获一艘参与搜救坠毁美军F-16战机的美军无人艇，截至目前，美方仍未证实该战机因何坠毁。同日，伊朗外长表示伊美之间的局势仍然危险，当前“非战非和”的局面不可接受。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0174438d95f469056c9c010bc96fd5f0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "752118",
+    "simhash": 2694066063112242591
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "伊朗拒绝“非战非和”",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "伊朗拒绝“非战非和” 5日，伊朗称俘获一艘参与搜救坠毁美军F-16战机的美军无人艇，截至目前，美方仍未证实该战机因何坠毁",
+        "同日，伊朗外长表示伊美之间的局势仍然危险，当前“非战非和”的局面不可接受"
+      ],
+      "how": [
+        "同日，伊朗外长表示伊美之间的局势仍然危险，当前“非战非和”的局面不可接受"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "伊朗拒绝“非战非和”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%8B%92%E7%BB%9D%E2%80%9C%E9%9D%9E%E6%88%98%E9%9D%9E%E5%92%8C%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "伊朗拒绝“非战非和”",
+      "keywords": [
+        "伊朗"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "伊朗拒绝“非战非和”",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%8B%92%E7%BB%9D%E2%80%9C%E9%9D%9E%E6%88%98%E9%9D%9E%E5%92%8C%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8bd9c684a9a1"
+  }
+}

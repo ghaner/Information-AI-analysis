@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "3ac375f0c636",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%8A%E8%B4%A2%E6%88%90%E7%AB%8B%E6%95%B0%E6%99%BA%E6%96%B0%E5%95%86%E7%A7%91%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%8A%E8%B4%A2%E6%88%90%E7%AB%8B%E6%95%B0%E6%99%BA%E6%96%B0%E5%95%86%E7%A7%91%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+    "original_link": "",
+    "title": "上财成立数智新商科实验室",
+    "body": "12月4日，上海财经大学成立数智新商科实验室。机构依托工商管理与应用经济学，聚焦人机任务分工与算法治理，布局8个子实验室，为就业与产业发展提供依据。",
+    "image": "http://t8.baidu.com/it/u=1795374105,2218177468&fm=217&app=125&f=JPEG?w=800&h=450&s=3D5348960B648ECC844F62810300708E",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "1861884",
+    "simhash": 291612557960488545
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "上海财经大学"
+      ],
+      "what": "上财成立数智新商科实验室",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "上财成立数智新商科实验室",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%8A%E8%B4%A2%E6%88%90%E7%AB%8B%E6%95%B0%E6%99%BA%E6%96%B0%E5%95%86%E7%A7%91%E5%AE%9E%E9%AA%8C%E5%AE%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上海财经大学",
+      "keywords": [
+        "上海财经大学",
+        "上海"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "上财成立数智新商科实验室",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%8A%E8%B4%A2%E6%88%90%E7%AB%8B%E6%95%B0%E6%99%BA%E6%96%B0%E5%95%86%E7%A7%91%E5%AE%9E%E9%AA%8C%E5%AE%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3ac375f0c636"
+  }
+}

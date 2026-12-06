@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "50de6d44795e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B0%81%E5%AE%B6%E7%9A%84%E5%B1%B1%E4%B8%9C%E8%AF%9D%E8%BF%99%E4%B9%88%E2%80%9C%E5%A5%BD%E7%9C%8B%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E8%B0%81%E5%AE%B6%E7%9A%84%E5%B1%B1%E4%B8%9C%E8%AF%9D%E8%BF%99%E4%B9%88%E2%80%9C%E5%A5%BD%E7%9C%8B%E2%80%9D",
+    "original_link": "",
+    "title": "谁家的山东话这么“好看”",
+    "body": "近期，范丞丞、王楚然、宋亚轩在真人秀节目中凑一块儿用山东话聊天。网友看完总结称，山东话不仅不影响颜值，还自带反差萌滤镜，偶像包袱瞬间掉一地，亲切感直接拉满，把方言聊出了喜剧效果。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5ef607f721c080905a43550f9220d159",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "3388672",
+    "simhash": 10629344244451251221
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "谁家的山东话这么“好看”",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "谁家的山东话这么“好看”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B0%81%E5%AE%B6%E7%9A%84%E5%B1%B1%E4%B8%9C%E8%AF%9D%E8%BF%99%E4%B9%88%E2%80%9C%E5%A5%BD%E7%9C%8B%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "谁家的山东话这么“好看”",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "谁家的山东话这么“好看”",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B0%81%E5%AE%B6%E7%9A%84%E5%B1%B1%E4%B8%9C%E8%AF%9D%E8%BF%99%E4%B9%88%E2%80%9C%E5%A5%BD%E7%9C%8B%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "50de6d44795e"
+  }
+}

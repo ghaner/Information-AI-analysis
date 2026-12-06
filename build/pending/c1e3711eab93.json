@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c1e3711eab93",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B5%E6%B1%A0%E5%B7%B2%E5%B0%8F%E6%89%B9%E5%87%BA%E8%B4%A7",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B5%E6%B1%A0%E5%B7%B2%E5%B0%8F%E6%89%B9%E5%87%BA%E8%B4%A7",
+    "original_link": "",
+    "title": "机器人电池已小批出货",
+    "body": "12月3日至5日，在2026全球智能制造与电子产品博览会珠海展区，人形机器人等整机仍在探索落地场景，而具身智能机器人电池等上游企业已实现产品小批量出货。",
+    "image": "http://t9.baidu.com/it/u=1967858609,3774693703&fm=3035&app=3035&f=JPEG?w=1200&h=900&s=9B146B81004006FB16216410030080D3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "1556355",
+    "simhash": 13183914442822086384
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "机器人电池已小批出货",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "机器人电池已小批出货",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B5%E6%B1%A0%E5%B7%B2%E5%B0%8F%E6%89%B9%E5%87%BA%E8%B4%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "机器人电池已小批出货",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "机器人电池已小批出货",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B5%E6%B1%A0%E5%B7%B2%E5%B0%8F%E6%89%B9%E5%87%BA%E8%B4%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c1e3711eab93"
+  }
+}

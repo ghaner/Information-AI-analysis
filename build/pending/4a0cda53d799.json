@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "4a0cda53d799",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E7%BE%8E%E8%AF%AF%E6%89%93%E8%87%AA%E5%AE%B6%E6%88%98%E6%9C%BA%E4%BC%A0%E9%97%BB",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E7%BE%8E%E8%AF%AF%E6%89%93%E8%87%AA%E5%AE%B6%E6%88%98%E6%9C%BA%E4%BC%A0%E9%97%BB",
+    "original_link": "",
+    "title": "特朗普回应美误打自家战机传闻",
+    "body": "12月4日，美军一架F-16战机在霍尔木兹海峡坠毁。伊朗称系美军误击所致，特朗普回应称坠机原因尚不清楚，仍在调查，飞行员安然无恙。",
+    "image": "http://t15.baidu.com/it/u=3660895564,1266161749&fm=225&app=113&f=JPEG?w=381&h=508&s=930AD30593EECD4D1E233CDB030070BB",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "3268096",
+    "simhash": 9570695051267349976
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普回应美误打自家战机传闻",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "伊朗称系美军误击所致，特朗普回应称坠机原因尚不清楚，仍在调查，飞行员安然无恙"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普回应美误打自家战机传闻",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E7%BE%8E%E8%AF%AF%E6%89%93%E8%87%AA%E5%AE%B6%E6%88%98%E6%9C%BA%E4%BC%A0%E9%97%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普回应美误打自家战机",
+      "keywords": [
+        "伊朗",
+        "特朗普"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普回应美误打自家战机传闻",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E7%BE%8E%E8%AF%AF%E6%89%93%E8%87%AA%E5%AE%B6%E6%88%98%E6%9C%BA%E4%BC%A0%E9%97%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4a0cda53d799"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "e7572a39f444",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__54e698a004c49ef19809cfae4a3dcf6f0ae4aeb5",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__54e698a004c49ef19809cfae4a3dcf6f0ae4aeb5/",
+    "original_link": "https://www.nytimes.com/athletic/7838171/2026/12/05/manchester-united-training-ground-protest-police/",
+    "title": "35. 曼联抗议者封堵大巴三小时，导致比赛推迟开球：卡灵顿发生了什么？ - The New York Times",
+    "body": "How Manchester United protest delayed kick-off by blocking bus for three hours: What happened at Carrington? ( www.nytimes.com ) 02:06 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T02:06:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 5802034586152330754
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "35. 曼联抗议者封堵大巴三小时，导致比赛推迟开球：卡灵顿发生了什么？ - The New York Times",
+      "when": "2026-12-06T02:06:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "35. 曼联抗议者封堵大巴三小时，导致比赛推迟开球：卡灵顿发生了什么？ - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/athletic/7838171/2026/12/05/manchester-united-training-ground-protest-police/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "35. 曼联抗议者封堵大",
+      "keywords": [
+        "The",
+        "York",
+        "Carrington",
+        "What",
+        "hours",
+        "delayed",
+        "Times",
+        "happened",
+        "kick",
+        "off",
+        "for",
+        "com",
+        "blocking",
+        "Manchester",
+        "www",
+        "nytimes",
+        "protest",
+        "New",
+        "bus",
+        "three",
+        "How",
+        "United"
+      ],
+      "start_hint": "2026-12-06T02:06:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "35. 曼联抗议者封堵大巴三小时，导致比赛推迟开球：卡灵顿发生了什么？ - The New York Times",
+        "happened_at": "2026-12-06T02:06:14+08:00",
+        "reported_at": "2026-12-06T02:06:14+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__54e698a004c49ef19809cfae4a3dcf6f0ae4aeb5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e7572a39f444"
+  }
+}

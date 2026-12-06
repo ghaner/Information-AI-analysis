@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "f1f9ef9c9764",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__9d768a6de0568fb69fd320ff1bdd407fba5c1c97",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__9d768a6de0568fb69fd320ff1bdd407fba5c1c97/",
+    "original_link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+    "title": "78. 黄在国会遭盘问后，中国民众既同情又愤慨 - The New York Times",
+    "body": "Sympathy and Indignation in China After Huang’s Grilling in Congress ( www.nytimes.com ) 12-05 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T13:24:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 15101861198887550634
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "78. 黄在国会遭盘问后，中国民众既同情又愤慨 - The New York Times",
+      "when": "2026-12-05T13:24:35+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "78. 黄在国会遭盘问后，中国民众既同情又愤慨 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "78. 黄在国会遭盘问后",
+      "keywords": [
+        "Indignation",
+        "The",
+        "www",
+        "Huang",
+        "Sympathy",
+        "York",
+        "Congress",
+        "nytimes",
+        "and",
+        "New",
+        "After",
+        "com",
+        "Times",
+        "Grilling",
+        "China",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T13:24:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "78. 黄在国会遭盘问后，中国民众既同情又愤慨 - The New York Times",
+        "happened_at": "2026-12-05T13:24:35+08:00",
+        "reported_at": "2026-12-05T13:24:35+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__9d768a6de0568fb69fd320ff1bdd407fba5c1c97/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f1f9ef9c9764"
+  }
+}

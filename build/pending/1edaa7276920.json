@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1edaa7276920",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BB%9D%E5%91%B3%E6%8B%9F2.64%E4%BA%BF%E4%B9%B0%E4%B8%8B%E4%BA%8F%E6%8D%9F%E2%80%9C%E6%A3%92%E6%A3%92%E9%B8%A1%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E7%BB%9D%E5%91%B3%E6%8B%9F2.64%E4%BA%BF%E4%B9%B0%E4%B8%8B%E4%BA%8F%E6%8D%9F%E2%80%9C%E6%A3%92%E6%A3%92%E9%B8%A1%E2%80%9D",
+    "original_link": "",
+    "title": "绝味拟2.64亿买下亏损“棒棒鸡”",
+    "body": "12月3日，绝味食品公告拟以2.64亿元收购廖记“棒棒鸡”控股权。此前，绝味食品自身营收连续下滑。分析指出，此举意在拓展佐餐卤味赛道，但廖记累计亏损约1.73亿元且整合存不确定性，单靠该收购难逆转绝味业绩下行趋势。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3e55409b31066390469e80dbe64eace2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "4526639",
+    "simhash": 18376680405398704882
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "绝味拟2.64亿买下亏损“棒棒鸡”",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "绝味拟2.64亿买下亏损“棒棒鸡”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BB%9D%E5%91%B3%E6%8B%9F2.64%E4%BA%BF%E4%B9%B0%E4%B8%8B%E4%BA%8F%E6%8D%9F%E2%80%9C%E6%A3%92%E6%A3%92%E9%B8%A1%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "绝味拟2.64亿买下亏损",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "绝味拟2.64亿买下亏损“棒棒鸡”",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BB%9D%E5%91%B3%E6%8B%9F2.64%E4%BA%BF%E4%B9%B0%E4%B8%8B%E4%BA%8F%E6%8D%9F%E2%80%9C%E6%A3%92%E6%A3%92%E9%B8%A1%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1edaa7276920"
+  }
+}

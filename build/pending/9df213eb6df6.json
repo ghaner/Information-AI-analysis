@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "9df213eb6df6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__bdc456b423d32e95fec5c0590d976e217ef0e72e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__bdc456b423d32e95fec5c0590d976e217ef0e72e/",
+    "original_link": "https://www.fool.com/investing/2026/12/05/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2026/",
+    "title": "36. 预测：到2026年底，英伟达股票将值这么多 - The Motley Fool",
+    "body": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 ( www.fool.com ) 12-05 #The Motley Fool",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T18:00:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 13494006550442952590
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "36. 预测：到2026年底，英伟达股票将值这么多 - The Motley Fool",
+      "when": "2026-12-05T18:00:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "36. 预测：到2026年底，英伟达股票将值这么多 - The Motley Fool Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 ( www.fool.com ) 12-05 #The Motley Fool"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "36. 预测：到2026年底，英伟达股票将值这么多 - The Motley Fool",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.fool.com/investing/2026/12/05/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2026/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "36. 预测：到2026",
+      "keywords": [
+        "the",
+        "Stock",
+        "Will",
+        "Prediction",
+        "The",
+        "Motley",
+        "Nvidia",
+        "www",
+        "Worth",
+        "Much",
+        "fool",
+        "com",
+        "End",
+        "英伟达",
+        "This",
+        "Fool"
+      ],
+      "start_hint": "2026-12-05T18:00:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "36. 预测：到2026年底，英伟达股票将值这么多 - The Motley Fool",
+        "happened_at": "2026-12-05T18:00:02+08:00",
+        "reported_at": "2026-12-05T18:00:02+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__bdc456b423d32e95fec5c0590d976e217ef0e72e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9df213eb6df6"
+  }
+}

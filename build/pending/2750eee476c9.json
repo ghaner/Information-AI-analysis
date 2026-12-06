@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "2750eee476c9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E7%99%BD%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E5%AE%A3%E5%B8%83%E5%AF%B9%E5%8C%97%E7%BA%A6%E7%AB%8B%E5%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E7%99%BD%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E5%AE%A3%E5%B8%83%E5%AF%B9%E5%8C%97%E7%BA%A6%E7%AB%8B%E5%9C%BA",
+    "original_link": "",
+    "title": "俄白发表联合声明宣布对北约立场",
+    "body": "12月4日，俄白两国发表联合声明，对北约在两国边境部署军事设施与部队等威胁其安全的活动表示关切，呼吁避免直接军事冲突以防灾难性后果。",
+    "image": "http://t13.baidu.com/it/u=2359739957,548883038&fm=225&app=113&f=JPEG?w=800&h=450&s=9D91C0130C4E7C4D4081DDC103007033",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "1851528",
+    "simhash": 9571100122893202504
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄白发表联合声明宣布对北约立场",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "俄白发表联合声明宣布对北约立场 12月4日，俄白两国发表联合声明，对北约在两国边境部署军事设施与部队等威胁其安全的活动表示关切，呼吁避免直接军事冲突以防灾难性后果"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄白发表联合声明宣布对北约立场",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E7%99%BD%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E5%AE%A3%E5%B8%83%E5%AF%B9%E5%8C%97%E7%BA%A6%E7%AB%8B%E5%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄白发表联合声明宣布对北",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄白发表联合声明宣布对北约立场",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E7%99%BD%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E5%AE%A3%E5%B8%83%E5%AF%B9%E5%8C%97%E7%BA%A6%E7%AB%8B%E5%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2750eee476c9"
+  }
+}

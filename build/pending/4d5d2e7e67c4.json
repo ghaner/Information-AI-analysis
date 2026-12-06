@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "4d5d2e7e67c4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8C%97%E6%96%B9%E8%BF%8E%E9%99%8D%E9%9B%AA%E5%BC%BA%E5%BA%A6%E6%9C%80%E5%BC%BA%E4%B8%80%E5%A4%A9",
+    "link": "https://www.baidu.com/s?wd=%E5%8C%97%E6%96%B9%E8%BF%8E%E9%99%8D%E9%9B%AA%E5%BC%BA%E5%BA%A6%E6%9C%80%E5%BC%BA%E4%B8%80%E5%A4%A9",
+    "original_link": "",
+    "title": "北方迎降雪强度最强一天",
+    "body": "12月6日为北方地区降雪范围最广、强度最强的一天。中国气象局消息，内蒙古中部、陕西北部、山西中北部、河北西部和北部、北京西北部、辽宁中东部、吉林东南部等地部分地区有大到暴雪，局地大暴雪。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4b61cd7addbecf876078b03e2811b5fc",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "4184864",
+    "simhash": 5614063227108520789
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "北方迎降雪强度最强一天",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "中国",
+        "北京",
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "北方迎降雪强度最强一天",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "北京",
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8C%97%E6%96%B9%E8%BF%8E%E9%99%8D%E9%9B%AA%E5%BC%BA%E5%BA%A6%E6%9C%80%E5%BC%BA%E4%B8%80%E5%A4%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "北方迎降雪强度最强一天",
+      "keywords": [
+        "中国",
+        "北京"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "北方迎降雪强度最强一天",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8C%97%E6%96%B9%E8%BF%8E%E9%99%8D%E9%9B%AA%E5%BC%BA%E5%BA%A6%E6%9C%80%E5%BC%BA%E4%B8%80%E5%A4%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4d5d2e7e67c4"
+  }
+}

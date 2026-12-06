@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "4abfd4c0c212",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__e34f0a0bd63316df97b9f24c1e04f593dca10c9d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__e34f0a0bd63316df97b9f24c1e04f593dca10c9d/",
+    "original_link": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
+    "title": "69. 近三分之一驶过“德黑兰收费站”的船只与伊朗无关 - USNI News",
+    "body": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran ( news.usni.org ) 12-05 #USNI News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T05:53:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 13036752462622433855
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "69. 近三分之一驶过“德黑兰收费站”的船只与伊朗无关 - USNI News",
+      "when": "2026-12-05T05:53:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "德黑兰收费站",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__e34f0a0bd63316df97b9f24c1e04f593dca10c9d/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "69. 近三分之一驶过“德黑兰收费站”的船只与伊朗无关 - USNI News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "69. 近三分之一驶过“",
+      "keywords": [
+        "Linked",
+        "Tehran",
+        "org",
+        "Sailing",
+        "Iran",
+        "伊朗",
+        "usni",
+        "Aren",
+        "Tollbooth",
+        "Ships",
+        "Through",
+        "Third",
+        "USNI",
+        "News",
+        "Nearly",
+        "news"
+      ],
+      "start_hint": "2026-12-05T05:53:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "69. 近三分之一驶过“德黑兰收费站”的船只与伊朗无关 - USNI News",
+        "happened_at": "2026-12-05T05:53:00+08:00",
+        "reported_at": "2026-12-05T05:53:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__e34f0a0bd63316df97b9f24c1e04f593dca10c9d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4abfd4c0c212"
+  }
+}

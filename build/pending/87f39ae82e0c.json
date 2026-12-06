@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "87f39ae82e0c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__9d2b0553e49497d5a9525cc90342374825be17f5",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__9d2b0553e49497d5a9525cc90342374825be17f5/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
+    "title": "31. 卡塔尔首相呼吁通过对话“拯救生命”，涵盖中东及其他地区 - Al Jazeera",
+    "body": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond ( www.aljazeera.com ) 12-05 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T20:22:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 5017656030327329422
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "31. 卡塔尔首相呼吁通过对话“拯救生命”，涵盖中东及其他地区 - Al Jazeera",
+      "when": "2026-12-05T20:22:25+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "31. 卡塔尔首相呼吁通过对话“拯救生命”，涵盖中东及其他地区 - Al Jazeera Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond ( www.aljazeera.com ) 12-05 #Al Jazeera"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. 卡塔尔首相呼吁通过对话“拯救生命”，涵盖中东及其他地区 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "31. 卡塔尔首相呼吁通",
+      "keywords": [
+        "aljazeera",
+        "lives",
+        "www",
+        "for",
+        "com",
+        "dialogue",
+        "Jazeera",
+        "calls",
+        "East",
+        "and",
+        "Qatar",
+        "beyond",
+        "Middle",
+        "save",
+        "中东"
+      ],
+      "start_hint": "2026-12-05T20:22:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. 卡塔尔首相呼吁通过对话“拯救生命”，涵盖中东及其他地区 - Al Jazeera",
+        "happened_at": "2026-12-05T20:22:25+08:00",
+        "reported_at": "2026-12-05T20:22:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__9d2b0553e49497d5a9525cc90342374825be17f5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "87f39ae82e0c"
+  }
+}

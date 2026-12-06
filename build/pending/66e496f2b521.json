@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "66e496f2b521",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__d62d9dbe579be4b20ce0fcd3282a365e5e49889e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__d62d9dbe579be4b20ce0fcd3282a365e5e49889e/",
+    "original_link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+    "title": "58. 英伟达首席执行官称，他在特朗普5月访华后会见了黄爱丽 - The New York Times",
+    "body": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China ( www.nytimes.com ) 12-05 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T21:08:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 13874789110292567848
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "58. 英伟达首席执行官称，他在特朗普5月访华后会见了黄爱丽 - The New York Times",
+      "when": "2026-12-05T21:08:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "58. 英伟达首席执行官称，他在特朗普5月访华后会见了黄爱丽 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "58. 英伟达首席执行官",
+      "keywords": [
+        "Alice",
+        "The",
+        "Said",
+        "Huang",
+        "York",
+        "特朗普",
+        "Trump",
+        "Visit",
+        "After",
+        "Times",
+        "com",
+        "英伟达",
+        "China",
+        "Met",
+        "Nvidia",
+        "www",
+        "May",
+        "nytimes",
+        "With",
+        "New"
+      ],
+      "start_hint": "2026-12-05T21:08:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "58. 英伟达首席执行官称，他在特朗普5月访华后会见了黄爱丽 - The New York Times",
+        "happened_at": "2026-12-05T21:08:00+08:00",
+        "reported_at": "2026-12-05T21:08:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_05__d62d9dbe579be4b20ce0fcd3282a365e5e49889e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "66e496f2b521"
+  }
+}

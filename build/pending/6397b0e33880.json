@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "6397b0e33880",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B9%B4%E6%9C%AB%E4%B8%AD%E5%B0%8F%E9%93%B6%E8%A1%8C%E5%86%8D%E6%8E%80%E5%AD%98%E6%AC%BE%E9%99%8D%E6%81%AF%E6%BD%AE",
+    "link": "https://www.baidu.com/s?wd=%E5%B9%B4%E6%9C%AB%E4%B8%AD%E5%B0%8F%E9%93%B6%E8%A1%8C%E5%86%8D%E6%8E%80%E5%AD%98%E6%AC%BE%E9%99%8D%E6%81%AF%E6%BD%AE",
+    "original_link": "",
+    "title": "年末中小银行再掀存款降息潮",
+    "body": "12月，多家中小银行集体下调存款利率，部分长期限利率与国有大行持平甚至倒挂。此举系银行为应对净息差承压，从“拼价格”向“结构优先”转型。",
+    "image": "http://t8.baidu.com/it/u=2342289364,2244930870&fm=3035&app=3035&f=JPEG?w=900&h=702&s=B2BC7884C6776B9E5CB68C890300F08B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "3423430",
+    "simhash": 545010143640944912
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "年末中小银行",
+        "多家中小银行",
+        "此举系银行"
+      ],
+      "what": "年末中小银行再掀存款降息潮",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "年末中小银行再掀存款降息潮",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B9%B4%E6%9C%AB%E4%B8%AD%E5%B0%8F%E9%93%B6%E8%A1%8C%E5%86%8D%E6%8E%80%E5%AD%98%E6%AC%BE%E9%99%8D%E6%81%AF%E6%BD%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "年末中小银行",
+      "keywords": [
+        "多家中小银行",
+        "年末中小银行",
+        "此举系银行"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "年末中小银行再掀存款降息潮",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B9%B4%E6%9C%AB%E4%B8%AD%E5%B0%8F%E9%93%B6%E8%A1%8C%E5%86%8D%E6%8E%80%E5%AD%98%E6%AC%BE%E9%99%8D%E6%81%AF%E6%BD%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6397b0e33880"
+  }
+}

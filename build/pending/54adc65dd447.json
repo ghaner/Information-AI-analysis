@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "54adc65dd447",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E8%A5%BF%E6%96%B9%E5%9B%BD%E5%AE%B6%E5%8F%96%E6%B6%88%E5%8D%95%E8%BE%B9%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E8%A5%BF%E6%96%B9%E5%9B%BD%E5%AE%B6%E5%8F%96%E6%B6%88%E5%8D%95%E8%BE%B9%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
+    "original_link": "",
+    "title": "中方敦促西方国家取消单边强制措施",
+    "body": "12月4日，中国常驻联合国代表傅聪在纪念“反对单边强制措施国际日”联大会议上发言，敦促少数西方国家立即无条件彻底取消单边强制措施。他强调该措施严重违背《联合国宪章》，是导致系统性人道危机的罪魁祸首。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f0d2034bc2e945714637a594eafbd263",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "3113481",
+    "simhash": 11402260465558707020
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方敦促西方国家取消单边强制措施",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "反对单边强制措施国际日",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E8%A5%BF%E6%96%B9%E5%9B%BD%E5%AE%B6%E5%8F%96%E6%B6%88%E5%8D%95%E8%BE%B9%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方敦促西方国家取消单边强制措施",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E8%A5%BF%E6%96%B9%E5%9B%BD%E5%AE%B6%E5%8F%96%E6%B6%88%E5%8D%95%E8%BE%B9%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方敦促西方国家取消单边",
+      "keywords": [
+        "联合国",
+        "中国"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方敦促西方国家取消单边强制措施",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E8%A5%BF%E6%96%B9%E5%9B%BD%E5%AE%B6%E5%8F%96%E6%B6%88%E5%8D%95%E8%BE%B9%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "54adc65dd447"
+  }
+}

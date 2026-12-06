@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "8acef2a89ed1",
+    "source_id": "buzzing_nature",
+    "source_name": "Nature 中文",
+    "tier": 1,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_05__www-nature-com--articles-d41586-026-03994-0",
+    "link": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_05__www-nature-com--articles-d41586-026-03994-0/",
+    "original_link": "https://www.nature.com/articles/d41586-026-03994-0",
+    "title": "1. 庞加莱猜想被 AI 攻克，OpenAI 再度宣称在数学领域取得突破",
+    "body": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI ( www.nature.com ) 08:00",
+    "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T08:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 15359935256216913879
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 庞加莱猜想被 AI 攻克，OpenAI 再度宣称在数学领域取得突破",
+      "when": "2026-12-05T08:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 庞加莱猜想被 AI 攻克，OpenAI 再度宣称在数学领域取得突破",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Nature 中文",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nature.com/articles/d41586-026-03994-0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 庞加莱猜想被 AI",
+      "keywords": [
+        "breakthrough",
+        "Poincar",
+        "falls",
+        "www",
+        "com",
+        "OpenAI",
+        "another",
+        "maths",
+        "conjecture",
+        "claims",
+        "nature"
+      ],
+      "start_hint": "2026-12-05T08:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 庞加莱猜想被 AI 攻克，OpenAI 再度宣称在数学领域取得突破",
+        "happened_at": "2026-12-05T08:00:00+08:00",
+        "reported_at": "2026-12-05T08:00:00+08:00",
+        "source": "https://i.buzzing.cc/nature/posts/2026/49/en_rss_2026_12_05__www-nature-com--articles-d41586-026-03994-0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8acef2a89ed1"
+  }
+}

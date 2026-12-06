@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "7928b7fbffc2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__cbc86f8bcc0b63cbf7c0f07608c6c79f6a1b68c4",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__cbc86f8bcc0b63cbf7c0f07608c6c79f6a1b68c4/",
+    "original_link": "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176",
+    "title": "9. 华盛顿希望黄仁勋离开 Nvidia，华尔街则押注他能挺过这一关 - MarketWatch",
+    "body": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives ( www.marketwatch.com ) 12-05 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T21:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 6278039746315887079
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "9. 华盛顿希望黄仁勋离开 Nvidia，华尔街则押注他能挺过这一关 - MarketWatch",
+      "when": "2026-12-05T21:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "9. 华盛顿希望黄仁勋离开 Nvidia，华尔街则押注他能挺过这一关 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "9. 华盛顿希望黄仁勋离",
+      "keywords": [
+        "survives",
+        "betting",
+        "marketwatch",
+        "Nvidia",
+        "www",
+        "Huang",
+        "com",
+        "Jensen",
+        "and",
+        "Wall",
+        "out",
+        "wants",
+        "Washington",
+        "MarketWatch",
+        "Street"
+      ],
+      "start_hint": "2026-12-05T21:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. 华盛顿希望黄仁勋离开 Nvidia，华尔街则押注他能挺过这一关 - MarketWatch",
+        "happened_at": "2026-12-05T21:00:00+08:00",
+        "reported_at": "2026-12-05T21:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__cbc86f8bcc0b63cbf7c0f07608c6c79f6a1b68c4/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7928b7fbffc2"
+  }
+}

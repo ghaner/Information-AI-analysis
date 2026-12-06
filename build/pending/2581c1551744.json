@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "2581c1551744",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%9E%AA%E5%86%B3%E5%93%88%E6%A1%91%E6%98%AF1961%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%9E%AA%E5%86%B3%E5%93%88%E6%A1%91%E6%98%AF1961%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+    "original_link": "",
+    "title": "美军枪决哈桑是1961年来首次执行死刑",
+    "body": "当地时间12月5日，哈桑在得州被枪决，系美军1961年来首次死刑及二战来首次枪决，其曾因2009年致13死枪击案获刑。",
+    "image": "http://t13.baidu.com/it/u=1826695529,4233508039&fm=225&app=113&f=JPEG?w=1080&h=607&s=FAE7C15EFC2390150FA24F980300709E",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "1078767",
+    "simhash": 6341002822917145234
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美军枪决哈桑是1961年来首次执行死刑",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "美军枪决哈桑是1961年来首次执行死刑 当地时间12月5日，哈桑在得州被枪决，系美军1961年来首次死刑及二战来首次枪决，其曾因2009年致13死枪击案获刑"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美军枪决哈桑是1961年来首次执行死刑",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%9E%AA%E5%86%B3%E5%93%88%E6%A1%91%E6%98%AF1961%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美军枪决哈桑是1961年",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美军枪决哈桑是1961年来首次执行死刑",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%9E%AA%E5%86%B3%E5%93%88%E6%A1%91%E6%98%AF1961%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2581c1551744"
+  }
+}

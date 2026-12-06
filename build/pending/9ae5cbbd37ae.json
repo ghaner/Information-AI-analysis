@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "9ae5cbbd37ae",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=OpenAI%E4%B8%8EAnthropic%E5%8F%91%E7%8E%B0%E5%AF%86%E7%A0%81%E4%BD%93%E7%B3%BB%E7%BC%BA%E9%99%B7",
+    "link": "https://www.baidu.com/s?wd=OpenAI%E4%B8%8EAnthropic%E5%8F%91%E7%8E%B0%E5%AF%86%E7%A0%81%E4%BD%93%E7%B3%BB%E7%BC%BA%E9%99%B7",
+    "original_link": "",
+    "title": "OpenAI与Anthropic发现密码体系缺陷",
+    "body": "12月6日，OpenAI与Anthropic发布联合声明，称发现部分密码体系存在底层缺陷。该缺陷不影响NIST后量子标准，两家系统迁移提前至2027年上半年。",
+    "image": "http://t13.baidu.com/it/u=792103199,4037510886&fm=225&app=113&f=JPEG?w=1080&h=1920&s=6544DB0A9EBA0BAD49A529230300F082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "744361",
+    "simhash": 4916416834749636554
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "OpenAI与Anthropic发现密码体系缺陷",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "OpenAI与Anthropic发现密码体系缺陷",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=OpenAI%E4%B8%8EAnthropic%E5%8F%91%E7%8E%B0%E5%AF%86%E7%A0%81%E4%BD%93%E7%B3%BB%E7%BC%BA%E9%99%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "OpenAI与Anthr",
+      "keywords": [
+        "NIST",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "OpenAI与Anthropic发现密码体系缺陷",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=OpenAI%E4%B8%8EAnthropic%E5%8F%91%E7%8E%B0%E5%AF%86%E7%A0%81%E4%BD%93%E7%B3%BB%E7%BC%BA%E9%99%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9ae5cbbd37ae"
+  }
+}

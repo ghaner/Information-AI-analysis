@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "2d4213bfdff7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__29200d88ff03ee4fa723c088879b0be529f7ce90",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__29200d88ff03ee4fa723c088879b0be529f7ce90/",
+    "original_link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "title": "10. Nvidia 10-Q延期加剧投资者对黄仁勋证词的担忧 - CNBC",
+    "body": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony ( www.cnbc.com ) 04:57 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T04:57:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 13971946733418195945
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. Nvidia 10-Q延期加剧投资者对黄仁勋证词的担忧 - CNBC",
+      "when": "2026-12-06T04:57:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. Nvidia 10-Q延期加剧投资者对黄仁勋证词的担忧 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. Nvidia 1",
+      "keywords": [
+        "Nvidia",
+        "www",
+        "adds",
+        "Huang",
+        "delay",
+        "com",
+        "testimony",
+        "cnbc",
+        "anxiety",
+        "investor",
+        "CNBC",
+        "over"
+      ],
+      "start_hint": "2026-12-06T04:57:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. Nvidia 10-Q延期加剧投资者对黄仁勋证词的担忧 - CNBC",
+        "happened_at": "2026-12-06T04:57:40+08:00",
+        "reported_at": "2026-12-06T04:57:40+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__29200d88ff03ee4fa723c088879b0be529f7ce90/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2d4213bfdff7"
+  }
+}

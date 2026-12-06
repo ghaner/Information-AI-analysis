@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "241163215312",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%99%BD%E5%AE%AB%E4%B8%8E%E7%BE%8E%E8%81%94%E5%82%A8%E6%94%BF%E7%AD%96%E5%88%86%E6%AD%A7%E5%87%B8%E6%98%BE",
+    "link": "https://www.baidu.com/s?wd=%E7%99%BD%E5%AE%AB%E4%B8%8E%E7%BE%8E%E8%81%94%E5%82%A8%E6%94%BF%E7%AD%96%E5%88%86%E6%AD%A7%E5%87%B8%E6%98%BE",
+    "original_link": "",
+    "title": "白宫与美联储政策分歧凸显",
+    "body": "美国总统特朗普多次呼吁降息，但美联储基于通胀压力未退及政策独立性的制度设计，拒绝迎合短期政治诉求，坚持独立决策以保障长期物价稳定。",
+    "image": "http://t7.baidu.com/it/u=1961573420,1751312995&fm=3035&app=3035&f=JPEG?w=1200&h=675&s=DF804D8B02E07CA65C89A0A40300B013",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "2174440",
+    "simhash": 396318969721729188
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "白宫与美联储政策分歧凸显",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "白宫与美联储政策分歧凸显",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%99%BD%E5%AE%AB%E4%B8%8E%E7%BE%8E%E8%81%94%E5%82%A8%E6%94%BF%E7%AD%96%E5%88%86%E6%AD%A7%E5%87%B8%E6%98%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "白宫与美联储政策分歧凸显",
+      "keywords": [
+        "美联储",
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "白宫与美联储政策分歧凸显",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%99%BD%E5%AE%AB%E4%B8%8E%E7%BE%8E%E8%81%94%E5%82%A8%E6%94%BF%E7%AD%96%E5%88%86%E6%AD%A7%E5%87%B8%E6%98%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "241163215312"
+  }
+}

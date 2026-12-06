@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "f4800a88d019",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E7%8B%82%E5%A4%B8%E6%B5%B7%E6%BE%9C%E9%9B%86%E5%9B%A2%E8%91%A3%E4%BA%8B%E9%95%BF",
+    "link": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E7%8B%82%E5%A4%B8%E6%B5%B7%E6%BE%9C%E9%9B%86%E5%9B%A2%E8%91%A3%E4%BA%8B%E9%95%BF",
+    "original_link": "",
+    "title": "张雪狂夸海澜集团董事长",
+    "body": "12月6日，张雪在张雪机车MXGP出征仪式上与海澜之家董事长周立宸交流，夸其“又帅又有钱”，并赞越野选手赵家驹“神级”。",
+    "image": "http://t13.baidu.com/it/u=4034175852,2093046635&fm=225&app=113&f=JPEG?w=1440&h=2560&s=1E107484481402CC1E83E99A0300F005",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "2484909",
+    "simhash": 7657207672439527514
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "张雪狂夸海澜集团"
+      ],
+      "what": "张雪狂夸海澜集团董事长",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "张雪狂夸海澜集团董事长",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E7%8B%82%E5%A4%B8%E6%B5%B7%E6%BE%9C%E9%9B%86%E5%9B%A2%E8%91%A3%E4%BA%8B%E9%95%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "张雪狂夸海澜集团",
+      "keywords": [
+        "张雪狂夸海澜集团",
+        "MXGP"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "张雪狂夸海澜集团董事长",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E7%8B%82%E5%A4%B8%E6%B5%B7%E6%BE%9C%E9%9B%86%E5%9B%A2%E8%91%A3%E4%BA%8B%E9%95%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f4800a88d019"
+  }
+}

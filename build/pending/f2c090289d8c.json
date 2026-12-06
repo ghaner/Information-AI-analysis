@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f2c090289d8c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9B%AA%E8%90%BD%E5%8C%97%E4%BA%AC+%E4%B8%80%E8%B5%B7%E2%80%9C%E4%BA%91%E8%B5%8F%E9%9B%AA%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E9%9B%AA%E8%90%BD%E5%8C%97%E4%BA%AC+%E4%B8%80%E8%B5%B7%E2%80%9C%E4%BA%91%E8%B5%8F%E9%9B%AA%E2%80%9D",
+    "original_link": "",
+    "title": "雪落北京 一起“云赏雪”",
+    "body": "北京市气象台今天9时发布暴雪蓝色预警信号：预计，今天傍晚至夜间北京将自西向东出现降雪，大部分地区降雪量达4毫米以上。跟随记者的镜头，沉浸式欣赏飘雪的北京，一起来感受吧。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/592e3c97bcef0caf2f69208d119613b5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "5987411",
+    "simhash": 5870381790194595074
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "雪落北京 一起“云赏雪”",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "跟随记者的镜头，沉浸式欣赏飘雪的北京，一起来感受吧"
+      ],
+      "how": [
+        "雪落北京 一起“云赏雪” 北京市气象台今天9时发布暴雪蓝色预警信号：预计，今天傍晚至夜间北京将自西向东出现降雪，大部分地区降雪量达4毫米以上"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "雪落北京 一起“云赏雪”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9B%AA%E8%90%BD%E5%8C%97%E4%BA%AC+%E4%B8%80%E8%B5%B7%E2%80%9C%E4%BA%91%E8%B5%8F%E9%9B%AA%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "雪落北京 一起“云赏雪”",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "雪落北京 一起“云赏雪”",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%AA%E8%90%BD%E5%8C%97%E4%BA%AC+%E4%B8%80%E8%B5%B7%E2%80%9C%E4%BA%91%E8%B5%8F%E9%9B%AA%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f2c090289d8c"
+  }
+}

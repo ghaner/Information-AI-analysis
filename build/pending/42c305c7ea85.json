@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "42c305c7ea85",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%88%AA%E5%A4%B4%E7%AD%89%E8%88%B1%E5%BA%A7%E6%A4%85%E6%95%85%E9%9A%9C+%E5%8D%8E%E4%BA%BA%E8%A2%AB%E5%BC%BA%E5%88%B6%E8%AE%A9%E5%BA%A7",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%88%AA%E5%A4%B4%E7%AD%89%E8%88%B1%E5%BA%A7%E6%A4%85%E6%95%85%E9%9A%9C+%E5%8D%8E%E4%BA%BA%E8%A2%AB%E5%BC%BA%E5%88%B6%E8%AE%A9%E5%BA%A7",
+    "original_link": "",
+    "title": "美航头等舱座椅故障 华人被强制让座",
+    "body": "当地时间11月27日，华人女子乘美航纽约飞芝加哥，为携宠物购头等舱，入座后因两名白人座椅故障遭降舱，航司称“系统决定”，不配合或致航班取消。她质疑种族歧视，美航至今未道歉，仅赔300美元抵用金。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b14b430ea952efa63843cdc722dc5738",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "2965312",
+    "simhash": 4772511069413349318
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美航头等舱座椅故障 华人被强制让座",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "美航头等舱座椅故障 华人被强制让座 当地时间11月27日，华人女子乘美航纽约飞芝加哥，为携宠物购头等舱，入座后因两名白人座椅故障遭降舱，航司称“系统决定”，不配合或致航班取消"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美航头等舱座椅故障 华人被强制让座",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%88%AA%E5%A4%B4%E7%AD%89%E8%88%B1%E5%BA%A7%E6%A4%85%E6%95%85%E9%9A%9C+%E5%8D%8E%E4%BA%BA%E8%A2%AB%E5%BC%BA%E5%88%B6%E8%AE%A9%E5%BA%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美航头等舱座椅故障 华人",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美航头等舱座椅故障 华人被强制让座",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%88%AA%E5%A4%B4%E7%AD%89%E8%88%B1%E5%BA%A7%E6%A4%85%E6%95%85%E9%9A%9C+%E5%8D%8E%E4%BA%BA%E8%A2%AB%E5%BC%BA%E5%88%B6%E8%AE%A9%E5%BA%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "42c305c7ea85"
+  }
+}

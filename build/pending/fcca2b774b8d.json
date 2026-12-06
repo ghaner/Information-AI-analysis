@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "fcca2b774b8d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e73f19a781f74b08cbe47934beaf3d1c6cb4917e",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e73f19a781f74b08cbe47934beaf3d1c6cb4917e/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
+    "title": "19. 冈比亚投票选举新总统，民调显示现任总统巴罗领先 - Al Jazeera",
+    "body": "The Gambia votes for new president with incumbent Barrow leading in polls ( www.aljazeera.com ) 12-05 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T19:34:13+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 12082162910129017690
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 冈比亚投票选举新总统，民调显示现任总统巴罗领先 - Al Jazeera",
+      "when": "2026-12-05T19:34:13+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 冈比亚投票选举新总统，民调显示现任总统巴罗领先 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 冈比亚投票选举新",
+      "keywords": [
+        "with",
+        "The",
+        "www",
+        "for",
+        "president",
+        "Jazeera",
+        "polls",
+        "votes",
+        "leading",
+        "com",
+        "Barrow",
+        "incumbent",
+        "Gambia",
+        "aljazeera",
+        "new"
+      ],
+      "start_hint": "2026-12-05T19:34:13+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 冈比亚投票选举新总统，民调显示现任总统巴罗领先 - Al Jazeera",
+        "happened_at": "2026-12-05T19:34:13+08:00",
+        "reported_at": "2026-12-05T19:34:13+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__e73f19a781f74b08cbe47934beaf3d1c6cb4917e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fcca2b774b8d"
+  }
+}

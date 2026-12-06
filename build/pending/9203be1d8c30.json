@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "9203be1d8c30",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%A0%A1%E9%95%BF%E4%BB%A5%E8%BA%AB%E6%8A%A4%E4%BD%8F%E9%81%AD%E5%9B%B4%E6%AE%B4%E5%A5%B3%E7%94%9F",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%A0%A1%E9%95%BF%E4%BB%A5%E8%BA%AB%E6%8A%A4%E4%BD%8F%E9%81%AD%E5%9B%B4%E6%AE%B4%E5%A5%B3%E7%94%9F",
+    "original_link": "",
+    "title": "美国校长以身护住遭围殴女生",
+    "body": "当地时间12月1日，美国格兰德中心艺术学院放学时发生斗殴。校长戴维·阿利奇用身体护住遭三名女性围殴的15岁女生并挡下攻击。女生手臂骨折，校长未重伤。",
+    "image": "http://t15.baidu.com/it/u=2431236860,1041394536&fm=225&app=113&f=JPEG?w=381&h=508&s=3C916894485396CC2E00559603008088",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "1233296",
+    "simhash": 15337280092761595289
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国校长以身护住遭围殴女生",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国校长以身护住遭围殴女生",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%A0%A1%E9%95%BF%E4%BB%A5%E8%BA%AB%E6%8A%A4%E4%BD%8F%E9%81%AD%E5%9B%B4%E6%AE%B4%E5%A5%B3%E7%94%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国校长以身护住遭围殴女",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国校长以身护住遭围殴女生",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%A0%A1%E9%95%BF%E4%BB%A5%E8%BA%AB%E6%8A%A4%E4%BD%8F%E9%81%AD%E5%9B%B4%E6%AE%B4%E5%A5%B3%E7%94%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9203be1d8c30"
+  }
+}

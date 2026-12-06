@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "71aefc496e7c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%94%90%E5%AB%A343%E5%B2%81%E7%94%9F%E6%97%A5%E5%A4%A7%E7%89%87",
+    "link": "https://www.baidu.com/s?wd=%E5%94%90%E5%AB%A343%E5%B2%81%E7%94%9F%E6%97%A5%E5%A4%A7%E7%89%87",
+    "original_link": "",
+    "title": "唐嫣43岁生日大片",
+    "body": "唐嫣43岁生日大片释出，造型又甜又辣，少女感十足，状态亮眼，被网友称赞逆生长，仿佛 “满40减20”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d34787403c157b61dc63f81ba6549a23",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:42+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:42+08:00",
+    "hot_score": "3808024",
+    "simhash": 18295036034442419639
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "唐嫣43岁生日大片",
+      "when": "2026-12-06T15:55:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "满40减20",
+        "source": "https://www.baidu.com/s?wd=%E5%94%90%E5%AB%A343%E5%B2%81%E7%94%9F%E6%97%A5%E5%A4%A7%E7%89%87"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "唐嫣43岁生日大片",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%94%90%E5%AB%A343%E5%B2%81%E7%94%9F%E6%97%A5%E5%A4%A7%E7%89%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "唐嫣43岁生日大片",
+      "keywords": [],
+      "start_hint": "2026-12-06T15:55:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "唐嫣43岁生日大片",
+        "happened_at": "2026-12-06T15:55:42+08:00",
+        "reported_at": "2026-12-06T15:55:42+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%94%90%E5%AB%A343%E5%B2%81%E7%94%9F%E6%97%A5%E5%A4%A7%E7%89%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "71aefc496e7c"
+  }
+}

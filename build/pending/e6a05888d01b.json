@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e6a05888d01b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__81bc83cc618e855f985829bbdd36c595de40eabc",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__81bc83cc618e855f985829bbdd36c595de40eabc/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+    "title": "2. CIA局长称，伊朗将在年底前失去全部石油收入 - Bloomberg.com",
+    "body": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says ( www.bloomberg.com ) 08:13 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T08:13:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 14839748491774939775
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. CIA局长称，伊朗将在年底前失去全部石油收入 - Bloomberg.com",
+      "when": "2026-12-06T08:13:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "2. CIA局长称，伊朗将在年底前失去全部石油收入 - Bloomberg.com Iran to Lose All Oil Revenue by End of Year, CIA Chief Says ( www.bloomberg.com ) 08:13 #Bloomberg.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. CIA局长称，伊朗将在年底前失去全部石油收入 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. CIA局长称，伊朗",
+      "keywords": [
+        "bloomberg",
+        "Says",
+        "Iran",
+        "All",
+        "Year",
+        "Revenue",
+        "www",
+        "com",
+        "伊朗",
+        "Lose",
+        "Chief",
+        "Oil",
+        "End",
+        "CIA",
+        "Bloomberg"
+      ],
+      "start_hint": "2026-12-06T08:13:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. CIA局长称，伊朗将在年底前失去全部石油收入 - Bloomberg.com",
+        "happened_at": "2026-12-06T08:13:00+08:00",
+        "reported_at": "2026-12-06T08:13:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__81bc83cc618e855f985829bbdd36c595de40eabc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e6a05888d01b"
+  }
+}

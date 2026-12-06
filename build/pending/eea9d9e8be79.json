@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "eea9d9e8be79",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__2dff3cc8cd24a280ad7b519ebfe4bf349ef6b57a",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__2dff3cc8cd24a280ad7b519ebfe4bf349ef6b57a/",
+    "original_link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "title": "4. 巴基斯坦官员称，俾路支省矿场营地遇袭，5人死亡，多人被劫持为人质 - NPR",
+    "body": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage ( www.npr.org ) 12-05 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T18:43:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 2473129859459859252
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 巴基斯坦官员称，俾路支省矿场营地遇袭，5人死亡，多人被劫持为人质 - NPR",
+      "when": "2026-12-05T18:43:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 巴基斯坦官员称，俾路支省矿场营地遇袭，5人死亡，多人被劫持为人质 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 巴基斯坦官员称，俾",
+      "keywords": [
+        "npr",
+        "attack",
+        "org",
+        "held",
+        "www",
+        "says",
+        "camp",
+        "and",
+        "hostage",
+        "many",
+        "Balochistan",
+        "mine",
+        "NPR",
+        "official",
+        "killed",
+        "Pakistani"
+      ],
+      "start_hint": "2026-12-05T18:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 巴基斯坦官员称，俾路支省矿场营地遇袭，5人死亡，多人被劫持为人质 - NPR",
+        "happened_at": "2026-12-05T18:43:08+08:00",
+        "reported_at": "2026-12-05T18:43:08+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__2dff3cc8cd24a280ad7b519ebfe4bf349ef6b57a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "eea9d9e8be79"
+  }
+}

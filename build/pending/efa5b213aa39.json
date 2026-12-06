@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "efa5b213aa39",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__cc74d51f0ba4e739a8230c201694a8ca649aefff",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__cc74d51f0ba4e739a8230c201694a8ca649aefff/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+    "title": "52. 乌克兰战争简报：英国国防大臣支持呼吁北约协助保护乌克兰邻国 - The Guardian",
+    "body": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours ( www.theguardian.com ) 12-05 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T11:38:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 48668393680676922
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "52. 乌克兰战争简报：英国国防大臣支持呼吁北约协助保护乌克兰邻国 - The Guardian",
+      "when": "2026-12-05T11:38:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 乌克兰战争简报：英国国防大臣支持呼吁北约协助保护乌克兰邻国 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "52. 乌克兰战争简报：",
+      "keywords": [
+        "The",
+        "secretary",
+        "backs",
+        "war",
+        "briefing",
+        "neighbours",
+        "calls",
+        "英国",
+        "Guardian",
+        "for",
+        "com",
+        "theguardian",
+        "Nato",
+        "Ukraine",
+        "help",
+        "www",
+        "乌克兰",
+        "defence",
+        "protect"
+      ],
+      "start_hint": "2026-12-05T11:38:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 乌克兰战争简报：英国国防大臣支持呼吁北约协助保护乌克兰邻国 - The Guardian",
+        "happened_at": "2026-12-05T11:38:00+08:00",
+        "reported_at": "2026-12-05T11:38:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__cc74d51f0ba4e739a8230c201694a8ca649aefff/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "efa5b213aa39"
+  }
+}

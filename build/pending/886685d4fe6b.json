@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "886685d4fe6b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__ddb807badd310bfcfdf72ca9fb9ec0ce4608357f",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__ddb807badd310bfcfdf72ca9fb9ec0ce4608357f/",
+    "original_link": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+    "title": "61. 中国福建省一辆卡车起火后，烟雾弥漫的隧道内26人死亡 - South China Morning Post",
+    "body": "26 killed in smoke-filled tunnel after truck fire in China’s Fujian province ( www.scmp.com ) 12-05 #South China Morning Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-05T16:17:56+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-06T15:55:39+08:00",
+    "hot_score": "",
+    "simhash": 6823360313466821219
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "61. 中国福建省一辆卡车起火后，烟雾弥漫的隧道内26人死亡 - South China Morning Post",
+      "when": "2026-12-05T16:17:56+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "61. 中国福建省一辆卡车起火后，烟雾弥漫的隧道内26人死亡 - South China Morning Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "61. 中国福建省一辆卡",
+      "keywords": [
+        "province",
+        "filled",
+        "scmp",
+        "smoke",
+        "tunnel",
+        "after",
+        "fire",
+        "www",
+        "com",
+        "Fujian",
+        "truck",
+        "Morning",
+        "China",
+        "South",
+        "Post",
+        "killed",
+        "中国"
+      ],
+      "start_hint": "2026-12-05T16:17:56+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "61. 中国福建省一辆卡车起火后，烟雾弥漫的隧道内26人死亡 - South China Morning Post",
+        "happened_at": "2026-12-05T16:17:56+08:00",
+        "reported_at": "2026-12-05T16:17:56+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_05__ddb807badd310bfcfdf72ca9fb9ec0ce4608357f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "886685d4fe6b"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "e7ad45ac4db3",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=AI%E8%83%BD%E7%A0%B4%E8%A7%A3%E5%AF%86%E7%A0%81+%E5%AD%98%E5%9C%A8%E9%93%B6%E8%A1%8C%E7%9A%84%E9%92%B1%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97",
+    "link": "https://www.baidu.com/s?wd=AI%E8%83%BD%E7%A0%B4%E8%A7%A3%E5%AF%86%E7%A0%81+%E5%AD%98%E5%9C%A8%E9%93%B6%E8%A1%8C%E7%9A%84%E9%92%B1%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97",
+    "original_link": "",
+    "title": "AI能破解密码 存在银行的钱还安全吗",
+    "body": "近日，Anthropic披露研究报告，称发现了能够加速破解现代以及“后量子时代”加密算法的办法，引发恐慌，致比特币等加密货币暴跌。专家指出，AI未对加密体系产生实际危害，不足以威胁现行标准。且银行属强中心化体系，存银行的钱仍安全。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/816b270129538632290a67492b908297",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T15:55:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-06T15:55:41+08:00",
+    "hot_score": "2800318",
+    "simhash": 13874900810995586808
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "存在银行"
+      ],
+      "what": "AI能破解密码 存在银行的钱还安全吗",
+      "when": "2026-12-06T15:55:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "AI能破解密码 存在银行的钱还安全吗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=AI%E8%83%BD%E7%A0%B4%E8%A7%A3%E5%AF%86%E7%A0%81+%E5%AD%98%E5%9C%A8%E9%93%B6%E8%A1%8C%E7%9A%84%E9%92%B1%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "存在银行",
+      "keywords": [
+        "存在银行",
+        "Anthropic"
+      ],
+      "start_hint": "2026-12-06T15:55:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "AI能破解密码 存在银行的钱还安全吗",
+        "happened_at": "2026-12-06T15:55:41+08:00",
+        "reported_at": "2026-12-06T15:55:41+08:00",
+        "source": "https://www.baidu.com/s?wd=AI%E8%83%BD%E7%A0%B4%E8%A7%A3%E5%AF%86%E7%A0%81+%E5%AD%98%E5%9C%A8%E9%93%B6%E8%A1%8C%E7%9A%84%E9%92%B1%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e7ad45ac4db3"
+  }
+}
