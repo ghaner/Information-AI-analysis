@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "e06eaca1c0b8",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%86%8D%E6%AC%A1%E5%BC%80%E5%90%AF%E4%B8%AD%E5%9B%BD%E8%A1%8C+%E5%85%A8%E4%B8%AD%E6%96%87%E8%A1%A8%E7%99%BD",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%86%8D%E6%AC%A1%E5%BC%80%E5%90%AF%E4%B8%AD%E5%9B%BD%E8%A1%8C+%E5%85%A8%E4%B8%AD%E6%96%87%E8%A1%A8%E7%99%BD",
+    "original_link": "",
+    "title": "甲亢哥再次开启中国行 全中文表白",
+    "body": "12月7日，美国网红“甲亢哥”在上海正式开启第二次中国行直播。他开场用全中文表白，称中国人的善良是他见过最真诚的。此前他曾来华，表示上次被当家人一样的热情让他至今难忘，此次特意说中文以便直接与大家交流。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e2c099c0e917de0d04237bead1e43747",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "3999565",
+    "simhash": 10700563993786923439
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "甲亢哥再次开启中国行 全中文表白",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "此前他曾来华，表示上次被当家人一样的热情让他至今难忘，此次特意说中文以便直接与大家交流"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "甲亢哥再次开启中国行 全中文表白",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%86%8D%E6%AC%A1%E5%BC%80%E5%90%AF%E4%B8%AD%E5%9B%BD%E8%A1%8C+%E5%85%A8%E4%B8%AD%E6%96%87%E8%A1%A8%E7%99%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "甲亢哥再次开启中国行 全",
+      "keywords": [
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "甲亢哥再次开启中国行 全中文表白",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%86%8D%E6%AC%A1%E5%BC%80%E5%90%AF%E4%B8%AD%E5%9B%BD%E8%A1%8C+%E5%85%A8%E4%B8%AD%E6%96%87%E8%A1%A8%E7%99%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e06eaca1c0b8"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "b8d5490fb924",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__a9e30d70b5f9cf2c24800c7b2fa5de87a30e41d9",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__a9e30d70b5f9cf2c24800c7b2fa5de87a30e41d9/",
+    "original_link": "https://laist.com/news/food/roscoes-chicken-and-waffles-abruptly-shuts-down-all-its-locations",
+    "title": "38. Roscoe's Chicken and Waffles 突然关闭了所有门店 - LAist",
+    "body": "Roscoe's Chicken and Waffles abruptly shuts down all its locations ( laist.com ) 12-06 #LAist",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T08:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 16009809075901852645
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. Roscoe's Chicken and Waffles 突然关闭了所有门店 - LAist",
+      "when": "2026-12-06T08:07:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. Roscoe's Chicken and Waffles 突然关闭了所有门店 - LAist",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://laist.com/news/food/roscoes-chicken-and-waffles-abruptly-shuts-down-all-its-locations"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. Roscoe's",
+      "keywords": [
+        "its",
+        "all",
+        "down",
+        "LAist",
+        "abruptly",
+        "com",
+        "Chicken",
+        "and",
+        "Roscoe",
+        "shuts",
+        "Waffles",
+        "locations",
+        "laist"
+      ],
+      "start_hint": "2026-12-06T08:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. Roscoe's Chicken and Waffles 突然关闭了所有门店 - LAist",
+        "happened_at": "2026-12-06T08:07:00+08:00",
+        "reported_at": "2026-12-06T08:07:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__a9e30d70b5f9cf2c24800c7b2fa5de87a30e41d9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b8d5490fb924"
+  }
+}

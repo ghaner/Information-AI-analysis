@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "9756d35d325d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b73808888757130b18bb477a634949ae99c57100",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b73808888757130b18bb477a634949ae99c57100/",
+    "original_link": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+    "title": "19. 交易员关注科技股交易并等待美联储利率决议，纳斯达克期货下跌：实时更新 - CNBC",
+    "body": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates ( www.cnbc.com ) 09:14 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T09:14:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 15972846378002656088
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "交易员关注科技"
+      ],
+      "what": "19. 交易员关注科技股交易并等待美联储利率决议，纳斯达克期货下跌：实时更新 - CNBC",
+      "when": "2026-12-07T09:14:50+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 交易员关注科技股交易并等待美联储利率决议，纳斯达克期货下跌：实时更新 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "交易员关注科技",
+      "keywords": [
+        "www",
+        "rate",
+        "cnbc",
+        "交易员关注科技",
+        "Live",
+        "tech",
+        "wait",
+        "Fed",
+        "and",
+        "updates",
+        "eye",
+        "trade",
+        "CNBC",
+        "for",
+        "fall",
+        "com",
+        "美联储",
+        "traders",
+        "decision",
+        "Nasdaq",
+        "futures"
+      ],
+      "start_hint": "2026-12-07T09:14:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 交易员关注科技股交易并等待美联储利率决议，纳斯达克期货下跌：实时更新 - CNBC",
+        "happened_at": "2026-12-07T09:14:50+08:00",
+        "reported_at": "2026-12-07T09:14:50+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b73808888757130b18bb477a634949ae99c57100/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9756d35d325d"
+  }
+}

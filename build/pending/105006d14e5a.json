@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "105006d14e5a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%95%BF%E9%91%ABHBM3e%E8%89%AF%E7%8E%87%E8%A2%AB%E6%9B%9D40%25",
+    "link": "https://www.baidu.com/s?wd=%E9%95%BF%E9%91%ABHBM3e%E8%89%AF%E7%8E%87%E8%A2%AB%E6%9B%9D40%25",
+    "original_link": "",
+    "title": "长鑫HBM3e良率被曝40%",
+    "body": "11月，长鑫存储量产HBM3E内存，初期良率约40%，超预期且优于海外大厂2024年量产初期水平，预计2027年二季度升至50%至70%。",
+    "image": "http://t15.baidu.com/it/u=2970784268,2229488840&fm=225&app=113&f=JPEG?w=639&h=360&s=6FB328C0048129EB5CB01C1003008091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "3119384",
+    "simhash": 15015614775475083844
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "长鑫HBM3e良率被曝40%",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "长鑫HBM3e良率被曝40%",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%95%BF%E9%91%ABHBM3e%E8%89%AF%E7%8E%87%E8%A2%AB%E6%9B%9D40%25"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "长鑫HBM3e良率被曝4",
+      "keywords": [
+        "HBM3E",
+        "HBM3e"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "长鑫HBM3e良率被曝40%",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%95%BF%E9%91%ABHBM3e%E8%89%AF%E7%8E%87%E8%A2%AB%E6%9B%9D40%25"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "105006d14e5a"
+  }
+}

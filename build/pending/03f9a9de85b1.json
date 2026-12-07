@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "03f9a9de85b1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__a72d32e9a001263d58b189830391f6183df8bead",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__a72d32e9a001263d58b189830391f6183df8bead/",
+    "original_link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "title": "22. 也门胡塞武装袭击利雅得一座沙特摩天大楼 - The New York Times",
+    "body": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh ( www.nytimes.com ) 07:01 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T07:01:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 15534762530805380782
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "22. 也门胡塞武装袭击利雅得一座沙特摩天大楼 - The New York Times",
+      "when": "2026-12-07T07:01:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "22. 也门胡塞武装袭击利雅得一座沙特摩天大楼 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "22. 也门胡塞武装袭击",
+      "keywords": [
+        "Houthis",
+        "New",
+        "www",
+        "Times",
+        "Hit",
+        "York",
+        "Skyscraper",
+        "Yemen",
+        "The",
+        "nytimes",
+        "com",
+        "Saudi",
+        "Riyadh"
+      ],
+      "start_hint": "2026-12-07T07:01:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "22. 也门胡塞武装袭击利雅得一座沙特摩天大楼 - The New York Times",
+        "happened_at": "2026-12-07T07:01:32+08:00",
+        "reported_at": "2026-12-07T07:01:32+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__a72d32e9a001263d58b189830391f6183df8bead/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "03f9a9de85b1"
+  }
+}

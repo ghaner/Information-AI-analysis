@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "b95b64920ce5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__cda8518c055770c61dcdac2c81345228fc8da32c",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__cda8518c055770c61dcdac2c81345228fc8da32c/",
+    "original_link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066280/",
+    "title": "74. 泽连斯基证实美国尚未邀请他参加G20峰会 - Українська правда",
+    "body": "Zelenskyy confirms US has not invited him to G20 summit ( www.pravda.com.ua ) 12-06 #Українська правда",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T17:37:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 12804709768219843360
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "74. 泽连斯基证实美国尚未邀请他参加G20峰会 - Українська правда",
+      "when": "2026-12-06T17:37:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "74. 泽连斯基证实美国尚未邀请他参加G20峰会 - Українська правда",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pravda.com.ua/eng/news/2026/12/06/8066280/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "74. 泽连斯基证实美国",
+      "keywords": [
+        "has",
+        "not",
+        "www",
+        "Zelenskyy",
+        "G20",
+        "confirms",
+        "invited",
+        "pravda",
+        "summit",
+        "him",
+        "com",
+        "美国"
+      ],
+      "start_hint": "2026-12-06T17:37:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "74. 泽连斯基证实美国尚未邀请他参加G20峰会 - Українська правда",
+        "happened_at": "2026-12-06T17:37:00+08:00",
+        "reported_at": "2026-12-06T17:37:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__cda8518c055770c61dcdac2c81345228fc8da32c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b95b64920ce5"
+  }
+}

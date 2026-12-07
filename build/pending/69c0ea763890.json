@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "69c0ea763890",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__9062f2cb8417ce1fc0ec2688d39b50a936cc2b7b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__9062f2cb8417ce1fc0ec2688d39b50a936cc2b7b/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+    "title": "6. 华尔街新交易日周一早间在亚洲开启 - Bloomberg",
+    "body": "Wall Street’s New Trading Day Begins Monday Morning in Asia ( www.bloomberg.com ) 13:11 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T13:11:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 16691294317064723083
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 华尔街新交易日周一早间在亚洲开启 - Bloomberg",
+      "when": "2026-12-07T13:11:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 华尔街新交易日周一早间在亚洲开启 - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 华尔街新交易日周一",
+      "keywords": [
+        "New",
+        "www",
+        "Morning",
+        "Begins",
+        "Asia",
+        "com",
+        "bloomberg",
+        "Monday",
+        "Day",
+        "Trading",
+        "Street",
+        "Wall",
+        "Bloomberg"
+      ],
+      "start_hint": "2026-12-07T13:11:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 华尔街新交易日周一早间在亚洲开启 - Bloomberg",
+        "happened_at": "2026-12-07T13:11:00+08:00",
+        "reported_at": "2026-12-07T13:11:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__9062f2cb8417ce1fc0ec2688d39b50a936cc2b7b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "69c0ea763890"
+  }
+}

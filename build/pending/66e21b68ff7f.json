@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "66e21b68ff7f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%99%88%E8%B5%AB%E2%80%9C%E7%98%A6%E6%88%90%E7%94%B7%E5%A4%A7%E2%80%9D%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E9%99%88%E8%B5%AB%E2%80%9C%E7%98%A6%E6%88%90%E7%94%B7%E5%A4%A7%E2%80%9D%E4%BA%86",
+    "original_link": "",
+    "title": "陈赫“瘦成男大”了",
+    "body": "12月6日，41岁陈赫与妻子张子萱在上海街头被网友偶遇，因瘦出下颌线被调侃“瘦成男大”（瘦得像男大学生），话题冲上热搜。陈赫回应“就是饿的”，曾透露靠“少吃多爬坡”饿瘦了约8斤。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/da9525d78c09b6afb11e28e21ad94326",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "5790745",
+    "simhash": 8576569330962440259
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "瘦得像男大学"
+      ],
+      "what": "陈赫“瘦成男大”了",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "陈赫“瘦成男大”了 12月6日，41岁陈赫与妻子张子萱在上海街头被网友偶遇，因瘦出下颌线被调侃“瘦成男大”（瘦得像男大学生），话题冲上热搜"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "陈赫“瘦成男大”了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%99%88%E8%B5%AB%E2%80%9C%E7%98%A6%E6%88%90%E7%94%B7%E5%A4%A7%E2%80%9D%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "瘦得像男大学",
+      "keywords": [
+        "瘦得像男大学",
+        "上海"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "陈赫“瘦成男大”了",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%99%88%E8%B5%AB%E2%80%9C%E7%98%A6%E6%88%90%E7%94%B7%E5%A4%A7%E2%80%9D%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "66e21b68ff7f"
+  }
+}

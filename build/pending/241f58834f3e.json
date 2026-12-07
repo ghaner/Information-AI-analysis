@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "241f58834f3e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%80%E7%94%B7%E5%AD%90%E5%9C%A8%E5%9C%B0%E9%93%81%E7%AB%99%E8%A2%AB%E5%88%BA%E4%BC%A4%E4%B8%8D%E6%B2%BB%E8%BA%AB%E4%BA%A1",
+    "link": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%80%E7%94%B7%E5%AD%90%E5%9C%A8%E5%9C%B0%E9%93%81%E7%AB%99%E8%A2%AB%E5%88%BA%E4%BC%A4%E4%B8%8D%E6%B2%BB%E8%BA%AB%E4%BA%A1",
+    "original_link": "",
+    "title": "纽约一男子在地铁站被刺伤不治身亡",
+    "body": "12月4日，美国纽约一男子在地铁站被刺伤后踉跄出站倒地，经抢救不治身亡。警方正全力追捕约19岁的袭击者。",
+    "image": "http://t15.baidu.com/it/u=3052942787,938009030&fm=225&app=113&f=JPEG?w=1125&h=2000&s=A9C2618416E6C4FE5805601E03001082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "2020447",
+    "simhash": 9802518072773313120
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "纽约一男子在地铁站被刺伤不治身亡",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "纽约一男子在地铁站被刺伤不治身亡",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%80%E7%94%B7%E5%AD%90%E5%9C%A8%E5%9C%B0%E9%93%81%E7%AB%99%E8%A2%AB%E5%88%BA%E4%BC%A4%E4%B8%8D%E6%B2%BB%E8%BA%AB%E4%BA%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "纽约一男子在地铁站被刺伤",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "纽约一男子在地铁站被刺伤不治身亡",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%80%E7%94%B7%E5%AD%90%E5%9C%A8%E5%9C%B0%E9%93%81%E7%AB%99%E8%A2%AB%E5%88%BA%E4%BC%A4%E4%B8%8D%E6%B2%BB%E8%BA%AB%E4%BA%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "241f58834f3e"
+  }
+}

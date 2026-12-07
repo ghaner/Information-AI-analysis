@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "80b7529b06d5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=1%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB+%E6%9A%B4%E9%9C%B2%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E9%A1%BD%E7%96%BE",
+    "link": "https://www.baidu.com/s?wd=1%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB+%E6%9A%B4%E9%9C%B2%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E9%A1%BD%E7%96%BE",
+    "original_link": "",
+    "title": "1名华人厨师之死 暴露美国治安顽疾",
+    "body": "12月5日，美国纽约布鲁克林成千上万华人集会，抗议华人厨师梁杰才遇袭身亡。此前11月25日，梁杰才下班乘地铁遭3名青少年围殴，抢救9天后于12月4日离世。3名嫌疑人已被起诉。此事暴露纽约地铁治安顽疾及美国社会结构性失衡。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5b23a0948ec93d834116edae4cac1619",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "4060761",
+    "simhash": 16339084780403098818
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1名华人厨师之死 暴露美国治安顽疾",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1名华人厨师之死 暴露美国治安顽疾",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=1%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB+%E6%9A%B4%E9%9C%B2%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E9%A1%BD%E7%96%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1名华人厨师之死 暴露美",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1名华人厨师之死 暴露美国治安顽疾",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=1%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB+%E6%9A%B4%E9%9C%B2%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E9%A1%BD%E7%96%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "80b7529b06d5"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "b7ead31e1156",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E8%BF%9E%E7%AD%949%E9%97%AE+%E4%BF%A1%E6%81%AF%E9%87%8F%E5%BE%88%E5%A4%A7",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E8%BF%9E%E7%AD%949%E9%97%AE+%E4%BF%A1%E6%81%AF%E9%87%8F%E5%BE%88%E5%A4%A7",
+    "original_link": "",
+    "title": "中国证监会连答9问 信息量很大",
+    "body": "近日，中国证监会就公司治理专项行动进展答记者问。自2026年4月开展新一轮专项行动以来，证监会取得多项进展：截至11月底已有495家公司完成董秘整改，向84家公司公开提名独董，追索超发高管薪酬超1亿元，累计督促大股东归还占用资金超196亿元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cbd895571ac0fbfd51a949e0bad82927",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "288529",
+    "simhash": 14185828446492777617
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "中国证监会就公司"
+      ],
+      "what": "中国证监会连答9问 信息量很大",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国证监会连答9问 信息量很大",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E8%BF%9E%E7%AD%949%E9%97%AE+%E4%BF%A1%E6%81%AF%E9%87%8F%E5%BE%88%E5%A4%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国证监会就公司",
+      "keywords": [
+        "中国证监会就公司",
+        "证监会",
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国证监会连答9问 信息量很大",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E8%BF%9E%E7%AD%949%E9%97%AE+%E4%BF%A1%E6%81%AF%E9%87%8F%E5%BE%88%E5%A4%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b7ead31e1156"
+  }
+}

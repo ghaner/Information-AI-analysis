@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "5c18d8a17d1b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__8e4ca7512e35459ec62d33a03a9cb26b110ca8ac",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__8e4ca7512e35459ec62d33a03a9cb26b110ca8ac/",
+    "original_link": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0",
+    "title": "43. 尼日利亚中北部发生多起同时袭击，至少72人被枪手杀害 - AP News",
+    "body": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria ( apnews.com ) 01:51 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T01:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 3559343635454117259
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "43. 尼日利亚中北部发生多起同时袭击，至少72人被枪手杀害 - AP News",
+      "when": "2026-12-07T01:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "43. 尼日利亚中北部发生多起同时袭击，至少72人被枪手杀害 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "43. 尼日利亚中北部发",
+      "keywords": [
+        "gunmen",
+        "central",
+        "Nigeria",
+        "least",
+        "north",
+        "com",
+        "apnews",
+        "News",
+        "simultaneous",
+        "killed",
+        "people",
+        "attacks"
+      ],
+      "start_hint": "2026-12-07T01:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "43. 尼日利亚中北部发生多起同时袭击，至少72人被枪手杀害 - AP News",
+        "happened_at": "2026-12-07T01:51:00+08:00",
+        "reported_at": "2026-12-07T01:51:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__8e4ca7512e35459ec62d33a03a9cb26b110ca8ac/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5c18d8a17d1b"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "9393d8416929",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__f7ac200fc2717ddccc7934a8a5287c244a5ac1a2",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__f7ac200fc2717ddccc7934a8a5287c244a5ac1a2/",
+    "original_link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+    "title": "15. 乌克兰将军德拉帕特伊认为“没有理由”与俄罗斯谈判 - The New York Times",
+    "body": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia ( www.nytimes.com ) 07:09 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T07:09:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 16106760296949481864
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "15. 乌克兰将军德拉帕特伊认为“没有理由”与俄罗斯谈判 - The New York Times",
+      "when": "2026-12-07T07:09:18+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "15. 乌克兰将军德拉帕特伊认为“没有理由”与俄罗斯谈判 - The New York Times Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia ( www.nytimes.com ) 07:09 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "No Reason",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__f7ac200fc2717ddccc7934a8a5287c244a5ac1a2/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "15. 乌克兰将军德拉帕特伊认为“没有理由”与俄罗斯谈判 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "15. 乌克兰将军德拉帕",
+      "keywords": [
+        "New",
+        "www",
+        "Times",
+        "Drapatyi",
+        "俄罗斯",
+        "York",
+        "for",
+        "The",
+        "nytimes",
+        "Sees",
+        "com",
+        "Reason",
+        "Russia",
+        "Ukraine",
+        "With",
+        "Talks",
+        "General",
+        "乌克兰"
+      ],
+      "start_hint": "2026-12-07T07:09:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "15. 乌克兰将军德拉帕特伊认为“没有理由”与俄罗斯谈判 - The New York Times",
+        "happened_at": "2026-12-07T07:09:18+08:00",
+        "reported_at": "2026-12-07T07:09:18+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__f7ac200fc2717ddccc7934a8a5287c244a5ac1a2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9393d8416929"
+  }
+}

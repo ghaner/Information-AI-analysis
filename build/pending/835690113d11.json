@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "835690113d11",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2554220",
+    "link": "https://www.cls.cn/detail/2554220",
+    "original_link": "",
+    "title": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
+    "body": "①证监会：已将加强对上市公司分红监管、收购的监管等工作纳入专项行动②字节Seed：国产卡未来会为大规模训练提供关键支撑③Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年④SK海力士将暂停生产24GB LPDDR5X⑤多家地方性中小银行近日下调存款利率。",
+    "image": "https://image.cls.cn/images/20261207/9v41Lpe11N_1000x800.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-07T16:43:02+08:00",
+    "hot_score": "",
+    "simhash": 6156631058366166992
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "事关上市公司",
+        "已将加强对上市公司",
+        "多家地方性中小银行"
+      ],
+      "what": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
+      "when": "2026-12-07T07:00:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪 ①证监会：已将加强对上市公司分红监管、收购的监管等工作纳入专项行动②字节Seed：国产卡未来会为大规模训练提供关键支撑③Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年④SK海力士将暂停生产24GB LPDDR5X⑤多家地方性中小银行近日下调存款利率"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "23小时交易",
+        "source": "https://www.cls.cn/detail/2554220"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2554220"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "事关上市公司",
+      "keywords": [
+        "事关上市公司",
+        "OpenAI",
+        "已将加强对上市公司",
+        "证监会",
+        "Seed",
+        "LPDDR5X",
+        "Anthropic",
+        "多家地方性中小银行",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
+        "happened_at": "2026-12-07T07:00:00+08:00",
+        "reported_at": "2026-12-07T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2554220"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "835690113d11"
+  }
+}

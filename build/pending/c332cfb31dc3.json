@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c332cfb31dc3",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AD%BC-35A%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94+%E5%B0%BE%E7%84%B0%E5%96%B7%E5%87%BA%E9%A9%AC%E8%B5%AB%E7%8E%AF",
+    "link": "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94+%E5%B0%BE%E7%84%B0%E5%96%B7%E5%87%BA%E9%A9%AC%E8%B5%AB%E7%8E%AF",
+    "original_link": "",
+    "title": "歼-35A飞行表演 尾焰喷出马赫环",
+    "body": "12月7日，2026珠海航展开幕，歼-35A进行飞行表演，其尾焰喷出清晰的马赫环。气流掠过机身形成自然拉烟效果，即使在能见度并非特别优良的情况下，马赫环依然清晰可见。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c25e8003c033af951b4a7b1624d346de",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "7141853",
+    "simhash": 5648742248625037336
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "歼-35A飞行表演 尾焰喷出马赫环",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "歼-35A飞行表演 尾焰喷出马赫环",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94+%E5%B0%BE%E7%84%B0%E5%96%B7%E5%87%BA%E9%A9%AC%E8%B5%AB%E7%8E%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "歼-35A飞行表演 尾焰",
+      "keywords": [],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "歼-35A飞行表演 尾焰喷出马赫环",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94+%E5%B0%BE%E7%84%B0%E5%96%B7%E5%87%BA%E9%A9%AC%E8%B5%AB%E7%8E%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c332cfb31dc3"
+  }
+}

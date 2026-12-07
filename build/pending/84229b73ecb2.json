@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "84229b73ecb2",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231332",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231332/",
+    "original_link": "https://www.sciencealert.com/scientists-may-have-found-the-brains-hidden-sleep-switch-and-how-to-turn-it-off",
+    "title": "11. 科学家或已发现大脑隐藏的睡眠开关——以及如何将其关闭",
+    "body": "Scientists May Have Found The Brain's Hidden Sleep Switch – And How to Turn It Off ( www.sciencealert.com ) 12-06",
+    "image": "https://www.sciencealert.com/images/2026/12/woman-under-doona.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T18:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 9480740373206000244
+  },
+  "analysis": {
+    "background": "11. 科学家或已发现大脑隐藏的睡眠开关——以及如何将其关闭 Scientists May Have Found The Brain's Hidden Sleep Switch – And How to Turn It Off ( www.sciencealert.com ) 12-06",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "11. 科学家或已发现大脑隐藏的睡眠开关——以及如何将其关闭",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-06T18:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "11. 科学家或已发现大",
+      "keywords": [
+        "Brain",
+        "www",
+        "Switch",
+        "And",
+        "How",
+        "sciencealert",
+        "Hidden",
+        "Found"
+      ],
+      "start_hint": "2026-12-06T18:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 科学家或已发现大脑隐藏的睡眠开关——以及如何将其关闭",
+        "happened_at": "2026-12-06T18:00:00+08:00",
+        "reported_at": "2026-12-06T18:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231332/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "84229b73ecb2"
+  }
+}

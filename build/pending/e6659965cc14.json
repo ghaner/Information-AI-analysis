@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "e6659965cc14",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=3%E6%9E%B6%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA%E9%9C%87%E6%92%BC%E5%90%8C%E6%A1%86+%E6%83%B3%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D",
+    "link": "https://www.baidu.com/s?wd=3%E6%9E%B6%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA%E9%9C%87%E6%92%BC%E5%90%8C%E6%A1%86+%E6%83%B3%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D",
+    "original_link": "",
+    "title": "3架隐身战机震撼同框 想再看亿遍",
+    "body": "7日上午，第十六届中国航展开幕，多型飞机带来精彩飞行表演。首次参展的歼-20A与歼-35A隐身战机震撼同框，运-20B公开细节、“八一”飞行表演队空中绘出彩虹，场面震撼。网友：想再看亿遍！",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/14b86e38beda7200e023c9da46bbb7ed",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "6278973",
+    "simhash": 3117687387203922884
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3架隐身战机震撼同框 想再看亿遍",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3架隐身战机震撼同框 想再看亿遍",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=3%E6%9E%B6%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA%E9%9C%87%E6%92%BC%E5%90%8C%E6%A1%86+%E6%83%B3%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3架隐身战机震撼同框 想",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3架隐身战机震撼同框 想再看亿遍",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=3%E6%9E%B6%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA%E9%9C%87%E6%92%BC%E5%90%8C%E6%A1%86+%E6%83%B3%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e6659965cc14"
+  }
+}

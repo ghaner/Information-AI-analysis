@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "6f32473fe932",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%AA%A6%E9%9D%96%E7%AB%A5%E6%9D%A5%E4%BA%86%E4%B9%9F%E5%BE%97%E5%96%8A%E5%8F%A5%E5%A6%88",
+    "link": "https://www.baidu.com/s?wd=%E7%AA%A6%E9%9D%96%E7%AB%A5%E6%9D%A5%E4%BA%86%E4%B9%9F%E5%BE%97%E5%96%8A%E5%8F%A5%E5%A6%88",
+    "original_link": "",
+    "title": "窦靖童来了也得喊句妈",
+    "body": "近日，一位时尚博主因长相酷似王菲，还原其黄色针织裙、标志短发及大红唇等经典造型走红。其五官神态与清冷气质均与早期王菲如出一辙，引发网友评论：窦靖童来了也得喊句妈。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/49fe6c5cadb417aeb275c36dff54763a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "6079028",
+    "simhash": 14570314170582475444
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "窦靖童来了也得喊句妈",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "窦靖童来了也得喊句妈 近日，一位时尚博主因长相酷似王菲，还原其黄色针织裙、标志短发及大红唇等经典造型走红"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "窦靖童来了也得喊句妈",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%AA%A6%E9%9D%96%E7%AB%A5%E6%9D%A5%E4%BA%86%E4%B9%9F%E5%BE%97%E5%96%8A%E5%8F%A5%E5%A6%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "窦靖童来了也得喊句妈",
+      "keywords": [],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "窦靖童来了也得喊句妈",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%AA%A6%E9%9D%96%E7%AB%A5%E6%9D%A5%E4%BA%86%E4%B9%9F%E5%BE%97%E5%96%8A%E5%8F%A5%E5%A6%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6f32473fe932"
+  }
+}

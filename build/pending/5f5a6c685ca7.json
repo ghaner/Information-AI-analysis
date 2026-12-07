@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "5f5a6c685ca7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__b41d9329399fa671c37667d5e833969570dfcf2b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__b41d9329399fa671c37667d5e833969570dfcf2b/",
+    "original_link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+    "title": "98. 现在每周 5 天几乎全天候都可以交易股票了。对此感到高兴的人并不多 - NPR",
+    "body": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy ( www.npr.org ) 12-06 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T18:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 5871631545718707971
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "98. 现在每周 5 天几乎全天候都可以交易股票了。对此感到高兴的人并不多 - NPR",
+      "when": "2026-12-06T18:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "98. 现在每周 5 天几乎全天候都可以交易股票了。对此感到高兴的人并不多 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "98. 现在每周 5 天",
+      "keywords": [
+        "org",
+        "www",
+        "now",
+        "many",
+        "Not",
+        "clock",
+        "You",
+        "NPR",
+        "the",
+        "trade",
+        "happy",
+        "stocks",
+        "week",
+        "npr",
+        "around",
+        "almost",
+        "are",
+        "days",
+        "can"
+      ],
+      "start_hint": "2026-12-06T18:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "98. 现在每周 5 天几乎全天候都可以交易股票了。对此感到高兴的人并不多 - NPR",
+        "happened_at": "2026-12-06T18:00:00+08:00",
+        "reported_at": "2026-12-06T18:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__b41d9329399fa671c37667d5e833969570dfcf2b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5f5a6c685ca7"
+  }
+}

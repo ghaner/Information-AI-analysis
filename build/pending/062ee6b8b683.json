@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "062ee6b8b683",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231785",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231785/",
+    "original_link": "https://www.sciencealert.com/a-common-virus-may-leave-a-lasting-mark-on-the-brain-mouse-study-finds",
+    "title": "9. 小鼠研究发现，一种常见病毒可能会在大脑中留下持久影响",
+    "body": "A Common Virus May Leave a Lasting Mark on The Brain, Mouse Study Finds ( www.sciencealert.com ) 12-06",
+    "image": "https://www.sciencealert.com/images/2026/12/GettyImages-2189362105-2560x1440-1.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T20:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 9265108979875194288
+  },
+  "analysis": {
+    "background": "9. 小鼠研究发现，一种常见病毒可能会在大脑中留下持久影响 A Common Virus May Leave a Lasting Mark on The Brain, Mouse Study Finds ( www.sciencealert.com ) 12-06",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "9. 小鼠研究发现，一种常见病毒可能会在大脑中留下持久影响",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-06T20:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "9. 小鼠研究发现，一种",
+      "keywords": [
+        "Brain",
+        "Lasting",
+        "www",
+        "sciencealert",
+        "Finds",
+        "Virus",
+        "Common",
+        "Mouse"
+      ],
+      "start_hint": "2026-12-06T20:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. 小鼠研究发现，一种常见病毒可能会在大脑中留下持久影响",
+        "happened_at": "2026-12-06T20:00:00+08:00",
+        "reported_at": "2026-12-06T20:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231785/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "062ee6b8b683"
+  }
+}

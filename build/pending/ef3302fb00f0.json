@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "ef3302fb00f0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__19e53350bea82808d5ead7b3363ffa4d3df2a345",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__19e53350bea82808d5ead7b3363ffa4d3df2a345/",
+    "original_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWVRZGJ6WGpJOGcxWE52NC14Rk1QOVFMODUtR3RzMXdJamhzUEpSOWQ5MnZqMXFBNWZnVUtzdXlDZlladmk5RE9PdXpOUTJxcVM2MUdRM0pUVDNmZkxadi1GVTBBTDRGTWdpUGRiTVVyZjhTRkN3Z0VVOTVYQWdNVGJhQldoWVZlRFdXdXdnSjI4Ti1HdlBWeTFFY3E0UQ?oc=5",
+    "title": "72. 尼日利亚中北部遭武装分子同时袭击，至少72人死亡 - NBC News",
+    "body": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria ( news.google.com ) 12-06 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T20:06:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 3543722324740687235
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "72. 尼日利亚中北部遭武装分子同时袭击，至少72人死亡 - NBC News",
+      "when": "2026-12-06T20:06:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "72. 尼日利亚中北部遭武装分子同时袭击，至少72人死亡 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxORWVRZGJ6WGpJOGcxWE52NC14Rk1QOVFMODUtR3RzMXdJamhzUEpSOWQ5MnZqMXFBNWZnVUtzdXlDZlladmk5RE9PdXpOUTJxcVM2MUdRM0pUVDNmZkxadi1GVTBBTDRGTWdpUGRiTVVyZjhTRkN3Z0VVOTVYQWdNVGJhQldoWVZlRFdXdXdnSjI4Ti1HdlBWeTFFY3E0UQ?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "72. 尼日利亚中北部遭",
+      "keywords": [
+        "google",
+        "gunmen",
+        "central",
+        "Nigeria",
+        "least",
+        "north",
+        "com",
+        "news",
+        "NBC",
+        "News",
+        "simultaneous",
+        "killed",
+        "people",
+        "attacks"
+      ],
+      "start_hint": "2026-12-06T20:06:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "72. 尼日利亚中北部遭武装分子同时袭击，至少72人死亡 - NBC News",
+        "happened_at": "2026-12-06T20:06:08+08:00",
+        "reported_at": "2026-12-06T20:06:08+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__19e53350bea82808d5ead7b3363ffa4d3df2a345/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ef3302fb00f0"
+  }
+}

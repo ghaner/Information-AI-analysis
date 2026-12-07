@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "8966acfb2c9f",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__bb6ea99b605a22cf3009cead1633e45ceb16da15",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__bb6ea99b605a22cf3009cead1633e45ceb16da15/",
+    "original_link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+    "title": "77. 期限迫近，以色列的艾森科特作最后努力组建政府 - The New York Times",
+    "body": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms ( www.nytimes.com ) 12-06 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T19:01:54+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 15530168188308977450
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "森科特作最后努力组建政府"
+      ],
+      "what": "77. 期限迫近，以色列的艾森科特作最后努力组建政府 - The New York Times",
+      "when": "2026-12-06T19:01:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "77. 期限迫近，以色列的艾森科特作最后努力组建政府 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "森科特作最后努力组建政府",
+      "keywords": [
+        "New",
+        "Israel",
+        "Times",
+        "www",
+        "Push",
+        "Looms",
+        "York",
+        "Form",
+        "以色列",
+        "特作最后努力组建政府",
+        "The",
+        "nytimes",
+        "com",
+        "Makes",
+        "Government",
+        "Last",
+        "Deadline",
+        "Eisenkot"
+      ],
+      "start_hint": "2026-12-06T19:01:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "77. 期限迫近，以色列的艾森科特作最后努力组建政府 - The New York Times",
+        "happened_at": "2026-12-06T19:01:54+08:00",
+        "reported_at": "2026-12-06T19:01:54+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__bb6ea99b605a22cf3009cead1633e45ceb16da15/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8966acfb2c9f"
+  }
+}

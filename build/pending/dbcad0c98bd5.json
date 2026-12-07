@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "dbcad0c98bd5",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%85%B4%E8%B5%9B%E9%81%93%E6%B4%BB%E5%8A%9B%E6%B6%8C%E7%8E%B0",
+    "link": "https://www.baidu.com/s?wd=%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%85%B4%E8%B5%9B%E9%81%93%E6%B4%BB%E5%8A%9B%E6%B6%8C%E7%8E%B0",
+    "original_link": "",
+    "title": "开局之年新兴赛道活力涌现",
+    "body": "中国经济正依托技术突破与持续创新培育新增量。数据显示，2026年上半年中国人形机器人出货量突破4万台，前十个月新能源汽车产销量均突破1400万辆。同时，传统产业借以旧换新等政策完成升级，新兴赛道活力持续涌现，为中国经济提供强劲动能。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9af306994d5235f0843f39ce776bdfca",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "7616123",
+    "simhash": 7715384649755598264
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "开局之年新兴赛道活力涌现",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "开局之年新兴赛道活力涌现",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%85%B4%E8%B5%9B%E9%81%93%E6%B4%BB%E5%8A%9B%E6%B6%8C%E7%8E%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "开局之年新兴赛道活力涌现",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "开局之年新兴赛道活力涌现",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%85%B4%E8%B5%9B%E9%81%93%E6%B4%BB%E5%8A%9B%E6%B6%8C%E7%8E%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dbcad0c98bd5"
+  }
+}

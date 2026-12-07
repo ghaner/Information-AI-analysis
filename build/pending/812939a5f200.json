@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "812939a5f200",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__b5dde9e695287d7f5a6a12ccefa408814fdee3e2",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__b5dde9e695287d7f5a6a12ccefa408814fdee3e2/",
+    "original_link": "https://www.reuters.com/technology/blanche-says-us-is-investigating-nvidia-because-who-they-are-2026-12-06/",
+    "title": "62. 布兰奇称，美国正在调查英伟达，“因为他们的身份” - Reuters",
+    "body": "Blanche says US is investigating Nvidia 'because of who they are' ( www.reuters.com ) 12-06 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T22:48:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 14120884491751966555
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "62. 布兰奇称，美国正在调查英伟达，“因为他们的身份” - Reuters",
+      "when": "2026-12-06T22:48:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "62. 布兰奇称，美国正在调查英伟达，“因为他们的身份” - Reuters Blanche says US is investigating Nvidia 'because of who they are' ( www.reuters.com ) 12-06 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "因为他们的身份",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__b5dde9e695287d7f5a6a12ccefa408814fdee3e2/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "62. 布兰奇称，美国正在调查英伟达，“因为他们的身份” - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/technology/blanche-says-us-is-investigating-nvidia-because-who-they-are-2026-12-06/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "62. 布兰奇称，美国正",
+      "keywords": [
+        "Nvidia",
+        "Blanche",
+        "Reuters",
+        "www",
+        "英伟达",
+        "investigating",
+        "com",
+        "who",
+        "says",
+        "are",
+        "reuters",
+        "they",
+        "because",
+        "美国"
+      ],
+      "start_hint": "2026-12-06T22:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "62. 布兰奇称，美国正在调查英伟达，“因为他们的身份” - Reuters",
+        "happened_at": "2026-12-06T22:48:32+08:00",
+        "reported_at": "2026-12-06T22:48:32+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__b5dde9e695287d7f5a6a12ccefa408814fdee3e2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "812939a5f200"
+  }
+}

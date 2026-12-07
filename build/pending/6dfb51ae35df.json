@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "6dfb51ae35df",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%88%96%E7%BC%BA%E5%B8%AD%E7%BE%8E%E5%9B%BDG20%E5%B3%B0%E4%BC%9A",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%88%96%E7%BC%BA%E5%B8%AD%E7%BE%8E%E5%9B%BDG20%E5%B3%B0%E4%BC%9A",
+    "original_link": "",
+    "title": "普京或缺席美国G20峰会",
+    "body": "据美联社12月5日报道，俄罗斯总统普京预计不会出席在美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会。俄罗斯总统新闻秘书佩斯科夫表示，该国外长拉夫罗夫将率领代表团参会。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/500c48f08c8dc7bdc5702773d0752668",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "602470",
+    "simhash": 9975720159240158819
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "州迈阿密举行的二十国集团"
+      ],
+      "what": "普京或缺席美国G20峰会",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "俄罗斯总统新闻秘书佩斯科夫表示，该国外长拉夫罗夫将率领代表团参会"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京或缺席美国G20峰会",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%88%96%E7%BC%BA%E5%B8%AD%E7%BE%8E%E5%9B%BDG20%E5%B3%B0%E4%BC%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "州迈阿密举行的二十国集团",
+      "keywords": [
+        "俄罗斯",
+        "普京",
+        "阿密举行的二十国集团",
+        "G20",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京或缺席美国G20峰会",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%88%96%E7%BC%BA%E5%B8%AD%E7%BE%8E%E5%9B%BDG20%E5%B3%B0%E4%BC%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6dfb51ae35df"
+  }
+}

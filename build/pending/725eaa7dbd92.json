@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "725eaa7dbd92",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%99%E9%A1%B9%E2%80%9C%E8%BF%87%E6%97%B6%E2%80%9D%E7%88%B1%E5%A5%BD%E6%88%90%E4%BA%86Z%E4%B8%96%E4%BB%A3%E6%96%B0%E9%A3%8E%E5%8F%A3",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%99%E9%A1%B9%E2%80%9C%E8%BF%87%E6%97%B6%E2%80%9D%E7%88%B1%E5%A5%BD%E6%88%90%E4%BA%86Z%E4%B8%96%E4%BB%A3%E6%96%B0%E9%A3%8E%E5%8F%A3",
+    "original_link": "",
+    "title": "这项“过时”爱好成了Z世代新风口",
+    "body": "“针绣包”搜索量同比暴涨470%,“钩针编发”搜索量激增5265%，手工材料全球销售额上涨55%——把这些数字串起来的，是一群二十出头的年轻人。当“快乐通胀”让出门玩一趟越来越贵，美国Z世代正集体转向一项更古老的消遣：织毛衣、钩针、烘焙，也就是社交媒体上最火的“奶奶核”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8cfcb5e2ca40810b45af8f2ab4174312",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "2948607",
+    "simhash": 11845623384808117760
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "这项“过时”爱好成了Z世代新风口",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "这项“过时”爱好成了Z世代新风口",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%99%E9%A1%B9%E2%80%9C%E8%BF%87%E6%97%B6%E2%80%9D%E7%88%B1%E5%A5%BD%E6%88%90%E4%BA%86Z%E4%B8%96%E4%BB%A3%E6%96%B0%E9%A3%8E%E5%8F%A3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "这项“过时”爱好成了Z世",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "这项“过时”爱好成了Z世代新风口",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%99%E9%A1%B9%E2%80%9C%E8%BF%87%E6%97%B6%E2%80%9D%E7%88%B1%E5%A5%BD%E6%88%90%E4%BA%86Z%E4%B8%96%E4%BB%A3%E6%96%B0%E9%A3%8E%E5%8F%A3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "725eaa7dbd92"
+  }
+}

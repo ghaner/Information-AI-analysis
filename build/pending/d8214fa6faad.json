@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "d8214fa6faad",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__3ada7f8db36f544c6f74c631abea3ee4c3c4d7ca",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__3ada7f8db36f544c6f74c631abea3ee4c3c4d7ca/",
+    "original_link": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3",
+    "title": "111. 从 Jensen Huang 的证词记录中了解到的八件新事 - WSJ",
+    "body": "Eight New Things We Learned From the Jensen Huang Testimony Transcript ( www.wsj.com ) 12-06 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T11:43:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 14555866243247755656
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "111. 从 Jensen Huang 的证词记录中了解到的八件新事 - WSJ",
+      "when": "2026-12-06T11:43:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "111. 从 Jensen Huang 的证词记录中了解到的八件新事 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "111. 从 Jense",
+      "keywords": [
+        "Jensen",
+        "New",
+        "www",
+        "wsj",
+        "Testimony",
+        "the",
+        "Learned",
+        "Eight",
+        "WSJ",
+        "com",
+        "Huang",
+        "From",
+        "Things",
+        "Transcript"
+      ],
+      "start_hint": "2026-12-06T11:43:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "111. 从 Jensen Huang 的证词记录中了解到的八件新事 - WSJ",
+        "happened_at": "2026-12-06T11:43:00+08:00",
+        "reported_at": "2026-12-06T11:43:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__3ada7f8db36f544c6f74c631abea3ee4c3c4d7ca/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d8214fa6faad"
+  }
+}

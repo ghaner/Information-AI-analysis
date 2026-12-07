@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "9b0f6b6a8c95",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231960",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231960/",
+    "original_link": "https://www.sciencealert.com/scientists-built-an-edible-robot-and-its-just-as-weird-as-it-sounds",
+    "title": "10. 科学家造出了一种可食用机器人，听起来有多奇怪，它就有多奇怪",
+    "body": "Scientists Built an Edible Robot, And It's Just as Weird as It Sounds ( www.sciencealert.com ) 12-06",
+    "image": "https://www.sciencealert.com/images/2026/12/edible-robot-2-2560x1440-1.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 15502030104022006774
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 科学家造出了一种可食用机器人，听起来有多奇怪，它就有多奇怪",
+      "when": "2026-12-06T19:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 科学家造出了一种可食用机器人，听起来有多奇怪，它就有多奇怪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "ScienceAlert 中文",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.sciencealert.com/scientists-built-an-edible-robot-and-its-just-as-weird-as-it-sounds"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 科学家造出了一种",
+      "keywords": [
+        "www",
+        "And",
+        "sciencealert",
+        "Built",
+        "Sounds",
+        "Robot",
+        "Scientists",
+        "com",
+        "Just",
+        "Weird",
+        "Edible"
+      ],
+      "start_hint": "2026-12-06T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 科学家造出了一种可食用机器人，听起来有多奇怪，它就有多奇怪",
+        "happened_at": "2026-12-06T19:00:00+08:00",
+        "reported_at": "2026-12-06T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/49/en_rss_2026_12_06__www-sciencealert-com---231960/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9b0f6b6a8c95"
+  }
+}

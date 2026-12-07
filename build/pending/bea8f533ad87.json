@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "bea8f533ad87",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A7%86%E9%A2%91%E8%BF%98%E5%8E%9F%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%9C%B0%E9%93%81%E9%81%AD%E8%A2%AD%E7%BB%8F%E8%BF%87",
+    "link": "https://www.baidu.com/s?wd=%E8%A7%86%E9%A2%91%E8%BF%98%E5%8E%9F%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%9C%B0%E9%93%81%E9%81%AD%E8%A2%AD%E7%BB%8F%E8%BF%87",
+    "original_link": "",
+    "title": "视频还原华人厨师地铁遭袭经过",
+    "body": "近日，纽约警方公布华人厨师梁杰财地铁遭袭案嫌疑人照片，检方拟以谋杀罪起诉。此前，受害人工作十小时后准备乘地铁回家时遭遇暴力袭击。目前纽约民众集会声援，呼吁制止无意义暴力。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/497e12dce6117e06c2e3804250c433aa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "3586551",
+    "simhash": 14415797394232015350
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "视频还原华人厨师地铁遭袭经过",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此前，受害人工作十小时后准备乘地铁回家时遭遇暴力袭击"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "视频还原华人厨师地铁遭袭经过",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A7%86%E9%A2%91%E8%BF%98%E5%8E%9F%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%9C%B0%E9%93%81%E9%81%AD%E8%A2%AD%E7%BB%8F%E8%BF%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "视频还原华人厨师地铁遭袭",
+      "keywords": [],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "视频还原华人厨师地铁遭袭经过",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A7%86%E9%A2%91%E8%BF%98%E5%8E%9F%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%9C%B0%E9%93%81%E9%81%AD%E8%A2%AD%E7%BB%8F%E8%BF%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bea8f533ad87"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0a4e2366bd7d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%8A%80%E6%9C%AF%E5%A6%82%E4%BD%95%E8%AE%A9%E7%9C%8B%E7%97%85%E6%9B%B4%E7%9C%81%E5%BF%83",
+    "link": "https://www.baidu.com/s?wd=%E6%8A%80%E6%9C%AF%E5%A6%82%E4%BD%95%E8%AE%A9%E7%9C%8B%E7%97%85%E6%9B%B4%E7%9C%81%E5%BF%83",
+    "original_link": "",
+    "title": "技术如何让看病更省心",
+    "body": "12月5日，2026上海市医师协会医学大数据学术会议在沪举行。三场分论坛聚焦智慧医疗、智慧管理与智慧服务三大方向，探讨医疗数智化转型路径。",
+    "image": "http://t8.baidu.com/it/u=1140260112,2173052524&fm=190&app=125&f=JPEG?w=800&h=533&s=D335896448317A8C648054C5030090B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "2012724",
+    "simhash": 16885375389893996072
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "技术如何让看病更省心",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "技术如何让看病更省心",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%8A%80%E6%9C%AF%E5%A6%82%E4%BD%95%E8%AE%A9%E7%9C%8B%E7%97%85%E6%9B%B4%E7%9C%81%E5%BF%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "技术如何让看病更省心",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "技术如何让看病更省心",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%8A%80%E6%9C%AF%E5%A6%82%E4%BD%95%E8%AE%A9%E7%9C%8B%E7%97%85%E6%9B%B4%E7%9C%81%E5%BF%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0a4e2366bd7d"
+  }
+}

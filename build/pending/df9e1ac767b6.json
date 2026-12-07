@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "df9e1ac767b6",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E5%8D%A4%E9%B9%85%E5%93%A5%E5%86%8D%E8%A7%81%E9%9D%A2+%E6%BF%80%E5%8A%A8%E7%9B%B8%E6%8B%A5",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E5%8D%A4%E9%B9%85%E5%93%A5%E5%86%8D%E8%A7%81%E9%9D%A2+%E6%BF%80%E5%8A%A8%E7%9B%B8%E6%8B%A5",
+    "original_link": "",
+    "title": "甲亢哥与卤鹅哥再见面 激动相拥",
+    "body": "近日，甲亢哥再启中国行，与卤鹅哥同框相拥。此前，甲亢哥的手机掉进海里，卤鹅哥得知后送给他一部华为三折叠作为礼物。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7b191e4e6b18c6b18fd7ac8b08fdf5f7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "7426032",
+    "simhash": 14425737529504725266
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "甲亢哥与卤鹅哥再见面 激动相拥",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "甲亢哥与卤鹅哥再见面 激动相拥",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E5%8D%A4%E9%B9%85%E5%93%A5%E5%86%8D%E8%A7%81%E9%9D%A2+%E6%BF%80%E5%8A%A8%E7%9B%B8%E6%8B%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "甲亢哥与卤鹅哥再见面 激",
+      "keywords": [
+        "华为",
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "甲亢哥与卤鹅哥再见面 激动相拥",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E5%8D%A4%E9%B9%85%E5%93%A5%E5%86%8D%E8%A7%81%E9%9D%A2+%E6%BF%80%E5%8A%A8%E7%9B%B8%E6%8B%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "df9e1ac767b6"
+  }
+}

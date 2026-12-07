@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "9ea0d02c7c1f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%A8%E5%88%A9%E4%BC%9F%E7%8E%B0%E8%BA%AB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%A8%E5%88%A9%E4%BC%9F%E7%8E%B0%E8%BA%AB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+    "original_link": "",
+    "title": "杨利伟现身中国航展",
+    "body": "12月7日，在珠海航展现场，航天英雄杨利伟将军现身，面带笑容，向在场观众挥手致意。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9ae58a35b79534f46f94659a66fa1ded",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "3221938",
+    "simhash": 5873089740778080448
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "杨利伟现身中国航展",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "杨利伟现身中国航展 12月7日，在珠海航展现场，航天英雄杨利伟将军现身，面带笑容，向在场观众挥手致意"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "杨利伟现身中国航展",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%A8%E5%88%A9%E4%BC%9F%E7%8E%B0%E8%BA%AB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "杨利伟现身中国航展",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "杨利伟现身中国航展",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%A8%E5%88%A9%E4%BC%9F%E7%8E%B0%E8%BA%AB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9ea0d02c7c1f"
+  }
+}

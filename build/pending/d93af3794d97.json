@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "d93af3794d97",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__24c61d8eb68285fa2ba846138cbccc4a9eb384a0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__24c61d8eb68285fa2ba846138cbccc4a9eb384a0/",
+    "original_link": "https://www.thestreet.com/investing/stocks/goldman-sachs-sends-a-strong-signal-to-nvidia-stock-investors",
+    "title": "28. 高盛向英伟达股票投资者发出强烈信号 - TheStreet",
+    "body": "Goldman Sachs sends a strong signal to Nvidia stock investors ( www.thestreet.com ) 12-06 #TheStreet",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T20:37:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 405686917083256014
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "28. 高盛向英伟达股票投资者发出强烈信号 - TheStreet",
+      "when": "2026-12-06T20:37:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 高盛向英伟达股票投资者发出强烈信号 - TheStreet",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.thestreet.com/investing/stocks/goldman-sachs-sends-a-strong-signal-to-nvidia-stock-investors"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "28. 高盛向英伟达股票",
+      "keywords": [
+        "Nvidia",
+        "www",
+        "strong",
+        "investors",
+        "sends",
+        "英伟达",
+        "signal",
+        "Goldman",
+        "com",
+        "stock",
+        "TheStreet",
+        "thestreet",
+        "Sachs"
+      ],
+      "start_hint": "2026-12-06T20:37:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 高盛向英伟达股票投资者发出强烈信号 - TheStreet",
+        "happened_at": "2026-12-06T20:37:00+08:00",
+        "reported_at": "2026-12-06T20:37:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__24c61d8eb68285fa2ba846138cbccc4a9eb384a0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d93af3794d97"
+  }
+}

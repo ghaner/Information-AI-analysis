@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "8134683ab755",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__1da59dca1201a7989b4be6432adf0a949920d005",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__1da59dca1201a7989b4be6432adf0a949920d005/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25",
+    "title": "26. 乌克兰陆军总司令称阵亡和失踪士兵人数下降25% - Bloomberg",
+    "body": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25% ( www.bloomberg.com ) 02:08 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T02:08:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 5670155647954600470
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 乌克兰陆军总司令称阵亡和失踪士兵人数下降25% - Bloomberg",
+      "when": "2026-12-07T02:08:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 乌克兰陆军总司令称阵亡和失踪士兵人数下降25% - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 乌克兰陆军总司令",
+      "keywords": [
+        "Army",
+        "乌克兰",
+        "Are",
+        "Deaths",
+        "Troops",
+        "www",
+        "Down",
+        "Missing",
+        "com",
+        "bloomberg",
+        "Says",
+        "and",
+        "Ukraine",
+        "Bloomberg",
+        "Chief"
+      ],
+      "start_hint": "2026-12-07T02:08:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 乌克兰陆军总司令称阵亡和失踪士兵人数下降25% - Bloomberg",
+        "happened_at": "2026-12-07T02:08:46+08:00",
+        "reported_at": "2026-12-07T02:08:46+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__1da59dca1201a7989b4be6432adf0a949920d005/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8134683ab755"
+  }
+}

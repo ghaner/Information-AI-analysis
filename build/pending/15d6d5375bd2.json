@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "15d6d5375bd2",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E7%BE%8E%E4%BF%84%E5%AF%86%E5%88%87%E4%BB%A4%E4%B9%8C%E6%96%B9%E6%84%9F%E5%8D%B1%E9%99%A9%E7%97%9B%E8%8B%A6",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E7%BE%8E%E4%BF%84%E5%AF%86%E5%88%87%E4%BB%A4%E4%B9%8C%E6%96%B9%E6%84%9F%E5%8D%B1%E9%99%A9%E7%97%9B%E8%8B%A6",
+    "original_link": "",
+    "title": "泽连斯基称美俄密切令乌方感危险痛苦",
+    "body": "乌总统泽连斯基称美俄关系亲近令乌方感到危险与痛苦。他表示未获G20邀请是因美方需确保俄方参会，并指出美方当前采取对话而非施压策略。",
+    "image": "http://t15.baidu.com/it/u=3772114955,3096849449&fm=225&app=113&f=JPEG?w=381&h=508&s=72D83DC44B76B2CA526D7CBE0300C082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "1711263",
+    "simhash": 12266879882564573592
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "泽连斯基称美俄密切令乌方感危险痛苦",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "他表示未获G20邀请是因美方需确保俄方参会，并指出美方当前采取对话而非施压策略"
+      ],
+      "how": [
+        "他表示未获G20邀请是因美方需确保俄方参会，并指出美方当前采取对话而非施压策略"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "泽连斯基称美俄密切令乌方感危险痛苦",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E7%BE%8E%E4%BF%84%E5%AF%86%E5%88%87%E4%BB%A4%E4%B9%8C%E6%96%B9%E6%84%9F%E5%8D%B1%E9%99%A9%E7%97%9B%E8%8B%A6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "泽连斯基称美俄密切令乌方",
+      "keywords": [
+        "G20"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "泽连斯基称美俄密切令乌方感危险痛苦",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E7%BE%8E%E4%BF%84%E5%AF%86%E5%88%87%E4%BB%A4%E4%B9%8C%E6%96%B9%E6%84%9F%E5%8D%B1%E9%99%A9%E7%97%9B%E8%8B%A6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "15d6d5375bd2"
+  }
+}

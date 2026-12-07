@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "f30990cce2c4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__61dd51557fb8e95e59275fcfd4d2fd7d3de91647",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__61dd51557fb8e95e59275fcfd4d2fd7d3de91647/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government",
+    "title": "27. 艾森科特告诉以色列总统，他有组建政府的合作伙伴 - Bloomberg",
+    "body": "Eisenkot Tells Israeli President He Has Partners for Government ( www.bloomberg.com ) 06:14 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T06:14:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 2801627848027292175
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "他有组建政府"
+      ],
+      "what": "27. 艾森科特告诉以色列总统，他有组建政府的合作伙伴 - Bloomberg",
+      "when": "2026-12-07T06:14:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "27. 艾森科特告诉以色列总统，他有组建政府的合作伙伴 - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "他有组建政府",
+      "keywords": [
+        "Israeli",
+        "www",
+        "他有组建政府",
+        "for",
+        "以色列",
+        "com",
+        "bloomberg",
+        "Partners",
+        "President",
+        "Government",
+        "Tells",
+        "Has",
+        "Eisenkot",
+        "Bloomberg"
+      ],
+      "start_hint": "2026-12-07T06:14:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "27. 艾森科特告诉以色列总统，他有组建政府的合作伙伴 - Bloomberg",
+        "happened_at": "2026-12-07T06:14:59+08:00",
+        "reported_at": "2026-12-07T06:14:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__61dd51557fb8e95e59275fcfd4d2fd7d3de91647/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f30990cce2c4"
+  }
+}

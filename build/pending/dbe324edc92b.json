@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "dbe324edc92b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E6%A1%8817%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%88%96%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81",
+    "link": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E6%A1%8817%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%88%96%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81",
+    "original_link": "",
+    "title": "梁杰财遇袭案17岁嫌犯或终身监禁",
+    "body": "据报道，在纽约地铁遇袭的中国公民梁杰财因伤重去世。当地警方逮捕三名涉案未成年人，年龄分别为17岁、15岁和12岁。检察官表示，若法医认定为他杀，将寻求以谋杀罪起诉17岁涉案男孩，若罪名成立或面临终身监禁，另两名未成年人由家庭法院审理，最高或面临18个月安置期。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/53a8d3686dfbabdbc99783a09dcee8b3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "3105546",
+    "simhash": 5063438678623070819
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "梁杰财遇袭案17岁嫌犯或终身监禁",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "梁杰财遇袭案17岁嫌犯或终身监禁 据报道，在纽约地铁遇袭的中国公民梁杰财因伤重去世"
+      ],
+      "how": [
+        "检察官表示，若法医认定为他杀，将寻求以谋杀罪起诉17岁涉案男孩，若罪名成立或面临终身监禁，另两名未成年人由家庭法院审理，最高或面临18个月安置期"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "梁杰财遇袭案17岁嫌犯或终身监禁",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E6%A1%8817%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%88%96%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "梁杰财遇袭案17岁嫌犯或",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "梁杰财遇袭案17岁嫌犯或终身监禁",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E6%A1%8817%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%88%96%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dbe324edc92b"
+  }
+}

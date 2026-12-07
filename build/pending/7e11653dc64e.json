@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "7e11653dc64e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__ec2c569cea709080866d282f4f301f4876a78b38",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__ec2c569cea709080866d282f4f301f4876a78b38/",
+    "original_link": "https://www.wsj.com/world/europe/in-poland-the-ukraine-war-feels-closer-than-ever-before-d4e379d6",
+    "title": "79. 在波兰，乌克兰战争从未如此近在咫尺 - WSJ",
+    "body": "In Poland, the Ukraine War Feels Closer Than Ever Before ( www.wsj.com ) 12-06 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T09:31:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 4638979449061231050
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "79. 在波兰，乌克兰战争从未如此近在咫尺 - WSJ",
+      "when": "2026-12-06T09:31:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "79. 在波兰，乌克兰战争从未如此近在咫尺 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/world/europe/in-poland-the-ukraine-war-feels-closer-than-ever-before-d4e379d6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "79. 在波兰，乌克兰战",
+      "keywords": [
+        "Poland",
+        "War",
+        "Feels",
+        "Than",
+        "www",
+        "wsj",
+        "WSJ",
+        "Ever",
+        "Before",
+        "com",
+        "Closer",
+        "Ukraine",
+        "the",
+        "乌克兰"
+      ],
+      "start_hint": "2026-12-06T09:31:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "79. 在波兰，乌克兰战争从未如此近在咫尺 - WSJ",
+        "happened_at": "2026-12-06T09:31:01+08:00",
+        "reported_at": "2026-12-06T09:31:01+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__ec2c569cea709080866d282f4f301f4876a78b38/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7e11653dc64e"
+  }
+}

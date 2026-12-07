@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "6ef91090f330",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B9%8C%E5%86%9B%E7%A7%B0%E4%BB%8A%E5%B9%B4%E5%B7%B2%E6%94%B6%E5%A4%8D%E8%B6%851200%E5%B9%B3%E6%96%B9%E5%85%AC%E9%87%8C%E9%A2%86%E5%9C%9F",
+    "link": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%86%9B%E7%A7%B0%E4%BB%8A%E5%B9%B4%E5%B7%B2%E6%94%B6%E5%A4%8D%E8%B6%851200%E5%B9%B3%E6%96%B9%E5%85%AC%E9%87%8C%E9%A2%86%E5%9C%9F",
+    "original_link": "",
+    "title": "乌军称今年已收复超1200平方公里领土",
+    "body": "12月6日，乌军总司令德拉帕特称，乌军今年已收复超1200平方公里领土，前线实现“某种稳定”，并已制定俄本土关键设施纵深打击清单。",
+    "image": "http://t15.baidu.com/it/u=1288029612,2898554242&fm=225&app=113&f=JPEG?w=381&h=508&s=E16A20F6004A46EDC610ECD9030050B3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "2947324",
+    "simhash": 8213824467940116525
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "乌军称今年已收复超1200平方公里领土",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "乌军称今年已收复超1200平方公里领土",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B9%8C%E5%86%9B%E7%A7%B0%E4%BB%8A%E5%B9%B4%E5%B7%B2%E6%94%B6%E5%A4%8D%E8%B6%851200%E5%B9%B3%E6%96%B9%E5%85%AC%E9%87%8C%E9%A2%86%E5%9C%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "乌军称今年已收复超120",
+      "keywords": [],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "乌军称今年已收复超1200平方公里领土",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%86%9B%E7%A7%B0%E4%BB%8A%E5%B9%B4%E5%B7%B2%E6%94%B6%E5%A4%8D%E8%B6%851200%E5%B9%B3%E6%96%B9%E5%85%AC%E9%87%8C%E9%A2%86%E5%9C%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6ef91090f330"
+  }
+}

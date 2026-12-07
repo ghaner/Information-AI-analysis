@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "f3080be1d58a",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__8bfa8ec8dace305050eaa709a156118d59155664",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__8bfa8ec8dace305050eaa709a156118d59155664/",
+    "original_link": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
+    "title": "44. 美国调查英伟达的商业关系，而非犯罪行为；面临财务报表重述风险 - Investing.com - Investing.com",
+    "body": "U.S. investigating Nvidia over business ties, not crimes; faces restatement risk By Investing.com ( www.investing.com ) 12-06 #Investing.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T23:37:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 6896510553900173280
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 美国调查英伟达的商业关系，而非犯罪行为；面临财务报表重述风险 - Investing.com - Investing.com",
+      "when": "2026-12-06T23:37:45+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 美国调查英伟达的商业关系，而非犯罪行为；面临财务报表重述风险 - Investing.com - Investing.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 美国调查英伟达的",
+      "keywords": [
+        "Nvidia",
+        "not",
+        "faces",
+        "www",
+        "risk",
+        "over",
+        "英伟达",
+        "crimes",
+        "investigating",
+        "investing",
+        "com",
+        "Investing",
+        "business",
+        "restatement",
+        "ties",
+        "美国"
+      ],
+      "start_hint": "2026-12-06T23:37:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 美国调查英伟达的商业关系，而非犯罪行为；面临财务报表重述风险 - Investing.com - Investing.com",
+        "happened_at": "2026-12-06T23:37:45+08:00",
+        "reported_at": "2026-12-06T23:37:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__8bfa8ec8dace305050eaa709a156118d59155664/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f3080be1d58a"
+  }
+}

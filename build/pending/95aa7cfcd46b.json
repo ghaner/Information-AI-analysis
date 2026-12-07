@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "95aa7cfcd46b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__4ae12d88742b0a2e7dfbd8de24dd0ca24a05330a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__4ae12d88742b0a2e7dfbd8de24dd0ca24a05330a/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+    "title": "30. 亚洲股市或将追随美国同行走低，AI担忧笼罩市场：市场综述 - Bloomberg",
+    "body": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap ( www.bloomberg.com ) 07:27 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T07:27:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 16474983175857283100
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "30. 亚洲股市或将追随美国同行走低，AI担忧笼罩市场：市场综述 - Bloomberg",
+      "when": "2026-12-07T07:27:53+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "30. 亚洲股市或将追随美国同行走低，AI担忧笼罩市场：市场综述 - Bloomberg Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap ( www.bloomberg.com ) 07:27 #Bloomberg"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. 亚洲股市或将追随美国同行走低，AI担忧笼罩市场：市场综述 - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "30. 亚洲股市或将追随",
+      "keywords": [
+        "Markets",
+        "www",
+        "Stocks",
+        "Peers",
+        "Asia",
+        "May",
+        "Track",
+        "com",
+        "Worries",
+        "bloomberg",
+        "Lower",
+        "Bloomberg",
+        "Wrap",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T07:27:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. 亚洲股市或将追随美国同行走低，AI担忧笼罩市场：市场综述 - Bloomberg",
+        "happened_at": "2026-12-07T07:27:53+08:00",
+        "reported_at": "2026-12-07T07:27:53+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__4ae12d88742b0a2e7dfbd8de24dd0ca24a05330a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "95aa7cfcd46b"
+  }
+}

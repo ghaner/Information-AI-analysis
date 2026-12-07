@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "bf13e73659fa",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%B3%BB2026%E5%B9%B4IPO%E5%A4%A7%E4%B8%B0%E6%94%B6",
+    "link": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%B3%BB2026%E5%B9%B4IPO%E5%A4%A7%E4%B8%B0%E6%94%B6",
+    "original_link": "",
+    "title": "雷军系2026年IPO大丰收",
+    "body": "雷军系2026年迎来IPO丰收！由雷军联合创办的顺为资本，年内已有11家被投企业成功上市。其中，对宇树科技约6000万元的投资，按发行价测算，账面浮盈超百亿元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9a0e80e79b32142574f34265e4241d17",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "1234014",
+    "simhash": 10358863420172381639
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "对宇树科技"
+      ],
+      "what": "雷军系2026年IPO大丰收",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "雷军系2026年IPO大丰收",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%B3%BB2026%E5%B9%B4IPO%E5%A4%A7%E4%B8%B0%E6%94%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "对宇树科技",
+      "keywords": [
+        "IPO",
+        "对宇树科技"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "雷军系2026年IPO大丰收",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%B3%BB2026%E5%B9%B4IPO%E5%A4%A7%E4%B8%B0%E6%94%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bf13e73659fa"
+  }
+}

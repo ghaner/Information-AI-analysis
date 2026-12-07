@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "3b84d47a2834",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__457020b66008714484f263df17d1bbecfebb9fbe",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__457020b66008714484f263df17d1bbecfebb9fbe/",
+    "original_link": "https://www.theguardian.com/membership/2026/dec/06/i-covered-a-massacre-in-myanmar-in-2017-the-genocide-ruling-is-a-reminder-of-the-importance-of-witness-testimony",
+    "title": "47. 2017年，我报道了缅甸的一场大屠杀。这项种族灭绝裁决提醒我们，证人证词至关重要 - The Guardian",
+    "body": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder of the importance of witness testimony ( www.theguardian.com ) 12-06 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T19:02:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 8613951426117493670
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "47. 2017年，我报道了缅甸的一场大屠杀。这项种族灭绝裁决提醒我们，证人证词至关重要 - The Guardian",
+      "when": "2026-12-06T19:02:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "47. 2017年，我报道了缅甸的一场大屠杀。这项种族灭绝裁决提醒我们，证人证词至关重要 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/membership/2026/dec/06/i-covered-a-massacre-in-myanmar-in-2017-the-genocide-ruling-is-a-reminder-of-the-importance-of-witness-testimony"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "47. 2017年，我报",
+      "keywords": [
+        "reminder",
+        "www",
+        "the",
+        "Guardian",
+        "ruling",
+        "The",
+        "massacre",
+        "testimony",
+        "covered",
+        "witness",
+        "com",
+        "genocide",
+        "theguardian",
+        "Myanmar",
+        "importance"
+      ],
+      "start_hint": "2026-12-06T19:02:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "47. 2017年，我报道了缅甸的一场大屠杀。这项种族灭绝裁决提醒我们，证人证词至关重要 - The Guardian",
+        "happened_at": "2026-12-06T19:02:00+08:00",
+        "reported_at": "2026-12-06T19:02:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__457020b66008714484f263df17d1bbecfebb9fbe/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b84d47a2834"
+  }
+}

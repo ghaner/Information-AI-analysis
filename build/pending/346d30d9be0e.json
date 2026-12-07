@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "346d30d9be0e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B0%8F%E6%B3%89%E8%BF%9B%E6%AC%A1%E9%83%8E%E5%A6%BB%E5%AD%90%E5%BC%80%E8%BD%A6%E6%92%9E%E4%BA%86%E5%84%BF%E5%AD%90%E5%92%8C%E4%BF%9D%E5%AE%89",
+    "link": "https://www.baidu.com/s?wd=%E5%B0%8F%E6%B3%89%E8%BF%9B%E6%AC%A1%E9%83%8E%E5%A6%BB%E5%AD%90%E5%BC%80%E8%BD%A6%E6%92%9E%E4%BA%86%E5%84%BF%E5%AD%90%E5%92%8C%E4%BF%9D%E5%AE%89",
+    "original_link": "",
+    "title": "小泉进次郎妻子开车撞了儿子和保安",
+    "body": "当地时间12月6日14时左右，日本防卫大臣小泉进次郎的妻子泷川克里斯特尔驾车撞伤了两人——其一，为小泉夫妇6岁的长子；其二，为一男性保安。小泉与泷川的长子受轻伤，保安骨盆骨折，均被送往医院。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b7b5613f9b566f03ca0377299b1d14d9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "4685108",
+    "simhash": 67375164793137580
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "小泉进次郎妻子开车撞了儿子和保安",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "小泉与泷川的长子受轻伤，保安骨盆骨折，均被送往医院"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "小泉进次郎妻子开车撞了儿子和保安",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B0%8F%E6%B3%89%E8%BF%9B%E6%AC%A1%E9%83%8E%E5%A6%BB%E5%AD%90%E5%BC%80%E8%BD%A6%E6%92%9E%E4%BA%86%E5%84%BF%E5%AD%90%E5%92%8C%E4%BF%9D%E5%AE%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "小泉进次郎妻子开车撞了儿",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "小泉进次郎妻子开车撞了儿子和保安",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B0%8F%E6%B3%89%E8%BF%9B%E6%AC%A1%E9%83%8E%E5%A6%BB%E5%AD%90%E5%BC%80%E8%BD%A6%E6%92%9E%E4%BA%86%E5%84%BF%E5%AD%90%E5%92%8C%E4%BF%9D%E5%AE%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "346d30d9be0e"
+  }
+}

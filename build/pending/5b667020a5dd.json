@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "5b667020a5dd",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__d5e8c664578be13a26014302ff0288fd08ebc135",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__d5e8c664578be13a26014302ff0288fd08ebc135/",
+    "original_link": "https://www.telegraph.co.uk/world-news/2026/12/06/zelensky-warns-that-putin-hates-britain/",
+    "title": "14. 泽连斯基警告英国：普京恨你们 - The Telegraph",
+    "body": "Zelensky warns Britain: Putin hates you ( www.telegraph.co.uk ) 05:26 #The Telegraph",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T05:26:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 11661400142388503615
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 泽连斯基警告英国：普京恨你们 - The Telegraph",
+      "when": "2026-12-07T05:26:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 泽连斯基警告英国：普京恨你们 - The Telegraph",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.telegraph.co.uk/world-news/2026/12/06/zelensky-warns-that-putin-hates-britain/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 泽连斯基警告英国",
+      "keywords": [
+        "telegraph",
+        "普京",
+        "www",
+        "you",
+        "英国",
+        "The",
+        "Putin",
+        "hates",
+        "warns",
+        "Zelensky",
+        "Telegraph",
+        "Britain"
+      ],
+      "start_hint": "2026-12-07T05:26:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 泽连斯基警告英国：普京恨你们 - The Telegraph",
+        "happened_at": "2026-12-07T05:26:00+08:00",
+        "reported_at": "2026-12-07T05:26:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__d5e8c664578be13a26014302ff0288fd08ebc135/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5b667020a5dd"
+  }
+}

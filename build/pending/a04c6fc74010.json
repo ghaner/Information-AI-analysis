@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a04c6fc74010",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AD%BC-20A%E6%88%98%E6%9C%BA+%E7%9C%A8%E7%9C%BC%E6%B2%A1",
+    "link": "https://www.baidu.com/s?wd=%E6%AD%BC-20A%E6%88%98%E6%9C%BA+%E7%9C%A8%E7%9C%BC%E6%B2%A1",
+    "original_link": "",
+    "title": "歼-20A战机 眨眼没",
+    "body": "12月7日，第十六届中国航展开幕，空军歼-20A战机进行飞行展示，战机迅疾掠过长空，被网友惊叹为传说中的“眨眼没”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1cc263ee5d56ed87ebb9499008ad0f09",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "5695116",
+    "simhash": 16330125593201127876
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "歼-20A战机 眨眼没",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "歼-20A战机 眨眼没",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AD%BC-20A%E6%88%98%E6%9C%BA+%E7%9C%A8%E7%9C%BC%E6%B2%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "歼-20A战机 眨眼没",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "歼-20A战机 眨眼没",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%BC-20A%E6%88%98%E6%9C%BA+%E7%9C%A8%E7%9C%BC%E6%B2%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a04c6fc74010"
+  }
+}

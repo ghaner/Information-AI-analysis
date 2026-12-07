@@ -1,0 +1,130 @@
+{
+  "article": {
+    "id": "dbc14cf16485",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__632e459dc5dd41e7867315bb9c8aeb01e8f6c7a4",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__632e459dc5dd41e7867315bb9c8aeb01e8f6c7a4/",
+    "original_link": "https://www.yahoo.com/news/videos/no-ag-todd-blanche-angrily-160503457.html",
+    "title": "42. “没有！”司法部长托德·布兰奇在与 NBC 主持人克里斯汀·韦尔克就英伟达丑闻进行的火药味十足的采访中，愤怒否认司法部正在调查霍华德·卢特尼克（第二部分） - Yahoo",
+    "body": "'NO!' AG Todd Blanche Angrily Denies the DOJ is Investigating Howard Lutnick in Fiery Interview on Nvidia Scandal With NBC's Kristen Welker (Part 2) ( www.yahoo.com ) 00:05 #Yahoo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T00:05:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 11899429011233723914
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. “没有！”司法部长托德·布兰奇在与 NBC 主持人克里斯汀·韦尔克就英伟达丑闻进行的火药味十足的采访中，愤怒否认司法部正在调查霍华德·卢特尼克（第二部分） - Yahoo",
+      "when": "2026-12-07T00:05:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. “没有！”司法部长托德·布兰奇在与 NBC 主持人克里斯汀·韦尔克就英伟达丑闻进行的火药味十足的采访中，愤怒否认司法部正在调查霍华德·卢特尼克（第二部分） - Yahoo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.yahoo.com/news/videos/no-ag-todd-blanche-angrily-160503457.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. “没有！”司法部",
+      "keywords": [
+        "Blanche",
+        "DOJ",
+        "www",
+        "Welker",
+        "Howard",
+        "英伟达",
+        "Kristen",
+        "yahoo",
+        "Lutnick",
+        "Investigating",
+        "Yahoo",
+        "Angrily",
+        "Scandal",
+        "the",
+        "com",
+        "Todd",
+        "Denies",
+        "Nvidia",
+        "Interview",
+        "Fiery",
+        "NBC",
+        "With",
+        "Part"
+      ],
+      "start_hint": "2026-12-07T00:05:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. “没有！”司法部长托德·布兰奇在与 NBC 主持人克里斯汀·韦尔克就英伟达丑闻进行的火药味十足的采访中，愤怒否认司法部正在调查霍华德·卢特尼克（第二部分） - Yahoo",
+        "happened_at": "2026-12-07T00:05:03+08:00",
+        "reported_at": "2026-12-07T00:05:03+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__632e459dc5dd41e7867315bb9c8aeb01e8f6c7a4/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dbc14cf16485"
+  }
+}

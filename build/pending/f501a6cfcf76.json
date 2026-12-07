@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f501a6cfcf76",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%E7%94%B5%E8%A7%86%E5%8F%B0%E5%9B%9E%E9%A1%BE%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%E7%94%B5%E8%A7%86%E5%8F%B0%E5%9B%9E%E9%A1%BE%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E",
+    "original_link": "",
+    "title": "朝鲜电视台回顾金正恩访华",
+    "body": "近日，朝鲜中央电视台发布视频回顾金正恩访华行程。金正恩对中国进行国事访问，历经国际风云变幻，中朝两国的信任与团结始终不变，不断谱写中朝关系史上的不朽篇章。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a80f59808931cbaaed99e7ca1114985f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "276734",
+    "simhash": 5914784868943137304
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "朝鲜电视台回顾金正恩访华",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "朝鲜电视台回顾金正恩访华",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%E7%94%B5%E8%A7%86%E5%8F%B0%E5%9B%9E%E9%A1%BE%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "朝鲜电视台回顾金正恩访华",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "朝鲜电视台回顾金正恩访华",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%E7%94%B5%E8%A7%86%E5%8F%B0%E5%9B%9E%E9%A1%BE%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f501a6cfcf76"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "94b92fe31adf",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%88%86%E5%86%B7%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E6%9C%AA%E6%94%B9%E5%B8%82%E5%9C%BA%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%88%86%E5%86%B7%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E6%9C%AA%E6%94%B9%E5%B8%82%E5%9C%BA%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F",
+    "original_link": "",
+    "title": "美国爆冷非农数据未改市场加息预期",
+    "body": "中信证券研报指出，美国11月新增非农就业大幅低于预期，整体招聘降温，失业率降至4.0%。预计美联储12月加息25个基点，明年至多加息一次。",
+    "image": "http://t15.baidu.com/it/u=1211602088,3726028112&fm=225&app=113&f=JPEG?w=1080&h=1920&s=057C7386D9563ECC1874D4230300F041",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "610644",
+    "simhash": 15645855009591451158
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国爆冷非农数据未改市场加息预期",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国爆冷非农数据未改市场加息预期",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%88%86%E5%86%B7%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E6%9C%AA%E6%94%B9%E5%B8%82%E5%9C%BA%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国爆冷非农数据未改市场",
+      "keywords": [
+        "美联储",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国爆冷非农数据未改市场加息预期",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%88%86%E5%86%B7%E9%9D%9E%E5%86%9C%E6%95%B0%E6%8D%AE%E6%9C%AA%E6%94%B9%E5%B8%82%E5%9C%BA%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "94b92fe31adf"
+  }
+}

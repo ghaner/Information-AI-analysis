@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "f08c641529c8",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%B0%86%E4%B8%8B%E5%8F%B0+%E5%AF%B9%E6%89%8B%E5%B7%B2%E6%88%90%E5%8A%9F%E7%BB%84%E9%98%81",
+    "link": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%B0%86%E4%B8%8B%E5%8F%B0+%E5%AF%B9%E6%89%8B%E5%B7%B2%E6%88%90%E5%8A%9F%E7%BB%84%E9%98%81",
+    "original_link": "",
+    "title": "内塔尼亚胡将下台 对手已成功组阁",
+    "body": "当地时间12月6日晚间，以色列正直党领导人埃森科特在与总统赫尔佐格的通话中宣布已成功组建政府，并决定将新一届政府提交议会批准。此举将意味着该国标志性右翼政治人物内塔尼亚胡被赶下总理的位置。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0c85582fa15a6900f22e67797c028677",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "891653",
+    "simhash": 2101939108441687648
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "通话中宣布已成功组建政府",
+        "并决定将新一届政府"
+      ],
+      "what": "内塔尼亚胡将下台 对手已成功组阁",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "内塔尼亚胡将下台 对手已成功组阁 当地时间12月6日晚间，以色列正直党领导人埃森科特在与总统赫尔佐格的通话中宣布已成功组建政府，并决定将新一届政府提交议会批准",
+        "此举将意味着该国标志性右翼政治人物内塔尼亚胡被赶下总理的位置"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "内塔尼亚胡将下台 对手已成功组阁",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%B0%86%E4%B8%8B%E5%8F%B0+%E5%AF%B9%E6%89%8B%E5%B7%B2%E6%88%90%E5%8A%9F%E7%BB%84%E9%98%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "通话中宣布已成功组建政府",
+      "keywords": [
+        "以色列",
+        "中宣布已成功组建政府",
+        "并决定将新一届政府"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "内塔尼亚胡将下台 对手已成功组阁",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%B0%86%E4%B8%8B%E5%8F%B0+%E5%AF%B9%E6%89%8B%E5%B7%B2%E6%88%90%E5%8A%9F%E7%BB%84%E9%98%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f08c641529c8"
+  }
+}

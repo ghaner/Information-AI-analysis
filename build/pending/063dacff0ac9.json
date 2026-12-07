@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "063dacff0ac9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E7%A7%B0%E5%9D%A0%E6%AF%81F-16%E7%B3%BB%E9%81%AD%E7%BE%8E%E5%86%9B%E9%A3%9E%E6%9C%BA%E8%AF%AF%E5%87%BB",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E7%A7%B0%E5%9D%A0%E6%AF%81F-16%E7%B3%BB%E9%81%AD%E7%BE%8E%E5%86%9B%E9%A3%9E%E6%9C%BA%E8%AF%AF%E5%87%BB",
+    "original_link": "",
+    "title": "美军称坠毁F-16系遭美军飞机误击",
+    "body": "美军中央司令部6日说，4日在霍尔木兹海峡附近坠毁的一架美军F-16战机系遭另一架美军飞机误击。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7da4ff288078252d484c47b0a8f5f611",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "1864430",
+    "simhash": 8359244339504816144
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美军称坠毁F-16系遭美军飞机误击",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美军称坠毁F-16系遭美军飞机误击",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E7%A7%B0%E5%9D%A0%E6%AF%81F-16%E7%B3%BB%E9%81%AD%E7%BE%8E%E5%86%9B%E9%A3%9E%E6%9C%BA%E8%AF%AF%E5%87%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美军称坠毁F-16系遭美",
+      "keywords": [],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美军称坠毁F-16系遭美军飞机误击",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E7%A7%B0%E5%9D%A0%E6%AF%81F-16%E7%B3%BB%E9%81%AD%E7%BE%8E%E5%86%9B%E9%A3%9E%E6%9C%BA%E8%AF%AF%E5%87%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "063dacff0ac9"
+  }
+}

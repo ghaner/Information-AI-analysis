@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "d9f4b69de0ff",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__885817f5239dc4ff12b2c0bcdf6c05f1d80370c3",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__885817f5239dc4ff12b2c0bcdf6c05f1d80370c3/",
+    "original_link": "https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance",
+    "title": "7. 勒庞称将与西班牙和意大利一起改革“技术官僚主义”的欧盟 - Euronews.com",
+    "body": "Le Pen says she would reform 'technocratic' EU with Spain and Italy ( www.euronews.com ) 01:02 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T01:02:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 14965537046015644590
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. 勒庞称将与西班牙和意大利一起改革“技术官僚主义”的欧盟 - Euronews.com",
+      "when": "2026-12-07T01:02:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "7. 勒庞称将与西班牙和意大利一起改革“技术官僚主义”的欧盟 - Euronews.com Le Pen says she would reform 'technocratic' EU with Spain and Italy ( www.euronews.com ) 01:02 #Euronews.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "技术官僚主义",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__885817f5239dc4ff12b2c0bcdf6c05f1d80370c3/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. 勒庞称将与西班牙和意大利一起改革“技术官僚主义”的欧盟 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. 勒庞称将与西班牙和",
+      "keywords": [
+        "Pen",
+        "www",
+        "Italy",
+        "欧盟",
+        "com",
+        "reform",
+        "says",
+        "she",
+        "with",
+        "Spain",
+        "technocratic",
+        "and",
+        "euronews",
+        "Euronews",
+        "would"
+      ],
+      "start_hint": "2026-12-07T01:02:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 勒庞称将与西班牙和意大利一起改革“技术官僚主义”的欧盟 - Euronews.com",
+        "happened_at": "2026-12-07T01:02:39+08:00",
+        "reported_at": "2026-12-07T01:02:39+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__885817f5239dc4ff12b2c0bcdf6c05f1d80370c3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d9f4b69de0ff"
+  }
+}

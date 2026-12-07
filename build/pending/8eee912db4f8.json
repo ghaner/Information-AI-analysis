@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "8eee912db4f8",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E8%A6%81%E5%B4%A9%E4%BA%86%E5%90%97",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E8%A6%81%E5%B4%A9%E4%BA%86%E5%90%97",
+    "original_link": "",
+    "title": "比特币要崩了吗",
+    "body": "北京时间2026年12月5日凌晨至早盘，全球加密货币市场迎来深度回调，核心资产比特币持续断崖式下跌，接连击穿5万、4.5万、4.3万美元多重关键支撑位，日内最大跌幅逼近20%。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/453c03e93310d977b6d586147c0f6030",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "1380469",
+    "simhash": 4765376905713043176
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "比特币要崩了吗",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "比特币要崩了吗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E8%A6%81%E5%B4%A9%E4%BA%86%E5%90%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比特币要崩了吗",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "比特币要崩了吗",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E8%A6%81%E5%B4%A9%E4%BA%86%E5%90%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8eee912db4f8"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "648d14b4e71f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__e7fa9159d35bd8bd5522b5bfad5d8a970b7345ca",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__e7fa9159d35bd8bd5522b5bfad5d8a970b7345ca/",
+    "original_link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+    "title": "89. 美国证券交易所开始每周5天、每天23小时交易，距离股票市场连续交易越来越近 - CNBC",
+    "body": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market ( www.cnbc.com ) 12-06 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T22:05:22+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 4945857938548525625
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "89. 美国证券交易所开始每周5天、每天23小时交易，距离股票市场连续交易越来越近 - CNBC",
+      "when": "2026-12-06T22:05:22+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "89. 美国证券交易所开始每周5天、每天23小时交易，距离股票市场连续交易越来越近 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "89. 美国证券交易所开",
+      "keywords": [
+        "equity",
+        "CNBC",
+        "www",
+        "cnbc",
+        "trading",
+        "continuous",
+        "com",
+        "exchanges",
+        "closer",
+        "stock",
+        "market",
+        "begin",
+        "moving",
+        "ever",
+        "美国"
+      ],
+      "start_hint": "2026-12-06T22:05:22+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "89. 美国证券交易所开始每周5天、每天23小时交易，距离股票市场连续交易越来越近 - CNBC",
+        "happened_at": "2026-12-06T22:05:22+08:00",
+        "reported_at": "2026-12-06T22:05:22+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__e7fa9159d35bd8bd5522b5bfad5d8a970b7345ca/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "648d14b4e71f"
+  }
+}

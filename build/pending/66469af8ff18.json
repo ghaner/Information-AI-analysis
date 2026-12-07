@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "66469af8ff18",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%99%BE%E5%B9%B4%E6%96%87%E7%89%A9%E6%B4%8B%E6%88%BF%E6%8B%8D%E5%8D%96+%E4%BB%85%E9%99%90%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%AB%9E%E4%B9%B0",
+    "link": "https://www.baidu.com/s?wd=%E7%99%BE%E5%B9%B4%E6%96%87%E7%89%A9%E6%B4%8B%E6%88%BF%E6%8B%8D%E5%8D%96+%E4%BB%85%E9%99%90%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%AB%9E%E4%B9%B0",
+    "original_link": "",
+    "title": "百年文物洋房拍卖 仅限中国公民竞买",
+    "body": "12月7日，拍卖公司回应重庆百年文物马家洋房主楼将以38.8万元一折起拍。此前该洋房已流拍三次，起拍价从399万降至299万。工作人员称业主急售，可用作民宿民居展览馆，仅限中国公民竞买，修缮需获重庆市文物局批准。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/40f33857311476efe443f3029b3d72a7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:04+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:04+08:00",
+    "hot_score": "5130036",
+    "simhash": 3424705679777608254
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "拍卖公司"
+      ],
+      "what": "百年文物洋房拍卖 仅限中国公民竞买",
+      "when": "2026-12-07T16:43:04+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "百年文物洋房拍卖 仅限中国公民竞买 12月7日，拍卖公司回应重庆百年文物马家洋房主楼将以38.8万元一折起拍"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "百年文物洋房拍卖 仅限中国公民竞买",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%99%BE%E5%B9%B4%E6%96%87%E7%89%A9%E6%B4%8B%E6%88%BF%E6%8B%8D%E5%8D%96+%E4%BB%85%E9%99%90%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%AB%9E%E4%B9%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "拍卖公司",
+      "keywords": [
+        "拍卖公司",
+        "中国"
+      ],
+      "start_hint": "2026-12-07T16:43:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "百年文物洋房拍卖 仅限中国公民竞买",
+        "happened_at": "2026-12-07T16:43:04+08:00",
+        "reported_at": "2026-12-07T16:43:04+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%99%BE%E5%B9%B4%E6%96%87%E7%89%A9%E6%B4%8B%E6%88%BF%E6%8B%8D%E5%8D%96+%E4%BB%85%E9%99%90%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%AB%9E%E4%B9%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "66469af8ff18"
+  }
+}

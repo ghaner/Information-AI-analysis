@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "8eb83714f1f1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__3a5601d5783d1645702d006368cb706a3a85bdbe",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__3a5601d5783d1645702d006368cb706a3a85bdbe/",
+    "original_link": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
+    "title": "65. 以色列的艾森科特面临终止内塔尼亚胡时代的最后期限 - Reuters",
+    "body": "Israel's Eisenkot faces deadline in bid to end Netanyahu era ( www.reuters.com ) 12-06 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-06T19:38:20+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 11679590309219931730
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "65. 以色列的艾森科特面临终止内塔尼亚胡时代的最后期限 - Reuters",
+      "when": "2026-12-06T19:38:20+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "65. 以色列的艾森科特面临终止内塔尼亚胡时代的最后期限 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "65. 以色列的艾森科特",
+      "keywords": [
+        "Israel",
+        "Reuters",
+        "faces",
+        "deadline",
+        "www",
+        "era",
+        "以色列",
+        "bid",
+        "end",
+        "Netanyahu",
+        "com",
+        "reuters",
+        "Eisenkot"
+      ],
+      "start_hint": "2026-12-06T19:38:20+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "65. 以色列的艾森科特面临终止内塔尼亚胡时代的最后期限 - Reuters",
+        "happened_at": "2026-12-06T19:38:20+08:00",
+        "reported_at": "2026-12-06T19:38:20+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__3a5601d5783d1645702d006368cb706a3a85bdbe/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8eb83714f1f1"
+  }
+}

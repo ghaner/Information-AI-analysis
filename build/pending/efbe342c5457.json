@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "efbe342c5457",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__6eb85152a0d9854d402da344bb0d8ea775857d3c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__6eb85152a0d9854d402da344bb0d8ea775857d3c/",
+    "original_link": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/",
+    "title": "56. 布兰奇称，司法部没有证据表明英伟达或黄仁勋违法 - The Washington Post",
+    "body": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says ( www.washingtonpost.com ) 02:05 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T02:05:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 10602144805425420226
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 布兰奇称，司法部没有证据表明英伟达或黄仁勋违法 - The Washington Post",
+      "when": "2026-12-07T02:05:35+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 布兰奇称，司法部没有证据表明英伟达或黄仁勋违法 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 布兰奇称，司法部",
+      "keywords": [
+        "has",
+        "DOJ",
+        "Blanche",
+        "www",
+        "英伟达",
+        "washingtonpost",
+        "The",
+        "Washington",
+        "law",
+        "the",
+        "Jensen",
+        "Post",
+        "evidence",
+        "com",
+        "says",
+        "Huang",
+        "Nvidia",
+        "that",
+        "broke"
+      ],
+      "start_hint": "2026-12-07T02:05:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 布兰奇称，司法部没有证据表明英伟达或黄仁勋违法 - The Washington Post",
+        "happened_at": "2026-12-07T02:05:35+08:00",
+        "reported_at": "2026-12-07T02:05:35+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__6eb85152a0d9854d402da344bb0d8ea775857d3c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "efbe342c5457"
+  }
+}

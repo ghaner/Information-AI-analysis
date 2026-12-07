@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "407c693b7b6d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__7a140e69441ce1ae224bd39b049544e736ccd48b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__7a140e69441ce1ae224bd39b049544e736ccd48b/",
+    "original_link": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+    "title": "61. 特朗普要求美联储大幅降息，而几天后预计将加息 - NBC News",
+    "body": "Trump demands ‘giant’ Fed rate cut, days before an expected hike ( www.nbcnews.com ) 02:09 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T02:09:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 6145529054302535395
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "61. 特朗普要求美联储大幅降息，而几天后预计将加息 - NBC News",
+      "when": "2026-12-07T02:09:29+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "61. 特朗普要求美联储大幅降息，而几天后预计将加息 - NBC News Trump demands ‘giant’ Fed rate cut, days before an expected hike ( www.nbcnews.com ) 02:09 #NBC News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "61. 特朗普要求美联储大幅降息，而几天后预计将加息 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "61. 特朗普要求美联储",
+      "keywords": [
+        "cut",
+        "www",
+        "before",
+        "rate",
+        "nbcnews",
+        "Fed",
+        "特朗普",
+        "com",
+        "美联储",
+        "demands",
+        "NBC",
+        "News",
+        "giant",
+        "days",
+        "hike",
+        "expected",
+        "Trump"
+      ],
+      "start_hint": "2026-12-07T02:09:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "61. 特朗普要求美联储大幅降息，而几天后预计将加息 - NBC News",
+        "happened_at": "2026-12-07T02:09:29+08:00",
+        "reported_at": "2026-12-07T02:09:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/49/en_googlenews_2026_12_06__7a140e69441ce1ae224bd39b049544e736ccd48b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "407c693b7b6d"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "2581aaa777b8",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BA%B3%E5%BE%B7%E6%8B%89%EF%BC%9A%E7%94%A8%E6%9C%80%E5%A4%9AAI%E7%9A%84%E4%BC%81%E4%B8%9A%E6%9C%AA%E5%BF%85%E8%83%BD%E8%B5%A2",
+    "link": "https://www.baidu.com/s?wd=%E7%BA%B3%E5%BE%B7%E6%8B%89%EF%BC%9A%E7%94%A8%E6%9C%80%E5%A4%9AAI%E7%9A%84%E4%BC%81%E4%B8%9A%E6%9C%AA%E5%BF%85%E8%83%BD%E8%B5%A2",
+    "original_link": "",
+    "title": "纳德拉：用最多AI的企业未必能赢",
+    "body": "12月7日，微软CEO纳德拉发文称，AI需推进构建与利用智能两大前沿。智能是经济投入要素，未来赢家不在拥有最强AI，而在利用AI创造价值。",
+    "image": "http://gips0.baidu.com/it/u=3575891758,1124356484&fm=3066&app=3066&f=JPEG?w=3556&h=2000",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "2652620",
+    "simhash": 14892706095960425834
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "纳德拉：用最多AI的企业未必能赢",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "纳德拉：用最多AI的企业未必能赢",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BA%B3%E5%BE%B7%E6%8B%89%EF%BC%9A%E7%94%A8%E6%9C%80%E5%A4%9AAI%E7%9A%84%E4%BC%81%E4%B8%9A%E6%9C%AA%E5%BF%85%E8%83%BD%E8%B5%A2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "纳德拉：用最多AI的企业",
+      "keywords": [
+        "CEO",
+        "微软"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "纳德拉：用最多AI的企业未必能赢",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BA%B3%E5%BE%B7%E6%8B%89%EF%BC%9A%E7%94%A8%E6%9C%80%E5%A4%9AAI%E7%9A%84%E4%BC%81%E4%B8%9A%E6%9C%AA%E5%BF%85%E8%83%BD%E8%B5%A2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2581aaa777b8"
+  }
+}

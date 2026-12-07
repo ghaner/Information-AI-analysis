@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "df82f26f5537",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b3cb29f5b8b28b851da5e8a7d35f17487e0232b8",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b3cb29f5b8b28b851da5e8a7d35f17487e0232b8/",
+    "original_link": "https://apnews.com/article/trump-inflation-interest-rates-federal-reserve-29ea3eae4c0dab38b104037000be9990",
+    "title": "2. 事实聚焦：特朗普声称“没有真正的通胀”，要求美联储降息 - AP News",
+    "body": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates ( apnews.com ) 13:01 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T13:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 6360576056742766022
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. 事实聚焦：特朗普声称“没有真正的通胀”，要求美联储降息 - AP News",
+      "when": "2026-12-07T13:01:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "没有真正的通胀",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b3cb29f5b8b28b851da5e8a7d35f17487e0232b8/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. 事实聚焦：特朗普声称“没有真正的通胀”，要求美联储降息 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-inflation-interest-rates-federal-reserve-29ea3eae4c0dab38b104037000be9990"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. 事实聚焦：特朗普声",
+      "keywords": [
+        "FACT",
+        "cut",
+        "real",
+        "rates",
+        "FOCUS",
+        "Fed",
+        "特朗普",
+        "there",
+        "apnews",
+        "美联储",
+        "demands",
+        "News",
+        "com",
+        "claims",
+        "inflation",
+        "Trump"
+      ],
+      "start_hint": "2026-12-07T13:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 事实聚焦：特朗普声称“没有真正的通胀”，要求美联储降息 - AP News",
+        "happened_at": "2026-12-07T13:01:00+08:00",
+        "reported_at": "2026-12-07T13:01:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b3cb29f5b8b28b851da5e8a7d35f17487e0232b8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "df82f26f5537"
+  }
+}

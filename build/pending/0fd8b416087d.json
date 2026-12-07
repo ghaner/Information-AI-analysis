@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "0fd8b416087d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__721cf144e8956ef5e1dbb4bbb479166f1dfaa525",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__721cf144e8956ef5e1dbb4bbb479166f1dfaa525/",
+    "original_link": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b",
+    "title": "7. 韩国电池制造商LG能源解决方案在遭受网络攻击后关闭全球生产 - AP News",
+    "body": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack ( apnews.com ) 12:14 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T12:14:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 6106138706521351582
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. 韩国电池制造商LG能源解决方案在遭受网络攻击后关闭全球生产 - AP News",
+      "when": "2026-12-07T12:14:00+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "7. 韩国电池制造商LG能源解决方案在遭受网络攻击后关闭全球生产 - AP News South Korean battery maker LG Energy Solution shuts down global production following a cyberattack ( apnews.com ) 12:14 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. 韩国电池制造商LG能源解决方案在遭受网络攻击后关闭全球生产 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. 韩国电池制造商LG",
+      "keywords": [
+        "Solution",
+        "cyberattack",
+        "Korean",
+        "down",
+        "production",
+        "South",
+        "apnews",
+        "韩国",
+        "Energy",
+        "News",
+        "com",
+        "battery",
+        "shuts",
+        "global",
+        "following",
+        "maker"
+      ],
+      "start_hint": "2026-12-07T12:14:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 韩国电池制造商LG能源解决方案在遭受网络攻击后关闭全球生产 - AP News",
+        "happened_at": "2026-12-07T12:14:00+08:00",
+        "reported_at": "2026-12-07T12:14:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__721cf144e8956ef5e1dbb4bbb479166f1dfaa525/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0fd8b416087d"
+  }
+}

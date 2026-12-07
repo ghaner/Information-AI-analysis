@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "b1705cc33791",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b493715bf4846ee82261173b205ea412bd19f3c1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b493715bf4846ee82261173b205ea412bd19f3c1/",
+    "original_link": "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/",
+    "title": "9. 华尔街担心，美联储依赖过时数据，可能即将重创经济 - Fortune",
+    "body": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data ( fortune.com ) 06:55 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T06:55:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 15505007479970927646
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "9. 华尔街担心，美联储依赖过时数据，可能即将重创经济 - Fortune",
+      "when": "2026-12-07T06:55:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "9. 华尔街担心，美联储依赖过时数据，可能即将重创经济 - Fortune Wall Street is worried the Fed is about to wreck the economy because it's relying on old data ( fortune.com ) 06:55 #Fortune"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "9. 华尔街担心，美联储依赖过时数据，可能即将重创经济 - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "9. 华尔街担心，美联储",
+      "keywords": [
+        "economy",
+        "wreck",
+        "Fed",
+        "com",
+        "美联储",
+        "worried",
+        "old",
+        "about",
+        "Fortune",
+        "relying",
+        "Street",
+        "Wall",
+        "data",
+        "the",
+        "fortune",
+        "because"
+      ],
+      "start_hint": "2026-12-07T06:55:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. 华尔街担心，美联储依赖过时数据，可能即将重创经济 - Fortune",
+        "happened_at": "2026-12-07T06:55:00+08:00",
+        "reported_at": "2026-12-07T06:55:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b493715bf4846ee82261173b205ea412bd19f3c1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b1705cc33791"
+  }
+}

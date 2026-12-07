@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "f2a9b97d7494",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E5%9B%9E%E5%BA%94%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82",
+    "link": "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E5%9B%9E%E5%BA%94%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82",
+    "original_link": "",
+    "title": "贾跃亭回应法拉第未来被通知退市",
+    "body": "当地时间12月4日，法拉第未来因股价不合规收到纳斯达克退市通知。12月7日，贾跃亭回应称已申请听证并积极整改，将尽全力维持上市地位并推进AI业务。",
+    "image": "http://t14.baidu.com/it/u=387644156,3389857920&fm=225&app=113&f=JPEG?w=381&h=509&s=74820BBC00077EEF8B2D00030300F092",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "3744256",
+    "simhash": 5649877444924651401
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "贾跃亭回应法拉第未来被通知退市",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "贾跃亭回应法拉第未来被通知退市 当地时间12月4日，法拉第未来因股价不合规收到纳斯达克退市通知"
+      ],
+      "how": [
+        "12月7日，贾跃亭回应称已申请听证并积极整改，将尽全力维持上市地位并推进AI业务"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "贾跃亭回应法拉第未来被通知退市",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E5%9B%9E%E5%BA%94%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "贾跃亭回应法拉第未来被通",
+      "keywords": [],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "贾跃亭回应法拉第未来被通知退市",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E5%9B%9E%E5%BA%94%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f2a9b97d7494"
+  }
+}

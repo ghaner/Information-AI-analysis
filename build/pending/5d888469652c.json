@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "5d888469652c",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E5%9B%BD2027%E5%B9%B4%E8%B5%B7%E5%BA%9F%E9%99%A4%E7%BA%B8%E8%B4%A8%E8%82%A1%E7%A5%A8",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD2027%E5%B9%B4%E8%B5%B7%E5%BA%9F%E9%99%A4%E7%BA%B8%E8%B4%A8%E8%82%A1%E7%A5%A8",
+    "original_link": "",
+    "title": "英国2027年起废除纸质股票",
+    "body": "12月7日，英国财政部经济秘书露西·里格比宣布，实物股票凭证自2027年12月6日起不再具备法定效力，配套“雅典娜计划”提速金融市场数字化。",
+    "image": "http://t7.baidu.com/it/u=990222446,684373647&fm=3035&app=3035&f=JPEG?w=550&h=307&s=D7107E8E1080E0E69695B84003006071",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T16:43:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-07T16:43:03+08:00",
+    "hot_score": "4214863",
+    "simhash": 50738703545060023
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "英国2027年起废除纸质股票",
+      "when": "2026-12-07T16:43:03+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "英国2027年起废除纸质股票 12月7日，英国财政部经济秘书露西·里格比宣布，实物股票凭证自2027年12月6日起不再具备法定效力，配套“雅典娜计划”提速金融市场数字化"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英国2027年起废除纸质股票",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD2027%E5%B9%B4%E8%B5%B7%E5%BA%9F%E9%99%A4%E7%BA%B8%E8%B4%A8%E8%82%A1%E7%A5%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英国2027年起废除纸质",
+      "keywords": [
+        "英国"
+      ],
+      "start_hint": "2026-12-07T16:43:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英国2027年起废除纸质股票",
+        "happened_at": "2026-12-07T16:43:03+08:00",
+        "reported_at": "2026-12-07T16:43:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD2027%E5%B9%B4%E8%B5%B7%E5%BA%9F%E9%99%A4%E7%BA%B8%E8%B4%A8%E8%82%A1%E7%A5%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5d888469652c"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "551e5451c98e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__b537a63bd8c9feafc43d8f91438bd9a50bdb05b0",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__b537a63bd8c9feafc43d8f91438bd9a50bdb05b0/",
+    "original_link": "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06/",
+    "title": "49. 飞行数据显示，一架在美国注册的政府飞机抵达莫斯科，但未宣布有访问行程 - Reuters",
+    "body": "US-registered government plane lands in Moscow without announced visit, flight data show ( www.reuters.com ) 01:21 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T01:21:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 9728928210785557107
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "一架在美国注册的政府"
+      ],
+      "what": "49. 飞行数据显示，一架在美国注册的政府飞机抵达莫斯科，但未宣布有访问行程 - Reuters",
+      "when": "2026-12-07T01:21:23+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "49. 飞行数据显示，一架在美国注册的政府飞机抵达莫斯科，但未宣布有访问行程 - Reuters US-registered government plane lands in Moscow without announced visit, flight data show ( www.reuters.com ) 01:21 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "49. 飞行数据显示，一架在美国注册的政府飞机抵达莫斯科，但未宣布有访问行程 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "一架在美国注册的政府",
+      "keywords": [
+        "without",
+        "registered",
+        "Reuters",
+        "visit",
+        "plane",
+        "www",
+        "Moscow",
+        "一架在美国注册的政府",
+        "lands",
+        "com",
+        "show",
+        "flight",
+        "announced",
+        "reuters",
+        "data",
+        "government",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T01:21:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "49. 飞行数据显示，一架在美国注册的政府飞机抵达莫斯科，但未宣布有访问行程 - Reuters",
+        "happened_at": "2026-12-07T01:21:23+08:00",
+        "reported_at": "2026-12-07T01:21:23+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__b537a63bd8c9feafc43d8f91438bd9a50bdb05b0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "551e5451c98e"
+  }
+}

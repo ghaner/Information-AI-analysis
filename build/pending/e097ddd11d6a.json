@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "e097ddd11d6a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__bc030027e505fe3e6084c550966784b6aa5a645c",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__bc030027e505fe3e6084c550966784b6aa5a645c/",
+    "original_link": "https://www.independent.co.uk/news/world/americas/us-politics/us-government-plane-russia-visit-moscow-b3097613.html",
+    "title": "39. 美国政府飞机抵达莫斯科，进行未宣布的访问 - The Independent",
+    "body": "US government plane lands in Moscow for unannounced visit ( www.independent.co.uk ) 02:10 #The Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T02:10:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 1624844738552633975
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国政府"
+      ],
+      "what": "39. 美国政府飞机抵达莫斯科，进行未宣布的访问 - The Independent",
+      "when": "2026-12-07T02:10:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "39. 美国政府飞机抵达莫斯科，进行未宣布的访问 - The Independent US government plane lands in Moscow for unannounced visit ( www.independent.co.uk ) 02:10 #The Independent"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "39. 美国政府飞机抵达莫斯科，进行未宣布的访问 - The Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.independent.co.uk/news/world/americas/us-politics/us-government-plane-russia-visit-moscow-b3097613.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国政府",
+      "keywords": [
+        "Independent",
+        "visit",
+        "plane",
+        "www",
+        "for",
+        "unannounced",
+        "美国政府",
+        "Moscow",
+        "The",
+        "lands",
+        "independent",
+        "government",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T02:10:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "39. 美国政府飞机抵达莫斯科，进行未宣布的访问 - The Independent",
+        "happened_at": "2026-12-07T02:10:00+08:00",
+        "reported_at": "2026-12-07T02:10:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__bc030027e505fe3e6084c550966784b6aa5a645c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e097ddd11d6a"
+  }
+}

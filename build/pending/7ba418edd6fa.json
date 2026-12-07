@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "7ba418edd6fa",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__4c7f40f3d002e2be0d875e9106e8d6b3e33c85ca",
+    "link": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__4c7f40f3d002e2be0d875e9106e8d6b3e33c85ca/",
+    "original_link": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+    "title": "40. 以色列的艾森科特宣布已组建政府，预计本周举行投票 - Axios",
+    "body": "Israel's Eisenkot announces he's formed a government, vote expected this week ( www.axios.com ) 03:16 #Axios",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T03:16:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-07T16:43:01+08:00",
+    "hot_score": "",
+    "simhash": 14395681094386356102
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "的艾森科特宣布已组建政府"
+      ],
+      "what": "40. 以色列的艾森科特宣布已组建政府，预计本周举行投票 - Axios",
+      "when": "2026-12-07T03:16:50+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "40. 以色列的艾森科特宣布已组建政府，预计本周举行投票 - Axios Israel's Eisenkot announces he's formed a government, vote expected this week ( www.axios.com ) 03:16 #Axios"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "40. 以色列的艾森科特宣布已组建政府，预计本周举行投票 - Axios",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "的艾森科特宣布已组建政府",
+      "keywords": [
+        "Israel",
+        "www",
+        "axios",
+        "以色列",
+        "this",
+        "com",
+        "formed",
+        "announces",
+        "week",
+        "vote",
+        "森科特宣布已组建政府",
+        "Axios",
+        "expected",
+        "Eisenkot",
+        "government"
+      ],
+      "start_hint": "2026-12-07T03:16:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "40. 以色列的艾森科特宣布已组建政府，预计本周举行投票 - Axios",
+        "happened_at": "2026-12-07T03:16:50+08:00",
+        "reported_at": "2026-12-07T03:16:50+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/49/en_googlenews_2026_12_06__4c7f40f3d002e2be0d875e9106e8d6b3e33c85ca/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7ba418edd6fa"
+  }
+}
