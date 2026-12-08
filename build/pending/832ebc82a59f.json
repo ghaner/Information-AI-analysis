@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "832ebc82a59f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B0%B7%E7%88%B1%E5%87%8C%E9%99%B7%E4%BA%89%E8%AE%AE+%E7%BD%91%E5%8F%8B%E8%A6%81%E6%B1%82%E5%AE%89%E8%B8%8F%E6%8D%A2%E4%BB%A3%E8%A8%80%E4%BA%BA",
+    "link": "https://www.baidu.com/s?wd=%E8%B0%B7%E7%88%B1%E5%87%8C%E9%99%B7%E4%BA%89%E8%AE%AE+%E7%BD%91%E5%8F%8B%E8%A6%81%E6%B1%82%E5%AE%89%E8%B8%8F%E6%8D%A2%E4%BB%A3%E8%A8%80%E4%BA%BA",
+    "original_link": "",
+    "title": "谷爱凌陷争议 网友要求安踏换代言人",
+    "body": "目前，谷爱凌因未为华人厨师梁杰财发声陷入舆论争议。其海外社媒有互动却不为受害者发声，被批精致利己、无社会责任感。此事连累代言品牌安踏，大批网友涌入安踏评论区要求更换代言人。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/24d9879a04233a760bb827eb4c3f60e7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "6372393",
+    "simhash": 81628495317469362
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "谷爱凌陷争议 网友要求安踏换代言人",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "谷爱凌陷争议 网友要求安踏换代言人 目前，谷爱凌因未为华人厨师梁杰财发声陷入舆论争议",
+        "其海外社媒有互动却不为受害者发声，被批精致利己、无社会责任感"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "谷爱凌陷争议 网友要求安踏换代言人",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B0%B7%E7%88%B1%E5%87%8C%E9%99%B7%E4%BA%89%E8%AE%AE+%E7%BD%91%E5%8F%8B%E8%A6%81%E6%B1%82%E5%AE%89%E8%B8%8F%E6%8D%A2%E4%BB%A3%E8%A8%80%E4%BA%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "谷爱凌陷争议 网友要求安",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "谷爱凌陷争议 网友要求安踏换代言人",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B0%B7%E7%88%B1%E5%87%8C%E9%99%B7%E4%BA%89%E8%AE%AE+%E7%BD%91%E5%8F%8B%E8%A6%81%E6%B1%82%E5%AE%89%E8%B8%8F%E6%8D%A2%E4%BB%A3%E8%A8%80%E4%BA%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "832ebc82a59f"
+  }
+}

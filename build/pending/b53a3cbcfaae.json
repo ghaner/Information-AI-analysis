@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "b53a3cbcfaae",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__61c330b7f441274468efc768a2ab84fe696b2dde",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__61c330b7f441274468efc768a2ab84fe696b2dde/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+    "title": "51. 加沙恶劣天气导致为流离失所的巴勒斯坦人提供庇护的逾10万顶帐篷受损 - The Guardian",
+    "body": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians ( www.theguardian.com ) 02:19 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T02:19:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 14520389065261634750
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "51. 加沙恶劣天气导致为流离失所的巴勒斯坦人提供庇护的逾10万顶帐篷受损 - The Guardian",
+      "when": "2026-12-08T02:19:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "51. 加沙恶劣天气导致为流离失所的巴勒斯坦人提供庇护的逾10万顶帐篷受损 - The Guardian Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians ( www.theguardian.com ) 02:19 #The Guardian"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "51. 加沙恶劣天气导致为流离失所的巴勒斯坦人提供庇护的逾10万顶帐篷受损 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "51. 加沙恶劣天气导致",
+      "keywords": [
+        "tents",
+        "displaced",
+        "weather",
+        "theguardian",
+        "巴勒斯坦",
+        "Gaza",
+        "Palestinians",
+        "more",
+        "than",
+        "sheltering",
+        "damages",
+        "Severe",
+        "com",
+        "www",
+        "Guardian",
+        "The"
+      ],
+      "start_hint": "2026-12-08T02:19:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "51. 加沙恶劣天气导致为流离失所的巴勒斯坦人提供庇护的逾10万顶帐篷受损 - The Guardian",
+        "happened_at": "2026-12-08T02:19:00+08:00",
+        "reported_at": "2026-12-08T02:19:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__61c330b7f441274468efc768a2ab84fe696b2dde/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b53a3cbcfaae"
+  }
+}

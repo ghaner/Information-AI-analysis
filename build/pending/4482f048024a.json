@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "4482f048024a",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_08__www-sciencealert-com---232396",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_08__www-sciencealert-com---232396/",
+    "original_link": "https://www.sciencealert.com/seeds-of-cancer-may-be-sown-before-were-even-born-scientists-discover",
+    "title": "1. 科学家发现，癌症的种子或许在我们出生前就已埋下",
+    "body": "Seeds of Cancer May Be Sown Before We're Even Born, Scientists Discover ( www.sciencealert.com ) 17:00",
+    "image": "https://www.sciencealert.com/images/2026/12/blastocyst-1200x675.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T17:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 301743928907907812
+  },
+  "analysis": {
+    "background": "1. 科学家发现，癌症的种子或许在我们出生前就已埋下 Seeds of Cancer May Be Sown Before We're Even Born, Scientists Discover ( www.sciencealert.com ) 17:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "1. 科学家发现，癌症的种子或许在我们出生前就已埋下",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-08T17:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "1. 科学家发现，癌症的",
+      "keywords": [
+        "Before",
+        "Sown",
+        "Cancer",
+        "May",
+        "com",
+        "Discover",
+        "Even",
+        "Born"
+      ],
+      "start_hint": "2026-12-08T17:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 科学家发现，癌症的种子或许在我们出生前就已埋下",
+        "happened_at": "2026-12-08T17:00:00+08:00",
+        "reported_at": "2026-12-08T17:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_08__www-sciencealert-com---232396/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "4482f048024a"
+  }
+}

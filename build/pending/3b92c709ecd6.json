@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "3b92c709ecd6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__8ee72d6b62382013a3bf82e14678d7891189edf3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__8ee72d6b62382013a3bf82e14678d7891189edf3/",
+    "original_link": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/",
+    "title": "46. 万斯称，美国已告知英伟达的黄仁勋，他目前未接受调查 - Reuters",
+    "body": "Vance says US told Nvidia's Jensen Huang he is not under investigation ( www.reuters.com ) 08:44 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T08:44:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 17651629994292731683
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 万斯称，美国已告知英伟达的黄仁勋，他目前未接受调查 - Reuters",
+      "when": "2026-12-08T08:44:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "46. 万斯称，美国已告知英伟达的黄仁勋，他目前未接受调查 - Reuters Vance says US told Nvidia's Jensen Huang he is not under investigation ( www.reuters.com ) 08:44 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 万斯称，美国已告知英伟达的黄仁勋，他目前未接受调查 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 万斯称，美国已告",
+      "keywords": [
+        "Jensen",
+        "Huang",
+        "Nvidia",
+        "not",
+        "英伟达",
+        "reuters",
+        "says",
+        "Reuters",
+        "under",
+        "investigation",
+        "com",
+        "told",
+        "www",
+        "Vance",
+        "美国"
+      ],
+      "start_hint": "2026-12-08T08:44:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 万斯称，美国已告知英伟达的黄仁勋，他目前未接受调查 - Reuters",
+        "happened_at": "2026-12-08T08:44:32+08:00",
+        "reported_at": "2026-12-08T08:44:32+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__8ee72d6b62382013a3bf82e14678d7891189edf3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b92c709ecd6"
+  }
+}

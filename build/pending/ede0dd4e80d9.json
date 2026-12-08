@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "ede0dd4e80d9",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82",
+    "link": "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82",
+    "original_link": "",
+    "title": "政治局会议定调2027楼市",
+    "body": "12月7日，中共中央政治局召开会议提出“努力稳住房地产市场”，推动房地产发展新模式基础制度平稳落地。对比7月政治局会议“稳定房地产市场”的表述，本次新增“努力”二字，并将“稳定”改为“稳住”，政策力度进一步加码。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3f966c27942185eac5fa4247ea0d2281",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "3117308",
+    "simhash": 9831028158731303089
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "政治局会议定调2027楼市",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "对比7月政治局会议“稳定房地产市场”的表述，本次新增“努力”二字，并将“稳定”改为“稳住”，政策力度进一步加码"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "努力稳住房地产市场",
+        "source": "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82"
+      },
+      {
+        "text": "稳定房地产市场",
+        "source": "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "政治局会议定调2027楼市",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "政治局会议定调2027楼",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "政治局会议定调2027楼市",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ede0dd4e80d9"
+  }
+}

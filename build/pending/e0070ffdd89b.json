@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "e0070ffdd89b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__63140d5e2119a003199325ade11fea82e46f1eee",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__63140d5e2119a003199325ade11fea82e46f1eee/",
+    "original_link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+    "title": "145. 礼来新一代减肥药在一项直接对比的后期临床试验中首次在减重效果上胜过 Zepbound - CNBC",
+    "body": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial ( www.cnbc.com ) 12-07 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T19:30:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 14835708459918910175
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "145. 礼来新一代减肥药在一项直接对比的后期临床试验中首次在减重效果上胜过 Zepbound - CNBC",
+      "when": "2026-12-07T19:30:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "145. 礼来新一代减肥药在一项直接对比的后期临床试验中首次在减重效果上胜过 Zepbound - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "145. 礼来新一代减肥",
+      "keywords": [
+        "late",
+        "CNBC",
+        "drug",
+        "first",
+        "Eli",
+        "www",
+        "trial",
+        "loss",
+        "next",
+        "com",
+        "beat",
+        "generation",
+        "Zepbound",
+        "cnbc",
+        "direct",
+        "stage",
+        "weight",
+        "Lilly",
+        "obesity"
+      ],
+      "start_hint": "2026-12-07T19:30:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "145. 礼来新一代减肥药在一项直接对比的后期临床试验中首次在减重效果上胜过 Zepbound - CNBC",
+        "happened_at": "2026-12-07T19:30:01+08:00",
+        "reported_at": "2026-12-07T19:30:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__63140d5e2119a003199325ade11fea82e46f1eee/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e0070ffdd89b"
+  }
+}

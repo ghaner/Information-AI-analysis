@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "0f8368ddb00e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%AB%98%E7%AB%AFGPU%E6%B7%B1%E7%AE%97%E5%9B%9B%E5%8F%B7%E6%9C%AC%E6%9C%88%E5%8F%91%E5%B8%83",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%AB%98%E7%AB%AFGPU%E6%B7%B1%E7%AE%97%E5%9B%9B%E5%8F%B7%E6%9C%AC%E6%9C%88%E5%8F%91%E5%B8%83",
+    "original_link": "",
+    "title": "国产高端GPU深算四号本月发布",
+    "body": "12月8日，记者从接近海光信息人士处获悉，海光信息将于本月发布新一代国产高端GPU深算四号（DCU-4G）。该人士透露，基于该款GPU打造的新一代超节点，综合性能有望对标国际主流旗舰级超节点产品，具体产品规格及性能表现尚待正式发布。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f9e9ec6e491043e0c9dc5b037dbfae28",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "774253",
+    "simhash": 10778910629655117880
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "国产高端GPU深算四号本月发布",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "国产高端GPU深算四号本月发布 12月8日，记者从接近海光信息人士处获悉，海光信息将于本月发布新一代国产高端GPU深算四号（DCU-4G）"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国产高端GPU深算四号本月发布",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%AB%98%E7%AB%AFGPU%E6%B7%B1%E7%AE%97%E5%9B%9B%E5%8F%B7%E6%9C%AC%E6%9C%88%E5%8F%91%E5%B8%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国产高端GPU深算四号本",
+      "keywords": [
+        "DCU",
+        "GPU"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国产高端GPU深算四号本月发布",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%AB%98%E7%AB%AFGPU%E6%B7%B1%E7%AE%97%E5%9B%9B%E5%8F%B7%E6%9C%AC%E6%9C%88%E5%8F%91%E5%B8%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f8368ddb00e"
+  }
+}

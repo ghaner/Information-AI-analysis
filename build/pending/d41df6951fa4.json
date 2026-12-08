@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "d41df6951fa4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__d642f032249e247f0b71cbb184b63ec8766149da",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__d642f032249e247f0b71cbb184b63ec8766149da/",
+    "original_link": "https://www.forbes.com/sites/siladityaray/2026/12/08/nvidia-increased-white-house-ballroom-donation-fivefold-before-china-chip-sales-approval-documents-show/",
+    "title": "6. Nvidia 在中国芯片销售获批前数周承诺向白宫舞厅额外捐赠 2000 万美元 - Forbes",
+    "body": "Nvidia Pledged Extra 20 Million To White House Ballroom Weeks Before China Chip Sales Approval ( www.forbes.com ) 14:30 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T14:30:20+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 6454022803755314979
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. Nvidia 在中国芯片销售获批前数周承诺向白宫舞厅额外捐赠 2000 万美元 - Forbes",
+      "when": "2026-12-08T14:30:20+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. Nvidia 在中国芯片销售获批前数周承诺向白宫舞厅额外捐赠 2000 万美元 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/08/nvidia-increased-white-house-ballroom-donation-fivefold-before-china-chip-sales-approval-documents-show/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. Nvidia 在中",
+      "keywords": [
+        "Pledged",
+        "Million",
+        "Nvidia",
+        "Ballroom",
+        "Forbes",
+        "Weeks",
+        "Before",
+        "Extra",
+        "Sales",
+        "Approval",
+        "www",
+        "White",
+        "com",
+        "House",
+        "China",
+        "Chip",
+        "forbes",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T14:30:20+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. Nvidia 在中国芯片销售获批前数周承诺向白宫舞厅额外捐赠 2000 万美元 - Forbes",
+        "happened_at": "2026-12-08T14:30:20+08:00",
+        "reported_at": "2026-12-08T14:30:20+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__d642f032249e247f0b71cbb184b63ec8766149da/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d41df6951fa4"
+  }
+}

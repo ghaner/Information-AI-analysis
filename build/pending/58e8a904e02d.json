@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "58e8a904e02d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__21890b980c90cb0562fdfe03c5f8095b08624dbb",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__21890b980c90cb0562fdfe03c5f8095b08624dbb/",
+    "original_link": "https://www.reuters.com/world/china/man-arrested-australia-accused-spying-china-2026-12-08/",
+    "title": "16. 一名澳大利亚会计师因涉嫌为中国从事间谍活动被捕 - Reuters",
+    "body": "Australian accountant arrested on suspicion of spying for China ( www.reuters.com ) 11:30 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T11:30:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 5041636756986420022
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "16. 一名澳大利亚会计师因涉嫌为中国从事间谍活动被捕 - Reuters",
+      "when": "2026-12-08T11:30:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "16. 一名澳大利亚会计师因涉嫌为中国从事间谍活动被捕 - Reuters Australian accountant arrested on suspicion of spying for China ( www.reuters.com ) 11:30 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "16. 一名澳大利亚会计师因涉嫌为中国从事间谍活动被捕 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/man-arrested-australia-accused-spying-china-2026-12-08/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "16. 一名澳大利亚会计",
+      "keywords": [
+        "for",
+        "accountant",
+        "arrested",
+        "reuters",
+        "suspicion",
+        "Reuters",
+        "China",
+        "com",
+        "spying",
+        "www",
+        "Australian",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T11:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "16. 一名澳大利亚会计师因涉嫌为中国从事间谍活动被捕 - Reuters",
+        "happened_at": "2026-12-08T11:30:32+08:00",
+        "reported_at": "2026-12-08T11:30:32+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__21890b980c90cb0562fdfe03c5f8095b08624dbb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "58e8a904e02d"
+  }
+}

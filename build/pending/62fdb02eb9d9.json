@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "62fdb02eb9d9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__48c19c9892d5748800f9e159923a5127c8501019",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__48c19c9892d5748800f9e159923a5127c8501019/",
+    "original_link": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+    "title": "101. 今日股市：芯片股下跌，纳斯达克、标普500指数和道琼斯指数走低，比特币趋于稳定 - Yahoo Finance",
+    "body": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes ( finance.yahoo.com ) 00:30 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T00:30:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 16517535070558751266
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "101. 今日股市：芯片股下跌，纳斯达克、标普500指数和道琼斯指数走低，比特币趋于稳定 - Yahoo Finance",
+      "when": "2026-12-08T00:30:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "101. 今日股市：芯片股下跌，纳斯达克、标普500指数和道琼斯指数走低，比特币趋于稳定 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "101. 今日股市：芯片",
+      "keywords": [
+        "stocks",
+        "Finance",
+        "today",
+        "Yahoo",
+        "market",
+        "Dow",
+        "bitcoin",
+        "Stock",
+        "and",
+        "stabilizes",
+        "yahoo",
+        "slide",
+        "com",
+        "fall",
+        "finance",
+        "chip",
+        "Nasdaq"
+      ],
+      "start_hint": "2026-12-08T00:30:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "101. 今日股市：芯片股下跌，纳斯达克、标普500指数和道琼斯指数走低，比特币趋于稳定 - Yahoo Finance",
+        "happened_at": "2026-12-08T00:30:18+08:00",
+        "reported_at": "2026-12-08T00:30:18+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__48c19c9892d5748800f9e159923a5127c8501019/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "62fdb02eb9d9"
+  }
+}

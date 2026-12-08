@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "d30e6528cc69",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=AMD%E6%94%B6%E8%B4%AD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BB%BF%E7%9C%9F%E8%BD%AF%E4%BB%B6%E4%BC%81%E4%B8%9A",
+    "link": "https://www.baidu.com/s?wd=AMD%E6%94%B6%E8%B4%AD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BB%BF%E7%9C%9F%E8%BD%AF%E4%BB%B6%E4%BC%81%E4%B8%9A",
+    "original_link": "",
+    "title": "AMD收购机器人仿真软件企业",
+    "body": "当地时间12月7日，AMD宣布收购波兰机器人仿真企业Robotec.ai。此举旨在拓展物理AI能力，加速基于AMD硬件的机器人及自主系统开发与部署。",
+    "image": "http://t15.baidu.com/it/u=1626658715,87153285&fm=225&app=113&f=JPEG?w=1080&h=1920&s=01E1F90698440CCCC547B013030050D9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "617006",
+    "simhash": 5661244446682691375
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "AMD收购机器人仿真软件企业",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "AMD收购机器人仿真软件企业 当地时间12月7日，AMD宣布收购波兰机器人仿真企业Robotec.ai"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "AMD收购机器人仿真软件企业",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=AMD%E6%94%B6%E8%B4%AD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BB%BF%E7%9C%9F%E8%BD%AF%E4%BB%B6%E4%BC%81%E4%B8%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "AMD收购机器人仿真软件",
+      "keywords": [
+        "AMD",
+        "Robotec"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "AMD收购机器人仿真软件企业",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=AMD%E6%94%B6%E8%B4%AD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BB%BF%E7%9C%9F%E8%BD%AF%E4%BB%B6%E4%BC%81%E4%B8%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d30e6528cc69"
+  }
+}

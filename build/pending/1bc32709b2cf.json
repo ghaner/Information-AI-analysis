@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "1bc32709b2cf",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__7ea2fe079cc632b1ad98f2507b2068f33a252484",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__7ea2fe079cc632b1ad98f2507b2068f33a252484/",
+    "original_link": "https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12",
+    "title": "56. 霍尔木兹海峡仍被封锁，油价为何却暴跌20% - Business Insider",
+    "body": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked ( www.businessinsider.com ) 02:04 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T02:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 17656338224019468594
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 霍尔木兹海峡仍被封锁，油价为何却暴跌20% - Business Insider",
+      "when": "2026-12-08T02:04:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 霍尔木兹海峡仍被封锁，油价为何却暴跌20% - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 霍尔木兹海峡仍被",
+      "keywords": [
+        "Hormuz",
+        "Business",
+        "the",
+        "Strait",
+        "still",
+        "plunged",
+        "blocked",
+        "while",
+        "businessinsider",
+        "com",
+        "oil",
+        "Why",
+        "Insider",
+        "www",
+        "have",
+        "prices"
+      ],
+      "start_hint": "2026-12-08T02:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 霍尔木兹海峡仍被封锁，油价为何却暴跌20% - Business Insider",
+        "happened_at": "2026-12-08T02:04:00+08:00",
+        "reported_at": "2026-12-08T02:04:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__7ea2fe079cc632b1ad98f2507b2068f33a252484/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1bc32709b2cf"
+  }
+}

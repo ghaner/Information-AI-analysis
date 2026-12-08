@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "e52eb7121f84",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__960e587762c89724b4587b7d267d7d233ed9e3f3",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__960e587762c89724b4587b7d267d7d233ed9e3f3/",
+    "original_link": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
+    "title": "68. 泽连斯基：美国“能够通过向俄罗斯施压”制止乌克兰战争 - Euronews.com",
+    "body": "Zelenskyy: US 'can stop' war in Ukraine by putting pressure on Russia ( www.euronews.com ) 12-07 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T20:26:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 5656581219739108266
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "68. 泽连斯基：美国“能够通过向俄罗斯施压”制止乌克兰战争 - Euronews.com",
+      "when": "2026-12-07T20:26:03+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "68. 泽连斯基：美国“能够通过向俄罗斯施压”制止乌克兰战争 - Euronews.com Zelenskyy: US 'can stop' war in Ukraine by putting pressure on Russia ( www.euronews.com ) 12-07 #Euronews.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "能够通过向俄罗斯施压",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__960e587762c89724b4587b7d267d7d233ed9e3f3/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "68. 泽连斯基：美国“能够通过向俄罗斯施压”制止乌克兰战争 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "68. 泽连斯基：美国“",
+      "keywords": [
+        "can",
+        "putting",
+        "euronews",
+        "俄罗斯",
+        "Zelenskyy",
+        "war",
+        "Ukraine",
+        "Euronews",
+        "pressure",
+        "乌克兰",
+        "stop",
+        "com",
+        "www",
+        "Russia",
+        "美国"
+      ],
+      "start_hint": "2026-12-07T20:26:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "68. 泽连斯基：美国“能够通过向俄罗斯施压”制止乌克兰战争 - Euronews.com",
+        "happened_at": "2026-12-07T20:26:03+08:00",
+        "reported_at": "2026-12-07T20:26:03+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__960e587762c89724b4587b7d267d7d233ed9e3f3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e52eb7121f84"
+  }
+}

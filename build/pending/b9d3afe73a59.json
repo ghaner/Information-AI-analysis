@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "b9d3afe73a59",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__cfb435f5b31bda719256a6c40e1e1ea6f8fcb553",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__cfb435f5b31bda719256a6c40e1e1ea6f8fcb553/",
+    "original_link": "https://www.msn.com/en-us/news/other/ar-AA2j1r7T",
+    "title": "37. 德国将向乌克兰派遣军事人员，并为打击俄罗斯提供情报 - MSN",
+    "body": "Germany to send military personnel to Ukraine and provide intel for strikes on Russia ( www.msn.com ) 05:16 #MSN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T05:16:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 14919706068475581430
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "37. 德国将向乌克兰派遣军事人员，并为打击俄罗斯提供情报 - MSN",
+      "when": "2026-12-08T05:16:01+08:00",
+      "where": [
+        "俄罗斯",
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "37. 德国将向乌克兰派遣军事人员，并为打击俄罗斯提供情报 - MSN Germany to send military personnel to Ukraine and provide intel for strikes on Russia ( www.msn.com ) 05:16 #MSN"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 德国将向乌克兰派遣军事人员，并为打击俄罗斯提供情报 - MSN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯",
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.msn.com/en-us/news/other/ar-AA2j1r7T"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "37. 德国将向乌克兰派",
+      "keywords": [
+        "MSN",
+        "for",
+        "德国",
+        "intel",
+        "俄罗斯",
+        "send",
+        "Ukraine",
+        "and",
+        "Germany",
+        "military",
+        "乌克兰",
+        "Russia",
+        "com",
+        "strikes",
+        "www",
+        "provide",
+        "personnel",
+        "msn"
+      ],
+      "start_hint": "2026-12-08T05:16:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 德国将向乌克兰派遣军事人员，并为打击俄罗斯提供情报 - MSN",
+        "happened_at": "2026-12-08T05:16:01+08:00",
+        "reported_at": "2026-12-08T05:16:01+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__cfb435f5b31bda719256a6c40e1e1ea6f8fcb553/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b9d3afe73a59"
+  }
+}

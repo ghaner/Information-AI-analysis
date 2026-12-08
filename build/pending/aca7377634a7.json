@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "aca7377634a7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__9eb746841e77d13a10f6f43e494c7f4cf9affa2b",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__9eb746841e77d13a10f6f43e494c7f4cf9affa2b/",
+    "original_link": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
+    "title": "35. 法国媒体大亨博洛雷在进入法庭参加多哥贿赂案审判时遭掌掴 - France 24",
+    "body": "French media tycoon Bolloré slapped as he enters court for Togo bribery trial ( www.france24.com ) 12-07 #France 24",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T15:55:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 1420704968682619609
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "35. 法国媒体大亨博洛雷在进入法庭参加多哥贿赂案审判时遭掌掴 - France 24",
+      "when": "2026-12-07T15:55:37+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "35. 法国媒体大亨博洛雷在进入法庭参加多哥贿赂案审判时遭掌掴 - France 24",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "35. 法国媒体大亨博洛",
+      "keywords": [
+        "for",
+        "france24",
+        "media",
+        "France",
+        "www",
+        "French",
+        "法国",
+        "trial",
+        "bribery",
+        "court",
+        "slapped",
+        "Bollor",
+        "enters",
+        "com",
+        "Togo",
+        "tycoon"
+      ],
+      "start_hint": "2026-12-07T15:55:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "35. 法国媒体大亨博洛雷在进入法庭参加多哥贿赂案审判时遭掌掴 - France 24",
+        "happened_at": "2026-12-07T15:55:37+08:00",
+        "reported_at": "2026-12-07T15:55:37+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__9eb746841e77d13a10f6f43e494c7f4cf9affa2b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aca7377634a7"
+  }
+}

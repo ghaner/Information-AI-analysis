@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "8a308fa09c31",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%BE%E6%8A%A5%E8%B6%85%E8%BD%BD%E5%90%8E%E4%BF%A1%E6%81%AF%E7%96%91%E6%B3%84%E9%9C%B2%E8%A2%AB%E6%B7%B1%E5%A4%9C%E6%89%BE%E4%B8%8A%E9%97%A8",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%BE%E6%8A%A5%E8%B6%85%E8%BD%BD%E5%90%8E%E4%BF%A1%E6%81%AF%E7%96%91%E6%B3%84%E9%9C%B2%E8%A2%AB%E6%B7%B1%E5%A4%9C%E6%89%BE%E4%B8%8A%E9%97%A8",
+    "original_link": "",
+    "title": "举报超载后信息疑泄露被深夜找上门",
+    "body": "近日，天津市民刘先生举报货车超载后疑遭信息泄露，被涉事车主深夜找上门报出其住址等隐私。此前，刘先生向天津交警蓟州支队举报致该车被查扣。交警否认泄露称已内部排查，派出所未立案。刘先生向督察部门投诉，12月7日被告知继续等电话。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/63b3e8870ae062e5a3cca7283d4cf7e6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "4766429",
+    "simhash": 10084401554949598999
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "举报超载后信息疑泄露被深夜找上门",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "举报超载后信息疑泄露被深夜找上门",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%BE%E6%8A%A5%E8%B6%85%E8%BD%BD%E5%90%8E%E4%BF%A1%E6%81%AF%E7%96%91%E6%B3%84%E9%9C%B2%E8%A2%AB%E6%B7%B1%E5%A4%9C%E6%89%BE%E4%B8%8A%E9%97%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "举报超载后信息疑泄露被深",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "举报超载后信息疑泄露被深夜找上门",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%BE%E6%8A%A5%E8%B6%85%E8%BD%BD%E5%90%8E%E4%BF%A1%E6%81%AF%E7%96%91%E6%B3%84%E9%9C%B2%E8%A2%AB%E6%B7%B1%E5%A4%9C%E6%89%BE%E4%B8%8A%E9%97%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8a308fa09c31"
+  }
+}

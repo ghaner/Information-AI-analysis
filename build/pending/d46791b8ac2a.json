@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "d46791b8ac2a",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__d445184e1c8d4625efda40c07537c4e7651c9f25",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__d445184e1c8d4625efda40c07537c4e7651c9f25/",
+    "original_link": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+    "title": "155. 《金融时报》调查显示，经济学家预计美联储将连续加息 - Financial Times",
+    "body": "Economists expect back-to-back rate rises from Federal Reserve, FT poll shows ( www.ft.com ) 12-07 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T13:00:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 5301459695535641842
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "155. 《金融时报》调查显示，经济学家预计美联储将连续加息 - Financial Times",
+      "when": "2026-12-07T13:00:25+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "155. 《金融时报》调查显示，经济学家预计美联储将连续加息 - Financial Times Economists expect back-to-back rate rises from Federal Reserve, FT poll shows ( www.ft.com ) 12-07 #Financial Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "155. 《金融时报》调查显示，经济学家预计美联储将连续加息 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "155. 《金融时报》调",
+      "keywords": [
+        "expect",
+        "Reserve",
+        "Federal",
+        "美联储",
+        "Economists",
+        "back",
+        "rate",
+        "Financial",
+        "rises",
+        "from",
+        "com",
+        "shows",
+        "www",
+        "Times",
+        "poll"
+      ],
+      "start_hint": "2026-12-07T13:00:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "155. 《金融时报》调查显示，经济学家预计美联储将连续加息 - Financial Times",
+        "happened_at": "2026-12-07T13:00:25+08:00",
+        "reported_at": "2026-12-07T13:00:25+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__d445184e1c8d4625efda40c07537c4e7651c9f25/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d46791b8ac2a"
+  }
+}

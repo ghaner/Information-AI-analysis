@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "66b1f646ff73",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__d8f3ea988734d7059fa4cb98a2cf52953d72cd19",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__d8f3ea988734d7059fa4cb98a2cf52953d72cd19/",
+    "original_link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026",
+    "title": "147. 今日股市：科技股主导首个延长交易时段 - WSJ",
+    "body": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session ( www.wsj.com ) 12-07 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T19:11:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 14776436542283106794
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "147. 今日股市：科技股主导首个延长交易时段 - WSJ",
+      "when": "2026-12-07T19:11:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "147. 今日股市：科技股主导首个延长交易时段 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "147. 今日股市：科技",
+      "keywords": [
+        "WSJ",
+        "www",
+        "Stock",
+        "wsj",
+        "Dominate",
+        "Market",
+        "Session",
+        "Extended",
+        "com",
+        "Trading",
+        "Stocks",
+        "First",
+        "Today",
+        "Tech"
+      ],
+      "start_hint": "2026-12-07T19:11:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "147. 今日股市：科技股主导首个延长交易时段 - WSJ",
+        "happened_at": "2026-12-07T19:11:00+08:00",
+        "reported_at": "2026-12-07T19:11:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__d8f3ea988734d7059fa4cb98a2cf52953d72cd19/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "66b1f646ff73"
+  }
+}

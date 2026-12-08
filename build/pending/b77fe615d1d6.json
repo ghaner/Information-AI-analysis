@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "b77fe615d1d6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E6%97%97%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%85%AC%E5%8F%B8%E2%80%9C%E6%8D%A2%E5%B8%85%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E6%97%97%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%85%AC%E5%8F%B8%E2%80%9C%E6%8D%A2%E5%B8%85%E2%80%9D",
+    "original_link": "",
+    "title": "贵州茅台旗下进出口公司“换帅”",
+    "body": "12月4日，贵州茅台酒进出口公司完成高管变更，陈璐接任董事长及法定代表人，原董事长黄杰调任集团工会。此次调整被视为茅台渠道改革向海外延伸的信号。",
+    "image": "http://t7.baidu.com/it/u=667765098,2270969275&fm=217&app=125&f=JPEG?w=690&h=457&s=C2783EC7EC535EC608A236790300605B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "1380040",
+    "simhash": 313853399957506056
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "贵州茅台旗下进出口公司",
+        "贵州茅台酒进出口公司",
+        "原董事长黄杰调任集团"
+      ],
+      "what": "贵州茅台旗下进出口公司“换帅”",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "贵州茅台旗下进出口公司“换帅”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E6%97%97%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%85%AC%E5%8F%B8%E2%80%9C%E6%8D%A2%E5%B8%85%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "贵州茅台旗下进出口公司",
+      "keywords": [
+        "州茅台旗下进出口公司",
+        "原董事长黄杰调任集团",
+        "贵州茅台酒进出口公司"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "贵州茅台旗下进出口公司“换帅”",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E6%97%97%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%85%AC%E5%8F%B8%E2%80%9C%E6%8D%A2%E5%B8%85%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b77fe615d1d6"
+  }
+}

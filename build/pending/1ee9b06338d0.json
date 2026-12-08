@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1ee9b06338d0",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%A8%E5%B9%82%E8%84%96%E5%AD%90%E5%89%8D%E5%80%BE%E9%81%AD%E5%90%90%E6%A7%BD",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%A8%E5%B9%82%E8%84%96%E5%AD%90%E5%89%8D%E5%80%BE%E9%81%AD%E5%90%90%E6%A7%BD",
+    "original_link": "",
+    "title": "杨幂脖子前倾遭吐槽",
+    "body": "近日，杨幂私下体态引发网友吐槽，其脖子前倾引发热议。有网友猜测是长期低头玩游戏所致，也有人认为只是私下放松站姿。此前，杨幂曾回应体态争议，直言：北京人懒嘛！",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/45b0c9ce2a220c8da742043ecee9dff0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "6751288",
+    "simhash": 16872621166019233974
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "杨幂脖子前倾遭吐槽",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "杨幂脖子前倾遭吐槽",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%A8%E5%B9%82%E8%84%96%E5%AD%90%E5%89%8D%E5%80%BE%E9%81%AD%E5%90%90%E6%A7%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "杨幂脖子前倾遭吐槽",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "杨幂脖子前倾遭吐槽",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%A8%E5%B9%82%E8%84%96%E5%AD%90%E5%89%8D%E5%80%BE%E9%81%AD%E5%90%90%E6%A7%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1ee9b06338d0"
+  }
+}

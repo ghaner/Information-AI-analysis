@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "e79cb4d2fd1a",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__53fb838fb66a41d183b98a108e9a51cc67f8eaa4",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__53fb838fb66a41d183b98a108e9a51cc67f8eaa4/",
+    "original_link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
+    "title": "144. 今日股市：繁忙一周来临前，道琼斯指数、标普500指数和纳斯达克期货涨跌互现，比特币趋于稳定 - Yahoo Finance",
+    "body": "Stock market today: Dow, S&P 500, Nasdaq futures mixed ahead of busy week, bitcoin stabilizes ( finance.yahoo.com ) 12-07 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T20:00:11+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 16540070686517251892
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "144. 今日股市：繁忙一周来临前，道琼斯指数、标普500指数和纳斯达克期货涨跌互现，比特币趋于稳定 - Yahoo Finance",
+      "when": "2026-12-07T20:00:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "144. 今日股市：繁忙一周来临前，道琼斯指数、标普500指数和纳斯达克期货涨跌互现，比特币趋于稳定 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "144. 今日股市：繁忙",
+      "keywords": [
+        "bitcoin",
+        "Finance",
+        "today",
+        "Yahoo",
+        "market",
+        "Dow",
+        "mixed",
+        "week",
+        "Stock",
+        "stabilizes",
+        "yahoo",
+        "ahead",
+        "busy",
+        "futures",
+        "com",
+        "finance",
+        "Nasdaq"
+      ],
+      "start_hint": "2026-12-07T20:00:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "144. 今日股市：繁忙一周来临前，道琼斯指数、标普500指数和纳斯达克期货涨跌互现，比特币趋于稳定 - Yahoo Finance",
+        "happened_at": "2026-12-07T20:00:11+08:00",
+        "reported_at": "2026-12-07T20:00:11+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__53fb838fb66a41d183b98a108e9a51cc67f8eaa4/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e79cb4d2fd1a"
+  }
+}

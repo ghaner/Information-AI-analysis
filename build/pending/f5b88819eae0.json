@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "f5b88819eae0",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%8B%9F%E5%AF%B9%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%9D%9E%E7%99%BB%E5%B1%B1%E5%AD%A3%E7%9B%B4%E5%8D%87%E6%9C%BA%E6%95%91%E6%8F%B4%E6%94%B6%E8%B4%B9",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%8B%9F%E5%AF%B9%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%9D%9E%E7%99%BB%E5%B1%B1%E5%AD%A3%E7%9B%B4%E5%8D%87%E6%9C%BA%E6%95%91%E6%8F%B4%E6%94%B6%E8%B4%B9",
+    "original_link": "",
+    "title": "日拟对富士山非登山季直升机救援收费",
+    "body": "静冈县拟对富士山封山期直升机救援收费，标准为每5分钟11800日元，议案将于明年2月审议。该县还将强制要求提交登山计划并辅以罚款，以遏制违规登山。",
+    "image": "http://t14.baidu.com/it/u=2167519354,3008719271&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F740F4A4C4D0252B4C90300A0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "1694058",
+    "simhash": 7573551896702840441
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日拟对富士山非登山季直升机救援收费",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日拟对富士山非登山季直升机救援收费 静冈县拟对富士山封山期直升机救援收费，标准为每5分钟11800日元，议案将于明年2月审议",
+        "该县还将强制要求提交登山计划并辅以罚款，以遏制违规登山"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日拟对富士山非登山季直升机救援收费",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%8B%9F%E5%AF%B9%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%9D%9E%E7%99%BB%E5%B1%B1%E5%AD%A3%E7%9B%B4%E5%8D%87%E6%9C%BA%E6%95%91%E6%8F%B4%E6%94%B6%E8%B4%B9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日拟对富士山非登山季直升",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日拟对富士山非登山季直升机救援收费",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%8B%9F%E5%AF%B9%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%9D%9E%E7%99%BB%E5%B1%B1%E5%AD%A3%E7%9B%B4%E5%8D%87%E6%9C%BA%E6%95%91%E6%8F%B4%E6%94%B6%E8%B4%B9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f5b88819eae0"
+  }
+}

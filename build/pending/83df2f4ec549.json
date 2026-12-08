@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "83df2f4ec549",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%A9%E6%95%B0%E6%99%BA%E8%8A%AF%E5%8F%91%E5%B8%83GPU%E5%AD%98%E5%82%A8%E7%9B%B4%E9%80%9A%E6%96%B9%E6%A1%88",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%95%B0%E6%99%BA%E8%8A%AF%E5%8F%91%E5%B8%83GPU%E5%AD%98%E5%82%A8%E7%9B%B4%E9%80%9A%E6%96%B9%E6%A1%88",
+    "original_link": "",
+    "title": "天数智芯发布GPU存储直通方案",
+    "body": "12月8日，天数智芯发布GPU存储直通方案，实现SSD与显存直传。实测长上下文TTFT最高加速21.31倍，旨在降低HBM依赖。",
+    "image": "http://t14.baidu.com/it/u=1655472022,955175107&fm=225&app=113&f=JPEG?w=1080&h=1920&s=01F05B86144E3EEC591C34330300D043",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "1709903",
+    "simhash": 8411611854976812388
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "天数智芯发布GPU存储直通方案",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "天数智芯发布GPU存储直通方案",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%A9%E6%95%B0%E6%99%BA%E8%8A%AF%E5%8F%91%E5%B8%83GPU%E5%AD%98%E5%82%A8%E7%9B%B4%E9%80%9A%E6%96%B9%E6%A1%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "天数智芯发布GPU存储直",
+      "keywords": [
+        "TTFT",
+        "SSD",
+        "HBM",
+        "GPU"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "天数智芯发布GPU存储直通方案",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%95%B0%E6%99%BA%E8%8A%AF%E5%8F%91%E5%B8%83GPU%E5%AD%98%E5%82%A8%E7%9B%B4%E9%80%9A%E6%96%B9%E6%A1%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "83df2f4ec549"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "8b8cbfb0dfa0",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E6%9C%80%E7%BE%8E%E8%89%BA%E8%80%83%E7%94%9F%E2%80%9D%E7%9D%AB%E6%AF%9B%E5%A4%AA%E7%BF%98%E8%A2%AB%E8%80%83%E5%AE%98%E5%89%AA%E6%B2%A1",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%80%E7%BE%8E%E8%89%BA%E8%80%83%E7%94%9F%E2%80%9D%E7%9D%AB%E6%AF%9B%E5%A4%AA%E7%BF%98%E8%A2%AB%E8%80%83%E5%AE%98%E5%89%AA%E6%B2%A1",
+    "original_link": "",
+    "title": "“最美艺考生”睫毛太翘被考官剪没",
+    "body": "近日，山东一名参加播音统考的艺考生透露，自己因睫毛太翘被考官当场剪掉。该考生曾解释是天生睫毛但仍被剪。考官随后夸赞她是“最美艺考生”并为其加油，考生本人心态乐观未受影响。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/44b9832ef3d5771b2d61067126eaa713",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "5897452",
+    "simhash": 14152588784506775992
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“最美艺考生”睫毛太翘被考官剪没",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "“最美艺考生”睫毛太翘被考官剪没 近日，山东一名参加播音统考的艺考生透露，自己因睫毛太翘被考官当场剪掉",
+        "考官随后夸赞她是“最美艺考生”并为其加油，考生本人心态乐观未受影响"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“最美艺考生”睫毛太翘被考官剪没",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%80%E7%BE%8E%E8%89%BA%E8%80%83%E7%94%9F%E2%80%9D%E7%9D%AB%E6%AF%9B%E5%A4%AA%E7%BF%98%E8%A2%AB%E8%80%83%E5%AE%98%E5%89%AA%E6%B2%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“最美艺考生”睫毛太翘被",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“最美艺考生”睫毛太翘被考官剪没",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%80%E7%BE%8E%E8%89%BA%E8%80%83%E7%94%9F%E2%80%9D%E7%9D%AB%E6%AF%9B%E5%A4%AA%E7%BF%98%E8%A2%AB%E8%80%83%E5%AE%98%E5%89%AA%E6%B2%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8b8cbfb0dfa0"
+  }
+}

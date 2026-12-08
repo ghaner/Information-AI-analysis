@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "935ebfb6bd37",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E5%87%BA%E5%BA%AD%E6%97%B6%E9%81%AD%E5%BD%93%E9%9D%A2%E6%8E%8C%E6%8E%B4",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E5%87%BA%E5%BA%AD%E6%97%B6%E9%81%AD%E5%BD%93%E9%9D%A2%E6%8E%8C%E6%8E%B4",
+    "original_link": "",
+    "title": "法国亿万富翁出庭时遭当面掌掴",
+    "body": "当地时间7日，法国亿万富翁文森特·博洛雷前往巴黎法院出庭受审时，在法庭外遭一名男子掌掴。男子准备与其握手时突然扇其耳光，并大喊“你是小偷，你偷了米歇尔·罗卡尔的东西”。博洛雷因腐败和背信指控受审，该男子随后被警方控制。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/75ed8c5825df2f09b0815dd777af6696",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "3269071",
+    "simhash": 17653508262146869007
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "法国亿万富翁出庭时遭当面掌掴",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "法国亿万富翁出庭时遭当面掌掴 当地时间7日，法国亿万富翁文森特·博洛雷前往巴黎法院出庭受审时，在法庭外遭一名男子掌掴",
+        "博洛雷因腐败和背信指控受审，该男子随后被警方控制"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "你是小偷，你偷了米歇尔·罗卡尔的东西",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E5%87%BA%E5%BA%AD%E6%97%B6%E9%81%AD%E5%BD%93%E9%9D%A2%E6%8E%8C%E6%8E%B4"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "法国亿万富翁出庭时遭当面掌掴",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E5%87%BA%E5%BA%AD%E6%97%B6%E9%81%AD%E5%BD%93%E9%9D%A2%E6%8E%8C%E6%8E%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "法国亿万富翁出庭时遭当面",
+      "keywords": [
+        "法国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "法国亿万富翁出庭时遭当面掌掴",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E5%87%BA%E5%BA%AD%E6%97%B6%E9%81%AD%E5%BD%93%E9%9D%A2%E6%8E%8C%E6%8E%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "935ebfb6bd37"
+  }
+}

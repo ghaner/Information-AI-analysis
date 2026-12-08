@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "9ad5e58abc86",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E8%96%84%E8%86%9C%E6%9C%89%E6%9C%9B%E8%A7%A3%E5%86%B3%E5%85%A8%E7%90%83%E5%8F%98%E6%9A%96",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E8%96%84%E8%86%9C%E6%9C%89%E6%9C%9B%E8%A7%A3%E5%86%B3%E5%85%A8%E7%90%83%E5%8F%98%E6%9A%96",
+    "original_link": "",
+    "title": "一张薄膜有望解决全球变暖",
+    "body": "一张薄膜有望解决全球变暖：2026年10月，天津大学姜忠义、何光伟团队研制出高效分离二氧化碳的新型薄膜，可将工厂烟气中的二氧化碳拦下，捕集成本有望降至每吨38美元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d5181f5566a377765a2a762e8b20be45",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "5227478",
+    "simhash": 12982828506533398186
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "天津大学"
+      ],
+      "what": "一张薄膜有望解决全球变暖",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "一张薄膜有望解决全球变暖 一张薄膜有望解决全球变暖：2026年10月，天津大学姜忠义、何光伟团队研制出高效分离二氧化碳的新型薄膜，可将工厂烟气中的二氧化碳拦下，捕集成本有望降至每吨38美元"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "一张薄膜有望解决全球变暖",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E8%96%84%E8%86%9C%E6%9C%89%E6%9C%9B%E8%A7%A3%E5%86%B3%E5%85%A8%E7%90%83%E5%8F%98%E6%9A%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "天津大学",
+      "keywords": [
+        "天津大学"
+      ],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "一张薄膜有望解决全球变暖",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E8%96%84%E8%86%9C%E6%9C%89%E6%9C%9B%E8%A7%A3%E5%86%B3%E5%85%A8%E7%90%83%E5%8F%98%E6%9A%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9ad5e58abc86"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "fbc0148c2bae",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%97%E5%8C%97%E6%9C%80%E5%A4%A7%E6%B8%A9%E5%B7%AE%E5%B7%B2%E8%B6%8560%E5%BA%A6",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%97%E5%8C%97%E6%9C%80%E5%A4%A7%E6%B8%A9%E5%B7%AE%E5%B7%B2%E8%B6%8560%E5%BA%A6",
+    "original_link": "",
+    "title": "南北最大温差已超60度",
+    "body": "12月8日，全国南北最大温差已超60℃，黑龙江北极村气温达-29.8℃，海南部分站点气温超30℃。湖南、浙江、贵州等地出现20℃以上剧烈降温。当前预计12月8日至15日，多地气温将创立秋后新低。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4fd860bf678815958e6910fcb6a12f3f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "6945136",
+    "simhash": 2472685657774425756
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "南北最大温差已超60度",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "当前预计12月8日至15日，多地气温将创立秋后新低"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "南北最大温差已超60度",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%97%E5%8C%97%E6%9C%80%E5%A4%A7%E6%B8%A9%E5%B7%AE%E5%B7%B2%E8%B6%8560%E5%BA%A6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "南北最大温差已超60度",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "南北最大温差已超60度",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%97%E5%8C%97%E6%9C%80%E5%A4%A7%E6%B8%A9%E5%B7%AE%E5%B7%B2%E8%B6%8560%E5%BA%A6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fbc0148c2bae"
+  }
+}

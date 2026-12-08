@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "a919d7107161",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__bf9436b9226360de7c7d31a42c423a553c785406",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__bf9436b9226360de7c7d31a42c423a553c785406/",
+    "original_link": "https://www.washingtonpost.com/travel/2026/12/07/stonehenge-will-host-legal-weddings-next-year-first-time/",
+    "title": "58. 明年将首次在巨石阵举行合法婚礼 - The Washington Post",
+    "body": "Legal weddings will be held at Stonehenge for the first time next year ( www.washingtonpost.com ) 01:05 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T01:05:56+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 17421738202615190990
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "58. 明年将首次在巨石阵举行合法婚礼 - The Washington Post",
+      "when": "2026-12-08T01:05:56+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "58. 明年将首次在巨石阵举行合法婚礼 - The Washington Post Legal weddings will be held at Stonehenge for the first time next year ( www.washingtonpost.com ) 01:05 #The Washington Post"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "58. 明年将首次在巨石阵举行合法婚礼 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/travel/2026/12/07/stonehenge-will-host-legal-weddings-next-year-first-time/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "58. 明年将首次在巨石",
+      "keywords": [
+        "for",
+        "the",
+        "Stonehenge",
+        "weddings",
+        "washingtonpost",
+        "Post",
+        "held",
+        "first",
+        "year",
+        "com",
+        "will",
+        "next",
+        "www",
+        "time",
+        "Washington",
+        "The",
+        "Legal"
+      ],
+      "start_hint": "2026-12-08T01:05:56+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "58. 明年将首次在巨石阵举行合法婚礼 - The Washington Post",
+        "happened_at": "2026-12-08T01:05:56+08:00",
+        "reported_at": "2026-12-08T01:05:56+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__bf9436b9226360de7c7d31a42c423a553c785406/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a919d7107161"
+  }
+}

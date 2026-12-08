@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "94a7934f2323",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__670452329a75b49faa31c3647d87c80c44e77e53",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__670452329a75b49faa31c3647d87c80c44e77e53/",
+    "original_link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+    "title": "53. 比特币价格暴跌让特朗普媒体陷入困境 - TechCrunch",
+    "body": "The plummeting price of bitcoin has put Trump Media in a difficult spot ( techcrunch.com ) 01:00 #TechCrunch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T01:00:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 13523142237667423402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "53. 比特币价格暴跌让特朗普媒体陷入困境 - TechCrunch",
+      "when": "2026-12-08T01:00:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "53. 比特币价格暴跌让特朗普媒体陷入困境 - TechCrunch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "53. 比特币价格暴跌让",
+      "keywords": [
+        "bitcoin",
+        "Media",
+        "put",
+        "TechCrunch",
+        "Trump",
+        "price",
+        "difficult",
+        "spot",
+        "com",
+        "特朗普",
+        "techcrunch",
+        "plummeting",
+        "has",
+        "The"
+      ],
+      "start_hint": "2026-12-08T01:00:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "53. 比特币价格暴跌让特朗普媒体陷入困境 - TechCrunch",
+        "happened_at": "2026-12-08T01:00:03+08:00",
+        "reported_at": "2026-12-08T01:00:03+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__670452329a75b49faa31c3647d87c80c44e77e53/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "94a7934f2323"
+  }
+}

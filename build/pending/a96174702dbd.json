@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "a96174702dbd",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__d53775dc2e2fd28f7b51acda1dfd1308dd9a8ec8",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__d53775dc2e2fd28f7b51acda1dfd1308dd9a8ec8/",
+    "original_link": "https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485",
+    "title": "30. 德国新闻：默茨盟友警告不要在州选举中支持极右翼 - DW.com",
+    "body": "Germany news: Merz ally warns against backing far right in state vote ( www.dw.com ) 06:36 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T06:36:26+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 11268661066689808050
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "30. 德国新闻：默茨盟友警告不要在州选举中支持极右翼 - DW.com",
+      "when": "2026-12-08T06:36:26+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. 德国新闻：默茨盟友警告不要在州选举中支持极右翼 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "30. 德国新闻：默茨盟",
+      "keywords": [
+        "德国",
+        "right",
+        "far",
+        "www",
+        "ally",
+        "vote",
+        "against",
+        "backing",
+        "Germany",
+        "warns",
+        "com",
+        "Merz",
+        "state",
+        "news"
+      ],
+      "start_hint": "2026-12-08T06:36:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. 德国新闻：默茨盟友警告不要在州选举中支持极右翼 - DW.com",
+        "happened_at": "2026-12-08T06:36:26+08:00",
+        "reported_at": "2026-12-08T06:36:26+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__d53775dc2e2fd28f7b51acda1dfd1308dd9a8ec8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a96174702dbd"
+  }
+}

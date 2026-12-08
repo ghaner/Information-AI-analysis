@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "34920a471d0b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__cc0b199250e87f05add0279928f109510e3e022b",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__cc0b199250e87f05add0279928f109510e3e022b/",
+    "original_link": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+    "title": "18. 伯纳姆称，泽连斯基访问期间，英国将向乌克兰提供更多远程导弹 - NBC News",
+    "body": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits ( www.nbcnews.com ) 07:09 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T07:09:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 17020077760433253986
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 伯纳姆称，泽连斯基访问期间，英国将向乌克兰提供更多远程导弹 - NBC News",
+      "when": "2026-12-08T07:09:47+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "18. 伯纳姆称，泽连斯基访问期间，英国将向乌克兰提供更多远程导弹 - NBC News Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits ( www.nbcnews.com ) 07:09 #NBC News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 伯纳姆称，泽连斯基访问期间，英国将向乌克兰提供更多远程导弹 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 伯纳姆称，泽连斯",
+      "keywords": [
+        "give",
+        "英国",
+        "Zelenskyy",
+        "missiles",
+        "Ukraine",
+        "says",
+        "more",
+        "Britain",
+        "visits",
+        "range",
+        "com",
+        "乌克兰",
+        "News",
+        "www",
+        "NBC",
+        "long",
+        "Burnham",
+        "nbcnews"
+      ],
+      "start_hint": "2026-12-08T07:09:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 伯纳姆称，泽连斯基访问期间，英国将向乌克兰提供更多远程导弹 - NBC News",
+        "happened_at": "2026-12-08T07:09:47+08:00",
+        "reported_at": "2026-12-08T07:09:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__cc0b199250e87f05add0279928f109510e3e022b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "34920a471d0b"
+  }
+}

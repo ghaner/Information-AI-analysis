@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "b433c3a3c1de",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E8%A2%AB%E6%AE%B4%E6%AD%BB%E4%BA%A1%E9%9C%87%E5%8A%A8%E4%B8%AD%E7%BE%8E%E8%88%86%E8%AE%BA",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E8%A2%AB%E6%AE%B4%E6%AD%BB%E4%BA%A1%E9%9C%87%E5%8A%A8%E4%B8%AD%E7%BE%8E%E8%88%86%E8%AE%BA",
+    "original_link": "",
+    "title": "中国厨师纽约被殴死亡震动中美舆论",
+    "body": "日前，42岁华裔厨师梁杰财在纽约被一群少年围殴致死。事后，纽约爆发大游行，包括企业家马斯克等多位名人发声，美国总统特朗普更是怒斥“畜生行为”，该事件震动中美舆论。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a973f0182c666cf21c54d9e1bc259304",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "3580927",
+    "simhash": 6063024135756489520
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国厨师纽约被殴死亡震动中美舆论",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国厨师纽约被殴死亡震动中美舆论",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E8%A2%AB%E6%AE%B4%E6%AD%BB%E4%BA%A1%E9%9C%87%E5%8A%A8%E4%B8%AD%E7%BE%8E%E8%88%86%E8%AE%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国厨师纽约被殴死亡震动",
+      "keywords": [
+        "特朗普",
+        "马斯克",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国厨师纽约被殴死亡震动中美舆论",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E8%A2%AB%E6%AE%B4%E6%AD%BB%E4%BA%A1%E9%9C%87%E5%8A%A8%E4%B8%AD%E7%BE%8E%E8%88%86%E8%AE%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b433c3a3c1de"
+  }
+}

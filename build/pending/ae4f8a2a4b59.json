@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ae4f8a2a4b59",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%85%94%E5%AE%9D%E5%AE%9D%E6%8B%9F%E6%B3%A8%E9%94%80%E5%85%A8%E9%83%A8%E5%9B%9E%E8%B4%AD%E8%82%A1%E4%BB%BD",
+    "link": "https://www.baidu.com/s?wd=%E5%85%94%E5%AE%9D%E5%AE%9D%E6%8B%9F%E6%B3%A8%E9%94%80%E5%85%A8%E9%83%A8%E5%9B%9E%E8%B4%AD%E8%82%A1%E4%BB%BD",
+    "original_link": "",
+    "title": "兔宝宝拟注销全部回购股份",
+    "body": "12月7日，兔宝宝审议通过议案，拟注销回购专用账户中1063.34万股股票。注销后总股本由8.30亿股减至8.19亿股，注册资本变更为8.19亿元。",
+    "image": "http://gips0.baidu.com/it/u=466325193,1623409402&fm=3066&app=3066&f=JPEG?w=2124&h=1196",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "1066724",
+    "simhash": 6162963410963265941
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "兔宝宝拟注销全部回购股份",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "兔宝宝拟注销全部回购股份 12月7日，兔宝宝审议通过议案，拟注销回购专用账户中1063.34万股股票"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "兔宝宝拟注销全部回购股份",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%85%94%E5%AE%9D%E5%AE%9D%E6%8B%9F%E6%B3%A8%E9%94%80%E5%85%A8%E9%83%A8%E5%9B%9E%E8%B4%AD%E8%82%A1%E4%BB%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "兔宝宝拟注销全部回购股份",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "兔宝宝拟注销全部回购股份",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%85%94%E5%AE%9D%E5%AE%9D%E6%8B%9F%E6%B3%A8%E9%94%80%E5%85%A8%E9%83%A8%E5%9B%9E%E8%B4%AD%E8%82%A1%E4%BB%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ae4f8a2a4b59"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "c23c86cc9bdd",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b658a202280b2f3227523e99a9a7e1757641a1c2",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b658a202280b2f3227523e99a9a7e1757641a1c2/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html",
+    "title": "153. Nvidia股票预警：Citi因治理担忧和AI芯片限制将目标价下调20% - Yahoo Finance",
+    "body": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs ( finance.yahoo.com ) 12-07 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T17:56:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 16550539169054858780
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "153. Nvidia股票预警：Citi因治理担忧和AI芯片限制将目标价下调20% - Yahoo Finance",
+      "when": "2026-12-07T17:56:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "153. Nvidia股票预警：Citi因治理担忧和AI芯片限制将目标价下调20% - Yahoo Finance Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs ( finance.yahoo.com ) 12-07 #Yahoo Finance"
+      ],
+      "how": [
+        "153. Nvidia股票预警：Citi因治理担忧和AI芯片限制将目标价下调20% - Yahoo Finance Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs ( finance.yahoo.com ) 12-07 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "153. Nvidia股票预警：Citi因治理担忧和AI芯片限制将目标价下调20% - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "153. Nvidia股",
+      "keywords": [
+        "Finance",
+        "Yahoo",
+        "Nvidia",
+        "warning",
+        "cuts",
+        "worries",
+        "chip",
+        "curbs",
+        "stock",
+        "and",
+        "price",
+        "yahoo",
+        "com",
+        "target",
+        "Citi",
+        "finance",
+        "governance"
+      ],
+      "start_hint": "2026-12-07T17:56:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "153. Nvidia股票预警：Citi因治理担忧和AI芯片限制将目标价下调20% - Yahoo Finance",
+        "happened_at": "2026-12-07T17:56:12+08:00",
+        "reported_at": "2026-12-07T17:56:12+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__b658a202280b2f3227523e99a9a7e1757641a1c2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c23c86cc9bdd"
+  }
+}

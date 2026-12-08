@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "7998873fee6d",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2555529",
+    "link": "https://www.cls.cn/detail/2555529",
+    "original_link": "",
+    "title": "【早报】特斯拉一夜大跌超10%、英伟达4个交易日累跌16%；中概股逆势上涨；原油下挫、黄金收涨",
+    "body": "①中共中央政治局：完善资本市场稳市机制，促进资本市场平稳健康发展②外交部：对美方的出口管制措施，中方立场是一贯的③两部门：全国社会保障基金投资股票、存托凭证、混合型证券投资基金等合计不得高于40%④中国央行连续25个月增持黄金⑤中际旭创：完成49.97亿元回购股份注销。",
+    "image": "https://image.cls.cn/images/20261208/2WAB8n87D8_1000x800.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "",
+    "simhash": 16844429272999200384
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "【早报】特斯拉一夜大跌超10%、英伟达4个交易日累跌16%；中概股逆势上涨；原油下挫、黄金收涨",
+      "when": "2026-12-08T07:00:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】特斯拉一夜大跌超10%、英伟达4个交易日累跌16%；中概股逆势上涨；原油下挫、黄金收涨",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "石油石化",
+          "贵金属"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2555529"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "【早报】特斯拉一夜大跌超",
+      "keywords": [
+        "英伟达",
+        "特斯拉",
+        "央行",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】特斯拉一夜大跌超10%、英伟达4个交易日累跌16%；中概股逆势上涨；原油下挫、黄金收涨",
+        "happened_at": "2026-12-08T07:00:00+08:00",
+        "reported_at": "2026-12-08T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2555529"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7998873fee6d"
+  }
+}

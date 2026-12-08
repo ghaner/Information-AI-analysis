@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "8a892e1ba27a",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%8A%B122%E4%B8%87%E4%BA%A4%E5%8F%8B%E8%81%8A%E5%A4%A9%E9%81%87%E8%81%8C%E4%B8%9A%E5%A5%B3%E8%81%8A%E6%89%8B",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%8A%B122%E4%B8%87%E4%BA%A4%E5%8F%8B%E8%81%8A%E5%A4%A9%E9%81%87%E8%81%8C%E4%B8%9A%E5%A5%B3%E8%81%8A%E6%89%8B",
+    "original_link": "",
+    "title": "男子花22万交友聊天遇职业女聊手",
+    "body": "近日，张先生说，自己在平台上和女性朋友聊天，发一条文字信息得三四毛钱，发语音要几块钱，视频得十几块钱。就这样，张先生不知不觉充值花了22万元，等他醒悟过来才发现对方竟然是职业女聊手，甚至对面回复自己消息的都不是真人，而是AI。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c55b3e531475c427cf3f2e1d7a0146cd",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "4934904",
+    "simhash": 13839740447298723539
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "男子花22万交友聊天遇职业女聊手",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "男子花22万交友聊天遇职业女聊手",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%8A%B122%E4%B8%87%E4%BA%A4%E5%8F%8B%E8%81%8A%E5%A4%A9%E9%81%87%E8%81%8C%E4%B8%9A%E5%A5%B3%E8%81%8A%E6%89%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "男子花22万交友聊天遇职",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "男子花22万交友聊天遇职业女聊手",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%8A%B122%E4%B8%87%E4%BA%A4%E5%8F%8B%E8%81%8A%E5%A4%A9%E9%81%87%E8%81%8C%E4%B8%9A%E5%A5%B3%E8%81%8A%E6%89%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8a892e1ba27a"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "d95ebcbd5099",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%9C%A8%E7%BE%8E%E9%81%87%E5%AE%B3+%E5%B7%B2%E8%8E%B7%E6%8D%90630%E5%A4%9A%E4%B8%87%E7%BE%8E%E5%85%83",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%9C%A8%E7%BE%8E%E9%81%87%E5%AE%B3+%E5%B7%B2%E8%8E%B7%E6%8D%90630%E5%A4%9A%E4%B8%87%E7%BE%8E%E5%85%83",
+    "original_link": "",
+    "title": "中国公民在美遇害 已获捐630多万美元",
+    "body": "近日，在美国纽约遭无端暴力袭击的梁杰财，经9天全力抢救无效不幸离世，众星纷纷为其发声。截至8日，网友发现梁杰财已获捐630多万美元，2002年出生的中国职业高尔夫运动员殷若宁捐款5万美元，演员杨紫琼为其捐赠了2.5万美元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/25b6af312fd832d192c65b47ce4c6fc7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "3108438",
+    "simhash": 2632409762283297454
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国公民在美遇害 已获捐630多万美元",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国公民在美遇害 已获捐630多万美元",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%9C%A8%E7%BE%8E%E9%81%87%E5%AE%B3+%E5%B7%B2%E8%8E%B7%E6%8D%90630%E5%A4%9A%E4%B8%87%E7%BE%8E%E5%85%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国公民在美遇害 已获捐",
+      "keywords": [
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国公民在美遇害 已获捐630多万美元",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%9C%A8%E7%BE%8E%E9%81%87%E5%AE%B3+%E5%B7%B2%E8%8E%B7%E6%8D%90630%E5%A4%9A%E4%B8%87%E7%BE%8E%E5%85%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d95ebcbd5099"
+  }
+}

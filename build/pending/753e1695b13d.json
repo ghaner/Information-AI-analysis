@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "753e1695b13d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E5%90%8E+%E4%B8%80%E5%9C%BA%E6%9B%B4%E5%8D%B1%E9%99%A9%E9%A3%8E%E6%9A%B4%E5%9C%A8%E9%85%9D%E9%85%BF",
+    "link": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E5%90%8E+%E4%B8%80%E5%9C%BA%E6%9B%B4%E5%8D%B1%E9%99%A9%E9%A3%8E%E6%9A%B4%E5%9C%A8%E9%85%9D%E9%85%BF",
+    "original_link": "",
+    "title": "梁杰财遇害后 一场更危险风暴在酝酿",
+    "body": "近期，黄仁勋婚外情事件及中国籍厨师梁杰财在美遇害案引发轩然大波。美国主流媒体在报道黄仁勋和梁杰财的案件时态度存在明显差别，美国华人的愤怒情绪不仅在快速积累，一场可能冲击美国社会的风暴也开始浮现。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1bb66cd223d89d660efa60ab511d6120",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "4214026",
+    "simhash": 3917315378436281523
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "梁杰财遇害后 一场更危险风暴在酝酿",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "梁杰财遇害后 一场更危险风暴在酝酿",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E5%90%8E+%E4%B8%80%E5%9C%BA%E6%9B%B4%E5%8D%B1%E9%99%A9%E9%A3%8E%E6%9A%B4%E5%9C%A8%E9%85%9D%E9%85%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "梁杰财遇害后 一场更危险",
+      "keywords": [
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "梁杰财遇害后 一场更危险风暴在酝酿",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E5%90%8E+%E4%B8%80%E5%9C%BA%E6%9B%B4%E5%8D%B1%E9%99%A9%E9%A3%8E%E6%9A%B4%E5%9C%A8%E9%85%9D%E9%85%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "753e1695b13d"
+  }
+}

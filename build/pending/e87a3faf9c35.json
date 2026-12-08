@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "e87a3faf9c35",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__ede1e615de2add94ac569e25375d6950c6824250",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__ede1e615de2add94ac569e25375d6950c6824250/",
+    "original_link": "https://timesofindia.indiatimes.com/world/pakistan/massive-2000kg-car-bomb-behind-pakistans-reko-diq-mine-attack-that-put-1700-people-at-risk/articleshow/136516068.cms",
+    "title": "9. 巴基斯坦雷科迪克矿袭击背后是一枚重达2,000公斤的汽车炸弹，1,700人因此面临危险 - The Times of India",
+    "body": "Massive 2,000kg car bomb behind Pakistan's Reko Diq mine attack that put 1,700 people at risk ( timesofindia.indiatimes.com ) 12-07 #The Times of India",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T13:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 11181481906212152454
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "9. 巴基斯坦雷科迪克矿袭击背后是一枚重达2,000公斤的汽车炸弹，1,700人因此面临危险 - The Times of India",
+      "when": "2026-12-07T13:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "9. 巴基斯坦雷科迪克矿袭击背后是一枚重达2,000公斤的汽车炸弹，1,700人因此面临危险 - The Times of India Massive 2,000kg car bomb behind Pakistan's Reko Diq mine attack that put 1,700 people at risk ( timesofindia.indiatimes.com ) 12-07 #The Times of India"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "9. 巴基斯坦雷科迪克矿袭击背后是一枚重达2,000公斤的汽车炸弹，1,700人因此面临危险 - The Times of India",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://timesofindia.indiatimes.com/world/pakistan/massive-2000kg-car-bomb-behind-pakistans-reko-diq-mine-attack-that-put-1700-people-at-risk/articleshow/136516068.cms"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "9. 巴基斯坦雷科迪克矿",
+      "keywords": [
+        "that",
+        "indiatimes",
+        "Pakistan",
+        "Times",
+        "timesofindia",
+        "bomb",
+        "car",
+        "com",
+        "risk",
+        "mine",
+        "Reko",
+        "put",
+        "people",
+        "attack",
+        "The",
+        "Diq",
+        "India",
+        "Massive",
+        "behind"
+      ],
+      "start_hint": "2026-12-07T13:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. 巴基斯坦雷科迪克矿袭击背后是一枚重达2,000公斤的汽车炸弹，1,700人因此面临危险 - The Times of India",
+        "happened_at": "2026-12-07T13:51:00+08:00",
+        "reported_at": "2026-12-07T13:51:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__ede1e615de2add94ac569e25375d6950c6824250/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e87a3faf9c35"
+  }
+}

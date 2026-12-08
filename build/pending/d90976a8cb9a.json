@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "d90976a8cb9a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BC%8A%E6%9C%97%EF%BC%9A%E6%84%9F%E8%B0%A2%E4%BF%84%E7%BD%97%E6%96%AF%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%8B%E5%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%EF%BC%9A%E6%84%9F%E8%B0%A2%E4%BF%84%E7%BD%97%E6%96%AF%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%8B%E5%9C%BA",
+    "original_link": "",
+    "title": "伊朗：感谢俄罗斯和中国的立场",
+    "body": "12月8日报道，伊朗常驻联合国副代表达尔齐表示，感谢中俄反对召开关于伊朗核计划的联合国安理会会议。此前，安理会举行会议讨论伊核计划决议执行情况。中俄认为审查该议题的法律依据已于2025年10月18日失效，伊方亦认为会议缺乏正当性。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f950edf28f903278a5eb6ad79ba89bd1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "4526395",
+    "simhash": 7877772912653131863
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "伊朗：感谢俄罗斯和中国的立场",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "中国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "伊朗：感谢俄罗斯和中国的立场 12月8日报道，伊朗常驻联合国副代表达尔齐表示，感谢中俄反对召开关于伊朗核计划的联合国安理会会议",
+        "此前，安理会举行会议讨论伊核计划决议执行情况"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "伊朗：感谢俄罗斯和中国的立场",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%EF%BC%9A%E6%84%9F%E8%B0%A2%E4%BF%84%E7%BD%97%E6%96%AF%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%8B%E5%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "伊朗：感谢俄罗斯和中国的",
+      "keywords": [
+        "伊朗",
+        "俄罗斯",
+        "联合国",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "伊朗：感谢俄罗斯和中国的立场",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%EF%BC%9A%E6%84%9F%E8%B0%A2%E4%BF%84%E7%BD%97%E6%96%AF%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%8B%E5%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d90976a8cb9a"
+  }
+}

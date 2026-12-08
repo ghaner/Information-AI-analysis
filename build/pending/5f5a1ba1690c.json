@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "5f5a1ba1690c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__82cd82dd2243b5db2f11b30f1a2e3922e96e78be",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__82cd82dd2243b5db2f11b30f1a2e3922e96e78be/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+    "title": "13. 越南公布在河内兴建86层特朗普大厦的计划，将使其成为该市最高的摩天大楼 - The Guardian",
+    "body": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper ( www.theguardian.com ) 09:19 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T09:19:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 3514179001980806462
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "13. 越南公布在河内兴建86层特朗普大厦的计划，将使其成为该市最高的摩天大楼 - The Guardian",
+      "when": "2026-12-08T09:19:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "13. 越南公布在河内兴建86层特朗普大厦的计划，将使其成为该市最高的摩天大楼 - The Guardian Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper ( www.theguardian.com ) 09:19 #The Guardian"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 越南公布在河内兴建86层特朗普大厦的计划，将使其成为该市最高的摩天大楼 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "13. 越南公布在河内兴",
+      "keywords": [
+        "plans",
+        "Vietnam",
+        "www",
+        "storey",
+        "the",
+        "tallest",
+        "theguardian",
+        "skyscraper",
+        "com",
+        "making",
+        "city",
+        "unveils",
+        "Trump",
+        "Guardian",
+        "Hanoi",
+        "The",
+        "for",
+        "Tower",
+        "特朗普"
+      ],
+      "start_hint": "2026-12-08T09:19:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 越南公布在河内兴建86层特朗普大厦的计划，将使其成为该市最高的摩天大楼 - The Guardian",
+        "happened_at": "2026-12-08T09:19:00+08:00",
+        "reported_at": "2026-12-08T09:19:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__82cd82dd2243b5db2f11b30f1a2e3922e96e78be/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5f5a1ba1690c"
+  }
+}

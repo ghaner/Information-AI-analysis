@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "9f36cb4b8b4e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__411e639e893dc5ca64a8fc62b44492d1c307ad5e",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__411e639e893dc5ca64a8fc62b44492d1c307ad5e/",
+    "original_link": "https://www.reuters.com/world/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz-2026-12-07/",
+    "title": "15. 伊朗称四艘油轮触雷，在霍尔木兹海峡起火 - Reuters",
+    "body": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz ( www.reuters.com ) 02:09 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T02:09:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 10941039707349245823
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "15. 伊朗称四艘油轮触雷，在霍尔木兹海峡起火 - Reuters",
+      "when": "2026-12-08T02:09:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "15. 伊朗称四艘油轮触雷，在霍尔木兹海峡起火 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz-2026-12-07/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "15. 伊朗称四艘油轮触",
+      "keywords": [
+        "Hormuz",
+        "tankers",
+        "Strait",
+        "www",
+        "Iran",
+        "four",
+        "hit",
+        "reuters",
+        "says",
+        "caught",
+        "伊朗",
+        "Reuters",
+        "oil",
+        "fire",
+        "com",
+        "mines"
+      ],
+      "start_hint": "2026-12-08T02:09:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "15. 伊朗称四艘油轮触雷，在霍尔木兹海峡起火 - Reuters",
+        "happened_at": "2026-12-08T02:09:03+08:00",
+        "reported_at": "2026-12-08T02:09:03+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__411e639e893dc5ca64a8fc62b44492d1c307ad5e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9f36cb4b8b4e"
+  }
+}

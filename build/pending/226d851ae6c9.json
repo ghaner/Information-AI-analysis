@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "226d851ae6c9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__6c596c1fdd3f95436d4e1ba64743128cf1ac61f9",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__6c596c1fdd3f95436d4e1ba64743128cf1ac61f9/",
+    "original_link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+    "title": "26. 中国11月进口增速创五年多来最快，连续第二个月超过出口 - CNBC",
+    "body": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month ( www.cnbc.com ) 10:50 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T10:50:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 4665291468242092892
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 中国11月进口增速创五年多来最快，连续第二个月超过出口 - CNBC",
+      "when": "2026-12-08T10:50:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 中国11月进口增速创五年多来最快，连续第二个月超过出口 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 中国11月进口增",
+      "keywords": [
+        "for",
+        "month",
+        "www",
+        "CNBC",
+        "second",
+        "exports",
+        "com",
+        "imports",
+        "grow",
+        "fastest",
+        "pace",
+        "over",
+        "China",
+        "November",
+        "five",
+        "years",
+        "cnbc",
+        "outpacing",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T10:50:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 中国11月进口增速创五年多来最快，连续第二个月超过出口 - CNBC",
+        "happened_at": "2026-12-08T10:50:00+08:00",
+        "reported_at": "2026-12-08T10:50:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__6c596c1fdd3f95436d4e1ba64743128cf1ac61f9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "226d851ae6c9"
+  }
+}

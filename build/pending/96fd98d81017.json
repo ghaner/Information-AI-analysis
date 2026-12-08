@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "96fd98d81017",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__9b4ea3bd6d90950a4b9f7e59e3838e3f8632c3cd",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__9b4ea3bd6d90950a4b9f7e59e3838e3f8632c3cd/",
+    "original_link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "title": "62. 英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上 - TechCrunch",
+    "body": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up ( techcrunch.com ) 05:23 #TechCrunch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T05:23:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 7975266323280119770
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "62. 英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上 - TechCrunch",
+      "when": "2026-12-08T05:23:35+08:00",
+      "where": [
+        "中国",
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "62. 英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上 - TechCrunch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "62. 英伟达与北京监管",
+      "keywords": [
+        "Nvidia",
+        "labs",
+        "TechCrunch",
+        "英伟达",
+        "secret",
+        "deal",
+        "with",
+        "regulators",
+        "com",
+        "techcrunch",
+        "Chinese",
+        "catch",
+        "helped",
+        "Beijing",
+        "中国",
+        "北京"
+      ],
+      "start_hint": "2026-12-08T05:23:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "62. 英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上 - TechCrunch",
+        "happened_at": "2026-12-08T05:23:35+08:00",
+        "reported_at": "2026-12-08T05:23:35+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__9b4ea3bd6d90950a4b9f7e59e3838e3f8632c3cd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "96fd98d81017"
+  }
+}

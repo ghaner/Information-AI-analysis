@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0f858973e05a",
+    "source_id": "cls_1161",
+    "source_name": "财联社·盘前题材挖掘",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2555541",
+    "link": "https://www.cls.cn/detail/2555541",
+    "original_link": "",
+    "title": "北方多地陆续开启雪假 冰雪旅游市场进入旺季",
+    "body": "①据媒体报道，新雪季如期而至，冰雪旅游市场进入旺季。 ②江海证券表示，随着新的冰雪季到来，看好冰雪产业链中的部分上市公司。",
+    "image": "https://image.cls.cn/img/vcg/VCG111687574523_80148b7b17894d83bd328363e6f13ba3_1796685997.jpeg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T07:35:14+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "",
+    "simhash": 10790983828255121408
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "雪产业链中的部分上市公司"
+      ],
+      "what": "北方多地陆续开启雪假 冰雪旅游市场进入旺季",
+      "when": "2026-12-08T07:35:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        " ②江海证券表示，随着新的冰雪季到来，看好冰雪产业链中的部分上市公司"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "北方多地陆续开启雪假 冰雪旅游市场进入旺季",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·盘前题材挖掘",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2555541"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "雪产业链中的部分上市公司",
+      "keywords": [
+        "业链中的部分上市公司"
+      ],
+      "start_hint": "2026-12-08T07:35:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "北方多地陆续开启雪假 冰雪旅游市场进入旺季",
+        "happened_at": "2026-12-08T07:35:14+08:00",
+        "reported_at": "2026-12-08T07:35:14+08:00",
+        "source": "https://www.cls.cn/detail/2555541"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f858973e05a"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "1132914958b4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__1ac15641cab1e2b7cffe0a0aaf9f193bab621888",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__1ac15641cab1e2b7cffe0a0aaf9f193bab621888/",
+    "original_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbU1kUWZ3dVlfV2dqck96dEp6Sm83eVhQRXJUcUxwamdFWDFFUDZwWGdQQ095MWd6VmNXMDUxTV9TdTZsN0d1VXlmaHh1N1RVN0FuMzFpUUd6M2M?oc=5",
+    "title": "42. 巴黎圣母院揭幕新彩绘玻璃窗 - BBC",
+    "body": "New stained-glass windows unveiled in Notre-Dame Cathedral ( news.google.com ) 12-07 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T21:43:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 2285172775398925242
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. 巴黎圣母院揭幕新彩绘玻璃窗 - BBC",
+      "when": "2026-12-07T21:43:25+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. 巴黎圣母院揭幕新彩绘玻璃窗 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbU1kUWZ3dVlfV2dqck96dEp6Sm83eVhQRXJUcUxwamdFWDFFUDZwWGdQQ095MWd6VmNXMDUxTV9TdTZsN0d1VXlmaHh1N1RVN0FuMzFpUUd6M2M?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. 巴黎圣母院揭幕新",
+      "keywords": [
+        "Cathedral",
+        "glass",
+        "New",
+        "unveiled",
+        "stained",
+        "windows",
+        "Dame",
+        "Notre",
+        "com",
+        "BBC",
+        "google",
+        "news"
+      ],
+      "start_hint": "2026-12-07T21:43:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. 巴黎圣母院揭幕新彩绘玻璃窗 - BBC",
+        "happened_at": "2026-12-07T21:43:25+08:00",
+        "reported_at": "2026-12-07T21:43:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__1ac15641cab1e2b7cffe0a0aaf9f193bab621888/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1132914958b4"
+  }
+}

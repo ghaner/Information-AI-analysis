@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "39cbdb09abca",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__94e233eb439db6c37c52ad646af2c6f2437412f6",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__94e233eb439db6c37c52ad646af2c6f2437412f6/",
+    "original_link": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/63913807/micron-gets-cut-as-memory-boom-peaks-bernstein",
+    "title": "4. Bernstein：存储器热潮见顶，Micron遭下调评级 - Benzinga",
+    "body": "Micron Gets Cut As Memory Boom Peaks: Bernstein ( www.benzinga.com ) 12-07 #Benzinga",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T22:56:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 9904909517496522486
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. Bernstein：存储器热潮见顶，Micron遭下调评级 - Benzinga",
+      "when": "2026-12-07T22:56:57+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. Bernstein：存储器热潮见顶，Micron遭下调评级 - Benzinga",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/63913807/micron-gets-cut-as-memory-boom-peaks-bernstein"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. Bernstein",
+      "keywords": [
+        "Micron",
+        "Boom",
+        "benzinga",
+        "Cut",
+        "Bernstein",
+        "Benzinga",
+        "Peaks",
+        "com",
+        "www",
+        "Gets",
+        "Memory"
+      ],
+      "start_hint": "2026-12-07T22:56:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. Bernstein：存储器热潮见顶，Micron遭下调评级 - Benzinga",
+        "happened_at": "2026-12-07T22:56:57+08:00",
+        "reported_at": "2026-12-07T22:56:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__94e233eb439db6c37c52ad646af2c6f2437412f6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "39cbdb09abca"
+  }
+}

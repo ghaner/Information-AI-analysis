@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c3dd2bf9ce1a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=3.8%E4%B8%87%E4%BA%BF%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E2%80%9C%E6%9D%BE%E7%BB%91%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=3.8%E4%B8%87%E4%BA%BF%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E2%80%9C%E6%9D%BE%E7%BB%91%E2%80%9D",
+    "original_link": "",
+    "title": "3.8万亿社保基金“松绑”",
+    "body": "12月8日，A股三大指数集体上涨，超5200只股票飘红。12月7日，两部委公布《全国社会保障基金境内投资管理办法》。文章指出，3.8万亿社保基金“松绑”并非简单带来1.5万亿增量资金，而是扩充投资口径与工具箱，将长期改变A股生态。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/420d759d92dce62789c2c93cf830a37b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "4684607",
+    "simhash": 11508093091642003237
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3.8万亿社保基金“松绑”",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "文章指出，3.8万亿社保基金“松绑”并非简单带来1.5万亿增量资金，而是扩充投资口径与工具箱，将长期改变A股生态"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3.8万亿社保基金“松绑”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=3.8%E4%B8%87%E4%BA%BF%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E2%80%9C%E6%9D%BE%E7%BB%91%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3.8万亿社保基金“松绑",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3.8万亿社保基金“松绑”",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=3.8%E4%B8%87%E4%BA%BF%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E2%80%9C%E6%9D%BE%E7%BB%91%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3dd2bf9ce1a"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "article": {
+    "id": "91a8d8b9b1c1",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__8f2e2f2cbc9acb0cb06b9dfa366566f9d848c21f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__8f2e2f2cbc9acb0cb06b9dfa366566f9d848c21f/",
+    "original_link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision",
+    "title": "82. 今日股市：道指下跌近300点，标普500指数和纳斯达克指数走低，英伟达和特斯拉股票遭抛售拖累科技股——实时更新 - MarketWatch",
+    "body": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates ( www.marketwatch.com ) 03:13 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T03:13:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 6762845209491606476
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "特斯拉股票遭抛售拖累科技"
+      ],
+      "what": "82. 今日股市：道指下跌近300点，标普500指数和纳斯达克指数走低，英伟达和特斯拉股票遭抛售拖累科技股——实时更新 - MarketWatch",
+      "when": "2026-12-08T03:13:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "82. 今日股市：道指下跌近300点，标普500指数和纳斯达克指数走低，英伟达和特斯拉股票遭抛售拖累科技股——实时更新 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特斯拉股票遭抛售拖累科技",
+      "keywords": [
+        "lower",
+        "Stock",
+        "MarketWatch",
+        "Tesla",
+        "Market",
+        "www",
+        "tech",
+        "Nasdaq",
+        "Today",
+        "stocks",
+        "Dow",
+        "selloff",
+        "nearly",
+        "off",
+        "拉股票遭抛售拖累科技",
+        "updates",
+        "live",
+        "com",
+        "Nvidia",
+        "and",
+        "特斯拉",
+        "points",
+        "hurt",
+        "英伟达",
+        "marketwatch"
+      ],
+      "start_hint": "2026-12-08T03:13:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "82. 今日股市：道指下跌近300点，标普500指数和纳斯达克指数走低，英伟达和特斯拉股票遭抛售拖累科技股——实时更新 - MarketWatch",
+        "happened_at": "2026-12-08T03:13:00+08:00",
+        "reported_at": "2026-12-08T03:13:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__8f2e2f2cbc9acb0cb06b9dfa366566f9d848c21f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "91a8d8b9b1c1"
+  }
+}

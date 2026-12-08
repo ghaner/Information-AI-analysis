@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "b53587fb7805",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__09c7969cad1641fe1ba237cf3c7e87ee69bc1c54",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__09c7969cad1641fe1ba237cf3c7e87ee69bc1c54/",
+    "original_link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee",
+    "title": "41. AI数据中心大量消耗供应，汽车制造商准备应对新一轮芯片短缺 - WSJ",
+    "body": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply ( www.wsj.com ) 09:00 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T09:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 13917798101254459842
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "41. AI数据中心大量消耗供应，汽车制造商准备应对新一轮芯片短缺 - WSJ",
+      "when": "2026-12-08T09:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "41. AI数据中心大量消耗供应，汽车制造商准备应对新一轮芯片短缺 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "41. AI数据中心大量",
+      "keywords": [
+        "for",
+        "WSJ",
+        "Soak",
+        "www",
+        "Another",
+        "Carmakers",
+        "Brace",
+        "Data",
+        "com",
+        "Supply",
+        "Chip",
+        "Centers",
+        "wsj",
+        "Shortage"
+      ],
+      "start_hint": "2026-12-08T09:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "41. AI数据中心大量消耗供应，汽车制造商准备应对新一轮芯片短缺 - WSJ",
+        "happened_at": "2026-12-08T09:00:00+08:00",
+        "reported_at": "2026-12-08T09:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__09c7969cad1641fe1ba237cf3c7e87ee69bc1c54/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b53587fb7805"
+  }
+}

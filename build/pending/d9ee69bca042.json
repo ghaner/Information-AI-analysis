@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d9ee69bca042",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%98%BF%E8%81%94%E9%85%8B%E5%86%9B%E6%96%B9%E4%BB%A3%E8%A1%A8%E8%A2%AB%E6%B9%96%E5%8C%97%E9%80%A0%E8%BF%9C%E7%81%AB%E7%A1%AC%E6%8E%A7%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E9%98%BF%E8%81%94%E9%85%8B%E5%86%9B%E6%96%B9%E4%BB%A3%E8%A1%A8%E8%A2%AB%E6%B9%96%E5%8C%97%E9%80%A0%E8%BF%9C%E7%81%AB%E7%A1%AC%E6%8E%A7%E4%BA%86",
+    "original_link": "",
+    "title": "阿联酋军方代表被湖北造远火硬控了",
+    "body": "12月8日，珠海航展上，湖北江山重工展出的AR3远火等装备吸引众多客户。阿联酋军方代表对湖北造王牌远火兴趣浓厚，全程目不转睛参观。",
+    "image": "http://t13.baidu.com/it/u=635842731,1114668924&fm=225&app=113&f=JPEG?w=381&h=508&s=999462955A63FECC489DD9830300E0C0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "761330",
+    "simhash": 9264470132539785472
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "阿联酋军方代表被湖北造远火硬控了",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "阿联酋军方代表被湖北造远火硬控了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%98%BF%E8%81%94%E9%85%8B%E5%86%9B%E6%96%B9%E4%BB%A3%E8%A1%A8%E8%A2%AB%E6%B9%96%E5%8C%97%E9%80%A0%E8%BF%9C%E7%81%AB%E7%A1%AC%E6%8E%A7%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "阿联酋军方代表被湖北造远",
+      "keywords": [
+        "AR3"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "阿联酋军方代表被湖北造远火硬控了",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%98%BF%E8%81%94%E9%85%8B%E5%86%9B%E6%96%B9%E4%BB%A3%E8%A1%A8%E8%A2%AB%E6%B9%96%E5%8C%97%E9%80%A0%E8%BF%9C%E7%81%AB%E7%A1%AC%E6%8E%A7%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d9ee69bca042"
+  }
+}

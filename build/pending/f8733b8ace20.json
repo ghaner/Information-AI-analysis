@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f8733b8ace20",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E8%A6%81%E6%B1%822027%E5%85%B7%E5%A4%87%E6%94%BB%E5%8F%B0%E8%83%BD%E5%8A%9B%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E8%A6%81%E6%B1%822027%E5%85%B7%E5%A4%87%E6%94%BB%E5%8F%B0%E8%83%BD%E5%8A%9B%E2%80%9D",
+    "original_link": "",
+    "title": "中方回应“已要求2027具备攻台能力”",
+    "body": "近日，美方称大陆已要求解放军2027年具备攻台能力，可能同步推进“武统”“政统”准备。国防部：中国人自己的事，不容外人置喙。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/92dc8e55af7fba6fa3c5ffd8f457562a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "7809236",
+    "simhash": 14131358634638524036
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方回应“已要求2027具备攻台能力”",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "已要求2027具备攻台能力",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E8%A6%81%E6%B1%822027%E5%85%B7%E5%A4%87%E6%94%BB%E5%8F%B0%E8%83%BD%E5%8A%9B%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方回应“已要求2027具备攻台能力”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E8%A6%81%E6%B1%822027%E5%85%B7%E5%A4%87%E6%94%BB%E5%8F%B0%E8%83%BD%E5%8A%9B%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方回应“已要求2027",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方回应“已要求2027具备攻台能力”",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E8%A6%81%E6%B1%822027%E5%85%B7%E5%A4%87%E6%94%BB%E5%8F%B0%E8%83%BD%E5%8A%9B%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f8733b8ace20"
+  }
+}

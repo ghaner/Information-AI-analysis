@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "bbce3c527f82",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A5%BF%E5%8C%97%E5%9C%B0%E5%8C%BA%E6%B5%B7%E6%8B%94%E6%9C%80%E9%AB%98%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E5%85%A8%E5%AE%B9%E9%87%8F%E5%B9%B6%E7%BD%91",
+    "link": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%8C%97%E5%9C%B0%E5%8C%BA%E6%B5%B7%E6%8B%94%E6%9C%80%E9%AB%98%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E5%85%A8%E5%AE%B9%E9%87%8F%E5%B9%B6%E7%BD%91",
+    "original_link": "",
+    "title": "西北地区海拔最高风电项目全容量并网",
+    "body": "12月8日，华能阿合奇县30万千瓦风电项目在新疆全容量并网。其最高机位海拔3700米，为我国西北海拔最高风电项目，年发电约6.1亿千瓦时。",
+    "image": "http://t15.baidu.com/it/u=2353781048,1036213853&fm=225&app=113&f=JPEG?w=800&h=450&s=BD06D2145C18DE47148B75D90300D0A8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "2009731",
+    "simhash": 10666848743123850458
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "西北地区海拔最高风电项目全容量并网",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "西北地区海拔最高风电项目全容量并网",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A5%BF%E5%8C%97%E5%9C%B0%E5%8C%BA%E6%B5%B7%E6%8B%94%E6%9C%80%E9%AB%98%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E5%85%A8%E5%AE%B9%E9%87%8F%E5%B9%B6%E7%BD%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "西北地区海拔最高风电项目",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "西北地区海拔最高风电项目全容量并网",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%8C%97%E5%9C%B0%E5%8C%BA%E6%B5%B7%E6%8B%94%E6%9C%80%E9%AB%98%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E5%85%A8%E5%AE%B9%E9%87%8F%E5%B9%B6%E7%BD%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bbce3c527f82"
+  }
+}

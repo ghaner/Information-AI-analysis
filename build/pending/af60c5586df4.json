@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "af60c5586df4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__b93b9e8c2f28b2484a8cc3354444ae8975653c77",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__b93b9e8c2f28b2484a8cc3354444ae8975653c77/",
+    "original_link": "https://www.cbsnews.com/news/online-predator-white-tiger-convicted-murder-764-us-teen-livestreamed-suicide/",
+    "title": "60. 被称为“白虎”的网络掠食者因美国青少年直播自杀案被判谋杀罪 - CBS News",
+    "body": "Online predator dubbed \"White Tiger\" convicted of murder over U.S. teen's livestreamed suicide ( www.cbsnews.com ) 00:09 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T00:09:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 8480927864691493031
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. 被称为“白虎”的网络掠食者因美国青少年直播自杀案被判谋杀罪 - CBS News",
+      "when": "2026-12-08T00:09:18+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "60. 被称为“白虎”的网络掠食者因美国青少年直播自杀案被判谋杀罪 - CBS News Online predator dubbed \"White Tiger\" convicted of murder over U.S. teen's livestreamed suicide ( www.cbsnews.com ) 00:09 #CBS News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 被称为“白虎”的网络掠食者因美国青少年直播自杀案被判谋杀罪 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/online-predator-white-tiger-convicted-murder-764-us-teen-livestreamed-suicide/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. 被称为“白虎”的",
+      "keywords": [
+        "dubbed",
+        "Online",
+        "Tiger",
+        "murder",
+        "predator",
+        "livestreamed",
+        "White",
+        "suicide",
+        "cbsnews",
+        "com",
+        "convicted",
+        "over",
+        "News",
+        "teen",
+        "www",
+        "CBS",
+        "美国"
+      ],
+      "start_hint": "2026-12-08T00:09:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 被称为“白虎”的网络掠食者因美国青少年直播自杀案被判谋杀罪 - CBS News",
+        "happened_at": "2026-12-08T00:09:18+08:00",
+        "reported_at": "2026-12-08T00:09:18+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__b93b9e8c2f28b2484a8cc3354444ae8975653c77/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "af60c5586df4"
+  }
+}

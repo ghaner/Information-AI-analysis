@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "cf754bd2e276",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E8%A3%94%E5%BA%97%E4%B8%BB%E8%A2%AB%E8%A2%AD+%E5%A4%9A%E5%A4%84%E5%8F%97%E4%BC%A4%E9%B2%9C%E8%A1%80%E7%9B%B4%E6%B5%81",
+    "link": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E8%A3%94%E5%BA%97%E4%B8%BB%E8%A2%AB%E8%A2%AD+%E5%A4%9A%E5%A4%84%E5%8F%97%E4%BC%A4%E9%B2%9C%E8%A1%80%E7%9B%B4%E6%B5%81",
+    "original_link": "",
+    "title": "纽约华裔店主被袭 多处受伤鲜血直流",
+    "body": "当地时间12月5日，美国纽约下东区一华裔美甲店店主在店内遭24岁黑人女性殴打，袭击者高喊种族主义口号，店主多处受伤、面部鲜血直流。一名路过的退伍军人上前制止，施暴者已被警方逮捕，案件在查。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/607aa7f51f1ff1381479f8edac1cb3d6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "2803453",
+    "simhash": 66661956370372507
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "纽约华裔店主被袭 多处受伤鲜血直流",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "纽约华裔店主被袭 多处受伤鲜血直流 当地时间12月5日，美国纽约下东区一华裔美甲店店主在店内遭24岁黑人女性殴打，袭击者高喊种族主义口号，店主多处受伤、面部鲜血直流"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "纽约华裔店主被袭 多处受伤鲜血直流",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E8%A3%94%E5%BA%97%E4%B8%BB%E8%A2%AB%E8%A2%AD+%E5%A4%9A%E5%A4%84%E5%8F%97%E4%BC%A4%E9%B2%9C%E8%A1%80%E7%9B%B4%E6%B5%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "纽约华裔店主被袭 多处受",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "纽约华裔店主被袭 多处受伤鲜血直流",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E8%A3%94%E5%BA%97%E4%B8%BB%E8%A2%AB%E8%A2%AD+%E5%A4%9A%E5%A4%84%E5%8F%97%E4%BC%A4%E9%B2%9C%E8%A1%80%E7%9B%B4%E6%B5%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cf754bd2e276"
+  }
+}

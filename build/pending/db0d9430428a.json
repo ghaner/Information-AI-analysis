@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "db0d9430428a",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E7%9B%9B%E4%B8%A4%E7%A2%97%E7%B1%B3%E9%A5%AD%E8%A2%AB%E6%89%B9%E2%80%9C%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E7%9B%9B%E4%B8%A4%E7%A2%97%E7%B1%B3%E9%A5%AD%E8%A2%AB%E6%89%B9%E2%80%9C%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%E2%80%9D",
+    "original_link": "",
+    "title": "学生盛两碗米饭被批“重大违纪”",
+    "body": "近日，有网友发帖反映，河南滑县教师进修学校一名学生因在食堂盛了两碗米饭，被三名老师当众围堵批评，事件引发网友广泛关注。12月8日，当地宣传部：网传情况基本属实，部分细节与实际存在出入，涉事教师已被停职并调离校区。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f922ba99da40042bd7e3a652ade71aa0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:33+08:00",
+    "hot_score": "6562015",
+    "simhash": 120676394622147640
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "学生盛两碗米饭被批“重大违纪”",
+      "when": "2026-12-08T19:05:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "学生盛两碗米饭被批“重大违纪” 近日，有网友发帖反映，河南滑县教师进修学校一名学生因在食堂盛了两碗米饭，被三名老师当众围堵批评，事件引发网友广泛关注"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "学生盛两碗米饭被批“重大违纪”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E7%9B%9B%E4%B8%A4%E7%A2%97%E7%B1%B3%E9%A5%AD%E8%A2%AB%E6%89%B9%E2%80%9C%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "学生盛两碗米饭被批“重大",
+      "keywords": [],
+      "start_hint": "2026-12-08T19:05:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "学生盛两碗米饭被批“重大违纪”",
+        "happened_at": "2026-12-08T19:05:33+08:00",
+        "reported_at": "2026-12-08T19:05:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E7%9B%9B%E4%B8%A4%E7%A2%97%E7%B1%B3%E9%A5%AD%E8%A2%AB%E6%89%B9%E2%80%9C%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "db0d9430428a"
+  }
+}

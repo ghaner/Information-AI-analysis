@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "ad7a72de22c4",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_07__www-sciencealert-com---232121",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_07__www-sciencealert-com---232121/",
+    "original_link": "https://www.sciencealert.com/common-contaminants-in-our-food-are-linked-to-diabetes-and-heart-disease-major-study-finds",
+    "title": "4. 一项大型研究发现，食物中的常见污染物与糖尿病和心脏病有关",
+    "body": "Common Contaminants in Our Food Are Linked to Diabetes And Heart Disease, Major Study Finds ( www.sciencealert.com ) 03:00",
+    "image": "https://www.sciencealert.com/images/2026/12/Untitled-Design-26-1200x675.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T03:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 14537637891743516616
+  },
+  "analysis": {
+    "background": "4. 一项大型研究发现，食物中的常见污染物与糖尿病和心脏病有关 Common Contaminants in Our Food Are Linked to Diabetes And Heart Disease, Major Study Finds ( www.sciencealert.com ) 03:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "4. 一项大型研究发现，食物中的常见污染物与糖尿病和心脏病有关",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-08T03:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "4. 一项大型研究发现，",
+      "keywords": [
+        "www",
+        "Disease",
+        "Heart",
+        "Common",
+        "Major",
+        "Study",
+        "Finds",
+        "Food"
+      ],
+      "start_hint": "2026-12-08T03:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 一项大型研究发现，食物中的常见污染物与糖尿病和心脏病有关",
+        "happened_at": "2026-12-08T03:00:00+08:00",
+        "reported_at": "2026-12-08T03:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_07__www-sciencealert-com---232121/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "ad7a72de22c4"
+  }
+}

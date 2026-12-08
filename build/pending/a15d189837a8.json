@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "a15d189837a8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__026caa5ed3c4fa94c068528a33cbf4e49ee878b1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__026caa5ed3c4fa94c068528a33cbf4e49ee878b1/",
+    "original_link": "https://meduza.io/en/feature/2026/12/07/forbes-ukraine-profiles-warren-buffett-s-son-howard-who-gave-ukraine-more-than-1-3-billion-and-visited-28-times",
+    "title": "2. 《福布斯》乌克兰版专访沃伦·巴菲特之子霍华德：他已向乌克兰捐赠超过13亿美元，并到访28次 - Meduza",
+    "body": "Forbes Ukraine profiles Warren Buffett’s son Howard, who’s given Ukraine more than 1.3 billion and visited 28 times ( meduza.io ) 03:04 #Meduza",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T03:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 13046877368045608192
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. 《福布斯》乌克兰版专访沃伦·巴菲特之子霍华德：他已向乌克兰捐赠超过13亿美元，并到访28次 - Meduza",
+      "when": "2026-12-08T03:04:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. 《福布斯》乌克兰版专访沃伦·巴菲特之子霍华德：他已向乌克兰捐赠超过13亿美元，并到访28次 - Meduza",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://meduza.io/en/feature/2026/12/07/forbes-ukraine-profiles-warren-buffett-s-son-howard-who-gave-ukraine-more-than-1-3-billion-and-visited-28-times"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. 《福布斯》乌克兰版",
+      "keywords": [
+        "Ukraine",
+        "more",
+        "than",
+        "meduza",
+        "given",
+        "who",
+        "Forbes",
+        "and",
+        "profiles",
+        "乌克兰",
+        "Buffett",
+        "times",
+        "Warren",
+        "Howard",
+        "visited",
+        "巴菲特",
+        "billion",
+        "son",
+        "Meduza"
+      ],
+      "start_hint": "2026-12-08T03:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 《福布斯》乌克兰版专访沃伦·巴菲特之子霍华德：他已向乌克兰捐赠超过13亿美元，并到访28次 - Meduza",
+        "happened_at": "2026-12-08T03:04:00+08:00",
+        "reported_at": "2026-12-08T03:04:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__026caa5ed3c4fa94c068528a33cbf4e49ee878b1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a15d189837a8"
+  }
+}

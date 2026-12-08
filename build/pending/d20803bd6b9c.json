@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "d20803bd6b9c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__00a9f8f9c54896326374e7ddb676cadca9a51197",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__00a9f8f9c54896326374e7ddb676cadca9a51197/",
+    "original_link": "https://www.reuters.com/world/conservative-lisnard-surges-french-election-poll-trails-le-pen-melenchon-2026-12-07/",
+    "title": "69. 自由市场派利斯纳尔强势闯入法国总统竞选 - Reuters",
+    "body": "Free-marketeer Lisnard barges into French presidential contest ( www.reuters.com ) 12-07 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T20:48:28+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 9680792105692716016
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "69. 自由市场派利斯纳尔强势闯入法国总统竞选 - Reuters",
+      "when": "2026-12-07T20:48:28+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "69. 自由市场派利斯纳尔强势闯入法国总统竞选 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/conservative-lisnard-surges-french-election-poll-trails-le-pen-melenchon-2026-12-07/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "69. 自由市场派利斯纳",
+      "keywords": [
+        "Free",
+        "www",
+        "French",
+        "reuters",
+        "法国",
+        "Lisnard",
+        "into",
+        "contest",
+        "Reuters",
+        "com",
+        "marketeer",
+        "barges",
+        "presidential"
+      ],
+      "start_hint": "2026-12-07T20:48:28+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "69. 自由市场派利斯纳尔强势闯入法国总统竞选 - Reuters",
+        "happened_at": "2026-12-07T20:48:28+08:00",
+        "reported_at": "2026-12-07T20:48:28+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__00a9f8f9c54896326374e7ddb676cadca9a51197/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d20803bd6b9c"
+  }
+}

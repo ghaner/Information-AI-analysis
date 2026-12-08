@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "1fca7cd19af2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__945924e49ceb574571ed1bade0ba138b0eebd83f",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__945924e49ceb574571ed1bade0ba138b0eebd83f/",
+    "original_link": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
+    "title": "32. 中国在珠海航展上展示隐形战斗机和人形机器人 - Financial Times",
+    "body": "China touts stealth fighters and humanoid robots at Zhuhai air show ( www.ft.com ) 12-07 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-07T17:17:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 5886785955430488628
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 中国在珠海航展上展示隐形战斗机和人形机器人 - Financial Times",
+      "when": "2026-12-07T17:17:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 中国在珠海航展上展示隐形战斗机和人形机器人 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 中国在珠海航展上",
+      "keywords": [
+        "stealth",
+        "humanoid",
+        "www",
+        "and",
+        "Financial",
+        "touts",
+        "air",
+        "show",
+        "com",
+        "China",
+        "fighters",
+        "robots",
+        "Times",
+        "Zhuhai",
+        "中国"
+      ],
+      "start_hint": "2026-12-07T17:17:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 中国在珠海航展上展示隐形战斗机和人形机器人 - Financial Times",
+        "happened_at": "2026-12-07T17:17:32+08:00",
+        "reported_at": "2026-12-07T17:17:32+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__945924e49ceb574571ed1bade0ba138b0eebd83f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1fca7cd19af2"
+  }
+}

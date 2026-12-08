@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "83b867e16f67",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__6c3f6b905d0e112db5ce07af2efc0bee265c61b1",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__6c3f6b905d0e112db5ce07af2efc0bee265c61b1/",
+    "original_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWZZbklQLTZfVkpibmxRLVJrUk1RUEZPVmNNVHBRNWFFNnlZUEV0eGhKX1hnX05heTBnUnJTRmhrS0x0TXB5SF8wS09TNHgyQ1ZRNnZsd0dna0pUbDk3Zk9KdFFKMWxMaUQ3bDdZN1FFZjgzMkxxa1I5eG9vV0dqRERpVzVyTm8yV2Q5UlczcW5YZjRqOVNxalFYMlhVSU9yQXJ2anJQRGszWEN6bElmMVp3?oc=5",
+    "title": "10. 最高法院将审议将人员驱逐至其本国以外国家的问题 - AP News",
+    "body": "Supreme Court will consider deportations of people to countries other than their own ( news.google.com ) 13:00 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T13:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 4446564514087792115
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 最高法院将审议将人员驱逐至其本国以外国家的问题 - AP News",
+      "when": "2026-12-08T13:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "10. 最高法院将审议将人员驱逐至其本国以外国家的问题 - AP News Supreme Court will consider deportations of people to countries other than their own ( news.google.com ) 13:00 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 最高法院将审议将人员驱逐至其本国以外国家的问题 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWZZbklQLTZfVkpibmxRLVJrUk1RUEZPVmNNVHBRNWFFNnlZUEV0eGhKX1hnX05heTBnUnJTRmhrS0x0TXB5SF8wS09TNHgyQ1ZRNnZsd0dna0pUbDk3Zk9KdFFKMWxMaUQ3bDdZN1FFZjgzMkxxa1I5eG9vV0dqRERpVzVyTm8yV2Q5UlczcW5YZjRqOVNxalFYMlhVSU9yQXJ2anJQRGszWEN6bElmMVp3?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 最高法院将审议将",
+      "keywords": [
+        "deportations",
+        "countries",
+        "people",
+        "consider",
+        "other",
+        "than",
+        "com",
+        "Supreme",
+        "Court",
+        "will",
+        "News",
+        "their",
+        "google",
+        "news",
+        "own"
+      ],
+      "start_hint": "2026-12-08T13:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 最高法院将审议将人员驱逐至其本国以外国家的问题 - AP News",
+        "happened_at": "2026-12-08T13:00:00+08:00",
+        "reported_at": "2026-12-08T13:00:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__6c3f6b905d0e112db5ce07af2efc0bee265c61b1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "83b867e16f67"
+  }
+}

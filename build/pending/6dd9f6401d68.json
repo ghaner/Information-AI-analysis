@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "6dd9f6401d68",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__8749b2c69b6d231ee93c3290f97a989d0303f96d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__8749b2c69b6d231ee93c3290f97a989d0303f96d/",
+    "original_link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36",
+    "title": "57. Nvidia股价下跌，10-Q延期令投资者再生疑问 - MarketWatch",
+    "body": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors ( www.marketwatch.com ) 05:11 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T05:11:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 5729804883460246351
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. Nvidia股价下跌，10-Q延期令投资者再生疑问 - MarketWatch",
+      "when": "2026-12-08T05:11:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. Nvidia股价下跌，10-Q延期令投资者再生疑问 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. Nvidia股价",
+      "keywords": [
+        "for",
+        "Nvidia",
+        "investors",
+        "raises",
+        "MarketWatch",
+        "drops",
+        "stock",
+        "questions",
+        "marketwatch",
+        "fresh",
+        "com",
+        "www",
+        "delay"
+      ],
+      "start_hint": "2026-12-08T05:11:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. Nvidia股价下跌，10-Q延期令投资者再生疑问 - MarketWatch",
+        "happened_at": "2026-12-08T05:11:00+08:00",
+        "reported_at": "2026-12-08T05:11:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__8749b2c69b6d231ee93c3290f97a989d0303f96d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6dd9f6401d68"
+  }
+}

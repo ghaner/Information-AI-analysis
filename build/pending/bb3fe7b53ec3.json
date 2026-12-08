@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "bb3fe7b53ec3",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%8F%8D%E5%AF%B9%E4%BB%A5%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E4%B8%BA%E7%94%B1%E6%8A%B9%E9%BB%91%E4%B8%AD%E5%9B%BD",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%8F%8D%E5%AF%B9%E4%BB%A5%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E4%B8%BA%E7%94%B1%E6%8A%B9%E9%BB%91%E4%B8%AD%E5%9B%BD",
+    "original_link": "",
+    "title": "外交部：反对以间谍活动为由抹黑中国",
+    "body": "12月8日，外交部发言人毛宁回应澳称逮捕涉华间谍男子。她表示不了解情况，强调一贯反对以“间谍活动”为由抹黑中国，中澳关系立场一贯。",
+    "image": "http://gips1.baidu.com/it/u=3771746892,2024968659&fm=3041&app=3041&f=JPEG?w=640&h=360&s=529138C482F0A06F56427A800300E08D",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "303160",
+    "simhash": 18071304031208271648
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "外交部：反对以间谍活动为由抹黑中国",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "她表示不了解情况，强调一贯反对以“间谍活动”为由抹黑中国，中澳关系立场一贯"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "外交部：反对以间谍活动为由抹黑中国",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%8F%8D%E5%AF%B9%E4%BB%A5%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E4%B8%BA%E7%94%B1%E6%8A%B9%E9%BB%91%E4%B8%AD%E5%9B%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "外交部：反对以间谍活动为",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "外交部：反对以间谍活动为由抹黑中国",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%8F%8D%E5%AF%B9%E4%BB%A5%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E4%B8%BA%E7%94%B1%E6%8A%B9%E9%BB%91%E4%B8%AD%E5%9B%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bb3fe7b53ec3"
+  }
+}

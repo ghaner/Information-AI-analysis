@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "0f3fe6361bf0",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%AB%8B%E6%98%82%E5%BE%AE%E5%AD%90%E5%85%AC%E5%8F%B8%E7%AD%BE30.30%E4%BA%BF%E7%A1%85%E7%89%87%E9%A1%B9%E7%9B%AE%E5%8D%8F%E8%AE%AE",
+    "link": "https://www.baidu.com/s?wd=%E7%AB%8B%E6%98%82%E5%BE%AE%E5%AD%90%E5%85%AC%E5%8F%B8%E7%AD%BE30.30%E4%BA%BF%E7%A1%85%E7%89%87%E9%A1%B9%E7%9B%AE%E5%8D%8F%E8%AE%AE",
+    "original_link": "",
+    "title": "立昂微子公司签30.30亿硅片项目协议",
+    "body": "12月8日，立昂微控股子公司与嘉兴南湖高新区签署协议，投资30.30亿元建设12英寸硅片项目，达产后预计年产值超13亿元。",
+    "image": "http://t14.baidu.com/it/u=3206594918,2030101457&fm=225&app=113&f=JPEG?w=720&h=1280&s=EDC1DB18514B78EE4CED59CB03007020",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "1863460",
+    "simhash": 76334861799117488
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "立昂微子公司",
+        "立昂微控股子公司"
+      ],
+      "what": "立昂微子公司签30.30亿硅片项目协议",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "立昂微子公司签30.30亿硅片项目协议",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%AB%8B%E6%98%82%E5%BE%AE%E5%AD%90%E5%85%AC%E5%8F%B8%E7%AD%BE30.30%E4%BA%BF%E7%A1%85%E7%89%87%E9%A1%B9%E7%9B%AE%E5%8D%8F%E8%AE%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "立昂微子公司",
+      "keywords": [
+        "立昂微控股子公司",
+        "立昂微子公司"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "立昂微子公司签30.30亿硅片项目协议",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%AB%8B%E6%98%82%E5%BE%AE%E5%AD%90%E5%85%AC%E5%8F%B8%E7%AD%BE30.30%E4%BA%BF%E7%A1%85%E7%89%87%E9%A1%B9%E7%9B%AE%E5%8D%8F%E8%AE%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f3fe6361bf0"
+  }
+}

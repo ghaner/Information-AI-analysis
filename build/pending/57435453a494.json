@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "57435453a494",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B6%854%E4%B8%87%E4%BA%BA%E8%AF%B7%E6%84%BF%E6%9B%B4%E6%8D%A2%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%BB%E5%AE%A1%E6%B3%95%E5%AE%98",
+    "link": "https://www.baidu.com/s?wd=%E8%B6%854%E4%B8%87%E4%BA%BA%E8%AF%B7%E6%84%BF%E6%9B%B4%E6%8D%A2%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%BB%E5%AE%A1%E6%B3%95%E5%AE%98",
+    "original_link": "",
+    "title": "超4万人请愿更换梁杰财案主审法官",
+    "body": "42岁中国厨师梁杰财在纽约地铁遇袭身亡案继续发酵。在白宫请愿网站上，目前有超4万人联名要求将案件从法官克雷格·沃克手中移交，改由其他法官审理。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/bd1d71c60f565494177463429d494840",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:05:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-08T19:05:32+08:00",
+    "hot_score": "3900187",
+    "simhash": 3441947632903292998
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "超4万人请愿更换梁杰财案主审法官",
+      "when": "2026-12-08T19:05:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "在白宫请愿网站上，目前有超4万人联名要求将案件从法官克雷格·沃克手中移交，改由其他法官审理"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "超4万人请愿更换梁杰财案主审法官",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B6%854%E4%B8%87%E4%BA%BA%E8%AF%B7%E6%84%BF%E6%9B%B4%E6%8D%A2%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%BB%E5%AE%A1%E6%B3%95%E5%AE%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "超4万人请愿更换梁杰财案",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-08T19:05:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "超4万人请愿更换梁杰财案主审法官",
+        "happened_at": "2026-12-08T19:05:32+08:00",
+        "reported_at": "2026-12-08T19:05:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B6%854%E4%B8%87%E4%BA%BA%E8%AF%B7%E6%84%BF%E6%9B%B4%E6%8D%A2%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%BB%E5%AE%A1%E6%B3%95%E5%AE%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "57435453a494"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "e40af88547ce",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__0c366b03d33a8871d9fbf8028df1938e3ea2aa82",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__0c366b03d33a8871d9fbf8028df1938e3ea2aa82/",
+    "original_link": "https://abc7.com/post/convicted-murderer-jessica-lancini-swaps-places-daughter-escape-belgian-prison-haren/20128062/",
+    "title": "25. 被判谋杀罪的杰西卡·兰奇尼与女儿调换身份，逃离比利时哈伦监狱 - ABC7 Los Angeles",
+    "body": "Convicted murderer Jessica Lancini swaps places with daughter to escape Belgian prison in Haren ( abc7.com ) 04:45 #ABC7 Los Angeles",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T04:45:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 12360423759428158014
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 被判谋杀罪的杰西卡·兰奇尼与女儿调换身份，逃离比利时哈伦监狱 - ABC7 Los Angeles",
+      "when": "2026-12-08T04:45:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 被判谋杀罪的杰西卡·兰奇尼与女儿调换身份，逃离比利时哈伦监狱 - ABC7 Los Angeles",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abc7.com/post/convicted-murderer-jessica-lancini-swaps-places-daughter-escape-belgian-prison-haren/20128062/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 被判谋杀罪的杰西",
+      "keywords": [
+        "abc7",
+        "escape",
+        "Angeles",
+        "murderer",
+        "Haren",
+        "Jessica",
+        "ABC7",
+        "swaps",
+        "Convicted",
+        "with",
+        "places",
+        "prison",
+        "Belgian",
+        "com",
+        "Lancini",
+        "Los",
+        "daughter"
+      ],
+      "start_hint": "2026-12-08T04:45:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 被判谋杀罪的杰西卡·兰奇尼与女儿调换身份，逃离比利时哈伦监狱 - ABC7 Los Angeles",
+        "happened_at": "2026-12-08T04:45:32+08:00",
+        "reported_at": "2026-12-08T04:45:32+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__0c366b03d33a8871d9fbf8028df1938e3ea2aa82/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e40af88547ce"
+  }
+}

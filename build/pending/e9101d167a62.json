@@ -1,0 +1,113 @@
+{
+  "article": {
+    "id": "e9101d167a62",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__4a8cb03f3a3f5dccc39ecaa6c5ee933f104a3d57",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__4a8cb03f3a3f5dccc39ecaa6c5ee933f104a3d57/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice",
+    "title": "46. 加迪·艾森科特的烫手山芋 - Al Jazeera",
+    "body": "Gadi Eisenkot’s poisoned chalice ( www.aljazeera.com ) 02:06 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T02:06:26+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 398396145669403346
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 加迪·艾森科特的烫手山芋 - Al Jazeera",
+      "when": "2026-12-08T02:06:26+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 加迪·艾森科特的烫手山芋 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 加迪·艾森科特的",
+      "keywords": [
+        "aljazeera",
+        "Jazeera",
+        "Eisenkot",
+        "poisoned",
+        "Gadi",
+        "chalice",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-08T02:06:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 加迪·艾森科特的烫手山芋 - Al Jazeera",
+        "happened_at": "2026-12-08T02:06:26+08:00",
+        "reported_at": "2026-12-08T02:06:26+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_07__4a8cb03f3a3f5dccc39ecaa6c5ee933f104a3d57/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e9101d167a62"
+  }
+}

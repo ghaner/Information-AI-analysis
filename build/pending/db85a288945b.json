@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "db85a288945b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__98d7b83b1b2e0967da93070e0f80b0236bbff1c1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__98d7b83b1b2e0967da93070e0f80b0236bbff1c1/",
+    "original_link": "https://www.yahoo.com/entertainment/celebrity/article/child-actor-from-the-ring-is-leading-investigation-into-nvidia-ceo-jensen-huang-174749436.html",
+    "title": "72. 《午夜凶铃》童星正牵头调查英伟达首席执行官黄仁勋 - Yahoo",
+    "body": "Child actor from 'The Ring' is leading investigation into Nvidia CEO Jensen Huang ( www.yahoo.com ) 02:08 #Yahoo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T02:08:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-08T19:05:31+08:00",
+    "hot_score": "",
+    "simhash": 1455581727622893971
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "72. 《午夜凶铃》童星正牵头调查英伟达首席执行官黄仁勋 - Yahoo",
+      "when": "2026-12-08T02:08:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "72. 《午夜凶铃》童星正牵头调查英伟达首席执行官黄仁勋 - Yahoo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.yahoo.com/entertainment/celebrity/article/child-actor-from-the-ring-is-leading-investigation-into-nvidia-ceo-jensen-huang-174749436.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "72. 《午夜凶铃》童星",
+      "keywords": [
+        "Jensen",
+        "Huang",
+        "Yahoo",
+        "Nvidia",
+        "英伟达",
+        "into",
+        "CEO",
+        "yahoo",
+        "from",
+        "Ring",
+        "com",
+        "investigation",
+        "actor",
+        "leading",
+        "www",
+        "Child",
+        "The"
+      ],
+      "start_hint": "2026-12-08T02:08:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "72. 《午夜凶铃》童星正牵头调查英伟达首席执行官黄仁勋 - Yahoo",
+        "happened_at": "2026-12-08T02:08:46+08:00",
+        "reported_at": "2026-12-08T02:08:46+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_07__98d7b83b1b2e0967da93070e0f80b0236bbff1c1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "db85a288945b"
+  }
+}
