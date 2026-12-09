@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "10756f4519c5",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%EF%BC%9A%E6%9A%82%E6%97%A0%E8%AF%81%E6%8D%AE%E8%AF%81%E5%AE%9E%E6%95%B0%E6%8D%AE%E6%B3%84%E9%9C%B2",
+    "link": "https://www.baidu.com/s?wd=%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%EF%BC%9A%E6%9A%82%E6%97%A0%E8%AF%81%E6%8D%AE%E8%AF%81%E5%AE%9E%E6%95%B0%E6%8D%AE%E6%B3%84%E9%9C%B2",
+    "original_link": "",
+    "title": "摩根大通：暂无证据证实数据泄露",
+    "body": "12月9日，摩根大通回应称，已注意到有关数据泄露的说法，但目前尚无证据证实该说法属实。",
+    "image": "http://t7.baidu.com/it/u=2831686773,2221848800&fm=217&app=125&f=JPEG?w=530&h=276&s=788EEC1A935B49C812C4B1CB000080B1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "1701771",
+    "simhash": 3210445033924605496
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "摩根大通：暂无证据证实数据泄露",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "摩根大通：暂无证据证实数据泄露",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%EF%BC%9A%E6%9A%82%E6%97%A0%E8%AF%81%E6%8D%AE%E8%AF%81%E5%AE%9E%E6%95%B0%E6%8D%AE%E6%B3%84%E9%9C%B2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "摩根大通：暂无证据证实数",
+      "keywords": [],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "摩根大通：暂无证据证实数据泄露",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%EF%BC%9A%E6%9A%82%E6%97%A0%E8%AF%81%E6%8D%AE%E8%AF%81%E5%AE%9E%E6%95%B0%E6%8D%AE%E6%B3%84%E9%9C%B2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "10756f4519c5"
+  }
+}

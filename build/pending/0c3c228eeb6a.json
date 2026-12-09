@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0c3c228eeb6a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%99%E7%89%B9%E5%88%A9%E9%9B%85%E5%BE%97%E7%8E%8B%E5%9B%BD%E4%B8%AD%E5%BF%83%E5%A4%A7%E5%8E%A6%E9%81%AD%E8%A2%AD13%E4%BA%BA%E5%8F%97%E4%BC%A4",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%99%E7%89%B9%E5%88%A9%E9%9B%85%E5%BE%97%E7%8E%8B%E5%9B%BD%E4%B8%AD%E5%BF%83%E5%A4%A7%E5%8E%A6%E9%81%AD%E8%A2%AD13%E4%BA%BA%E5%8F%97%E4%BC%A4",
+    "original_link": "",
+    "title": "沙特利雅得王国中心大厦遭袭13人受伤",
+    "body": "当地时间12月9日凌晨，沙特利雅得地标王国中心大厦遭胡塞武装袭击，致13人受伤。此前该武装曾提前点名警告并要求撤离。",
+    "image": "http://t14.baidu.com/it/u=4143116695,1713930227&fm=225&app=113&f=JPEG?w=720&h=1280&s=20F2178B12F6B3DC4EED1D8603007080",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "1698192",
+    "simhash": 6266054481997902320
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "沙特利雅得王国中心大厦遭袭13人受伤",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "沙特利雅得王国中心大厦遭袭13人受伤 当地时间12月9日凌晨，沙特利雅得地标王国中心大厦遭胡塞武装袭击，致13人受伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "沙特利雅得王国中心大厦遭袭13人受伤",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%99%E7%89%B9%E5%88%A9%E9%9B%85%E5%BE%97%E7%8E%8B%E5%9B%BD%E4%B8%AD%E5%BF%83%E5%A4%A7%E5%8E%A6%E9%81%AD%E8%A2%AD13%E4%BA%BA%E5%8F%97%E4%BC%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "沙特利雅得王国中心大厦遭",
+      "keywords": [],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "沙特利雅得王国中心大厦遭袭13人受伤",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%99%E7%89%B9%E5%88%A9%E9%9B%85%E5%BE%97%E7%8E%8B%E5%9B%BD%E4%B8%AD%E5%BF%83%E5%A4%A7%E5%8E%A6%E9%81%AD%E8%A2%AD13%E4%BA%BA%E5%8F%97%E4%BC%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0c3c228eeb6a"
+  }
+}

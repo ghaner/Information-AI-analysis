@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "3acbe364e163",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__62e5c0a02619a5d2b0f675f1f5e3eef85f0324d8",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__62e5c0a02619a5d2b0f675f1f5e3eef85f0324d8/",
+    "original_link": "https://www.politico.com/news/2026/12/08/anthropic-claude-ban-encryption-01199469",
+    "title": "60. Anthropic禁止Claude参与可能破解加密技术的工作 - Politico",
+    "body": "Anthropic bans Claude from work that could break encryption ( www.politico.com ) 06:01 #Politico",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T06:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 16408865917418488710
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. Anthropic禁止Claude参与可能破解加密技术的工作 - Politico",
+      "when": "2026-12-09T06:01:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. Anthropic禁止Claude参与可能破解加密技术的工作 - Politico",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.com/news/2026/12/08/anthropic-claude-ban-encryption-01199469"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. Anthropi",
+      "keywords": [
+        "bans",
+        "politico",
+        "could",
+        "encryption",
+        "com",
+        "Claude",
+        "Politico",
+        "from",
+        "that",
+        "break",
+        "www",
+        "Anthropic",
+        "work"
+      ],
+      "start_hint": "2026-12-09T06:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. Anthropic禁止Claude参与可能破解加密技术的工作 - Politico",
+        "happened_at": "2026-12-09T06:01:00+08:00",
+        "reported_at": "2026-12-09T06:01:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__62e5c0a02619a5d2b0f675f1f5e3eef85f0324d8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3acbe364e163"
+  }
+}

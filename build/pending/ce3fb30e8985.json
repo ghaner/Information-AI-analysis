@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "ce3fb30e8985",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e94cbfe696748877c9087663c4672caf298f6d86",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e94cbfe696748877c9087663c4672caf298f6d86/",
+    "original_link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "title": "57. Anthropic 禁止 Claude 参与可能破解加密技术的网络安全研究 - The Verge",
+    "body": "Anthropic blocks Claude from cybersecurity research that could crack encryption ( www.theverge.com ) 05:31 #The Verge",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T05:31:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 18129328524969333674
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. Anthropic 禁止 Claude 参与可能破解加密技术的网络安全研究 - The Verge",
+      "when": "2026-12-09T05:31:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. Anthropic 禁止 Claude 参与可能破解加密技术的网络安全研究 - The Verge",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. Anthropi",
+      "keywords": [
+        "blocks",
+        "research",
+        "theverge",
+        "could",
+        "crack",
+        "The",
+        "encryption",
+        "com",
+        "Claude",
+        "Verge",
+        "from",
+        "that",
+        "cybersecurity",
+        "www",
+        "Anthropic"
+      ],
+      "start_hint": "2026-12-09T05:31:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. Anthropic 禁止 Claude 参与可能破解加密技术的网络安全研究 - The Verge",
+        "happened_at": "2026-12-09T05:31:00+08:00",
+        "reported_at": "2026-12-09T05:31:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e94cbfe696748877c9087663c4672caf298f6d86/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ce3fb30e8985"
+  }
+}

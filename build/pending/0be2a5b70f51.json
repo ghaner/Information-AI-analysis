@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "0be2a5b70f51",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__1fec6345830bd1e80bb5f751a9342aa689f39c56",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__1fec6345830bd1e80bb5f751a9342aa689f39c56/",
+    "original_link": "https://gizmodo.com/nvidia-reportedly-considers-delaying-its-already-delayed-sec-filing-2000850121",
+    "title": "82. 据报道，Nvidia 考虑推迟提交已延期的 SEC 文件 - Gizmodo",
+    "body": "Nvidia Reportedly Considers Delaying Its Already Delayed SEC Filing ( gizmodo.com ) 12-08 #Gizmodo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T12:27:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 6019061688906567398
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "82. 据报道，Nvidia 考虑推迟提交已延期的 SEC 文件 - Gizmodo",
+      "when": "2026-12-08T12:27:57+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "82. 据报道，Nvidia 考虑推迟提交已延期的 SEC 文件 - Gizmodo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://gizmodo.com/nvidia-reportedly-considers-delaying-its-already-delayed-sec-filing-2000850121"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "82. 据报道，Nvid",
+      "keywords": [
+        "Reportedly",
+        "gizmodo",
+        "Nvidia",
+        "Gizmodo",
+        "com",
+        "Already",
+        "Its",
+        "SEC",
+        "Delayed",
+        "Filing",
+        "Delaying",
+        "Considers"
+      ],
+      "start_hint": "2026-12-08T12:27:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "82. 据报道，Nvidia 考虑推迟提交已延期的 SEC 文件 - Gizmodo",
+        "happened_at": "2026-12-08T12:27:57+08:00",
+        "reported_at": "2026-12-08T12:27:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__1fec6345830bd1e80bb5f751a9342aa689f39c56/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0be2a5b70f51"
+  }
+}

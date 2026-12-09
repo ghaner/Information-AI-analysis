@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "3e86478f34b2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__29cf56a766f296ce30191eded5adfd77afb04550",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__29cf56a766f296ce30191eded5adfd77afb04550/",
+    "original_link": "https://www.scmp.com/news/china/diplomacy/article/3377321/china-urges-poland-help-bridge-divide-eu-era-global-uncertainty",
+    "title": "21. 全球局势不确定之际，中国敦促波兰帮助弥合与欧盟的分歧 - South China Morning Post",
+    "body": "China urges Poland to help bridge divide with EU in era of global uncertainty ( www.scmp.com ) 12-08 #South China Morning Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T21:00:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 1090184578728080191
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 全球局势不确定之际，中国敦促波兰帮助弥合与欧盟的分歧 - South China Morning Post",
+      "when": "2026-12-08T21:00:14+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 全球局势不确定之际，中国敦促波兰帮助弥合与欧盟的分歧 - South China Morning Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.scmp.com/news/china/diplomacy/article/3377321/china-urges-poland-help-bridge-divide-eu-era-global-uncertainty"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 全球局势不确定之",
+      "keywords": [
+        "with",
+        "urges",
+        "China",
+        "bridge",
+        "South",
+        "欧盟",
+        "global",
+        "com",
+        "Morning",
+        "Post",
+        "Poland",
+        "divide",
+        "uncertainty",
+        "era",
+        "scmp",
+        "help",
+        "www",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T21:00:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 全球局势不确定之际，中国敦促波兰帮助弥合与欧盟的分歧 - South China Morning Post",
+        "happened_at": "2026-12-08T21:00:14+08:00",
+        "reported_at": "2026-12-08T21:00:14+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__29cf56a766f296ce30191eded5adfd77afb04550/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3e86478f34b2"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "7b953aeae4a8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e0221ba1f56eb357aa25dad659b0f710d71e94c8",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e0221ba1f56eb357aa25dad659b0f710d71e94c8/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+    "title": "24. 三星将以145亿美元收购Modexus，发力数据中心业务 - Bloomberg",
+    "body": "Samsung to Buy Modexus for 14.5 Billion in Data Center Push ( www.bloomberg.com ) 10:47 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T10:47:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 13862204598519022104
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "24. 三星将以145亿美元收购Modexus，发力数据中心业务 - Bloomberg",
+      "when": "2026-12-09T10:47:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "24. 三星将以145亿美元收购Modexus，发力数据中心业务 - Bloomberg Samsung to Buy Modexus for 14.5 Billion in Data Center Push ( www.bloomberg.com ) 10:47 #Bloomberg"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 三星将以145亿美元收购Modexus，发力数据中心业务 - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "24. 三星将以145亿",
+      "keywords": [
+        "Push",
+        "Center",
+        "Samsung",
+        "bloomberg",
+        "com",
+        "for",
+        "Bloomberg",
+        "Data",
+        "Buy",
+        "Modexus",
+        "www",
+        "Billion"
+      ],
+      "start_hint": "2026-12-09T10:47:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 三星将以145亿美元收购Modexus，发力数据中心业务 - Bloomberg",
+        "happened_at": "2026-12-09T10:47:00+08:00",
+        "reported_at": "2026-12-09T10:47:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e0221ba1f56eb357aa25dad659b0f710d71e94c8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7b953aeae4a8"
+  }
+}

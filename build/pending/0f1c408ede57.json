@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "0f1c408ede57",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__78439e65874be6e7ee4861e52431ba0c66d7abb5",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__78439e65874be6e7ee4861e52431ba0c66d7abb5/",
+    "original_link": "https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/",
+    "title": "68. Thune在大型法案上向民主党作出重大让步，以避免政府停摆 - The Hill",
+    "body": "Thune offers big concession to Democrats on megabill to prevent shutdown ( thehill.com ) 12-08 #The Hill",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 6036184198528782692
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以避免政府"
+      ],
+      "what": "68. Thune在大型法案上向民主党作出重大让步，以避免政府停摆 - The Hill",
+      "when": "2026-12-08T19:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "68. Thune在大型法案上向民主党作出重大让步，以避免政府停摆 - The Hill",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以避免政府",
+      "keywords": [
+        "shutdown",
+        "以避免政府",
+        "The",
+        "offers",
+        "Democrats",
+        "megabill",
+        "prevent",
+        "thehill",
+        "Hill",
+        "com",
+        "big",
+        "concession",
+        "Thune"
+      ],
+      "start_hint": "2026-12-08T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "68. Thune在大型法案上向民主党作出重大让步，以避免政府停摆 - The Hill",
+        "happened_at": "2026-12-08T19:00:00+08:00",
+        "reported_at": "2026-12-08T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__78439e65874be6e7ee4861e52431ba0c66d7abb5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f1c408ede57"
+  }
+}

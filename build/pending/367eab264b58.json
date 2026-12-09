@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "367eab264b58",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_08__www-sciencealert-com---232393",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_08__www-sciencealert-com---232393/",
+    "original_link": "https://www.sciencealert.com/human-cells-tune-into-signals-like-radios-scientists-discover",
+    "title": "7. 科学家发现，人类细胞像收音机一样接收信号",
+    "body": "Human Cells Tune Into Signals Like Radios, Scientists Discover ( www.sciencealert.com ) 12-08",
+    "image": "https://www.sciencealert.com/images/2026/12/GettyImages-623682423-2560x1440-1.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T21:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 9772945879666892993
+  },
+  "analysis": {
+    "background": "7. 科学家发现，人类细胞像收音机一样接收信号 Human Cells Tune Into Signals Like Radios, Scientists Discover ( www.sciencealert.com ) 12-08",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "7. 科学家发现，人类细胞像收音机一样接收信号",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-08T21:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "7. 科学家发现，人类细",
+      "keywords": [
+        "Radios",
+        "Human",
+        "Signals",
+        "Cells",
+        "Discover",
+        "com",
+        "sciencealert",
+        "Into"
+      ],
+      "start_hint": "2026-12-08T21:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 科学家发现，人类细胞像收音机一样接收信号",
+        "happened_at": "2026-12-08T21:00:00+08:00",
+        "reported_at": "2026-12-08T21:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_08__www-sciencealert-com---232393/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "367eab264b58"
+  }
+}

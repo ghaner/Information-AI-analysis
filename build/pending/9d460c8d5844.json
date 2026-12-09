@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "9d460c8d5844",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__5c6060c0f24645cc02d7241cb5bb8b3167409866",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__5c6060c0f24645cc02d7241cb5bb8b3167409866/",
+    "original_link": "https://fortune.com/2026/12/08/fei-fei-li-amd-godmother-of-ai-nairr-recursive-self-improvement-nvidia-brainstorm-ai/",
+    "title": "50. “AI教母”加入AMD芯片业务才3周。她说，美国仍无法核查前沿实验室的工作 - Fortune",
+    "body": "‘The godmother of AI’ is 3 weeks into a chip job at AMD. She says the U.S. still can’t check the frontier labs’ work ( fortune.com ) 12-08 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T23:26:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 17220879621163164958
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "50. “AI教母”加入AMD芯片业务才3周。她说，美国仍无法核查前沿实验室的工作 - Fortune",
+      "when": "2026-12-08T23:26:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "50. “AI教母”加入AMD芯片业务才3周。她说，美国仍无法核查前沿实验室的工作 - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/08/fei-fei-li-amd-godmother-of-ai-nairr-recursive-self-improvement-nvidia-brainstorm-ai/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "50. “AI教母”加入",
+      "keywords": [
+        "fortune",
+        "says",
+        "can",
+        "weeks",
+        "Fortune",
+        "check",
+        "labs",
+        "work",
+        "chip",
+        "The",
+        "com",
+        "still",
+        "AMD",
+        "godmother",
+        "frontier",
+        "into",
+        "job",
+        "the",
+        "She",
+        "美国"
+      ],
+      "start_hint": "2026-12-08T23:26:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50. “AI教母”加入AMD芯片业务才3周。她说，美国仍无法核查前沿实验室的工作 - Fortune",
+        "happened_at": "2026-12-08T23:26:00+08:00",
+        "reported_at": "2026-12-08T23:26:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__5c6060c0f24645cc02d7241cb5bb8b3167409866/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9d460c8d5844"
+  }
+}

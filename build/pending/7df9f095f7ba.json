@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "7df9f095f7ba",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__a250368eb1c7fcf06d7a85e97cdf2a199293df77",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__a250368eb1c7fcf06d7a85e97cdf2a199293df77/",
+    "original_link": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
+    "title": "27. 路透社目击者称，胡塞武装威胁袭击一座塔楼后，导弹击中利雅得市中心 - Reuters",
+    "body": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says ( www.reuters.com ) 08:41 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T08:41:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 14291917925789877111
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "27. 路透社目击者称，胡塞武装威胁袭击一座塔楼后，导弹击中利雅得市中心 - Reuters",
+      "when": "2026-12-09T08:41:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "27. 路透社目击者称，胡塞武装威胁袭击一座塔楼后，导弹击中利雅得市中心 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "27. 路透社目击者称，",
+      "keywords": [
+        "reuters",
+        "Riyadh",
+        "tower",
+        "Reuters",
+        "says",
+        "witness",
+        "hits",
+        "com",
+        "Houthis",
+        "attack",
+        "threaten",
+        "after",
+        "Missile",
+        "www",
+        "central"
+      ],
+      "start_hint": "2026-12-09T08:41:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "27. 路透社目击者称，胡塞武装威胁袭击一座塔楼后，导弹击中利雅得市中心 - Reuters",
+        "happened_at": "2026-12-09T08:41:01+08:00",
+        "reported_at": "2026-12-09T08:41:01+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__a250368eb1c7fcf06d7a85e97cdf2a199293df77/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7df9f095f7ba"
+  }
+}

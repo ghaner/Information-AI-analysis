@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "24d05d079d30",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E6%8A%B5%E4%B8%8A%E6%B5%B7%E5%90%8E%E7%AB%8B%E5%8D%B3%E5%8F%91%E8%A7%86%E9%A2%91",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E6%8A%B5%E4%B8%8A%E6%B5%B7%E5%90%8E%E7%AB%8B%E5%8D%B3%E5%8F%91%E8%A7%86%E9%A2%91",
+    "original_link": "",
+    "title": "波兰总理抵上海后立即发视频",
+    "body": "当地时间12月9日，波兰总理图斯克抵达上海并在社交平台发布落地视频。视频显示其走下舷梯受中国官员欢迎。他此行将参加商业论坛并访问波中航运公司总部。",
+    "image": "http://gips0.baidu.com/it/u=2951254334,1556547471&fm=3066&app=3066&f=JPEG?w=3200&h=1800",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "1058163",
+    "simhash": 5497923967368890496
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "业论坛并访问波中航运公司"
+      ],
+      "what": "波兰总理抵上海后立即发视频",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "中国",
+        "上海"
+      ],
+      "why": [
+        "视频显示其走下舷梯受中国官员欢迎"
+      ],
+      "how": [
+        "他此行将参加商业论坛并访问波中航运公司总部"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "波兰总理抵上海后立即发视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E6%8A%B5%E4%B8%8A%E6%B5%B7%E5%90%8E%E7%AB%8B%E5%8D%B3%E5%8F%91%E8%A7%86%E9%A2%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "业论坛并访问波中航运公司",
+      "keywords": [
+        "坛并访问波中航运公司",
+        "中国",
+        "上海"
+      ],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "波兰总理抵上海后立即发视频",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E6%8A%B5%E4%B8%8A%E6%B5%B7%E5%90%8E%E7%AB%8B%E5%8D%B3%E5%8F%91%E8%A7%86%E9%A2%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "24d05d079d30"
+  }
+}

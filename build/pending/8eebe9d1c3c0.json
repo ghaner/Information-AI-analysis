@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "8eebe9d1c3c0",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__9a9eba5bd241e60ee9c2de3738c389b622da8c79",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__9a9eba5bd241e60ee9c2de3738c389b622da8c79/",
+    "original_link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+    "title": "129. 特朗普为英伟达辩护、芯片行业趋稳，英伟达股价有望结束连续4日下跌 - Yahoo Finance",
+    "body": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabilizes ( finance.yahoo.com ) 12-08 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T22:59:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 16168276889026169876
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "129. 特朗普为英伟达辩护、芯片行业趋稳，英伟达股价有望结束连续4日下跌 - Yahoo Finance",
+      "when": "2026-12-08T22:59:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "129. 特朗普为英伟达辩护、芯片行业趋稳，英伟达股价有望结束连续4日下跌 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "129. 特朗普为英伟达",
+      "keywords": [
+        "Trump",
+        "defends",
+        "yahoo",
+        "streak",
+        "snap",
+        "特朗普",
+        "losing",
+        "stock",
+        "chip",
+        "poised",
+        "day",
+        "company",
+        "Nvidia",
+        "com",
+        "Finance",
+        "英伟达",
+        "sector",
+        "stabilizes",
+        "finance",
+        "Yahoo"
+      ],
+      "start_hint": "2026-12-08T22:59:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "129. 特朗普为英伟达辩护、芯片行业趋稳，英伟达股价有望结束连续4日下跌 - Yahoo Finance",
+        "happened_at": "2026-12-08T22:59:37+08:00",
+        "reported_at": "2026-12-08T22:59:37+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__9a9eba5bd241e60ee9c2de3738c389b622da8c79/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8eebe9d1c3c0"
+  }
+}

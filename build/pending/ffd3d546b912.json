@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ffd3d546b912",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%B9%BF%E5%B2%9B%E5%B8%82%E4%B8%80%E8%AF%8A%E6%89%80%E5%8F%91%E7%94%9F%E6%9E%AA%E5%87%BB%E4%BA%8B%E4%BB%B6%E8%87%B42%E6%AD%BB",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%B9%BF%E5%B2%9B%E5%B8%82%E4%B8%80%E8%AF%8A%E6%89%80%E5%8F%91%E7%94%9F%E6%9E%AA%E5%87%BB%E4%BA%8B%E4%BB%B6%E8%87%B42%E6%AD%BB",
+    "original_link": "",
+    "title": "日本广岛市一诊所发生枪击事件致2死",
+    "body": "当地时间12月9日，日本广岛市一家牙科诊所发生枪击事件，致2名成年男性死亡。现场发现疑似手枪，警方初步判断死者中一人涉嫌开枪，正以杀人事件展开调查。",
+    "image": "http://t14.baidu.com/it/u=1713525146,1038115815&fm=225&app=113&f=JPEG?w=381&h=508&s=B3886FA3D0C5C6ECF299B59E03001091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "926773",
+    "simhash": 9226495717114023960
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本广岛市一诊所发生枪击事件致2死",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本广岛市一诊所发生枪击事件致2死",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%B9%BF%E5%B2%9B%E5%B8%82%E4%B8%80%E8%AF%8A%E6%89%80%E5%8F%91%E7%94%9F%E6%9E%AA%E5%87%BB%E4%BA%8B%E4%BB%B6%E8%87%B42%E6%AD%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本广岛市一诊所发生枪击",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本广岛市一诊所发生枪击事件致2死",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%B9%BF%E5%B2%9B%E5%B8%82%E4%B8%80%E8%AF%8A%E6%89%80%E5%8F%91%E7%94%9F%E6%9E%AA%E5%87%BB%E4%BA%8B%E4%BB%B6%E8%87%B42%E6%AD%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ffd3d546b912"
+  }
+}

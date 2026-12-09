@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "d4a7294d24ef",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__953b10eb2f471398b07b5db57050c0d1cce25682",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__953b10eb2f471398b07b5db57050c0d1cce25682/",
+    "original_link": "https://www.forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand/",
+    "title": "85. 微软总裁称，虚构的 AI 语言“Neuralese”正成为日益严重的威胁 - Forbes",
+    "body": "Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says ( www.forbes.com ) 03:47 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T03:47:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 14254282817863384370
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "85. 微软总裁称，虚构的 AI 语言“Neuralese”正成为日益严重的威胁 - Forbes",
+      "when": "2026-12-09T03:47:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "Neuralese",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__953b10eb2f471398b07b5db57050c0d1cce25682/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "85. 微软总裁称，虚构的 AI 语言“Neuralese”正成为日益严重的威胁 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "85. 微软总裁称，虚构",
+      "keywords": [
+        "Says",
+        "Threat",
+        "forbes",
+        "Neuralese",
+        "微软",
+        "Forbes",
+        "Language",
+        "com",
+        "Increasing",
+        "Made",
+        "Microsoft",
+        "President",
+        "www",
+        "Becoming"
+      ],
+      "start_hint": "2026-12-09T03:47:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "85. 微软总裁称，虚构的 AI 语言“Neuralese”正成为日益严重的威胁 - Forbes",
+        "happened_at": "2026-12-09T03:47:46+08:00",
+        "reported_at": "2026-12-09T03:47:46+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__953b10eb2f471398b07b5db57050c0d1cce25682/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d4a7294d24ef"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e12b88e66f76",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%8F%91%E7%94%9F%E6%A0%A1%E8%BD%A6%E5%9D%A0%E5%B4%96%E4%BA%8B%E6%95%85%E8%87%B43%E6%AD%BB40%E4%BD%99%E4%BC%A4",
+    "link": "https://www.baidu.com/s?wd=%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%8F%91%E7%94%9F%E6%A0%A1%E8%BD%A6%E5%9D%A0%E5%B4%96%E4%BA%8B%E6%95%85%E8%87%B43%E6%AD%BB40%E4%BD%99%E4%BC%A4",
+    "original_link": "",
+    "title": "尼泊尔发生校车坠崖事故致3死40余伤",
+    "body": "12月9日，尼泊尔中部地区发生一起校车坠崖事故。据尼泊尔警方通报，事故造成3人死亡、40余人受伤。",
+    "image": "http://t13.baidu.com/it/u=1958200562,2026294209&fm=225&app=113&f=JPEG?w=720&h=1280&s=E1778F742F4A5C4D0076B4C90300E0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "2806626",
+    "simhash": 3872377233851422835
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "尼泊尔发生校车坠崖事故致3死40余伤",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "据尼泊尔警方通报，事故造成3人死亡、40余人受伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "尼泊尔发生校车坠崖事故致3死40余伤",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%8F%91%E7%94%9F%E6%A0%A1%E8%BD%A6%E5%9D%A0%E5%B4%96%E4%BA%8B%E6%95%85%E8%87%B43%E6%AD%BB40%E4%BD%99%E4%BC%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "尼泊尔发生校车坠崖事故致",
+      "keywords": [],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "尼泊尔发生校车坠崖事故致3死40余伤",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%8F%91%E7%94%9F%E6%A0%A1%E8%BD%A6%E5%9D%A0%E5%B4%96%E4%BA%8B%E6%95%85%E8%87%B43%E6%AD%BB40%E4%BD%99%E4%BC%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e12b88e66f76"
+  }
+}

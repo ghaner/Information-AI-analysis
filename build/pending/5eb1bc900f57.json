@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "5eb1bc900f57",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__c8122b9ae7f37c0bf191f74de3125df96d92eeaf",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__c8122b9ae7f37c0bf191f74de3125df96d92eeaf/",
+    "original_link": "https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmunds-victory/live-80174550",
+    "title": "1. 德国：乌尔里希·齐格蒙德胜选后，默茨面临质询 - DW.com",
+    "body": "Germany: Merz faces questions after Ulrich Siegmund's victory ( www.dw.com ) 16:05 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T16:05:38+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 16119564909287982830
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 德国：乌尔里希·齐格蒙德胜选后，默茨面临质询 - DW.com",
+      "when": "2026-12-09T16:05:38+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 德国：乌尔里希·齐格蒙德胜选后，默茨面临质询 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmunds-victory/live-80174550"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 德国：乌尔里希·齐",
+      "keywords": [
+        "Siegmund",
+        "德国",
+        "victory",
+        "Germany",
+        "com",
+        "questions",
+        "Ulrich",
+        "Merz",
+        "after",
+        "faces",
+        "www"
+      ],
+      "start_hint": "2026-12-09T16:05:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 德国：乌尔里希·齐格蒙德胜选后，默茨面临质询 - DW.com",
+        "happened_at": "2026-12-09T16:05:38+08:00",
+        "reported_at": "2026-12-09T16:05:38+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__c8122b9ae7f37c0bf191f74de3125df96d92eeaf/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5eb1bc900f57"
+  }
+}

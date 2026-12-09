@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "32ab11402f96",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__52d00fec7245f191fe60a6b6a5b471bd323b6231",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__52d00fec7245f191fe60a6b6a5b471bd323b6231/",
+    "original_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUEo?oc=5",
+    "title": "10. 参议院否决了拒绝特朗普与沙特阿拉伯核协议的决议 - PBS",
+    "body": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia ( news.google.com ) 08:29 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T08:29:17+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 8116958248422809468
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 参议院否决了拒绝特朗普与沙特阿拉伯核协议的决议 - PBS",
+      "when": "2026-12-09T08:29:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 参议院否决了拒绝特朗普与沙特阿拉伯核协议的决议 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUEo?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 参议院否决了拒绝",
+      "keywords": [
+        "nuclear",
+        "with",
+        "turns",
+        "news",
+        "Arabia",
+        "google",
+        "Trump",
+        "resolution",
+        "Saudi",
+        "reject",
+        "PBS",
+        "down",
+        "com",
+        "Senate",
+        "deal",
+        "特朗普"
+      ],
+      "start_hint": "2026-12-09T08:29:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 参议院否决了拒绝特朗普与沙特阿拉伯核协议的决议 - PBS",
+        "happened_at": "2026-12-09T08:29:17+08:00",
+        "reported_at": "2026-12-09T08:29:17+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__52d00fec7245f191fe60a6b6a5b471bd323b6231/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "32ab11402f96"
+  }
+}

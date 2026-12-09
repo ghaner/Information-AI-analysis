@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "72ee6f9b75d5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%A4%E7%94%B7%E5%AD%90%E4%B9%94%E8%A3%85%E5%BF%AB%E9%80%92%E5%91%98%E5%85%A5%E5%AE%A4%E6%8A%A2%E5%8A%AB",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%A4%E7%94%B7%E5%AD%90%E4%B9%94%E8%A3%85%E5%BF%AB%E9%80%92%E5%91%98%E5%85%A5%E5%AE%A4%E6%8A%A2%E5%8A%AB",
+    "original_link": "",
+    "title": "美国两男子乔装快递员入室抢劫",
+    "body": "12月8日，美国新泽西州两男子伪装成快递员持枪入室，将一名17岁男孩捆绑后抢走珠宝及小型保险箱。嫌疑人作案后逃离，随后被警方逮捕归案。",
+    "image": "http://t13.baidu.com/it/u=2912936511,2225771627&fm=225&app=113&f=JPEG?w=1080&h=1920&s=C180DA19066F5AAA6215D1410300E0B1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "3421548",
+    "simhash": 14642718600249597908
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国两男子乔装快递员入室抢劫",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美国两男子乔装快递员入室抢劫 12月8日，美国新泽西州两男子伪装成快递员持枪入室，将一名17岁男孩捆绑后抢走珠宝及小型保险箱"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国两男子乔装快递员入室抢劫",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%A4%E7%94%B7%E5%AD%90%E4%B9%94%E8%A3%85%E5%BF%AB%E9%80%92%E5%91%98%E5%85%A5%E5%AE%A4%E6%8A%A2%E5%8A%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国两男子乔装快递员入室",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国两男子乔装快递员入室抢劫",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%A4%E7%94%B7%E5%AD%90%E4%B9%94%E8%A3%85%E5%BF%AB%E9%80%92%E5%91%98%E5%85%A5%E5%AE%A4%E6%8A%A2%E5%8A%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "72ee6f9b75d5"
+  }
+}

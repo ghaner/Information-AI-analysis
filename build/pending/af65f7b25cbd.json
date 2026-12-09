@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "af65f7b25cbd",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2556804",
+    "link": "https://www.cls.cn/detail/2556804",
+    "original_link": "",
+    "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+    "body": "①中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应②工信部：要加快建设全球领先的信息基础设施体系③国内首个智驾险落地④中科飞测：科创半导体ETF华夏持股比例增至6%⑤东山精密：拟51亿元投建总部及光电集群项目。",
+    "image": "https://image.cls.cn/images/20261209/BpVK68lvBF_1000x800.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-09T19:48:31+08:00",
+    "hot_score": "",
+    "simhash": 15658930192936935684
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+      "when": "2026-12-09T07:00:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2556804"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "【早报】华尔街投行，唱多",
+      "keywords": [
+        "ETF",
+        "英伟达",
+        "中国"
+      ],
+      "start_hint": "2026-12-09T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+        "happened_at": "2026-12-09T07:00:00+08:00",
+        "reported_at": "2026-12-09T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2556804"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "af65f7b25cbd"
+  }
+}

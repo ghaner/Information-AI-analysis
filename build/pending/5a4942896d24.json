@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "5a4942896d24",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__3e42597f8f288c7ceb540b32700920843ae7deba",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__3e42597f8f288c7ceb540b32700920843ae7deba/",
+    "original_link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026",
+    "title": "140. 今日股市：股指期货预示科技股反弹——实时更新 - WSJ",
+    "body": "Stock Market Today: Stock Futures Point to Tech Rebound — Live Updates ( www.wsj.com ) 12-08 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T20:38:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 14837516028009038284
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "股指期货预示科技"
+      ],
+      "what": "140. 今日股市：股指期货预示科技股反弹——实时更新 - WSJ",
+      "when": "2026-12-08T20:38:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "140. 今日股市：股指期货预示科技股反弹——实时更新 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "股指期货预示科技",
+      "keywords": [
+        "Today",
+        "Tech",
+        "Updates",
+        "Stock",
+        "Futures",
+        "Point",
+        "Rebound",
+        "wsj",
+        "Live",
+        "com",
+        "Market",
+        "WSJ",
+        "www",
+        "股指期货预示科技"
+      ],
+      "start_hint": "2026-12-08T20:38:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "140. 今日股市：股指期货预示科技股反弹——实时更新 - WSJ",
+        "happened_at": "2026-12-08T20:38:00+08:00",
+        "reported_at": "2026-12-08T20:38:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__3e42597f8f288c7ceb540b32700920843ae7deba/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5a4942896d24"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "a8d0486b2977",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__222de020fe29042edb31b312e0137474fa861f09",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__222de020fe29042edb31b312e0137474fa861f09/",
+    "original_link": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+    "title": "2. 伊朗支持的胡塞武装袭击沙特首都一栋摩天大楼，一周内第二次遇袭 - AP News",
+    "body": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week ( apnews.com ) 18:38 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T18:38:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 15036350090488464522
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. 伊朗支持的胡塞武装袭击沙特首都一栋摩天大楼，一周内第二次遇袭 - AP News",
+      "when": "2026-12-09T18:38:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. 伊朗支持的胡塞武装袭击沙特首都一栋摩天大楼，一周内第二次遇袭 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. 伊朗支持的胡塞武装",
+      "keywords": [
+        "backed",
+        "Houthi",
+        "rebels",
+        "strike",
+        "second",
+        "Saudi",
+        "capital",
+        "News",
+        "hit",
+        "skyscraper",
+        "com",
+        "伊朗",
+        "week",
+        "Iran",
+        "less",
+        "apnews",
+        "than"
+      ],
+      "start_hint": "2026-12-09T18:38:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 伊朗支持的胡塞武装袭击沙特首都一栋摩天大楼，一周内第二次遇袭 - AP News",
+        "happened_at": "2026-12-09T18:38:00+08:00",
+        "reported_at": "2026-12-09T18:38:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__222de020fe29042edb31b312e0137474fa861f09/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a8d0486b2977"
+  }
+}

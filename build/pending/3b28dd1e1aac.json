@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "3b28dd1e1aac",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%A3%9E%E6%9C%BA%E8%BF%88%E5%90%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%95%86%E4%B8%9A%E5%8C%96",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%A3%9E%E6%9C%BA%E8%BF%88%E5%90%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%95%86%E4%B8%9A%E5%8C%96",
+    "original_link": "",
+    "title": "国产飞机迈向大规模商业化",
+    "body": "12月7日至8日，中国商飞在第十六届珠海航展上与多家客户签约，斩获250架国产商用飞机订单，并联合55家企业展示产业链成果，推动国产大飞机加速迈向规模化商业化。",
+    "image": "http://t7.baidu.com/it/u=1425430481,1284598923&fm=3035&app=3035&f=JPEG?w=700&h=398&s=AD3550947E5A3EC61E2EC4CB030070BD",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "754836",
+    "simhash": 16862749694233221044
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "国产飞机迈向大规模商业化",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国产飞机迈向大规模商业化",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%A3%9E%E6%9C%BA%E8%BF%88%E5%90%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%95%86%E4%B8%9A%E5%8C%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国产飞机迈向大规模商业化",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国产飞机迈向大规模商业化",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E9%A3%9E%E6%9C%BA%E8%BF%88%E5%90%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%95%86%E4%B8%9A%E5%8C%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b28dd1e1aac"
+  }
+}

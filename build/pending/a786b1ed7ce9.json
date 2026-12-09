@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "a786b1ed7ce9",
+    "source_id": "cls_1141",
+    "source_name": "财联社·每日投资预警",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2556849",
+    "link": "https://www.cls.cn/detail/2556849",
+    "original_link": "",
+    "title": "12月9日投资避雷针：8天4板人气股提示风险 公司不具备量子芯片的自主研发能力",
+    "body": "①乘联分会数据显示，11月全国乘用车市场零售172.5万辆，同比下降23.1%； ②8天4板华立股份公告，公司不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力； ③Anthropic官宣，即日起禁止所有用户使用Claude破解加密技术。",
+    "image": "https://image.cls.cn/images/20261209/x87t53J3yq_1000x667.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T08:23:50+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-09T19:48:31+08:00",
+    "hot_score": "",
+    "simhash": 16176524413489240506
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12月9日投资避雷针：8天4板人气股提示风险 公司不具备量子芯片的自主研发能力",
+      "when": "2026-12-09T08:23:50+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12月9日投资避雷针：8天4板人气股提示风险 公司不具备量子芯片的自主研发能力",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·每日投资预警",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2556849"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12月9日投资避雷针：8",
+      "keywords": [
+        "Claude",
+        "Anthropic"
+      ],
+      "start_hint": "2026-12-09T08:23:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12月9日投资避雷针：8天4板人气股提示风险 公司不具备量子芯片的自主研发能力",
+        "happened_at": "2026-12-09T08:23:50+08:00",
+        "reported_at": "2026-12-09T08:23:50+08:00",
+        "source": "https://www.cls.cn/detail/2556849"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a786b1ed7ce9"
+  }
+}

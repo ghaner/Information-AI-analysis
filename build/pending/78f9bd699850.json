@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "78f9bd699850",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__f6e5af0896323b5384d8ea409e75ab317f8d683a",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__f6e5af0896323b5384d8ea409e75ab317f8d683a/",
+    "original_link": "https://apnews.com/article/syria-assad-fall-anniversary-commemoration-damascus-5dec8c8f03dccd4695ca20cd56a00a42",
+    "title": "11. 欢庆人群纪念阿萨德倒台两周年，但叙利亚仍面临严峻的经济现实 - AP News",
+    "body": "Joyful crowds mark 2 years since Assad's fall, though Syria faces a stubborn economic reality ( apnews.com ) 00:12 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T00:12:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 1672388196790437282
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 欢庆人群纪念阿萨德倒台两周年，但叙利亚仍面临严峻的经济现实 - AP News",
+      "when": "2026-12-09T00:12:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 欢庆人群纪念阿萨德倒台两周年，但叙利亚仍面临严峻的经济现实 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/syria-assad-fall-anniversary-commemoration-damascus-5dec8c8f03dccd4695ca20cd56a00a42"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 欢庆人群纪念阿萨",
+      "keywords": [
+        "mark",
+        "Joyful",
+        "News",
+        "reality",
+        "com",
+        "years",
+        "crowds",
+        "Assad",
+        "since",
+        "apnews",
+        "though",
+        "economic",
+        "faces",
+        "fall",
+        "Syria",
+        "stubborn"
+      ],
+      "start_hint": "2026-12-09T00:12:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 欢庆人群纪念阿萨德倒台两周年，但叙利亚仍面临严峻的经济现实 - AP News",
+        "happened_at": "2026-12-09T00:12:01+08:00",
+        "reported_at": "2026-12-09T00:12:01+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__f6e5af0896323b5384d8ea409e75ab317f8d683a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "78f9bd699850"
+  }
+}

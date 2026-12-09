@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "5126c2d9be0d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__63e14b0a199c7f83edb8b140364602819fb63c9e",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__63e14b0a199c7f83edb8b140364602819fb63c9e/",
+    "original_link": "https://www.bbc.com/news/articles/cmx2xl14p1kpo",
+    "title": "7. 是什么引发了印度尼西亚巴布亚十多年来最致命的骚乱？ - BBC",
+    "body": "What led to Indonesian Papua's deadliest riots in more than a decade? ( www.bbc.com ) 15:50 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T15:50:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 14851858286388528594
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. 是什么引发了印度尼西亚巴布亚十多年来最致命的骚乱？ - BBC",
+      "when": "2026-12-09T15:50:31+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. 是什么引发了印度尼西亚巴布亚十多年来最致命的骚乱？ - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/cmx2xl14p1kpo"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. 是什么引发了印度尼",
+      "keywords": [
+        "deadliest",
+        "BBC",
+        "led",
+        "Papua",
+        "Indonesian",
+        "com",
+        "decade",
+        "印度",
+        "riots",
+        "more",
+        "What",
+        "bbc",
+        "www",
+        "than"
+      ],
+      "start_hint": "2026-12-09T15:50:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 是什么引发了印度尼西亚巴布亚十多年来最致命的骚乱？ - BBC",
+        "happened_at": "2026-12-09T15:50:31+08:00",
+        "reported_at": "2026-12-09T15:50:31+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__63e14b0a199c7f83edb8b140364602819fb63c9e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5126c2d9be0d"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "28ff112bf36a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__18b7a753bc95790f9212eb5dc245a5d55c70f5ca",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__18b7a753bc95790f9212eb5dc245a5d55c70f5ca/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+    "title": "13. 众议院委员会报告发现，CIA 淡化了有关“哈瓦那综合征”的医学研究结果 - The Guardian",
+    "body": "CIA downplayed Havana syndrome medical findings, House committee report finds ( www.theguardian.com ) 13:03 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T13:03:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 11197434796376633262
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "众议院委员会"
+      ],
+      "what": "13. 众议院委员会报告发现，CIA 淡化了有关“哈瓦那综合征”的医学研究结果 - The Guardian",
+      "when": "2026-12-09T13:03:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "哈瓦那综合征",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__18b7a753bc95790f9212eb5dc245a5d55c70f5ca/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 众议院委员会报告发现，CIA 淡化了有关“哈瓦那综合征”的医学研究结果 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "众议院委员会",
+      "keywords": [
+        "CIA",
+        "Guardian",
+        "众议院委员会",
+        "medical",
+        "The",
+        "committee",
+        "Havana",
+        "downplayed",
+        "com",
+        "finds",
+        "report",
+        "theguardian",
+        "findings",
+        "House",
+        "syndrome",
+        "www"
+      ],
+      "start_hint": "2026-12-09T13:03:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 众议院委员会报告发现，CIA 淡化了有关“哈瓦那综合征”的医学研究结果 - The Guardian",
+        "happened_at": "2026-12-09T13:03:00+08:00",
+        "reported_at": "2026-12-09T13:03:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__18b7a753bc95790f9212eb5dc245a5d55c70f5ca/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "28ff112bf36a"
+  }
+}

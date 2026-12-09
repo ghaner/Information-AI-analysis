@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "dc3f0a85e187",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__71ddd23f2738391fe2aba6a1f651c675497024b5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__71ddd23f2738391fe2aba6a1f651c675497024b5/",
+    "original_link": "https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/",
+    "title": "38. 福特因超过70万辆汽车因一氧化碳泄漏被召回而遭起诉 - CBS News",
+    "body": "Ford sued after more than 700,000 vehicles recalled over carbon monoxide leaks ( www.cbsnews.com ) 01:16 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T01:16:41+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 15339774803582338295
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. 福特因超过70万辆汽车因一氧化碳泄漏被召回而遭起诉 - CBS News",
+      "when": "2026-12-09T01:16:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "38. 福特因超过70万辆汽车因一氧化碳泄漏被召回而遭起诉 - CBS News Ford sued after more than 700,000 vehicles recalled over carbon monoxide leaks ( www.cbsnews.com ) 01:16 #CBS News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. 福特因超过70万辆汽车因一氧化碳泄漏被召回而遭起诉 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. 福特因超过70万",
+      "keywords": [
+        "sued",
+        "Ford",
+        "monoxide",
+        "carbon",
+        "News",
+        "over",
+        "com",
+        "vehicles",
+        "recalled",
+        "cbsnews",
+        "CBS",
+        "more",
+        "leaks",
+        "after",
+        "www",
+        "than"
+      ],
+      "start_hint": "2026-12-09T01:16:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. 福特因超过70万辆汽车因一氧化碳泄漏被召回而遭起诉 - CBS News",
+        "happened_at": "2026-12-09T01:16:41+08:00",
+        "reported_at": "2026-12-09T01:16:41+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__71ddd23f2738391fe2aba6a1f651c675497024b5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dc3f0a85e187"
+  }
+}

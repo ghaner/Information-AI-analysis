@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "87941d6ac8bb",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E9%9B%AA%E5%90%8E%E6%B8%B8%E6%95%85%E5%AE%AB%E5%92%8C%E6%B1%89%E6%9C%8D%E5%B0%8F%E5%A7%90%E5%A7%90%E5%90%88%E5%BD%B1",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E9%9B%AA%E5%90%8E%E6%B8%B8%E6%95%85%E5%AE%AB%E5%92%8C%E6%B1%89%E6%9C%8D%E5%B0%8F%E5%A7%90%E5%A7%90%E5%90%88%E5%BD%B1",
+    "original_link": "",
+    "title": "波兰总理雪后游故宫和汉服小姐姐合影",
+    "body": "",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/47438701ace9cd27bfbca8be2c4fb1ae",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "4371362",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "波兰总理雪后游故宫和汉服小姐姐合影",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "波兰总理雪后游故宫和汉服小姐姐合影",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E9%9B%AA%E5%90%8E%E6%B8%B8%E6%95%85%E5%AE%AB%E5%92%8C%E6%B1%89%E6%9C%8D%E5%B0%8F%E5%A7%90%E5%A7%90%E5%90%88%E5%BD%B1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "波兰总理雪后游故宫和汉服",
+      "keywords": [],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "波兰总理雪后游故宫和汉服小姐姐合影",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E9%9B%AA%E5%90%8E%E6%B8%B8%E6%95%85%E5%AE%AB%E5%92%8C%E6%B1%89%E6%9C%8D%E5%B0%8F%E5%A7%90%E5%A7%90%E5%90%88%E5%BD%B1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "87941d6ac8bb"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "article": {
+    "id": "9d43ed9bc865",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__071de6804945b135b5a5141a7acd661a811f96d3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__071de6804945b135b5a5141a7acd661a811f96d3/",
+    "original_link": "https://finance.yahoo.com/economy/policy/articles/trump-blames-fed-dead-housing-090639722.html",
+    "title": "3. 特朗普将“死气沉沉”的房地产市场归咎于美联储，并要求“大幅”降息；而他提名的美联储主席凯文·沃什预计将加息 - Yahoo Finance",
+    "body": "Trump Blames The Fed For A “Dead” Housing Market And Demands A “Giant” Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates ( finance.yahoo.com ) 17:06 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T17:06:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 10794956438516219190
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 特朗普将“死气沉沉”的房地产市场归咎于美联储，并要求“大幅”降息；而他提名的美联储主席凯文·沃什预计将加息 - Yahoo Finance",
+      "when": "2026-12-09T17:06:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "3. 特朗普将“死气沉沉”的房地产市场归咎于美联储，并要求“大幅”降息；而他提名的美联储主席凯文·沃什预计将加息 - Yahoo Finance Trump Blames The Fed For A “Dead” Housing Market And Demands A “Giant” Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates ( finance.yahoo.com ) 17:06 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 特朗普将“死气沉沉”的房地产市场归咎于美联储，并要求“大幅”降息；而他提名的美联储主席凯文·沃什预计将加息 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/economy/policy/articles/trump-blames-fed-dead-housing-090639722.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 特朗普将“死气沉沉",
+      "keywords": [
+        "Blames",
+        "Trump",
+        "Kevin",
+        "yahoo",
+        "Market",
+        "Fed",
+        "特朗普",
+        "Expected",
+        "Chair",
+        "Housing",
+        "Rate",
+        "美联储",
+        "Before",
+        "Raise",
+        "Demands",
+        "Rates",
+        "For",
+        "The",
+        "com",
+        "Finance",
+        "Own",
+        "Warsh",
+        "Dead",
+        "His",
+        "Giant",
+        "Cut",
+        "finance",
+        "Yahoo",
+        "And"
+      ],
+      "start_hint": "2026-12-09T17:06:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 特朗普将“死气沉沉”的房地产市场归咎于美联储，并要求“大幅”降息；而他提名的美联储主席凯文·沃什预计将加息 - Yahoo Finance",
+        "happened_at": "2026-12-09T17:06:39+08:00",
+        "reported_at": "2026-12-09T17:06:39+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__071de6804945b135b5a5141a7acd661a811f96d3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9d43ed9bc865"
+  }
+}

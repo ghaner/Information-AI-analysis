@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "f70a3a08cef5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__4b1fa81e2a8f1e00a90dcbcef84bcbad1349bf74",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__4b1fa81e2a8f1e00a90dcbcef84bcbad1349bf74/",
+    "original_link": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/",
+    "title": "58. 中俄在北京安全会谈中承诺加强战略协调 - Reuters",
+    "body": "China, Russia pledge closer strategic coordination at security talks in Beijing ( www.reuters.com ) 12-08 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T22:09:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 11737919451906592755
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "58. 中俄在北京安全会谈中承诺加强战略协调 - Reuters",
+      "when": "2026-12-08T22:09:03+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "58. 中俄在北京安全会谈中承诺加强战略协调 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "58. 中俄在北京安全会",
+      "keywords": [
+        "reuters",
+        "strategic",
+        "China",
+        "Reuters",
+        "closer",
+        "Russia",
+        "Beijing",
+        "com",
+        "talks",
+        "pledge",
+        "coordination",
+        "security",
+        "www",
+        "北京"
+      ],
+      "start_hint": "2026-12-08T22:09:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "58. 中俄在北京安全会谈中承诺加强战略协调 - Reuters",
+        "happened_at": "2026-12-08T22:09:03+08:00",
+        "reported_at": "2026-12-08T22:09:03+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__4b1fa81e2a8f1e00a90dcbcef84bcbad1349bf74/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f70a3a08cef5"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "b3d0587c2b0c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__828853223245dbb140bbe7b9cbfbed6c8cee6b98",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__828853223245dbb140bbe7b9cbfbed6c8cee6b98/",
+    "original_link": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen",
+    "title": "105. 英伟达与中国的秘密交易 - Axios",
+    "body": "Nvidia's secret deal with China ( www.axios.com ) 12-08 #Axios",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T23:13:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 16571323647582832522
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "105. 英伟达与中国的秘密交易 - Axios",
+      "when": "2026-12-08T23:13:18+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "105. 英伟达与中国的秘密交易 - Axios",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "105. 英伟达与中国的",
+      "keywords": [
+        "with",
+        "China",
+        "axios",
+        "Axios",
+        "Nvidia",
+        "com",
+        "deal",
+        "www",
+        "secret",
+        "英伟达",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T23:13:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "105. 英伟达与中国的秘密交易 - Axios",
+        "happened_at": "2026-12-08T23:13:18+08:00",
+        "reported_at": "2026-12-08T23:13:18+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__828853223245dbb140bbe7b9cbfbed6c8cee6b98/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b3d0587c2b0c"
+  }
+}

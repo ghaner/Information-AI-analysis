@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "1d9d86bd2fe9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__6afcf60abe11c107e1f82da4ce0acde5bc71b956",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__6afcf60abe11c107e1f82da4ce0acde5bc71b956/",
+    "original_link": "https://www.sdxcentral.com/news/nvidia-ceo-defends-mellanox-deal-denying-secret-onshoring-agreement-with-china/",
+    "title": "44. 英伟达CEO为Mellanox交易辩护，否认与中国达成“秘密”产业回流协议 - SDxCentral",
+    "body": "Nvidia CEO defends Mellanox deal, denying ‘secret’ onshoring agreement with China ( www.sdxcentral.com ) 12-08 #SDxCentral",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T23:00:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 16552245045178172944
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 英伟达CEO为Mellanox交易辩护，否认与中国达成“秘密”产业回流协议 - SDxCentral",
+      "when": "2026-12-08T23:00:06+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 英伟达CEO为Mellanox交易辩护，否认与中国达成“秘密”产业回流协议 - SDxCentral",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.sdxcentral.com/news/nvidia-ceo-defends-mellanox-deal-denying-secret-onshoring-agreement-with-china/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 英伟达CEO为M",
+      "keywords": [
+        "denying",
+        "with",
+        "China",
+        "sdxcentral",
+        "Nvidia",
+        "Mellanox",
+        "defends",
+        "CEO",
+        "com",
+        "SDxCentral",
+        "agreement",
+        "onshoring",
+        "deal",
+        "www",
+        "secret",
+        "英伟达",
+        "中国"
+      ],
+      "start_hint": "2026-12-08T23:00:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 英伟达CEO为Mellanox交易辩护，否认与中国达成“秘密”产业回流协议 - SDxCentral",
+        "happened_at": "2026-12-08T23:00:06+08:00",
+        "reported_at": "2026-12-08T23:00:06+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__6afcf60abe11c107e1f82da4ce0acde5bc71b956/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1d9d86bd2fe9"
+  }
+}

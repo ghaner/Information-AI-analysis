@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "f3f681fa11fe",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__630129774bfcdf94917a5752e6e056b7736b3f55",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__630129774bfcdf94917a5752e6e056b7736b3f55/",
+    "original_link": "https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1",
+    "title": "46. 埃马纽埃尔·马克龙启动欧洲最大规模核能复兴计划 - Financial Times",
+    "body": "Emmanuel Macron launches plan for Europe’s biggest nuclear revival ( www.ft.com ) 12-08 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T23:44:30+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 6036778038286769127
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 埃马纽埃尔·马克龙启动欧洲最大规模核能复兴计划 - Financial Times",
+      "when": "2026-12-08T23:44:30+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "46. 埃马纽埃尔·马克龙启动欧洲最大规模核能复兴计划 - Financial Times Emmanuel Macron launches plan for Europe’s biggest nuclear revival ( www.ft.com ) 12-08 #Financial Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 埃马纽埃尔·马克龙启动欧洲最大规模核能复兴计划 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 埃马纽埃尔·马克",
+      "keywords": [
+        "Macron",
+        "nuclear",
+        "Emmanuel",
+        "Times",
+        "revival",
+        "com",
+        "Financial",
+        "plan",
+        "for",
+        "biggest",
+        "launches",
+        "www",
+        "Europe",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-08T23:44:30+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 埃马纽埃尔·马克龙启动欧洲最大规模核能复兴计划 - Financial Times",
+        "happened_at": "2026-12-08T23:44:30+08:00",
+        "reported_at": "2026-12-08T23:44:30+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__630129774bfcdf94917a5752e6e056b7736b3f55/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f3f681fa11fe"
+  }
+}

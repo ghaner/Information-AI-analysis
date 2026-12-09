@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "b9dc169fb2ab",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__0269e93642854f43051c88374f17cdac11230676",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__0269e93642854f43051c88374f17cdac11230676/",
+    "original_link": "https://ktla.com/news/post-recalls-22-cereals-potential-choking-hazard/",
+    "title": "53. Post因潜在窒息危险召回大型杂货店销售的22款谷物食品 - KTLA",
+    "body": "Post recalls 22 cereals from major grocery stores over potential choking hazard ( ktla.com ) 12-08 #KTLA",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T23:40:22+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 704465727904178705
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "53. Post因潜在窒息危险召回大型杂货店销售的22款谷物食品 - KTLA",
+      "when": "2026-12-08T23:40:22+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "53. Post因潜在窒息危险召回大型杂货店销售的22款谷物食品 - KTLA Post recalls 22 cereals from major grocery stores over potential choking hazard ( ktla.com ) 12-08 #KTLA"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "53. Post因潜在窒息危险召回大型杂货店销售的22款谷物食品 - KTLA",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://ktla.com/news/post-recalls-22-cereals-potential-choking-hazard/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "53. Post因潜在窒",
+      "keywords": [
+        "ktla",
+        "hazard",
+        "choking",
+        "KTLA",
+        "major",
+        "cereals",
+        "grocery",
+        "over",
+        "potential",
+        "com",
+        "from",
+        "Post",
+        "recalls",
+        "stores"
+      ],
+      "start_hint": "2026-12-08T23:40:22+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "53. Post因潜在窒息危险召回大型杂货店销售的22款谷物食品 - KTLA",
+        "happened_at": "2026-12-08T23:40:22+08:00",
+        "reported_at": "2026-12-08T23:40:22+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__0269e93642854f43051c88374f17cdac11230676/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b9dc169fb2ab"
+  }
+}

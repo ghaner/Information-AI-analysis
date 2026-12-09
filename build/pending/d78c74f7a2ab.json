@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "d78c74f7a2ab",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__d1f68989706bfef6ce50b09ec0643dfb5e7ca293",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__d1f68989706bfef6ce50b09ec0643dfb5e7ca293/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/",
+    "title": "70. 民调显示，伊朗人对领导人和经济的看法日益悲观 - The Washington Post",
+    "body": "Iranians take increasingly dismal view of their leaders and economy, poll shows ( www.washingtonpost.com ) 12-08 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T21:48:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 14948698984748940512
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "70. 民调显示，伊朗人对领导人和经济的看法日益悲观 - The Washington Post",
+      "when": "2026-12-08T21:48:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "70. 民调显示，伊朗人对领导人和经济的看法日益悲观 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "70. 民调显示，伊朗人",
+      "keywords": [
+        "economy",
+        "take",
+        "view",
+        "poll",
+        "shows",
+        "Iranians",
+        "dismal",
+        "The",
+        "and",
+        "washingtonpost",
+        "伊朗",
+        "leaders",
+        "com",
+        "Washington",
+        "Post",
+        "their",
+        "increasingly",
+        "www"
+      ],
+      "start_hint": "2026-12-08T21:48:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 民调显示，伊朗人对领导人和经济的看法日益悲观 - The Washington Post",
+        "happened_at": "2026-12-08T21:48:12+08:00",
+        "reported_at": "2026-12-08T21:48:12+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__d1f68989706bfef6ce50b09ec0643dfb5e7ca293/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d78c74f7a2ab"
+  }
+}

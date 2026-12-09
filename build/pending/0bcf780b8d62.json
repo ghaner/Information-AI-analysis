@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0bcf780b8d62",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%93%B6%E6%B2%B3%E5%A4%AA%E7%A9%BA%E8%88%B1",
+    "link": "https://www.baidu.com/s?wd=%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%93%B6%E6%B2%B3%E5%A4%AA%E7%A9%BA%E8%88%B1",
+    "original_link": "",
+    "title": "银河通用发布新一代银河太空舱",
+    "body": "12月9日，银河通用在北京举行2026全球生态大会，发布新一代银河太空舱。该产品面向文商旅与零售场景，现已覆盖全国60座城市、超230个点位。",
+    "image": "http://t14.baidu.com/it/u=694860757,1427617503&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F743F0A4C4D005EB4C90300E0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "2179251",
+    "simhash": 16953256517681289208
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "银河通用发布新一代银河太空舱",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "银河通用发布新一代银河太空舱",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%93%B6%E6%B2%B3%E5%A4%AA%E7%A9%BA%E8%88%B1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "银河通用发布新一代银河太",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "银河通用发布新一代银河太空舱",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%93%B6%E6%B2%B3%E5%A4%AA%E7%A9%BA%E8%88%B1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0bcf780b8d62"
+  }
+}

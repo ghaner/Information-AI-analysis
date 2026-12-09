@@ -1,0 +1,133 @@
+{
+  "article": {
+    "id": "3f59023030cc",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f3d27e69ef4d488df9aa197c9b5cf38cda12514c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f3d27e69ef4d488df9aa197c9b5cf38cda12514c/",
+    "original_link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates",
+    "title": "54. 股市新闻，2026年12月8日：网络安全股上涨，道指收高逾300点，终结连续3日跌势；标普500指数和纳斯达克指数也收涨；美联储会议拉开帷幕 - MarketWatch",
+    "body": "Stock Market News, Dec. 8, 2026: Dow ends up over 300 points and snaps a 3-day slide as cybersecurity stocks climb; S&P 500 and Nasdaq also finish higher; Fed meeting kicks off ( www.marketwatch.com ) 05:06 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T05:06:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 14802791735636466597
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "54. 股市新闻，2026年12月8日：网络安全股上涨，道指收高逾300点，终结连续3日跌势；标普500指数和纳斯达克指数也收涨；美联储会议拉开帷幕 - MarketWatch",
+      "when": "2026-12-09T05:06:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "54. 股市新闻，2026年12月8日：网络安全股上涨，道指收高逾300点，终结连续3日跌势；标普500指数和纳斯达克指数也收涨；美联储会议拉开帷幕 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "54. 股市新闻，202",
+      "keywords": [
+        "marketwatch",
+        "snaps",
+        "News",
+        "kicks",
+        "meeting",
+        "Market",
+        "Fed",
+        "higher",
+        "over",
+        "美联储",
+        "www",
+        "day",
+        "Dec",
+        "points",
+        "climb",
+        "and",
+        "Nasdaq",
+        "com",
+        "MarketWatch",
+        "cybersecurity",
+        "finish",
+        "off",
+        "Dow",
+        "stocks",
+        "Stock",
+        "ends",
+        "slide",
+        "also"
+      ],
+      "start_hint": "2026-12-09T05:06:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "54. 股市新闻，2026年12月8日：网络安全股上涨，道指收高逾300点，终结连续3日跌势；标普500指数和纳斯达克指数也收涨；美联储会议拉开帷幕 - MarketWatch",
+        "happened_at": "2026-12-09T05:06:00+08:00",
+        "reported_at": "2026-12-09T05:06:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f3d27e69ef4d488df9aa197c9b5cf38cda12514c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3f59023030cc"
+  }
+}

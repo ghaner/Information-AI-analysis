@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "bc32605078fd",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f8bfbefa54423819cd89b0d86b4d9b7494dcbe79",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f8bfbefa54423819cd89b0d86b4d9b7494dcbe79/",
+    "original_link": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
+    "title": "10. 三星以创纪录的145亿美元收购美国数据中心冷却企业 - Financial Times",
+    "body": "Samsung takes over US data centre cooling group in record 14.5bn swoop ( www.ft.com ) 09:49 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T09:49:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 2445508474640145043
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 三星以创纪录的145亿美元收购美国数据中心冷却企业 - Financial Times",
+      "when": "2026-12-09T09:49:33+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 三星以创纪录的145亿美元收购美国数据中心冷却企业 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 三星以创纪录的1",
+      "keywords": [
+        "Samsung",
+        "Times",
+        "data",
+        "record",
+        "group",
+        "over",
+        "centre",
+        "takes",
+        "swoop",
+        "Financial",
+        "com",
+        "cooling",
+        "www",
+        "美国"
+      ],
+      "start_hint": "2026-12-09T09:49:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 三星以创纪录的145亿美元收购美国数据中心冷却企业 - Financial Times",
+        "happened_at": "2026-12-09T09:49:33+08:00",
+        "reported_at": "2026-12-09T09:49:33+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f8bfbefa54423819cd89b0d86b4d9b7494dcbe79/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bc32605078fd"
+  }
+}

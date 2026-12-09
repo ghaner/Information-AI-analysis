@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "e408dd09aeee",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__e00529b41a524d4b69ce665c9085fc0dede5b07f",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__e00529b41a524d4b69ce665c9085fc0dede5b07f/",
+    "original_link": "https://www.wral.com/news/ap/8aefb-britain-will-ban-children-under-16-from-social-media-platforms-from-may/",
+    "title": "66. 英国将从5月起禁止16岁以下人群使用社交媒体 - WRAL",
+    "body": "UK to ban social media for under 16s from May ( www.wral.com ) 12-08 #WRAL",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T21:37:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 5705568726702801816
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "66. 英国将从5月起禁止16岁以下人群使用社交媒体 - WRAL",
+      "when": "2026-12-08T21:37:21+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "66. 英国将从5月起禁止16岁以下人群使用社交媒体 - WRAL UK to ban social media for under 16s from May ( www.wral.com ) 12-08 #WRAL"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "66. 英国将从5月起禁止16岁以下人群使用社交媒体 - WRAL",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wral.com/news/ap/8aefb-britain-will-ban-children-under-16-from-social-media-platforms-from-may/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "66. 英国将从5月起禁",
+      "keywords": [
+        "May",
+        "under",
+        "social",
+        "com",
+        "for",
+        "ban",
+        "from",
+        "www",
+        "英国",
+        "media",
+        "wral",
+        "WRAL"
+      ],
+      "start_hint": "2026-12-08T21:37:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "66. 英国将从5月起禁止16岁以下人群使用社交媒体 - WRAL",
+        "happened_at": "2026-12-08T21:37:21+08:00",
+        "reported_at": "2026-12-08T21:37:21+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__e00529b41a524d4b69ce665c9085fc0dede5b07f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e408dd09aeee"
+  }
+}

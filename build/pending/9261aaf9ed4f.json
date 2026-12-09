@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "9261aaf9ed4f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__917c9aa9ff5fd727400470dcca3a07b00d3ca264",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__917c9aa9ff5fd727400470dcca3a07b00d3ca264/",
+    "original_link": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/",
+    "title": "26. 受科技股下跌拖累，亚洲股市走低，Nvidia走弱及对美联储的担忧构成压力 - Reuters",
+    "body": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh ( www.reuters.com ) 12:06 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T12:06:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 10333067005148716402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 受科技股下跌拖累，亚洲股市走低，Nvidia走弱及对美联储的担忧构成压力 - Reuters",
+      "when": "2026-12-09T12:06:29+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "26. 受科技股下跌拖累，亚洲股市走低，Nvidia走弱及对美联储的担忧构成压力 - Reuters Asian shares dip on tech losses as Nvidia, Fed jitters weigh ( www.reuters.com ) 12:06 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 受科技股下跌拖累，亚洲股市走低，Nvidia走弱及对美联储的担忧构成压力 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 受科技股下跌拖累",
+      "keywords": [
+        "dip",
+        "reuters",
+        "Reuters",
+        "Nvidia",
+        "weigh",
+        "Asian",
+        "com",
+        "美联储",
+        "www",
+        "jitters",
+        "Fed",
+        "losses",
+        "tech",
+        "shares"
+      ],
+      "start_hint": "2026-12-09T12:06:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 受科技股下跌拖累，亚洲股市走低，Nvidia走弱及对美联储的担忧构成压力 - Reuters",
+        "happened_at": "2026-12-09T12:06:29+08:00",
+        "reported_at": "2026-12-09T12:06:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__917c9aa9ff5fd727400470dcca3a07b00d3ca264/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9261aaf9ed4f"
+  }
+}

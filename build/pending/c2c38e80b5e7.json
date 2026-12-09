@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "c2c38e80b5e7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__164aeacf9a6d6e6aefdd022cf96656748c6f2952",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__164aeacf9a6d6e6aefdd022cf96656748c6f2952/",
+    "original_link": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/",
+    "title": "38. 阿富汗称，为报复空袭，袭击了巴基斯坦俾路支省的目标 - Reuters",
+    "body": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes ( www.reuters.com ) 05:43 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T05:43:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 5356890611770117691
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. 阿富汗称，为报复空袭，袭击了巴基斯坦俾路支省的目标 - Reuters",
+      "when": "2026-12-09T05:43:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. 阿富汗称，为报复空袭，袭击了巴基斯坦俾路支省的目标 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. 阿富汗称，为报复",
+      "keywords": [
+        "reuters",
+        "Reuters",
+        "says",
+        "retaliation",
+        "Pakistan",
+        "Balochistan",
+        "com",
+        "airstrikes",
+        "for",
+        "www",
+        "Afghanistan",
+        "struck",
+        "targets"
+      ],
+      "start_hint": "2026-12-09T05:43:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. 阿富汗称，为报复空袭，袭击了巴基斯坦俾路支省的目标 - Reuters",
+        "happened_at": "2026-12-09T05:43:23+08:00",
+        "reported_at": "2026-12-09T05:43:23+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__164aeacf9a6d6e6aefdd022cf96656748c6f2952/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c2c38e80b5e7"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c01246411a08",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%96%E7%95%8C%E9%98%B2%E5%8A%A1%E5%B1%95%E5%89%AF%E6%80%BB%E8%A3%81%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E9%98%B2%E5%8A%A1%E5%B1%95%E5%89%AF%E6%80%BB%E8%A3%81%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+    "original_link": "",
+    "title": "世界防务展副总裁点赞中国航展",
+    "body": "沙特世界防务展副总裁曼苏尔·阿尔布坦在中国航展盛赞展会成果，指出中国企业参展数增至270家，中国馆成该展第二大展馆，期待深化中沙产业对接。",
+    "image": "http://t7.baidu.com/it/u=3020751175,1751337266&fm=217&app=125&f=JPEG?w=640&h=360&s=F194799D00710B98663475900300F0A2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "1850708",
+    "simhash": 6963559002320556096
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "世界防务展副总裁点赞中国航展",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "世界防务展副总裁点赞中国航展",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E9%98%B2%E5%8A%A1%E5%B1%95%E5%89%AF%E6%80%BB%E8%A3%81%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "世界防务展副总裁点赞中国",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "世界防务展副总裁点赞中国航展",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E9%98%B2%E5%8A%A1%E5%B1%95%E5%89%AF%E6%80%BB%E8%A3%81%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c01246411a08"
+  }
+}

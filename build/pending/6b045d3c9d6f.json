@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "6b045d3c9d6f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E8%87%AA%E5%8A%A9%E7%BB%B4%E4%BF%AE%E9%85%8D%E4%BB%B6%E8%8C%83%E5%9B%B4%E6%89%A9%E5%A4%A7",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E8%87%AA%E5%8A%A9%E7%BB%B4%E4%BF%AE%E9%85%8D%E4%BB%B6%E8%8C%83%E5%9B%B4%E6%89%A9%E5%A4%A7",
+    "original_link": "",
+    "title": "苹果自助维修配件范围扩大",
+    "body": "当地时间12月8日，苹果更新自助维修商店，首增配件专区提供妙控系列电池，并纳入多款Mac与iPad机型。",
+    "image": "http://t8.baidu.com/it/u=3794784434,574959762&fm=217&app=125&f=JPEG?w=660&h=330&s=D680F60115D8986D2605448C0100A0C2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:48:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-09T19:48:32+08:00",
+    "hot_score": "2004155",
+    "simhash": 6652048008432662233
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "苹果自助维修配件范围扩大",
+      "when": "2026-12-09T19:48:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "苹果自助维修配件范围扩大",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E8%87%AA%E5%8A%A9%E7%BB%B4%E4%BF%AE%E9%85%8D%E4%BB%B6%E8%8C%83%E5%9B%B4%E6%89%A9%E5%A4%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "苹果自助维修配件范围扩大",
+      "keywords": [
+        "Mac",
+        "苹果",
+        "iPad"
+      ],
+      "start_hint": "2026-12-09T19:48:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "苹果自助维修配件范围扩大",
+        "happened_at": "2026-12-09T19:48:32+08:00",
+        "reported_at": "2026-12-09T19:48:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E8%87%AA%E5%8A%A9%E7%BB%B4%E4%BF%AE%E9%85%8D%E4%BB%B6%E8%8C%83%E5%9B%B4%E6%89%A9%E5%A4%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6b045d3c9d6f"
+  }
+}

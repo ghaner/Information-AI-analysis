@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "55e762f389b1",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__f3bcabc1d43c954f4b6f672cc03abcda6a52fcb8",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__f3bcabc1d43c954f4b6f672cc03abcda6a52fcb8/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html",
+    "title": "146. 埃隆·马斯克的 SpaceX 合并梦想破灭，特斯拉股价再度下跌 - Yahoo Finance",
+    "body": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart ( finance.yahoo.com ) 12-08 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T18:07:41+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 15368044085178166311
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "146. 埃隆·马斯克的 SpaceX 合并梦想破灭，特斯拉股价再度下跌 - Yahoo Finance",
+      "when": "2026-12-08T18:07:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "146. 埃隆·马斯克的 SpaceX 合并梦想破灭，特斯拉股价再度下跌 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "146. 埃隆·马斯克的",
+      "keywords": [
+        "SpaceX",
+        "slides",
+        "finance",
+        "stock",
+        "Elon",
+        "yahoo",
+        "com",
+        "Finance",
+        "特斯拉",
+        "merger",
+        "again",
+        "Tesla",
+        "apart",
+        "falls",
+        "dream",
+        "Yahoo",
+        "马斯克",
+        "Musk"
+      ],
+      "start_hint": "2026-12-08T18:07:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "146. 埃隆·马斯克的 SpaceX 合并梦想破灭，特斯拉股价再度下跌 - Yahoo Finance",
+        "happened_at": "2026-12-08T18:07:41+08:00",
+        "reported_at": "2026-12-08T18:07:41+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_08__f3bcabc1d43c954f4b6f672cc03abcda6a52fcb8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "55e762f389b1"
+  }
+}

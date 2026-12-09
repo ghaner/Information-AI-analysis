@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "48a834e654b7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__48683c2495849226aad30e6cc95daee86713e5b9",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__48683c2495849226aad30e6cc95daee86713e5b9/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/08/convicted-murderer-escapes-belgian-prison-after-swapping-clothes-with-daughter/",
+    "title": "62. 已定罪杀人犯与女儿互换衣服后逃离比利时监狱 - The Washington Post",
+    "body": "Convicted murderer escapes Belgian prison after swapping clothes with daughter ( www.washingtonpost.com ) 12-08 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-08T23:33:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-09T19:48:29+08:00",
+    "hot_score": "",
+    "simhash": 14594590257097949738
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "62. 已定罪杀人犯与女儿互换衣服后逃离比利时监狱 - The Washington Post",
+      "when": "2026-12-08T23:33:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "62. 已定罪杀人犯与女儿互换衣服后逃离比利时监狱 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/08/convicted-murderer-escapes-belgian-prison-after-swapping-clothes-with-daughter/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "62. 已定罪杀人犯与女",
+      "keywords": [
+        "with",
+        "Belgian",
+        "swapping",
+        "Convicted",
+        "escapes",
+        "The",
+        "washingtonpost",
+        "com",
+        "prison",
+        "Washington",
+        "Post",
+        "murderer",
+        "clothes",
+        "daughter",
+        "after",
+        "www"
+      ],
+      "start_hint": "2026-12-08T23:33:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "62. 已定罪杀人犯与女儿互换衣服后逃离比利时监狱 - The Washington Post",
+        "happened_at": "2026-12-08T23:33:45+08:00",
+        "reported_at": "2026-12-08T23:33:45+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_08__48683c2495849226aad30e6cc95daee86713e5b9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "48a834e654b7"
+  }
+}
