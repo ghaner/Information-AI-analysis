@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "bd8552dee37e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8D%E6%96%B0%E5%AE%9A%E4%BD%8D%E6%88%BF%E5%9C%B0%E4%BA%A7",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8D%E6%96%B0%E5%AE%9A%E4%BD%8D%E6%88%BF%E5%9C%B0%E4%BA%A7",
+    "original_link": "",
+    "title": "中央经济工作会议重新定位房地产",
+    "body": "12月9日至10日，中央经济工作会议在北京举行。会议重新定位房地产，将其从上一年度的“防风险”转为“推动经济转型发展”的重要举措，提出努力稳住房地产市场。专家分析，此变化基于产业发展现实考量，明年政策重点在于完善住房需求支持政策，并推动房地产发展新模式基础制度平稳落地，以促进市场回温。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/294158182ffddd3bf363ce5b9cc0dfa5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "3738187",
+    "simhash": 11842805035245175835
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中央经济工作会议重新定位房地产",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "会议重新定位房地产，将其从上一年度的“防风险”转为“推动经济转型发展”的重要举措，提出努力稳住房地产市场"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "推动经济转型发展",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8D%E6%96%B0%E5%AE%9A%E4%BD%8D%E6%88%BF%E5%9C%B0%E4%BA%A7"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中央经济工作会议重新定位房地产",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8D%E6%96%B0%E5%AE%9A%E4%BD%8D%E6%88%BF%E5%9C%B0%E4%BA%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中央经济工作会议重新定位",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中央经济工作会议重新定位房地产",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8D%E6%96%B0%E5%AE%9A%E4%BD%8D%E6%88%BF%E5%9C%B0%E4%BA%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bd8552dee37e"
+  }
+}

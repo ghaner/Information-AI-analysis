@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "e4d167efffe1",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__c94f4c96544b63be5702c9f20f1371a0c33f7fbc",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__c94f4c96544b63be5702c9f20f1371a0c33f7fbc/",
+    "original_link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+    "title": "108. 众议院投票决定禁止在美国销售中国汽车 - The New York Times",
+    "body": "House Votes to Ban Sales of Chinese Cars in the U.S. ( www.nytimes.com ) 05:22 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T05:22:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 15097428267799639074
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "108. 众议院投票决定禁止在美国销售中国汽车 - The New York Times",
+      "when": "2026-12-10T05:22:53+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "108. 众议院投票决定禁止在美国销售中国汽车 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "108. 众议院投票决定",
+      "keywords": [
+        "Times",
+        "Cars",
+        "com",
+        "Votes",
+        "The",
+        "Ban",
+        "Chinese",
+        "the",
+        "New",
+        "House",
+        "York",
+        "www",
+        "Sales",
+        "nytimes",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T05:22:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "108. 众议院投票决定禁止在美国销售中国汽车 - The New York Times",
+        "happened_at": "2026-12-10T05:22:53+08:00",
+        "reported_at": "2026-12-10T05:22:53+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__c94f4c96544b63be5702c9f20f1371a0c33f7fbc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e4d167efffe1"
+  }
+}

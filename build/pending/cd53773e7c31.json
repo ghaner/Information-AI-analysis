@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "cd53773e7c31",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%87%E6%9E%B6%E9%A3%9E%E6%9C%BA%E5%A4%A7%E7%94%9F%E6%84%8F%E6%90%85%E5%8A%A8%E4%B8%AD%E8%A5%BF%E9%83%A8",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%87%E6%9E%B6%E9%A3%9E%E6%9C%BA%E5%A4%A7%E7%94%9F%E6%84%8F%E6%90%85%E5%8A%A8%E4%B8%AD%E8%A5%BF%E9%83%A8",
+    "original_link": "",
+    "title": "万架飞机大生意搅动中西部",
+    "body": "12月7日，珠海航展首日国产大飞机C919签下210架订单。中国商飞预测，未来二十年中国需买9706架喷气客机。因航空渗透率仅约37%且干线拥挤，窄体机成刚需。C919热销正带动上海、西安等地的产业链，供应链向精细化、跨区域协同转变，中西部城市多点嵌入。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ada3b2dadcc1123577f7ff0273127997",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "2788246",
+    "simhash": 4042509273538901882
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "万架飞机大生意搅动中西部",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "中国",
+        "上海"
+      ],
+      "why": [
+        "因航空渗透率仅约37%且干线拥挤，窄体机成刚需"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "万架飞机大生意搅动中西部",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%87%E6%9E%B6%E9%A3%9E%E6%9C%BA%E5%A4%A7%E7%94%9F%E6%84%8F%E6%90%85%E5%8A%A8%E4%B8%AD%E8%A5%BF%E9%83%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "万架飞机大生意搅动中西部",
+      "keywords": [
+        "C919",
+        "中国",
+        "上海"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "万架飞机大生意搅动中西部",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%87%E6%9E%B6%E9%A3%9E%E6%9C%BA%E5%A4%A7%E7%94%9F%E6%84%8F%E6%90%85%E5%8A%A8%E4%B8%AD%E8%A5%BF%E9%83%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cd53773e7c31"
+  }
+}

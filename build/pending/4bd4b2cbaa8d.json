@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "4bd4b2cbaa8d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__fbe5c906039a6c2890f4cdb44d8512adf88ee050",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__fbe5c906039a6c2890f4cdb44d8512adf88ee050/",
+    "original_link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+    "title": "102. Nvidia提交延期的10-Q文件，披露与Megaspeed相关的“多起证券诉讼”，Jensen Huang的薪酬降至1美元 - Yahoo Finance",
+    "body": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to 1 ( finance.yahoo.com ) 06:05 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T06:05:05+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 10447616591017544768
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "102. Nvidia提交延期的10-Q文件，披露与Megaspeed相关的“多起证券诉讼”，Jensen Huang的薪酬降至1美元 - Yahoo Finance",
+      "when": "2026-12-10T06:05:05+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "多起证券诉讼",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__fbe5c906039a6c2890f4cdb44d8512adf88ee050/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "102. Nvidia提交延期的10-Q文件，披露与Megaspeed相关的“多起证券诉讼”，Jensen Huang的薪酬降至1美元 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "102. Nvidia提",
+      "keywords": [
+        "Jensen",
+        "revealing",
+        "Huang",
+        "Finance",
+        "yahoo",
+        "multiple",
+        "finance",
+        "Megaspeed",
+        "securities",
+        "Yahoo",
+        "lawsuits",
+        "related",
+        "falls",
+        "delayed",
+        "files",
+        "Nvidia",
+        "com",
+        "salary"
+      ],
+      "start_hint": "2026-12-10T06:05:05+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "102. Nvidia提交延期的10-Q文件，披露与Megaspeed相关的“多起证券诉讼”，Jensen Huang的薪酬降至1美元 - Yahoo Finance",
+        "happened_at": "2026-12-10T06:05:05+08:00",
+        "reported_at": "2026-12-10T06:05:05+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__fbe5c906039a6c2890f4cdb44d8512adf88ee050/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4bd4b2cbaa8d"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "341719c92c77",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__4d6bb2b905015a596fad6507a3708bfd63f9d62d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__4d6bb2b905015a596fad6507a3708bfd63f9d62d/",
+    "original_link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+    "title": "60. 美联社消息人士称，AI攻击波及至少17个州的失业系统，7个州关闭门户网站 - AP News",
+    "body": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says ( apnews.com ) 11:20 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T11:20:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 15268080789251837115
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. 美联社消息人士称，AI攻击波及至少17个州的失业系统，7个州关闭门户网站 - AP News",
+      "when": "2026-12-10T11:20:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 美联社消息人士称，AI攻击波及至少17个州的失业系统，7个州关闭门户网站 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. 美联社消息人士称",
+      "keywords": [
+        "News",
+        "systems",
+        "take",
+        "offline",
+        "hit",
+        "unemployment",
+        "source",
+        "says",
+        "apnews",
+        "least",
+        "com",
+        "attacks",
+        "portals",
+        "states"
+      ],
+      "start_hint": "2026-12-10T11:20:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 美联社消息人士称，AI攻击波及至少17个州的失业系统，7个州关闭门户网站 - AP News",
+        "happened_at": "2026-12-10T11:20:00+08:00",
+        "reported_at": "2026-12-10T11:20:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__4d6bb2b905015a596fad6507a3708bfd63f9d62d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "341719c92c77"
+  }
+}

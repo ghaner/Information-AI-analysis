@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "3dd72d65f7c0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__72dc7cf9dbf0577d858d2461ec67808a8e6d8e45",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__72dc7cf9dbf0577d858d2461ec67808a8e6d8e45/",
+    "original_link": "https://nypost.com/2026/12/10/world-news/crocodiles-found-at-property-suspected-of-being-used-by-ecuadorean-gang/",
+    "title": "12. 在厄瓜多尔一处据称属于帮派的地产上发现10条鳄鱼，据信曾被用来让受害者“消失” - New York Post",
+    "body": "10 crocodiles ‘used to make victims disappear’ found at alleged gang property in Ecuador ( nypost.com ) 17:28 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T17:28:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 6604229954114083850
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12. 在厄瓜多尔一处据称属于帮派的地产上发现10条鳄鱼，据信曾被用来让受害者“消失” - New York Post",
+      "when": "2026-12-10T17:28:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "12. 在厄瓜多尔一处据称属于帮派的地产上发现10条鳄鱼，据信曾被用来让受害者“消失” - New York Post 10 crocodiles ‘used to make victims disappear’ found at alleged gang property in Ecuador ( nypost.com ) 17:28 #New York Post"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. 在厄瓜多尔一处据称属于帮派的地产上发现10条鳄鱼，据信曾被用来让受害者“消失” - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/10/world-news/crocodiles-found-at-property-suspected-of-being-used-by-ecuadorean-gang/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12. 在厄瓜多尔一处据",
+      "keywords": [
+        "make",
+        "property",
+        "nypost",
+        "alleged",
+        "victims",
+        "found",
+        "Ecuador",
+        "gang",
+        "New",
+        "York",
+        "disappear",
+        "com",
+        "used",
+        "Post",
+        "crocodiles"
+      ],
+      "start_hint": "2026-12-10T17:28:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. 在厄瓜多尔一处据称属于帮派的地产上发现10条鳄鱼，据信曾被用来让受害者“消失” - New York Post",
+        "happened_at": "2026-12-10T17:28:00+08:00",
+        "reported_at": "2026-12-10T17:28:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__72dc7cf9dbf0577d858d2461ec67808a8e6d8e45/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3dd72d65f7c0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "fa9bd3105500",
+    "source_id": "buzzing_nature",
+    "source_name": "Nature 中文",
+    "tier": 1,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/nature/posts/2026/50/en_rss_2026_12_09__www-nature-com--articles-d41586-026-03460-x",
+    "link": "https://i.buzzing.cc/nature/posts/2026/50/en_rss_2026_12_09__www-nature-com--articles-d41586-026-03460-x/",
+    "original_link": "https://www.nature.com/articles/d41586-026-03460-x",
+    "title": "47. 为什么一些科学家离开实验室投身金融业",
+    "body": "Why some scientists leave the lab for finance ( www.nature.com ) 12-09",
+    "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03460-x/d41586-026-03460-x_54037254.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T08:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 11641659520823830482
+  },
+  "analysis": {
+    "background": "47. 为什么一些科学家离开实验室投身金融业 Why some scientists leave the lab for finance ( www.nature.com ) 12-09",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "47. 为什么一些科学家离开实验室投身金融业",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-09T08:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "47. 为什么一些科学家",
+      "keywords": [
+        "leave",
+        "com",
+        "lab",
+        "finance",
+        "the",
+        "scientists",
+        "nature",
+        "for"
+      ],
+      "start_hint": "2026-12-09T08:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "47. 为什么一些科学家离开实验室投身金融业",
+        "happened_at": "2026-12-09T08:00:00+08:00",
+        "reported_at": "2026-12-09T08:00:00+08:00",
+        "source": "https://i.buzzing.cc/nature/posts/2026/50/en_rss_2026_12_09__www-nature-com--articles-d41586-026-03460-x/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "fa9bd3105500"
+  }
+}

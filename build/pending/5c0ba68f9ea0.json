@@ -1,0 +1,131 @@
+{
+  "article": {
+    "id": "5c0ba68f9ea0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__d7db6a794b3f495342e4ff616e2bebd9f83acc31",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__d7db6a794b3f495342e4ff616e2bebd9f83acc31/",
+    "original_link": "https://meduza.io/en/feature/2026/12/09/russian-general-staff-chief-valery-gerasimov-says-his-troops-are-about-to-reach-the-ukrainian-city-of-zaporizhzhia-front-line-videos-tell-a-different-story",
+    "title": "43. 俄罗斯总参谋长瓦列里·格拉西莫夫称，俄军即将抵达乌克兰城市扎波罗热。前线视频却讲述了不同的情况。 - Meduza",
+    "body": "Russian General Staff chief Valery Gerasimov says his troops are about to reach the Ukrainian city of Zaporizhzhia. Front-line videos tell a different story. ( meduza.io ) 01:27 #Meduza",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T01:27:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 17333312005168370454
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "43. 俄罗斯总参谋长瓦列里·格拉西莫夫称，俄军即将抵达乌克兰城市扎波罗热。前线视频却讲述了不同的情况。 - Meduza",
+      "when": "2026-12-10T01:27:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "43. 俄罗斯总参谋长瓦列里·格拉西莫夫称，俄军即将抵达乌克兰城市扎波罗热"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "43. 俄罗斯总参谋长瓦列里·格拉西莫夫称，俄军即将抵达乌克兰城市扎波罗热。前线视频却讲述了不同的情况。 - Meduza",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://meduza.io/en/feature/2026/12/09/russian-general-staff-chief-valery-gerasimov-says-his-troops-are-about-to-reach-the-ukrainian-city-of-zaporizhzhia-front-line-videos-tell-a-different-story"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "43. 俄罗斯总参谋长瓦",
+      "keywords": [
+        "story",
+        "the",
+        "city",
+        "Russian",
+        "are",
+        "乌克兰",
+        "Front",
+        "Gerasimov",
+        "videos",
+        "tell",
+        "meduza",
+        "俄罗斯",
+        "chief",
+        "different",
+        "Valery",
+        "Zaporizhzhia",
+        "his",
+        "Meduza",
+        "Staff",
+        "says",
+        "troops",
+        "reach",
+        "about",
+        "Ukrainian",
+        "line",
+        "General"
+      ],
+      "start_hint": "2026-12-10T01:27:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "43. 俄罗斯总参谋长瓦列里·格拉西莫夫称，俄军即将抵达乌克兰城市扎波罗热。前线视频却讲述了不同的情况。 - Meduza",
+        "happened_at": "2026-12-10T01:27:00+08:00",
+        "reported_at": "2026-12-10T01:27:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__d7db6a794b3f495342e4ff616e2bebd9f83acc31/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5c0ba68f9ea0"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "0108a097a7a2",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%B2%81%E6%AF%94%E5%A5%A5%E6%89%BF%E8%AE%A4%E5%AF%B9%E6%99%AE%E4%BA%AC%E6%80%81%E5%BA%A6%E5%8F%91%E7%94%9F180%E5%BA%A6%E8%BD%AC%E5%BC%AF",
+    "link": "https://www.baidu.com/s?wd=%E9%B2%81%E6%AF%94%E5%A5%A5%E6%89%BF%E8%AE%A4%E5%AF%B9%E6%99%AE%E4%BA%AC%E6%80%81%E5%BA%A6%E5%8F%91%E7%94%9F180%E5%BA%A6%E8%BD%AC%E5%BC%AF",
+    "original_link": "",
+    "title": "鲁比奥承认对普京态度发生180度转弯",
+    "body": "当地时间周三，美国国务卿鲁比奥在新闻发布会上承认，担任特朗普高级官员后对普京态度发生180度大转弯。面对记者对其过往批评普京言论的提问，鲁比奥打断并辩称，其现任职责是执行总统的外交政策。此前在参议院期间，鲁比奥曾严厉批评普京，并在2016年总统初选时称特朗普为“骗子”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7d305ecdf524d9d578ec964941c1d1aa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "1854595",
+    "simhash": 10189771597184866313
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "鲁比奥承认对普京态度发生180度转弯",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "鲁比奥承认对普京态度发生180度转弯",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%B2%81%E6%AF%94%E5%A5%A5%E6%89%BF%E8%AE%A4%E5%AF%B9%E6%99%AE%E4%BA%AC%E6%80%81%E5%BA%A6%E5%8F%91%E7%94%9F180%E5%BA%A6%E8%BD%AC%E5%BC%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "鲁比奥承认对普京态度发生",
+      "keywords": [
+        "特朗普",
+        "普京",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "鲁比奥承认对普京态度发生180度转弯",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%B2%81%E6%AF%94%E5%A5%A5%E6%89%BF%E8%AE%A4%E5%AF%B9%E6%99%AE%E4%BA%AC%E6%80%81%E5%BA%A6%E5%8F%91%E7%94%9F180%E5%BA%A6%E8%BD%AC%E5%BC%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0108a097a7a2"
+  }
+}

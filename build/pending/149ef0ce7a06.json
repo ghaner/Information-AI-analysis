@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "149ef0ce7a06",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2558013",
+    "link": "https://www.cls.cn/detail/2558013",
+    "original_link": "",
+    "title": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
+    "body": "①上交所召开市场专家座谈会，将研究出台更多增量政策②深圳证监局联合多部门推动辖区上市公司稳市值稳预期③美股存储股表现强劲④我国将建立全国统一的数字人身份标识体系⑤工商银行、农业银行、中国人保定增获证监会同意注册批复。",
+    "image": "https://image.cls.cn/images/20261210/IVcW8t881f_1000x800.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-10T22:41:19+08:00",
+    "hot_score": "",
+    "simhash": 8034641782099159824
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "合多部门推动辖区上市公司",
+        "工商银行",
+        "农业银行"
+      ],
+      "what": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
+      "when": "2026-12-10T07:00:00+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年 ①上交所召开市场专家座谈会，将研究出台更多增量政策②深圳证监局联合多部门推动辖区上市公司稳市值稳预期③美股存储股表现强劲④我国将建立全国统一的数字人身份标识体系⑤工商银行、农业银行、中国人保定增获证监会同意注册批复"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2558013"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "合多部门推动辖区上市公司",
+      "keywords": [
+        "美联储",
+        "证监会",
+        "部门推动辖区上市公司",
+        "AIDC",
+        "农业银行",
+        "工商银行",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
+        "happened_at": "2026-12-10T07:00:00+08:00",
+        "reported_at": "2026-12-10T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2558013"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "149ef0ce7a06"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "87817194b459",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E9%9D%92%E5%B0%91%E5%B9%B4%E7%8A%AF%E7%BD%AA%E4%B9%8B%E5%9B%B0%EF%BC%9A%E5%AD%A9%E5%AD%90%E4%B8%BA%E4%BD%95%E5%A6%82%E6%AD%A4%E6%AE%8B%E5%BF%8D",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E9%9D%92%E5%B0%91%E5%B9%B4%E7%8A%AF%E7%BD%AA%E4%B9%8B%E5%9B%B0%EF%BC%9A%E5%AD%A9%E5%AD%90%E4%B8%BA%E4%BD%95%E5%A6%82%E6%AD%A4%E6%AE%8B%E5%BF%8D",
+    "original_link": "",
+    "title": "美青少年犯罪之困：孩子为何如此残忍",
+    "body": "近期，中国公民梁杰财在纽约地铁遇害，再次引发美国社会对未成年人严重暴力犯罪的探讨。此前，纽约曾发生多起类似案件。专家分析指出，贫困、长期暴露于暴力环境及对自身安全的恐惧，致使部分青少年成为施暴者。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a284595833087cfd1e9bc221baea62d2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "3589005",
+    "simhash": 13659265630147265429
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美青少年犯罪之困：孩子为何如此残忍",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美青少年犯罪之困：孩子为何如此残忍",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E9%9D%92%E5%B0%91%E5%B9%B4%E7%8A%AF%E7%BD%AA%E4%B9%8B%E5%9B%B0%EF%BC%9A%E5%AD%A9%E5%AD%90%E4%B8%BA%E4%BD%95%E5%A6%82%E6%AD%A4%E6%AE%8B%E5%BF%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美青少年犯罪之困：孩子为",
+      "keywords": [
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美青少年犯罪之困：孩子为何如此残忍",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E9%9D%92%E5%B0%91%E5%B9%B4%E7%8A%AF%E7%BD%AA%E4%B9%8B%E5%9B%B0%EF%BC%9A%E5%AD%A9%E5%AD%90%E4%B8%BA%E4%BD%95%E5%A6%82%E6%AD%A4%E6%AE%8B%E5%BF%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "87817194b459"
+  }
+}

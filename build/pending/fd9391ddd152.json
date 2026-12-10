@@ -1,0 +1,128 @@
+{
+  "article": {
+    "id": "fd9391ddd152",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__2da6a88d97b8d6442498d3893fd073cdd28ffc86",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__2da6a88d97b8d6442498d3893fd073cdd28ffc86/",
+    "original_link": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
+    "title": "73. 泽连斯基称，特朗普政府不希望乌克兰赢得战争，因为它担心俄罗斯战败后会发生什么 - Meduza",
+    "body": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost ( meduza.io ) 12-09 #Meduza",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T21:14:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 11629559283091383582
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "特朗普政府"
+      ],
+      "what": "73. 泽连斯基称，特朗普政府不希望乌克兰赢得战争，因为它担心俄罗斯战败后会发生什么 - Meduza",
+      "when": "2026-12-09T21:14:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "73. 泽连斯基称，特朗普政府不希望乌克兰赢得战争，因为它担心俄罗斯战败后会发生什么 - Meduza Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost ( meduza.io ) 12-09 #Meduza"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 泽连斯基称，特朗普政府不希望乌克兰赢得战争，因为它担心俄罗斯战败后会发生什么 - Meduza",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普政府",
+      "keywords": [
+        "want",
+        "特朗普",
+        "war",
+        "because",
+        "administration",
+        "would",
+        "Ukraine",
+        "the",
+        "乌克兰",
+        "lost",
+        "Russia",
+        "meduza",
+        "fears",
+        "俄罗斯",
+        "doesn",
+        "Trump",
+        "win",
+        "Zelensky",
+        "what",
+        "Meduza",
+        "says",
+        "特朗普政府",
+        "happen"
+      ],
+      "start_hint": "2026-12-09T21:14:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 泽连斯基称，特朗普政府不希望乌克兰赢得战争，因为它担心俄罗斯战败后会发生什么 - Meduza",
+        "happened_at": "2026-12-09T21:14:00+08:00",
+        "reported_at": "2026-12-09T21:14:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__2da6a88d97b8d6442498d3893fd073cdd28ffc86/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fd9391ddd152"
+  }
+}

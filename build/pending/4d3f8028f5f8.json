@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "4d3f8028f5f8",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_10__www-sciencealert-com---232941",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_10__www-sciencealert-com---232941/",
+    "original_link": "https://www.sciencealert.com/huge-discovery-could-be-the-first-moons-ever-seen-outside-our-solar-system",
+    "title": "6. 重大发现：可能是首次观测到太阳系外的卫星",
+    "body": "Huge Discovery Could Be The First Moons Ever Seen Outside Our Solar System ( www.sciencealert.com ) 11:06",
+    "image": "https://www.sciencealert.com/images/2026/12/exomoon-planet.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T11:06:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 14088749049737711338
+  },
+  "analysis": {
+    "background": "6. 重大发现：可能是首次观测到太阳系外的卫星 Huge Discovery Could Be The First Moons Ever Seen Outside Our Solar System ( www.sciencealert.com ) 11:06",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "6. 重大发现：可能是首次观测到太阳系外的卫星",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-10T11:06:02+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "6. 重大发现：可能是首",
+      "keywords": [
+        "com",
+        "Could",
+        "Seen",
+        "sciencealert",
+        "The",
+        "Solar",
+        "Our",
+        "Ever"
+      ],
+      "start_hint": "2026-12-10T11:06:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 重大发现：可能是首次观测到太阳系外的卫星",
+        "happened_at": "2026-12-10T11:06:02+08:00",
+        "reported_at": "2026-12-10T11:06:02+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_10__www-sciencealert-com---232941/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "4d3f8028f5f8"
+  }
+}

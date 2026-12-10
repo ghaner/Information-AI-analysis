@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "dee0369c34bc",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__27f308c5fd981a97ce5246d9d025e81d2f414040",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__27f308c5fd981a97ce5246d9d025e81d2f414040/",
+    "original_link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+    "title": "161. 众议院情报委员会主席克劳福德将就中国间谍活动风险向黄仁勋施压 - CNBC",
+    "body": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks ( www.cnbc.com ) 12-09 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T22:37:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 15420949191925646224
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "众议院情报委员会"
+      ],
+      "what": "161. 众议院情报委员会主席克劳福德将就中国间谍活动风险向黄仁勋施压 - CNBC",
+      "when": "2026-12-09T22:37:50+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "161. 众议院情报委员会主席克劳福德将就中国间谍活动风险向黄仁勋施压 - CNBC House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks ( www.cnbc.com ) 12-09 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "161. 众议院情报委员会主席克劳福德将就中国间谍活动风险向黄仁勋施压 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "众议院情报委员会",
+      "keywords": [
+        "Crawford",
+        "Jensen",
+        "Huang",
+        "risks",
+        "Chair",
+        "espionage",
+        "众议院情报委员会",
+        "CNBC",
+        "cnbc",
+        "Chinese",
+        "press",
+        "House",
+        "www",
+        "com",
+        "Intel",
+        "中国"
+      ],
+      "start_hint": "2026-12-09T22:37:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "161. 众议院情报委员会主席克劳福德将就中国间谍活动风险向黄仁勋施压 - CNBC",
+        "happened_at": "2026-12-09T22:37:50+08:00",
+        "reported_at": "2026-12-09T22:37:50+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__27f308c5fd981a97ce5246d9d025e81d2f414040/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dee0369c34bc"
+  }
+}

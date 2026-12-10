@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "4e9db02ee9e0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__3957933a6b66b4ef5a6a8aacbb7bb075c553a6a3",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__3957933a6b66b4ef5a6a8aacbb7bb075c553a6a3/",
+    "original_link": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
+    "title": "87. 7岁女孩因在绍斯波特袭击事件中的英勇表现获英国最高平民荣誉 - The New York Times",
+    "body": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack ( www.nytimes.com ) 12-09 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T18:14:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 7177808337029488746
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "87. 7岁女孩因在绍斯波特袭击事件中的英勇表现获英国最高平民荣誉 - The New York Times",
+      "when": "2026-12-09T18:14:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "87. 7岁女孩因在绍斯波特袭击事件中的英勇表现获英国最高平民荣誉 - The New York Times Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack ( www.nytimes.com ) 12-09 #The New York Times"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "87. 7岁女孩因在绍斯波特袭击事件中的英勇表现获英国最高平民荣誉 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "87. 7岁女孩因在绍斯",
+      "keywords": [
+        "Times",
+        "Receives",
+        "Southport",
+        "Honor",
+        "com",
+        "Girl",
+        "Attack",
+        "Bravery",
+        "The",
+        "New",
+        "York",
+        "Top",
+        "Civilian",
+        "www",
+        "nytimes",
+        "英国",
+        "for"
+      ],
+      "start_hint": "2026-12-09T18:14:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "87. 7岁女孩因在绍斯波特袭击事件中的英勇表现获英国最高平民荣誉 - The New York Times",
+        "happened_at": "2026-12-09T18:14:00+08:00",
+        "reported_at": "2026-12-09T18:14:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__3957933a6b66b4ef5a6a8aacbb7bb075c553a6a3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4e9db02ee9e0"
+  }
+}

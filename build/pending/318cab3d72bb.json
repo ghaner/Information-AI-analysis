@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "318cab3d72bb",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B6%E8%8C%B6%E6%80%8E%E4%B9%88%E7%AA%81%E7%84%B6%E9%83%BD%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B6%E8%8C%B6%E6%80%8E%E4%B9%88%E7%AA%81%E7%84%B6%E9%83%BD%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80%E4%BA%86",
+    "original_link": "",
+    "title": "奶茶怎么突然都买一送一了",
+    "body": "12月以来，古茗、茶百道等头部茶饮品牌扎堆推出“买一送一”活动，古茗小程序一度超500万人排队。此前茶饮赛道竞争加剧且门店存量下降，为提升单店销量、将流量引至私域并锁定复购，各品牌将买赠常态化。此举虽拉动销售，但给门店带来较大即时压力，并因排队过久引发消费者吐槽。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6c3b8918a85cafc876e5cd23a8bc07b6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "610405",
+    "simhash": 160062875693556620
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "奶茶怎么突然都买一送一了",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此举虽拉动销售，但给门店带来较大即时压力，并因排队过久引发消费者吐槽"
+      ],
+      "how": [
+        "此前茶饮赛道竞争加剧且门店存量下降，为提升单店销量、将流量引至私域并锁定复购，各品牌将买赠常态化"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "奶茶怎么突然都买一送一了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B6%E8%8C%B6%E6%80%8E%E4%B9%88%E7%AA%81%E7%84%B6%E9%83%BD%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "奶茶怎么突然都买一送一了",
+      "keywords": [],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "奶茶怎么突然都买一送一了",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B6%E8%8C%B6%E6%80%8E%E4%B9%88%E7%AA%81%E7%84%B6%E9%83%BD%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "318cab3d72bb"
+  }
+}

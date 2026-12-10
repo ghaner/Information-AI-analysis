@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d16bacdbfbb7",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B0%8F%E7%B1%B318%E8%B5%B7%E5%94%AE%E4%BB%B75499%E5%85%83",
+    "link": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B318%E8%B5%B7%E5%94%AE%E4%BB%B75499%E5%85%83",
+    "original_link": "",
+    "title": "小米18起售价5499元",
+    "body": "12月10日晚，小米18标准版正式发布，售价5499元起。外观方面，小米18延续小尺寸直屏设计，正面配备6.4英寸超级像素屏，四边等宽，边框仅0.99mm，搭配大R角设计，提供碎冰紫、黑色和白色三款配色。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1c3f9872e1be59efe1abcc6f79452485",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "4369669",
+    "simhash": 99360705599529986
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "小米18起售价5499元",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "小米18起售价5499元",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B318%E8%B5%B7%E5%94%AE%E4%BB%B75499%E5%85%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "小米18起售价5499元",
+      "keywords": [
+        "小米"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "小米18起售价5499元",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B318%E8%B5%B7%E5%94%AE%E4%BB%B75499%E5%85%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d16bacdbfbb7"
+  }
+}

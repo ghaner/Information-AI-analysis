@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "305d56873055",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e3da2e81f0b37d7d46980965cc37d81747374ed7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e3da2e81f0b37d7d46980965cc37d81747374ed7/",
+    "original_link": "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/",
+    "title": "164. 特朗普在美联储12月会议前呼吁降息，市场预计将加息 - USA Today",
+    "body": "Rate hike expected as Trump calls for cut ahead of December Fed meeting ( www.usatoday.com ) 00:19 #USA Today",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T00:19:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 414567716134460234
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "164. 特朗普在美联储12月会议前呼吁降息，市场预计将加息 - USA Today",
+      "when": "2026-12-10T00:19:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "164. 特朗普在美联储12月会议前呼吁降息，市场预计将加息 - USA Today Rate hike expected as Trump calls for cut ahead of December Fed meeting ( www.usatoday.com ) 00:19 #USA Today"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "164. 特朗普在美联储12月会议前呼吁降息，市场预计将加息 - USA Today",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "164. 特朗普在美联储",
+      "keywords": [
+        "美联储",
+        "Rate",
+        "Trump",
+        "特朗普",
+        "com",
+        "calls",
+        "December",
+        "usatoday",
+        "meeting",
+        "cut",
+        "Today",
+        "ahead",
+        "hike",
+        "expected",
+        "Fed",
+        "www",
+        "USA",
+        "for"
+      ],
+      "start_hint": "2026-12-10T00:19:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "164. 特朗普在美联储12月会议前呼吁降息，市场预计将加息 - USA Today",
+        "happened_at": "2026-12-10T00:19:00+08:00",
+        "reported_at": "2026-12-10T00:19:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__e3da2e81f0b37d7d46980965cc37d81747374ed7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "305d56873055"
+  }
+}

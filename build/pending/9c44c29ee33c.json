@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "9c44c29ee33c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cc8ad7b345ba8450ac254b2079b76462be63032f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cc8ad7b345ba8450ac254b2079b76462be63032f/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/us-ban-on-chinese-cars-heads-toward-pivotal-vote-in-congress",
+    "title": "5. 众议院通过禁令，禁止中国汽车，以保护美国汽车产业 - Bloomberg.com",
+    "body": "House Passes Ban on Chinese Cars in Move to Shield US Industry ( www.bloomberg.com ) 05:34 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T05:34:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 8476164471206074018
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 众议院通过禁令，禁止中国汽车，以保护美国汽车产业 - Bloomberg.com",
+      "when": "2026-12-10T05:34:29+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "5. 众议院通过禁令，禁止中国汽车，以保护美国汽车产业 - Bloomberg.com House Passes Ban on Chinese Cars in Move to Shield US Industry ( www.bloomberg.com ) 05:34 #Bloomberg.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 众议院通过禁令，禁止中国汽车，以保护美国汽车产业 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-09/us-ban-on-chinese-cars-heads-toward-pivotal-vote-in-congress"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 众议院通过禁令，禁",
+      "keywords": [
+        "Cars",
+        "Move",
+        "bloomberg",
+        "Ban",
+        "Passes",
+        "Chinese",
+        "Industry",
+        "House",
+        "www",
+        "com",
+        "Shield",
+        "Bloomberg",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T05:34:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 众议院通过禁令，禁止中国汽车，以保护美国汽车产业 - Bloomberg.com",
+        "happened_at": "2026-12-10T05:34:29+08:00",
+        "reported_at": "2026-12-10T05:34:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cc8ad7b345ba8450ac254b2079b76462be63032f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9c44c29ee33c"
+  }
+}

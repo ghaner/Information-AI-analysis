@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "3c14e06e2783",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__37ba0dd8b9d20f5c74de747f560e6e187a7d7c6d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__37ba0dd8b9d20f5c74de747f560e6e187a7d7c6d/",
+    "original_link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk",
+    "title": "53. Nvidia将黄仁勋薪酬削减至1美元，并警告存在“重大”处罚风险 - Al Jazeera",
+    "body": "Nvidia cuts Jensen Huang’s pay to 1, warns of ‘material’ penalties risk ( www.aljazeera.com ) 13:26 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T13:26:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 3866722065046557579
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "53. Nvidia将黄仁勋薪酬削减至1美元，并警告存在“重大”处罚风险 - Al Jazeera",
+      "when": "2026-12-10T13:26:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "53. Nvidia将黄仁勋薪酬削减至1美元，并警告存在“重大”处罚风险 - Al Jazeera Nvidia cuts Jensen Huang’s pay to 1, warns of ‘material’ penalties risk ( www.aljazeera.com ) 13:26 #Al Jazeera"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "53. Nvidia将黄仁勋薪酬削减至1美元，并警告存在“重大”处罚风险 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "53. Nvidia将黄",
+      "keywords": [
+        "Jensen",
+        "Huang",
+        "com",
+        "warns",
+        "risk",
+        "penalties",
+        "pay",
+        "aljazeera",
+        "material",
+        "Nvidia",
+        "www",
+        "Jazeera",
+        "cuts"
+      ],
+      "start_hint": "2026-12-10T13:26:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "53. Nvidia将黄仁勋薪酬削减至1美元，并警告存在“重大”处罚风险 - Al Jazeera",
+        "happened_at": "2026-12-10T13:26:15+08:00",
+        "reported_at": "2026-12-10T13:26:15+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__37ba0dd8b9d20f5c74de747f560e6e187a7d7c6d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3c14e06e2783"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c429f782cc51",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E8%BF%99%E7%8E%A9%E6%84%8F%E5%84%BF%E6%94%BE%E5%87%BA%E6%9D%A5%E6%98%AF%E5%AF%B9%E4%BB%98%E8%B0%81%E7%9A%84%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E8%BF%99%E7%8E%A9%E6%84%8F%E5%84%BF%E6%94%BE%E5%87%BA%E6%9D%A5%E6%98%AF%E5%AF%B9%E4%BB%98%E8%B0%81%E7%9A%84%E2%80%9D",
+    "original_link": "",
+    "title": "“这玩意儿放出来是对付谁的”",
+    "body": "2026年珠海航展期间，现场展出具备侦察、打击与保障能力的机器狼群。该机器狼能钻街巷、爬废墟，可分组队进入失守阵地执行火力打击，且“狼窝”还能变“蜂巢”塞入无人机进行多域组网。其出色的作战能力引发了对其实际用途的关注。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1ab03faac001945f725e0adf34922b35",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "5422487",
+    "simhash": 7508011531448398104
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“这玩意儿放出来是对付谁的”",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "这玩意儿放出来是对付谁的",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E8%BF%99%E7%8E%A9%E6%84%8F%E5%84%BF%E6%94%BE%E5%87%BA%E6%9D%A5%E6%98%AF%E5%AF%B9%E4%BB%98%E8%B0%81%E7%9A%84%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“这玩意儿放出来是对付谁的”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E8%BF%99%E7%8E%A9%E6%84%8F%E5%84%BF%E6%94%BE%E5%87%BA%E6%9D%A5%E6%98%AF%E5%AF%B9%E4%BB%98%E8%B0%81%E7%9A%84%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“这玩意儿放出来是对付谁",
+      "keywords": [],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“这玩意儿放出来是对付谁的”",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E8%BF%99%E7%8E%A9%E6%84%8F%E5%84%BF%E6%94%BE%E5%87%BA%E6%9D%A5%E6%98%AF%E5%AF%B9%E4%BB%98%E8%B0%81%E7%9A%84%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c429f782cc51"
+  }
+}

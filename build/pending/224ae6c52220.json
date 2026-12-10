@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "224ae6c52220",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_10__www-sciencealert-com---232473",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_10__www-sciencealert-com---232473/",
+    "original_link": "https://www.sciencealert.com/dogs-have-5-personality-types-regardless-of-breed-study-finds-which-is-yours",
+    "title": "2. 研究发现，狗狗有5种性格类型，与品种无关。你的狗狗属于哪一种？",
+    "body": "Dogs Have 5 Personality Types Regardless of Breed, Study Finds. Which Is Yours? ( www.sciencealert.com ) 21:00",
+    "image": "https://www.sciencealert.com/images/2026/12/GettyImages-581715741-2560x1440-1.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T21:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 14953462203312203704
+  },
+  "analysis": {
+    "background": "2. 研究发现，狗狗有5种性格类型，与品种无关。你的狗狗属于哪一种？ Dogs Have 5 Personality Types Regardless of Breed, Study Finds. Which Is Yours? ( www.sciencealert.com ) 21:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "2. 研究发现，狗狗有5种性格类型，与品种无关。你的狗狗属于哪一种？",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-10T21:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "2. 研究发现，狗狗有5",
+      "keywords": [
+        "Breed",
+        "Finds",
+        "Types",
+        "Study",
+        "Which",
+        "Dogs",
+        "Have",
+        "Personality"
+      ],
+      "start_hint": "2026-12-10T21:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 研究发现，狗狗有5种性格类型，与品种无关。你的狗狗属于哪一种？",
+        "happened_at": "2026-12-10T21:00:00+08:00",
+        "reported_at": "2026-12-10T21:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_10__www-sciencealert-com---232473/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "224ae6c52220"
+  }
+}

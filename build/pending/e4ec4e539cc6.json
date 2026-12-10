@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "e4ec4e539cc6",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%A2%AB%E8%A6%81%E6%B1%82%E8%85%BE%E5%87%BA%E8%AE%AE%E4%BC%9A%E5%8A%9E%E5%85%AC%E5%AE%A4",
+    "link": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%A2%AB%E8%A6%81%E6%B1%82%E8%85%BE%E5%87%BA%E8%AE%AE%E4%BC%9A%E5%8A%9E%E5%85%AC%E5%AE%A4",
+    "original_link": "",
+    "title": "内塔尼亚胡被要求腾出议会办公室",
+    "body": "当地时间9日晚，以色列第13频道披露议会已通知内塔尼亚胡于10日上午腾出办公室。办公室搬迁通知传出之际，内塔尼亚胡的执政地位正面临严峻挑战。此前，艾森科特领导的正直党已与多党达成联合执政协议。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7ea3574640676aac5a0495009322116a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "4372122",
+    "simhash": 1000313878748830675
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "内塔尼亚胡被要求腾出议会办公室",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "内塔尼亚胡被要求腾出议会办公室",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%A2%AB%E8%A6%81%E6%B1%82%E8%85%BE%E5%87%BA%E8%AE%AE%E4%BC%9A%E5%8A%9E%E5%85%AC%E5%AE%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "内塔尼亚胡被要求腾出议会",
+      "keywords": [
+        "以色列"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "内塔尼亚胡被要求腾出议会办公室",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%A2%AB%E8%A6%81%E6%B1%82%E8%85%BE%E5%87%BA%E8%AE%AE%E4%BC%9A%E5%8A%9E%E5%85%AC%E5%AE%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e4ec4e539cc6"
+  }
+}

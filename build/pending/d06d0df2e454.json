@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d06d0df2e454",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__2ccfd433b472d1d7f394ec3997076cb857eb8e55",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__2ccfd433b472d1d7f394ec3997076cb857eb8e55/",
+    "original_link": "https://apnews.com/article/airbus-a320-engine-switch-shutdown-new-zealand-fd1bd52d7e7758edd2f2b4f0f549a987",
+    "title": "166. 新西兰发现空客飞机开关设计存在问题，该开关曾在飞行中导致发动机停机 - AP News",
+    "body": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight ( apnews.com ) 12-09 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T23:02:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 5182820216329266602
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "166. 新西兰发现空客飞机开关设计存在问题，该开关曾在飞行中导致发动机停机 - AP News",
+      "when": "2026-12-09T23:02:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "166. 新西兰发现空客飞机开关设计存在问题，该开关曾在飞行中导致发动机停机 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/airbus-a320-engine-switch-shutdown-new-zealand-fd1bd52d7e7758edd2f2b4f0f549a987"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "166. 新西兰发现空客",
+      "keywords": [
+        "News",
+        "that",
+        "engine",
+        "Airbus",
+        "switch",
+        "problems",
+        "jet",
+        "flight",
+        "design",
+        "killed",
+        "New",
+        "Zealand",
+        "apnews",
+        "during",
+        "com",
+        "with",
+        "finds"
+      ],
+      "start_hint": "2026-12-09T23:02:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "166. 新西兰发现空客飞机开关设计存在问题，该开关曾在飞行中导致发动机停机 - AP News",
+        "happened_at": "2026-12-09T23:02:00+08:00",
+        "reported_at": "2026-12-09T23:02:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__2ccfd433b472d1d7f394ec3997076cb857eb8e55/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d06d0df2e454"
+  }
+}

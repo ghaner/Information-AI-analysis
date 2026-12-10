@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "a75d6f5b9da4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%96%9C%E4%BA%BA%E9%A3%9F%E5%A0%82%E6%8E%A2%E7%8F%AD%EF%BC%9A%E9%97%AB%E4%BD%A9%E4%BC%A6%E6%89%93%E8%8F%9C%E8%B6%85%E5%AE%9E%E5%9C%A8",
+    "link": "https://www.baidu.com/s?wd=%E5%96%9C%E4%BA%BA%E9%A3%9F%E5%A0%82%E6%8E%A2%E7%8F%AD%EF%BC%9A%E9%97%AB%E4%BD%A9%E4%BC%A6%E6%89%93%E8%8F%9C%E8%B6%85%E5%AE%9E%E5%9C%A8",
+    "original_link": "",
+    "title": "喜人食堂探班：闫佩伦打菜超实在",
+    "body": "在《喜人奇妙夜》食堂开放日活动中，闫佩伦实在打饭。宋木子等人现场吐槽不仅没工资还得自己交钱，小辣李嘉琦也吐槽吕严拆台，演员们互动频繁氛围欢乐。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/703190dbed9704e03a41ed120051cdaa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "3207455",
+    "simhash": 11775076300136423951
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "喜人食堂探班：闫佩伦打菜超实在",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "喜人食堂探班：闫佩伦打菜超实在",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%96%9C%E4%BA%BA%E9%A3%9F%E5%A0%82%E6%8E%A2%E7%8F%AD%EF%BC%9A%E9%97%AB%E4%BD%A9%E4%BC%A6%E6%89%93%E8%8F%9C%E8%B6%85%E5%AE%9E%E5%9C%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "喜人食堂探班：闫佩伦打菜",
+      "keywords": [],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "喜人食堂探班：闫佩伦打菜超实在",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%96%9C%E4%BA%BA%E9%A3%9F%E5%A0%82%E6%8E%A2%E7%8F%AD%EF%BC%9A%E9%97%AB%E4%BD%A9%E4%BC%A6%E6%89%93%E8%8F%9C%E8%B6%85%E5%AE%9E%E5%9C%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a75d6f5b9da4"
+  }
+}

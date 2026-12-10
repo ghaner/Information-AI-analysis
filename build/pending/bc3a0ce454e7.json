@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "bc3a0ce454e7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__3e2c3ef4e9fcb050152fd2911a79ae8ddfc9aa6f",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__3e2c3ef4e9fcb050152fd2911a79ae8ddfc9aa6f/",
+    "original_link": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
+    "title": "21. 随着有关乌克兰战争的问题不断增多，普京面向俄罗斯民众 - NBC News",
+    "body": "Putin faces Russian public as questions mount over the Ukraine war ( www.nbcnews.com ) 15:00 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T15:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 17991000513040302771
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 随着有关乌克兰战争的问题不断增多，普京面向俄罗斯民众 - NBC News",
+      "when": "2026-12-10T15:00:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 随着有关乌克兰战争的问题不断增多，普京面向俄罗斯民众 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 随着有关乌克兰战",
+      "keywords": [
+        "News",
+        "nbcnews",
+        "questions",
+        "war",
+        "com",
+        "mount",
+        "public",
+        "faces",
+        "Putin",
+        "the",
+        "Ukraine",
+        "乌克兰",
+        "Russian",
+        "www",
+        "over",
+        "普京",
+        "俄罗斯",
+        "NBC"
+      ],
+      "start_hint": "2026-12-10T15:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 随着有关乌克兰战争的问题不断增多，普京面向俄罗斯民众 - NBC News",
+        "happened_at": "2026-12-10T15:00:00+08:00",
+        "reported_at": "2026-12-10T15:00:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__3e2c3ef4e9fcb050152fd2911a79ae8ddfc9aa6f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bc3a0ce454e7"
+  }
+}

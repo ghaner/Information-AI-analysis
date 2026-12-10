@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "a21be9e7d636",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__15ec8545d2a08ba62f9cb52d28b98f372b34964b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__15ec8545d2a08ba62f9cb52d28b98f372b34964b/",
+    "original_link": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+    "title": "17. 疑似由 AI 发起的网络攻击波及多个州的失业网站 - CBS News",
+    "body": "Suspected AI cyberattacks hit multiple state unemployment websites ( www.cbsnews.com ) 13:53 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T13:53:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 15871319219539887259
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 疑似由 AI 发起的网络攻击波及多个州的失业网站 - CBS News",
+      "when": "2026-12-10T13:53:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 疑似由 AI 发起的网络攻击波及多个州的失业网站 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 疑似由 AI 发",
+      "keywords": [
+        "News",
+        "Suspected",
+        "multiple",
+        "websites",
+        "hit",
+        "unemployment",
+        "cyberattacks",
+        "CBS",
+        "cbsnews",
+        "state",
+        "www",
+        "com"
+      ],
+      "start_hint": "2026-12-10T13:53:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 疑似由 AI 发起的网络攻击波及多个州的失业网站 - CBS News",
+        "happened_at": "2026-12-10T13:53:00+08:00",
+        "reported_at": "2026-12-10T13:53:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__15ec8545d2a08ba62f9cb52d28b98f372b34964b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a21be9e7d636"
+  }
+}

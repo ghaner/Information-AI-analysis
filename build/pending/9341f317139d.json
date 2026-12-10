@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "9341f317139d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__6674bf764fd0564fc770f5ac833ddf82328fa298",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__6674bf764fd0564fc770f5ac833ddf82328fa298/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+    "title": "94. 普京称俄罗斯将夺取扎波罗热州和顿涅茨克州的全部地区 - Al Jazeera",
+    "body": "Putin says Russia will take all of Zaporizhia, Donetsk regions ( www.aljazeera.com ) 12-09 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:37:30+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 16119621705482558459
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "94. 普京称俄罗斯将夺取扎波罗热州和顿涅茨克州的全部地区 - Al Jazeera",
+      "when": "2026-12-09T19:37:30+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "94. 普京称俄罗斯将夺取扎波罗热州和顿涅茨克州的全部地区 - Al Jazeera Putin says Russia will take all of Zaporizhia, Donetsk regions ( www.aljazeera.com ) 12-09 #Al Jazeera"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "94. 普京称俄罗斯将夺取扎波罗热州和顿涅茨克州的全部地区 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "94. 普京称俄罗斯将夺",
+      "keywords": [
+        "regions",
+        "take",
+        "Donetsk",
+        "will",
+        "Zaporizhia",
+        "says",
+        "Putin",
+        "Russia",
+        "all",
+        "aljazeera",
+        "www",
+        "com",
+        "Jazeera",
+        "普京",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-09T19:37:30+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "94. 普京称俄罗斯将夺取扎波罗热州和顿涅茨克州的全部地区 - Al Jazeera",
+        "happened_at": "2026-12-09T19:37:30+08:00",
+        "reported_at": "2026-12-09T19:37:30+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__6674bf764fd0564fc770f5ac833ddf82328fa298/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9341f317139d"
+  }
+}

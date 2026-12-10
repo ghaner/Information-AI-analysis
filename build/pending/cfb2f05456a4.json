@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "cfb2f05456a4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__6253653fddb5b10788ecd0d86389d70dd534114b",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__6253653fddb5b10788ecd0d86389d70dd534114b/",
+    "original_link": "https://apnews.com/article/andrew-tate-criminal-sexual-charges-uk-4d195c1e61c4b0136c064019cad880d4",
+    "title": "56. Andrew Tate 在英国被控新增4项涉及与未成年人发生性关系的罪名 - AP News",
+    "body": "Andrew Tate charged in UK with 4 new counts involving sex with a minor ( apnews.com ) 12-09 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T23:22:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 3451232549349062539
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. Andrew Tate 在英国被控新增4项涉及与未成年人发生性关系的罪名 - AP News",
+      "when": "2026-12-09T23:22:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. Andrew Tate 在英国被控新增4项涉及与未成年人发生性关系的罪名 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/andrew-tate-criminal-sexual-charges-uk-4d195c1e61c4b0136c064019cad880d4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. Andrew T",
+      "keywords": [
+        "News",
+        "Tate",
+        "involving",
+        "minor",
+        "new",
+        "sex",
+        "charged",
+        "Andrew",
+        "apnews",
+        "com",
+        "counts",
+        "with",
+        "英国"
+      ],
+      "start_hint": "2026-12-09T23:22:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. Andrew Tate 在英国被控新增4项涉及与未成年人发生性关系的罪名 - AP News",
+        "happened_at": "2026-12-09T23:22:00+08:00",
+        "reported_at": "2026-12-09T23:22:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__6253653fddb5b10788ecd0d86389d70dd534114b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cfb2f05456a4"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "67460c6d0d6b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__7cba6f19e403e14cfa2557fba22c5d8160b49785",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__7cba6f19e403e14cfa2557fba22c5d8160b49785/",
+    "original_link": "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066",
+    "title": "44. 法国最著名的奥斯维辛幸存者之一吉内特·科林卡去世，享年101岁 - ABC News - 突发新闻、最新新闻和视频",
+    "body": "Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 07:14",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T07:14:56+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 11324469150297310392
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 法国最著名的奥斯维辛幸存者之一吉内特·科林卡去世，享年101岁 - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2026-12-10T07:14:56+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 法国最著名的奥斯维辛幸存者之一吉内特·科林卡去世，享年101岁 - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 法国最著名的奥斯",
+      "keywords": [
+        "News",
+        "France",
+        "Breaking",
+        "prominent",
+        "and",
+        "Auschwitz",
+        "abcnews",
+        "most",
+        "remaining",
+        "survivor",
+        "Kolinka",
+        "ABC",
+        "Videos",
+        "dies",
+        "Latest",
+        "com",
+        "法国",
+        "Ginette"
+      ],
+      "start_hint": "2026-12-10T07:14:56+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 法国最著名的奥斯维辛幸存者之一吉内特·科林卡去世，享年101岁 - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2026-12-10T07:14:56+08:00",
+        "reported_at": "2026-12-10T07:14:56+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__7cba6f19e403e14cfa2557fba22c5d8160b49785/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "67460c6d0d6b"
+  }
+}

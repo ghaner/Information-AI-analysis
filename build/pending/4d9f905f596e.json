@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "4d9f905f596e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%B9%B4%E5%87%BA%E5%8F%A3%E7%AA%81%E7%A0%B41000%E4%B8%87%E8%BE%86",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%B9%B4%E5%87%BA%E5%8F%A3%E7%AA%81%E7%A0%B41000%E4%B8%87%E8%BE%86",
+    "original_link": "",
+    "title": "中国汽车年出口突破1000万辆",
+    "body": "12月10日，2026年1至11月我国汽车出口1030.3万辆，同比增长62.4%，首破1000万辆，新能源占比超50%。",
+    "image": "http://t13.baidu.com/it/u=1557349515,546312389&fm=225&app=113&f=JPEG?w=720&h=1280&s=2122D61602F6C5CE0C221FD00300F0BF",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "746638",
+    "simhash": 8608229828686347709
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国汽车年出口突破1000万辆",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国汽车年出口突破1000万辆",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%B9%B4%E5%87%BA%E5%8F%A3%E7%AA%81%E7%A0%B41000%E4%B8%87%E8%BE%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国汽车年出口突破100",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国汽车年出口突破1000万辆",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%B9%B4%E5%87%BA%E5%8F%A3%E7%AA%81%E7%A0%B41000%E4%B8%87%E8%BE%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4d9f905f596e"
+  }
+}

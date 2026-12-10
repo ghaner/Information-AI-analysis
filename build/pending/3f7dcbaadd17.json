@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "3f7dcbaadd17",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%AF%8D%E4%BA%B279%E5%B2%81%E6%97%B6%E6%9B%BE%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%AD%E6%8A%A2%E5%8A%AB%E6%96%BD%E6%9A%B4",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%AF%8D%E4%BA%B279%E5%B2%81%E6%97%B6%E6%9B%BE%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%AD%E6%8A%A2%E5%8A%AB%E6%96%BD%E6%9A%B4",
+    "original_link": "",
+    "title": "特朗普母亲79岁时曾在纽约遭抢劫施暴",
+    "body": "中国厨师梁杰财在美国纽约遭袭击身亡一事持续发酵，纽约治安问题引众怒。特朗普曝其母79岁时也曾在纽约遭抢劫，16岁少年施暴导致她脑出血，部分视力和听力永久受损。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8d6311f44c4beec7cda1e473b2641ef4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "263405",
+    "simhash": 2599782658296316009
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普母亲79岁时曾在纽约遭抢劫施暴",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "特朗普曝其母79岁时也曾在纽约遭抢劫，16岁少年施暴导致她脑出血，部分视力和听力永久受损"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普母亲79岁时曾在纽约遭抢劫施暴",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%AF%8D%E4%BA%B279%E5%B2%81%E6%97%B6%E6%9B%BE%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%AD%E6%8A%A2%E5%8A%AB%E6%96%BD%E6%9A%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普母亲79岁时曾在纽",
+      "keywords": [
+        "特朗普",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普母亲79岁时曾在纽约遭抢劫施暴",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%AF%8D%E4%BA%B279%E5%B2%81%E6%97%B6%E6%9B%BE%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%AD%E6%8A%A2%E5%8A%AB%E6%96%BD%E6%9A%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3f7dcbaadd17"
+  }
+}

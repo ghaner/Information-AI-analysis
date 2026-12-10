@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "b889a20491bf",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__a4111da48a353063caa12dd353ab97fb823a7828",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__a4111da48a353063caa12dd353ab97fb823a7828/",
+    "original_link": "https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/",
+    "title": "82. Nvidia提交延迟发布的季度报告并大幅削减CEO黄仁勋薪酬后，股价上涨 - Reuters",
+    "body": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay ( www.reuters.com ) 06:57 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T06:57:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 11671416481411923819
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "82. Nvidia提交延迟发布的季度报告并大幅削减CEO黄仁勋薪酬后，股价上涨 - Reuters",
+      "when": "2026-12-10T06:57:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "82. Nvidia提交延迟发布的季度报告并大幅削减CEO黄仁勋薪酬后，股价上涨 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "82. Nvidia提交",
+      "keywords": [
+        "Huang",
+        "reuters",
+        "after",
+        "com",
+        "its",
+        "rise",
+        "shares",
+        "Reuters",
+        "report",
+        "delayed",
+        "pay",
+        "files",
+        "Nvidia",
+        "www",
+        "CEO",
+        "slashes",
+        "quarterly"
+      ],
+      "start_hint": "2026-12-10T06:57:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "82. Nvidia提交延迟发布的季度报告并大幅削减CEO黄仁勋薪酬后，股价上涨 - Reuters",
+        "happened_at": "2026-12-10T06:57:10+08:00",
+        "reported_at": "2026-12-10T06:57:10+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__a4111da48a353063caa12dd353ab97fb823a7828/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b889a20491bf"
+  }
+}

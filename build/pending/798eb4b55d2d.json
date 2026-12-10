@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "798eb4b55d2d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%89%B9%E4%BC%A6%E7%94%98%E7%BA%B3%E9%82%A6%E7%A1%AE%E8%AF%8A%E5%B0%BC%E5%B8%95%E7%97%85%E6%AF%92%E8%87%B4%E6%AD%BB%E7%97%85%E4%BE%8B",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%89%B9%E4%BC%A6%E7%94%98%E7%BA%B3%E9%82%A6%E7%A1%AE%E8%AF%8A%E5%B0%BC%E5%B8%95%E7%97%85%E6%AF%92%E8%87%B4%E6%AD%BB%E7%97%85%E4%BE%8B",
+    "original_link": "",
+    "title": "印度特伦甘纳邦确诊尼帕病毒致死病例",
+    "body": "12月9日，印度特伦甘纳邦确诊多起尼帕病毒感染病例，致4人死亡、2人治疗。当局已隔离数百密接者，感染源疑为受污染棕榈酒。",
+    "image": "http://t13.baidu.com/it/u=1282087868,3767801727&fm=225&app=113&f=JPEG?w=800&h=450&s=98906994422331050BA90180030070E2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "1692002",
+    "simhash": 6985439980977787443
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "印度特伦甘纳邦确诊尼帕病毒致死病例",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "当局已隔离数百密接者，感染源疑为受污染棕榈酒"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "印度特伦甘纳邦确诊尼帕病毒致死病例",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%89%B9%E4%BC%A6%E7%94%98%E7%BA%B3%E9%82%A6%E7%A1%AE%E8%AF%8A%E5%B0%BC%E5%B8%95%E7%97%85%E6%AF%92%E8%87%B4%E6%AD%BB%E7%97%85%E4%BE%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "印度特伦甘纳邦确诊尼帕病",
+      "keywords": [
+        "印度"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "印度特伦甘纳邦确诊尼帕病毒致死病例",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%89%B9%E4%BC%A6%E7%94%98%E7%BA%B3%E9%82%A6%E7%A1%AE%E8%AF%8A%E5%B0%BC%E5%B8%95%E7%97%85%E6%AF%92%E8%87%B4%E6%AD%BB%E7%97%85%E4%BE%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "798eb4b55d2d"
+  }
+}

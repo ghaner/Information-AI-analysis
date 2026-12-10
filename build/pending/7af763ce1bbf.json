@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "7af763ce1bbf",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AD%BC-35A%E6%9C%89%E7%BB%9D%E6%B4%BB%E5%84%BF+%E8%87%AA%E5%B8%A6%E7%99%BB%E6%9C%BA%E5%B0%8F%E6%A2%AF%E5%AD%90",
+    "link": "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E6%9C%89%E7%BB%9D%E6%B4%BB%E5%84%BF+%E8%87%AA%E5%B8%A6%E7%99%BB%E6%9C%BA%E5%B0%8F%E6%A2%AF%E5%AD%90",
+    "original_link": "",
+    "title": "歼-35A有绝活儿 自带登机小梯子",
+    "body": "12月10日，中国航展现场，歼-35A起飞前展示了机身内置登机梯。机务人员从机身内部取出梯子，使用后迅速收回。与歼-20A等战机相比，歼-35A无需地面额外准备登机梯，收放更迅速。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5a337da8bb2c333e90fcaf7044e5f196",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "4661278",
+    "simhash": 3971992592550999974
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "歼-35A有绝活儿 自带登机小梯子",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "歼-35A有绝活儿 自带登机小梯子",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E6%9C%89%E7%BB%9D%E6%B4%BB%E5%84%BF+%E8%87%AA%E5%B8%A6%E7%99%BB%E6%9C%BA%E5%B0%8F%E6%A2%AF%E5%AD%90"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "歼-35A有绝活儿 自带",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "歼-35A有绝活儿 自带登机小梯子",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E6%9C%89%E7%BB%9D%E6%B4%BB%E5%84%BF+%E8%87%AA%E5%B8%A6%E7%99%BB%E6%9C%BA%E5%B0%8F%E6%A2%AF%E5%AD%90"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7af763ce1bbf"
+  }
+}

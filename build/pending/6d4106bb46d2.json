@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "6d4106bb46d2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__17a146790a3af132f13cdda6ba71f05cee858773",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__17a146790a3af132f13cdda6ba71f05cee858773/",
+    "original_link": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+    "title": "83. 冰岛气候部长称，大西洋关键洋流崩溃是“生存威胁” 海洋 - The Guardian",
+    "body": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister Oceans ( www.theguardian.com ) 12-09 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T19:15:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 15344027436528475959
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "83. 冰岛气候部长称，大西洋关键洋流崩溃是“生存威胁” 海洋 - The Guardian",
+      "when": "2026-12-09T19:15:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "83. 冰岛气候部长称，大西洋关键洋流崩溃是“生存威胁” 海洋 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "83. 冰岛气候部长称，",
+      "keywords": [
+        "Guardian",
+        "theguardian",
+        "Iceland",
+        "com",
+        "Atlantic",
+        "Collapse",
+        "climate",
+        "minister",
+        "existential",
+        "The",
+        "says",
+        "Oceans",
+        "www",
+        "threat",
+        "vital",
+        "current"
+      ],
+      "start_hint": "2026-12-09T19:15:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "83. 冰岛气候部长称，大西洋关键洋流崩溃是“生存威胁” 海洋 - The Guardian",
+        "happened_at": "2026-12-09T19:15:00+08:00",
+        "reported_at": "2026-12-09T19:15:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__17a146790a3af132f13cdda6ba71f05cee858773/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6d4106bb46d2"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "article": {
+    "id": "ad2257dd8797",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__ce9fa8b97c09c520d6dc8e36a255224961fdd01b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__ce9fa8b97c09c520d6dc8e36a255224961fdd01b/",
+    "original_link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom",
+    "title": "155. 今日股市：道指持平，标普500指数和纳斯达克指数上涨，市场静待美联储利率决议和英伟达申报截止日期；博通业绩即将公布：实时更新 - MarketWatch",
+    "body": "Stock Market Today: Dow flat, S&P 500 and Nasdaq up ahead of Fed's rate decision and Nvidia’s filing deadline; Broadcom results on tap: live updates ( www.marketwatch.com ) 00:06 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T00:06:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 14825906216549879618
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "155. 今日股市：道指持平，标普500指数和纳斯达克指数上涨，市场静待美联储利率决议和英伟达申报截止日期；博通业绩即将公布：实时更新 - MarketWatch",
+      "when": "2026-12-10T00:06:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "155. 今日股市：道指持平，标普500指数和纳斯达克指数上涨，市场静待美联储利率决议和英伟达申报截止日期；博通业绩即将公布：实时更新 - MarketWatch Stock Market Today: Dow flat, S&P 500 and Nasdaq up ahead of Fed's rate decision and Nvidia’s filing deadline; Broadcom results on tap: live updates ( www.marketwatch.com ) 00:06 #MarketWatch"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "155. 今日股市：道指持平，标普500指数和纳斯达克指数上涨，市场静待美联储利率决议和英伟达申报截止日期；博通业绩即将公布：实时更新 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "155. 今日股市：道指",
+      "keywords": [
+        "美联储",
+        "rate",
+        "marketwatch",
+        "www",
+        "decision",
+        "and",
+        "deadline",
+        "flat",
+        "Today",
+        "英伟达",
+        "ahead",
+        "Broadcom",
+        "Stock",
+        "tap",
+        "Dow",
+        "Fed",
+        "Nvidia",
+        "com",
+        "Nasdaq",
+        "updates",
+        "filing",
+        "MarketWatch",
+        "Market",
+        "results",
+        "live"
+      ],
+      "start_hint": "2026-12-10T00:06:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "155. 今日股市：道指持平，标普500指数和纳斯达克指数上涨，市场静待美联储利率决议和英伟达申报截止日期；博通业绩即将公布：实时更新 - MarketWatch",
+        "happened_at": "2026-12-10T00:06:00+08:00",
+        "reported_at": "2026-12-10T00:06:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__ce9fa8b97c09c520d6dc8e36a255224961fdd01b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ad2257dd8797"
+  }
+}

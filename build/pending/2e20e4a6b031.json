@@ -1,0 +1,135 @@
+{
+  "article": {
+    "id": "2e20e4a6b031",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__1ddf3cfe394385a392dd9ba78cdf7302ecdf1bdd",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__1ddf3cfe394385a392dd9ba78cdf7302ecdf1bdd/",
+    "original_link": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/",
+    "title": "158. 美国议员严打走私芯片，但中国已找到漏洞，可通过美国境内的数据中心使用英伟达硬件 - Fortune",
+    "body": "U.S. lawmakers crack down on smuggled chips, but China already has a loophole to use Nvidia hardware through data centers on American soil ( fortune.com ) 12-09 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T16:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 8087508455029444268
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "158. 美国议员严打走私芯片，但中国已找到漏洞，可通过美国境内的数据中心使用英伟达硬件 - Fortune",
+      "when": "2026-12-09T16:00:00+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "158. 美国议员严打走私芯片，但中国已找到漏洞，可通过美国境内的数据中心使用英伟达硬件 - Fortune U.S. lawmakers crack down on smuggled chips, but China already has a loophole to use Nvidia hardware through data centers on American soil ( fortune.com ) 12-09 #Fortune"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "158. 美国议员严打走私芯片，但中国已找到漏洞，可通过美国境内的数据中心使用英伟达硬件 - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "158. 美国议员严打走",
+      "keywords": [
+        "loophole",
+        "down",
+        "crack",
+        "soil",
+        "chips",
+        "China",
+        "centers",
+        "Fortune",
+        "has",
+        "英伟达",
+        "smuggled",
+        "lawmakers",
+        "data",
+        "hardware",
+        "but",
+        "Nvidia",
+        "com",
+        "use",
+        "already",
+        "American",
+        "fortune",
+        "through",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-09T16:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "158. 美国议员严打走私芯片，但中国已找到漏洞，可通过美国境内的数据中心使用英伟达硬件 - Fortune",
+        "happened_at": "2026-12-09T16:00:00+08:00",
+        "reported_at": "2026-12-09T16:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__1ddf3cfe394385a392dd9ba78cdf7302ecdf1bdd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2e20e4a6b031"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ec02a7cb30a3",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E4%B8%80%E5%B8%82%E9%95%BF%E6%99%A8%E7%BB%83%E6%9C%9F%E9%97%B4%E5%9C%A8%E4%B8%BB%E5%B9%B2%E9%81%93%E4%B8%8A%E9%81%AD%E6%9E%AA%E6%9D%80",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E4%B8%80%E5%B8%82%E9%95%BF%E6%99%A8%E7%BB%83%E6%9C%9F%E9%97%B4%E5%9C%A8%E4%B8%BB%E5%B9%B2%E9%81%93%E4%B8%8A%E9%81%AD%E6%9E%AA%E6%9D%80",
+    "original_link": "",
+    "title": "巴西一市长晨练期间在主干道上遭枪杀",
+    "body": "当地时间9日，巴西里约热内卢州64岁市长马科斯·阿布拉豪在主干道晨练时，遭人从背后枪杀身亡，枪手驾车逃离。此前8日该州另一知名人物也遭枪杀，两案暂未被关联。目前案件动机不明，警方正追查凶手。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b6ac4b0f3a48ab5aa19f82332c3e54e5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "3424609",
+    "simhash": 17204442960034914570
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "巴西一市长晨练期间在主干道上遭枪杀",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴西一市长晨练期间在主干道上遭枪杀",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E4%B8%80%E5%B8%82%E9%95%BF%E6%99%A8%E7%BB%83%E6%9C%9F%E9%97%B4%E5%9C%A8%E4%B8%BB%E5%B9%B2%E9%81%93%E4%B8%8A%E9%81%AD%E6%9E%AA%E6%9D%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴西一市长晨练期间在主干",
+      "keywords": [],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴西一市长晨练期间在主干道上遭枪杀",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E4%B8%80%E5%B8%82%E9%95%BF%E6%99%A8%E7%BB%83%E6%9C%9F%E9%97%B4%E5%9C%A8%E4%B8%BB%E5%B9%B2%E9%81%93%E4%B8%8A%E9%81%AD%E6%9E%AA%E6%9D%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ec02a7cb30a3"
+  }
+}

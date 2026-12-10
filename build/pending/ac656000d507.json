@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "ac656000d507",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e5918aab13155e39fc934766f601d44c00557a6f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e5918aab13155e39fc934766f601d44c00557a6f/",
+    "original_link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+    "title": "57. Nvidia首席执行官黄仁勋辞职时放弃了高达1.89亿美元的薪酬，将领取1美元年薪 - CNBC",
+    "body": "Nvidia’s Jensen Huang forfeited up to 189 million when he resigned, will take 1 salary ( www.cnbc.com ) 11:04 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T11:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 8355364633838798795
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. Nvidia首席执行官黄仁勋辞职时放弃了高达1.89亿美元的薪酬，将领取1美元年薪 - CNBC",
+      "when": "2026-12-10T11:04:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "57. Nvidia首席执行官黄仁勋辞职时放弃了高达1.89亿美元的薪酬，将领取1美元年薪 - CNBC Nvidia’s Jensen Huang forfeited up to 189 million when he resigned, will take 1 salary ( www.cnbc.com ) 11:04 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. Nvidia首席执行官黄仁勋辞职时放弃了高达1.89亿美元的薪酬，将领取1美元年薪 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. Nvidia首席",
+      "keywords": [
+        "Jensen",
+        "Huang",
+        "when",
+        "take",
+        "com",
+        "will",
+        "CNBC",
+        "cnbc",
+        "million",
+        "forfeited",
+        "resigned",
+        "Nvidia",
+        "www",
+        "salary"
+      ],
+      "start_hint": "2026-12-10T11:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. Nvidia首席执行官黄仁勋辞职时放弃了高达1.89亿美元的薪酬，将领取1美元年薪 - CNBC",
+        "happened_at": "2026-12-10T11:04:00+08:00",
+        "reported_at": "2026-12-10T11:04:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e5918aab13155e39fc934766f601d44c00557a6f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ac656000d507"
+  }
+}

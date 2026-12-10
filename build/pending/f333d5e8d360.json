@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "f333d5e8d360",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f4be00604edd520ab53bf8149225074ef48ff4b8",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f4be00604edd520ab53bf8149225074ef48ff4b8/",
+    "original_link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+    "title": "113. 今日股市：美联储暗示2027年将进一步加息，道指下跌，标普500指数和纳斯达克勉强收涨 - Yahoo Finance",
+    "body": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 ( finance.yahoo.com ) 05:06 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T05:06:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 17059990179295795750
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "113. 今日股市：美联储暗示2027年将进一步加息，道指下跌，标普500指数和纳斯达克勉强收涨 - Yahoo Finance",
+      "when": "2026-12-10T05:06:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "113. 今日股市：美联储暗示2027年将进一步加息，道指下跌，标普500指数和纳斯达克勉强收涨 - Yahoo Finance Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 ( finance.yahoo.com ) 05:06 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "113. 今日股市：美联储暗示2027年将进一步加息，道指下跌，标普500指数和纳斯达克勉强收涨 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "113. 今日股市：美联",
+      "keywords": [
+        "美联储",
+        "gains",
+        "finance",
+        "rate",
+        "eke",
+        "today",
+        "slips",
+        "signals",
+        "yahoo",
+        "and",
+        "out",
+        "Stock",
+        "Finance",
+        "Dow",
+        "Fed",
+        "com",
+        "market",
+        "Nasdaq",
+        "more",
+        "Yahoo",
+        "hikes"
+      ],
+      "start_hint": "2026-12-10T05:06:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "113. 今日股市：美联储暗示2027年将进一步加息，道指下跌，标普500指数和纳斯达克勉强收涨 - Yahoo Finance",
+        "happened_at": "2026-12-10T05:06:45+08:00",
+        "reported_at": "2026-12-10T05:06:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__f4be00604edd520ab53bf8149225074ef48ff4b8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f333d5e8d360"
+  }
+}

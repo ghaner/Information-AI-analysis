@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "b8c94f424b74",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1bc92af9b1d7a11426f2ae2510d875c5717bcc3e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1bc92af9b1d7a11426f2ae2510d875c5717bcc3e/",
+    "original_link": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
+    "title": "39. 黄仁勋将以名义上的1美元年薪领导英伟达，损失1.89亿美元尚未归属的股权 - Reuters",
+    "body": "Huang to lead Nvidia for nominal 1 salary, loses 189 million in unvested equity ( www.reuters.com ) 17:24 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T17:24:54+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 5041053706015104994
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "39. 黄仁勋将以名义上的1美元年薪领导英伟达，损失1.89亿美元尚未归属的股权 - Reuters",
+      "when": "2026-12-10T17:24:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "39. 黄仁勋将以名义上的1美元年薪领导英伟达，损失1.89亿美元尚未归属的股权 - Reuters Huang to lead Nvidia for nominal 1 salary, loses 189 million in unvested equity ( www.reuters.com ) 17:24 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "39. 黄仁勋将以名义上的1美元年薪领导英伟达，损失1.89亿美元尚未归属的股权 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "39. 黄仁勋将以名义上",
+      "keywords": [
+        "Huang",
+        "reuters",
+        "com",
+        "equity",
+        "Reuters",
+        "loses",
+        "million",
+        "lead",
+        "unvested",
+        "英伟达",
+        "Nvidia",
+        "www",
+        "salary",
+        "for",
+        "nominal"
+      ],
+      "start_hint": "2026-12-10T17:24:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "39. 黄仁勋将以名义上的1美元年薪领导英伟达，损失1.89亿美元尚未归属的股权 - Reuters",
+        "happened_at": "2026-12-10T17:24:54+08:00",
+        "reported_at": "2026-12-10T17:24:54+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1bc92af9b1d7a11426f2ae2510d875c5717bcc3e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b8c94f424b74"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "483cd325b726",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%BF%90%E5%8A%A8%E9%9E%8B%E6%9C%8D%E5%B8%82%E5%9C%BA+%E8%B6%8A%E5%8D%97%E5%88%B6%E9%80%A0%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%BF%90%E5%8A%A8%E9%9E%8B%E6%9C%8D%E5%B8%82%E5%9C%BA+%E8%B6%8A%E5%8D%97%E5%88%B6%E9%80%A0%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A",
+    "original_link": "",
+    "title": "中国运动鞋服市场 越南制造越来越多",
+    "body": "今年以来，耐克、彪马等国际运动品牌产能向东南亚迁移，中国市场的“越南制造”鞋服日益增多。财报显示，越南已取代中国成为耐克等品牌最大鞋类生产国。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d707ba1d0e27e7358fe8fdb12462abe1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "3580863",
+    "simhash": 3646936611119747978
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国运动鞋服市场 越南制造越来越多",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国运动鞋服市场 越南制造越来越多",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%BF%90%E5%8A%A8%E9%9E%8B%E6%9C%8D%E5%B8%82%E5%9C%BA+%E8%B6%8A%E5%8D%97%E5%88%B6%E9%80%A0%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国运动鞋服市场 越南制",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国运动鞋服市场 越南制造越来越多",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%BF%90%E5%8A%A8%E9%9E%8B%E6%9C%8D%E5%B8%82%E5%9C%BA+%E8%B6%8A%E5%8D%97%E5%88%B6%E9%80%A0%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "483cd325b726"
+  }
+}

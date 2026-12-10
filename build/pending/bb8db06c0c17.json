@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "bb8db06c0c17",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__d57ec0277c6ae2d037fb304173695967bf92b32a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__d57ec0277c6ae2d037fb304173695967bf92b32a/",
+    "original_link": "https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/",
+    "title": "94. Nvidia称，在审查台湾的芯片出货情况后，可能需要支付巨额罚款 - The Washington Post",
+    "body": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan ( www.washingtonpost.com ) 06:15 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T06:15:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 15502594450786976034
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "94. Nvidia称，在审查台湾的芯片出货情况后，可能需要支付巨额罚款 - The Washington Post",
+      "when": "2026-12-10T06:15:21+08:00",
+      "where": [
+        "台湾"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "94. Nvidia称，在审查台湾的芯片出货情况后，可能需要支付巨额罚款 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "台湾"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "94. Nvidia称，",
+      "keywords": [
+        "fines",
+        "reviews",
+        "owe",
+        "Taiwan",
+        "large",
+        "chip",
+        "com",
+        "says",
+        "The",
+        "may",
+        "washingtonpost",
+        "Nvidia",
+        "Washington",
+        "shipments",
+        "Post",
+        "www",
+        "台湾"
+      ],
+      "start_hint": "2026-12-10T06:15:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "94. Nvidia称，在审查台湾的芯片出货情况后，可能需要支付巨额罚款 - The Washington Post",
+        "happened_at": "2026-12-10T06:15:21+08:00",
+        "reported_at": "2026-12-10T06:15:21+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__d57ec0277c6ae2d037fb304173695967bf92b32a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bb8db06c0c17"
+  }
+}

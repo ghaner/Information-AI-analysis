@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "8cf9d2332c5c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__68a76f3ec207d2c9f2d3441bb5661ce17e4c6adc",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__68a76f3ec207d2c9f2d3441bb5661ce17e4c6adc/",
+    "original_link": "https://www.nbcnews.com/news/us-news/scotus-third-countries-deportations-fed-interest-rates-morning-rundown-rcna613636",
+    "title": "103. 美国最高法院审议将人员驱逐至“第三国”，美联储准备加息：晨间综述 - NBC News",
+    "body": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown ( www.nbcnews.com ) 12-09 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T20:00:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 4947868355695966947
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "103. 美国最高法院审议将人员驱逐至“第三国”，美联储准备加息：晨间综述 - NBC News",
+      "when": "2026-12-09T20:00:24+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "103. 美国最高法院审议将人员驱逐至“第三国”，美联储准备加息：晨间综述 - NBC News SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown ( www.nbcnews.com ) 12-09 #NBC News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "103. 美国最高法院审议将人员驱逐至“第三国”，美联储准备加息：晨间综述 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/news/us-news/scotus-third-countries-deportations-fed-interest-rates-morning-rundown-rcna613636"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "103. 美国最高法院审",
+      "keywords": [
+        "美联储",
+        "News",
+        "people",
+        "weighs",
+        "poised",
+        "hike",
+        "www",
+        "Morning",
+        "and",
+        "interest",
+        "NBC",
+        "third",
+        "Fed",
+        "com",
+        "SCOTUS",
+        "nbcnews",
+        "deporting",
+        "rates",
+        "Rundown",
+        "countries",
+        "美国"
+      ],
+      "start_hint": "2026-12-09T20:00:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "103. 美国最高法院审议将人员驱逐至“第三国”，美联储准备加息：晨间综述 - NBC News",
+        "happened_at": "2026-12-09T20:00:24+08:00",
+        "reported_at": "2026-12-09T20:00:24+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__68a76f3ec207d2c9f2d3441bb5661ce17e4c6adc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8cf9d2332c5c"
+  }
+}

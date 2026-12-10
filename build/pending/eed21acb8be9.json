@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "eed21acb8be9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__a37b336298a13c9450e6232b316b2902f02959ee",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__a37b336298a13c9450e6232b316b2902f02959ee/",
+    "original_link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+    "title": "118. 美国最高法院采用对“消费者”的广义定义，使起诉视频公司更容易 - Ars Technica",
+    "body": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms ( arstechnica.com ) 04:25 #Ars Technica",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T04:25:04+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 8765221620754154021
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "使起诉视频公司"
+      ],
+      "what": "118. 美国最高法院采用对“消费者”的广义定义，使起诉视频公司更容易 - Ars Technica",
+      "when": "2026-12-10T04:25:04+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "118. 美国最高法院采用对“消费者”的广义定义，使起诉视频公司更容易 - Ars Technica",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "使起诉视频公司",
+      "keywords": [
+        "adopts",
+        "broad",
+        "making",
+        "arstechnica",
+        "definition",
+        "sue",
+        "consumer",
+        "video",
+        "使起诉视频公司",
+        "Ars",
+        "easier",
+        "Technica",
+        "firms",
+        "com",
+        "SCOTUS",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T04:25:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "118. 美国最高法院采用对“消费者”的广义定义，使起诉视频公司更容易 - Ars Technica",
+        "happened_at": "2026-12-10T04:25:04+08:00",
+        "reported_at": "2026-12-10T04:25:04+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_09__a37b336298a13c9450e6232b316b2902f02959ee/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "eed21acb8be9"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "1764194fed36",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__ccfd217771350a059a3e355dab2e9b26aa94e0eb",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__ccfd217771350a059a3e355dab2e9b26aa94e0eb/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html",
+    "title": "28. 受人工智能融资担忧影响，美国股指期货下跌；市场等待CPI数据 - Yahoo Finance",
+    "body": "U.S. stock futures dip on AI funding fears; CPI data awaited ( finance.yahoo.com ) 08:40 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T08:40:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 17397197189131553444
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "28. 受人工智能融资担忧影响，美国股指期货下跌；市场等待CPI数据 - Yahoo Finance",
+      "when": "2026-12-10T08:40:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "28. 受人工智能融资担忧影响，美国股指期货下跌；市场等待CPI数据 - Yahoo Finance U.S. stock futures dip on AI funding fears; CPI data awaited ( finance.yahoo.com ) 08:40 #Yahoo Finance"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 受人工智能融资担忧影响，美国股指期货下跌；市场等待CPI数据 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "28. 受人工智能融资担",
+      "keywords": [
+        "funding",
+        "Finance",
+        "yahoo",
+        "finance",
+        "dip",
+        "data",
+        "futures",
+        "awaited",
+        "stock",
+        "Yahoo",
+        "CPI",
+        "fears",
+        "com",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T08:40:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 受人工智能融资担忧影响，美国股指期货下跌；市场等待CPI数据 - Yahoo Finance",
+        "happened_at": "2026-12-10T08:40:00+08:00",
+        "reported_at": "2026-12-10T08:40:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__ccfd217771350a059a3e355dab2e9b26aa94e0eb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1764194fed36"
+  }
+}

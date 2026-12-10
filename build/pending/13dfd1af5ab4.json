@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "13dfd1af5ab4",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%89%93%E7%AE%97%E6%8C%96%E4%BA%BA%E5%BD%93CEO%EF%BC%9A%E6%88%91%E7%AE%A12000%E4%BA%BA%E7%B4%AF%E6%AD%BB%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%89%93%E7%AE%97%E6%8C%96%E4%BA%BA%E5%BD%93CEO%EF%BC%9A%E6%88%91%E7%AE%A12000%E4%BA%BA%E7%B4%AF%E6%AD%BB%E4%BA%86",
+    "original_link": "",
+    "title": "张雪打算挖人当CEO：我管2000人累死了",
+    "body": "张雪机车11月累计产量突破10万台，创始人张雪定下2030年年产100万台的目标。他坦言最大瓶颈是自身管理能力，“管2000人都累死了”，计划两三年内挖一位CEO或COO，愿以高薪和股份相邀，自己则更专注产品本身。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5eb0748c9769f3dff75629c39675b44e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "442932",
+    "simhash": 16432812022814720439
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "张雪打算挖人当CEO：我管2000人累死了",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "他坦言最大瓶颈是自身管理能力，“管2000人都累死了”，计划两三年内挖一位CEO或COO，愿以高薪和股份相邀，自己则更专注产品本身"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "管2000人都累死了",
+        "source": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%89%93%E7%AE%97%E6%8C%96%E4%BA%BA%E5%BD%93CEO%EF%BC%9A%E6%88%91%E7%AE%A12000%E4%BA%BA%E7%B4%AF%E6%AD%BB%E4%BA%86"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "张雪打算挖人当CEO：我管2000人累死了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%89%93%E7%AE%97%E6%8C%96%E4%BA%BA%E5%BD%93CEO%EF%BC%9A%E6%88%91%E7%AE%A12000%E4%BA%BA%E7%B4%AF%E6%AD%BB%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "张雪打算挖人当CEO：我",
+      "keywords": [
+        "COO",
+        "CEO"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "张雪打算挖人当CEO：我管2000人累死了",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%89%93%E7%AE%97%E6%8C%96%E4%BA%BA%E5%BD%93CEO%EF%BC%9A%E6%88%91%E7%AE%A12000%E4%BA%BA%E7%B4%AF%E6%AD%BB%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "13dfd1af5ab4"
+  }
+}

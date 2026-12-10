@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "a6bb7fcc1d82",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__d1a1a95d94ac3ca60d7be5d5236781c6351af762",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__d1a1a95d94ac3ca60d7be5d5236781c6351af762/",
+    "original_link": "https://www.timesofisrael.com/on-eve-of-coalition-vote-hundreds-protest-eisenkots-emerging-government-with-terrorists/",
+    "title": "39. 在联盟投票前夕，数百人抗议艾森科特正在组建的“与恐怖分子组成的政府” - The Times of Israel",
+    "body": "On eve of coalition vote, hundreds protest Eisenkot’s emerging ‘government with terrorists’ ( www.timesofisrael.com ) 06:40 #The Times of Israel",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T06:40:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 14394689312541163400
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "与恐怖分子组成的政府"
+      ],
+      "what": "39. 在联盟投票前夕，数百人抗议艾森科特正在组建的“与恐怖分子组成的政府” - The Times of Israel",
+      "when": "2026-12-10T06:40:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "与恐怖分子组成的政府",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__d1a1a95d94ac3ca60d7be5d5236781c6351af762/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "39. 在联盟投票前夕，数百人抗议艾森科特正在组建的“与恐怖分子组成的政府” - The Times of Israel",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.timesofisrael.com/on-eve-of-coalition-vote-hundreds-protest-eisenkots-emerging-government-with-terrorists/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "与恐怖分子组成的政府",
+      "keywords": [
+        "Times",
+        "government",
+        "vote",
+        "protest",
+        "The",
+        "coalition",
+        "与恐怖分子组成的政府",
+        "hundreds",
+        "Eisenkot",
+        "emerging",
+        "eve",
+        "timesofisrael",
+        "www",
+        "com",
+        "terrorists",
+        "with",
+        "Israel"
+      ],
+      "start_hint": "2026-12-10T06:40:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "39. 在联盟投票前夕，数百人抗议艾森科特正在组建的“与恐怖分子组成的政府” - The Times of Israel",
+        "happened_at": "2026-12-10T06:40:37+08:00",
+        "reported_at": "2026-12-10T06:40:37+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__d1a1a95d94ac3ca60d7be5d5236781c6351af762/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a6bb7fcc1d82"
+  }
+}

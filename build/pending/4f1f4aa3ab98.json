@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "4f1f4aa3ab98",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%9C%A8%E9%87%8E%E5%85%9A%E5%8D%A0%E9%A2%86%E5%9B%BD%E4%BC%9A%E8%B5%B0%E5%BB%8A%E8%BA%BA%E5%80%92%E6%8A%97%E8%AE%AE",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%9C%A8%E9%87%8E%E5%85%9A%E5%8D%A0%E9%A2%86%E5%9B%BD%E4%BC%9A%E8%B5%B0%E5%BB%8A%E8%BA%BA%E5%80%92%E6%8A%97%E8%AE%AE",
+    "original_link": "",
+    "title": "韩国在野党占领国会走廊躺倒抗议",
+    "body": "12月10日下午，韩国国会全体会议就最高法院院长曹喜大弹劾案进行表决。国民力量党议员在议长办公室前集体躺倒抗议，会议一度推迟；随后会议仍继续举行并通过弹劾案，曹喜大被停职，等候宪法法院审理并作出最终裁决。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/913c7fcb9c1ecdd3feb96888008e4eaf",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "2326591",
+    "simhash": 2563527804568978588
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "韩国在野党占领国会走廊躺倒抗议",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "国民力量党议员在议长办公室前集体躺倒抗议，会议一度推迟；随后会议仍继续举行并通过弹劾案，曹喜大被停职，等候宪法法院审理并作出最终裁决"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩国在野党占领国会走廊躺倒抗议",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%9C%A8%E9%87%8E%E5%85%9A%E5%8D%A0%E9%A2%86%E5%9B%BD%E4%BC%9A%E8%B5%B0%E5%BB%8A%E8%BA%BA%E5%80%92%E6%8A%97%E8%AE%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩国在野党占领国会走廊躺",
+      "keywords": [
+        "韩国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩国在野党占领国会走廊躺倒抗议",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%9C%A8%E9%87%8E%E5%85%9A%E5%8D%A0%E9%A2%86%E5%9B%BD%E4%BC%9A%E8%B5%B0%E5%BB%8A%E8%BA%BA%E5%80%92%E6%8A%97%E8%AE%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4f1f4aa3ab98"
+  }
+}

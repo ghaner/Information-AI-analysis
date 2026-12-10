@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "a2ac15a0709b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__e24581f1d80a2a64b5f20424b1109279f1604542",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__e24581f1d80a2a64b5f20424b1109279f1604542/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza",
+    "title": "57. 诺贝尔奖得主称以色列领导人“几乎肯定”将因加沙问题受审 - Al Jazeera",
+    "body": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza ( www.aljazeera.com ) 02:58 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T02:58:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 5025832058668663451
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 诺贝尔奖得主称以色列领导人“几乎肯定”将因加沙问题受审 - Al Jazeera",
+      "when": "2026-12-10T02:58:34+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "57. 诺贝尔奖得主称以色列领导人“几乎肯定”将因加沙问题受审 - Al Jazeera Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza ( www.aljazeera.com ) 02:58 #Al Jazeera"
+      ],
+      "how": [
+        "57. 诺贝尔奖得主称以色列领导人“几乎肯定”将因加沙问题受审 - Al Jazeera Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza ( www.aljazeera.com ) 02:58 #Al Jazeera"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 诺贝尔奖得主称以色列领导人“几乎肯定”将因加沙问题受审 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 诺贝尔奖得主称以",
+      "keywords": [
+        "trial",
+        "com",
+        "will",
+        "Gaza",
+        "Jazeera",
+        "Israeli",
+        "face",
+        "www",
+        "certain",
+        "aljazeera",
+        "over",
+        "leaders",
+        "almost",
+        "诺贝尔",
+        "laureate",
+        "Nobel",
+        "以色列"
+      ],
+      "start_hint": "2026-12-10T02:58:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 诺贝尔奖得主称以色列领导人“几乎肯定”将因加沙问题受审 - Al Jazeera",
+        "happened_at": "2026-12-10T02:58:34+08:00",
+        "reported_at": "2026-12-10T02:58:34+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__e24581f1d80a2a64b5f20424b1109279f1604542/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a2ac15a0709b"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "b952f3c7d605",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__43afba38f8bea51f89725779c978e1a3e42f0d11",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__43afba38f8bea51f89725779c978e1a3e42f0d11/",
+    "original_link": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304",
+    "title": "95. 欧洲准备启用“紧急停止机制”以应对中国进口产品 - WSJ",
+    "body": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports ( www.wsj.com ) 12-09 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T21:36:16+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 4694821954420460011
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "95. 欧洲准备启用“紧急停止机制”以应对中国进口产品 - WSJ",
+      "when": "2026-12-09T21:36:16+08:00",
+      "where": [
+        "中国",
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "紧急停止机制",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__43afba38f8bea51f89725779c978e1a3e42f0d11/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "95. 欧洲准备启用“紧急停止机制”以应对中国进口产品 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "95. 欧洲准备启用“紧",
+      "keywords": [
+        "WSJ",
+        "Europe",
+        "wsj",
+        "Switch",
+        "Imports",
+        "Readies",
+        "Counter",
+        "Chinese",
+        "www",
+        "com",
+        "Kill",
+        "中国",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-09T21:36:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "95. 欧洲准备启用“紧急停止机制”以应对中国进口产品 - WSJ",
+        "happened_at": "2026-12-09T21:36:16+08:00",
+        "reported_at": "2026-12-09T21:36:16+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__43afba38f8bea51f89725779c978e1a3e42f0d11/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b952f3c7d605"
+  }
+}

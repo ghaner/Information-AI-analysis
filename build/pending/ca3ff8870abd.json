@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ca3ff8870abd",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%80%E4%BB%BD%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96%E2%80%9D%E7%83%AD%E9%87%8F%E7%9B%B8%E5%BD%93%E4%BA%8E%E4%B8%A4%E4%B8%89%E7%A2%97%E7%B1%B3%E9%A5%AD",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%80%E4%BB%BD%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96%E2%80%9D%E7%83%AD%E9%87%8F%E7%9B%B8%E5%BD%93%E4%BA%8E%E4%B8%A4%E4%B8%89%E7%A2%97%E7%B1%B3%E9%A5%AD",
+    "original_link": "",
+    "title": "一份“苹果糖”热量相当于两三碗米饭",
+    "body": "近日，网红甜品“苹果糖”多地爆火，有门店一分钟卖出300份。营养专家提醒，一份苹果糖热量约相当于两三碗米饭，主要来自糖浆和奶油雪顶，糖尿病、减重人群等应慎食。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/928c2bc6eec35686ef6d756e2baad422",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "6947370",
+    "simhash": 16310968542255115229
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "一份“苹果糖”热量相当于两三碗米饭",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "一份“苹果糖”热量相当于两三碗米饭",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%80%E4%BB%BD%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96%E2%80%9D%E7%83%AD%E9%87%8F%E7%9B%B8%E5%BD%93%E4%BA%8E%E4%B8%A4%E4%B8%89%E7%A2%97%E7%B1%B3%E9%A5%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "一份“苹果糖”热量相当于",
+      "keywords": [
+        "苹果"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "一份“苹果糖”热量相当于两三碗米饭",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%80%E4%BB%BD%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96%E2%80%9D%E7%83%AD%E9%87%8F%E7%9B%B8%E5%BD%93%E4%BA%8E%E4%B8%A4%E4%B8%89%E7%A2%97%E7%B1%B3%E9%A5%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ca3ff8870abd"
+  }
+}

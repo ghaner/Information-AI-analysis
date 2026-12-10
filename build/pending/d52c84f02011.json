@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "d52c84f02011",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_09__www-sciencealert-com---232698",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_09__www-sciencealert-com---232698/",
+    "original_link": "https://www.sciencealert.com/the-roots-of-modern-dog-breeds-go-back-to-the-middle-ages-study-finds",
+    "title": "7. 研究发现，现代犬种的起源可追溯至中世纪",
+    "body": "The Roots of Modern Dog Breeds Go Back to The Middle Ages, Study Finds ( www.sciencealert.com ) 00:00",
+    "image": "https://www.sciencealert.com/images/2026/12/1_Medieval-roots-of-modern-dog-breeds-1-2560x1440-1.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 13947670211475268778
+  },
+  "analysis": {
+    "background": "7. 研究发现，现代犬种的起源可追溯至中世纪 The Roots of Modern Dog Breeds Go Back to The Middle Ages, Study Finds ( www.sciencealert.com ) 00:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "7. 研究发现，现代犬种的起源可追溯至中世纪",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-10T00:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "7. 研究发现，现代犬种",
+      "keywords": [
+        "Breeds",
+        "Finds",
+        "Study",
+        "Modern",
+        "Ages",
+        "sciencealert",
+        "The",
+        "Dog"
+      ],
+      "start_hint": "2026-12-10T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 研究发现，现代犬种的起源可追溯至中世纪",
+        "happened_at": "2026-12-10T00:00:00+08:00",
+        "reported_at": "2026-12-10T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_09__www-sciencealert-com---232698/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "d52c84f02011"
+  }
+}

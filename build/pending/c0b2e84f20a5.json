@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "c0b2e84f20a5",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__0a4985caffaacf5161e42e5ea36c6b7429f3399f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__0a4985caffaacf5161e42e5ea36c6b7429f3399f/",
+    "original_link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb",
+    "title": "49. 博通股价上涨，芯片制造商预计营收将翻倍 - MarketWatch",
+    "body": "Broadcom’s stock rises as the chip maker expects revenue to double ( www.marketwatch.com ) 09:04 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T09:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 12215027912112575846
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "49. 博通股价上涨，芯片制造商预计营收将翻倍 - MarketWatch",
+      "when": "2026-12-10T09:04:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "49. 博通股价上涨，芯片制造商预计营收将翻倍 - MarketWatch Broadcom’s stock rises as the chip maker expects revenue to double ( www.marketwatch.com ) 09:04 #MarketWatch"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "49. 博通股价上涨，芯片制造商预计营收将翻倍 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "49. 博通股价上涨，芯",
+      "keywords": [
+        "maker",
+        "double",
+        "chip",
+        "marketwatch",
+        "stock",
+        "MarketWatch",
+        "expects",
+        "the",
+        "Broadcom",
+        "www",
+        "com",
+        "rises",
+        "revenue"
+      ],
+      "start_hint": "2026-12-10T09:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "49. 博通股价上涨，芯片制造商预计营收将翻倍 - MarketWatch",
+        "happened_at": "2026-12-10T09:04:00+08:00",
+        "reported_at": "2026-12-10T09:04:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__0a4985caffaacf5161e42e5ea36c6b7429f3399f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c0b2e84f20a5"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "981becf77b3d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B6%89%E4%BC%81%E9%87%8D%E5%A4%A7%E6%94%BF%E7%AD%96%E8%B0%83%E6%95%B4%E7%95%99%E5%87%BA%E5%90%88%E7%90%86%E8%BF%87%E6%B8%A1%E6%9C%9F",
+    "link": "https://www.baidu.com/s?wd=%E6%B6%89%E4%BC%81%E9%87%8D%E5%A4%A7%E6%94%BF%E7%AD%96%E8%B0%83%E6%95%B4%E7%95%99%E5%87%BA%E5%90%88%E7%90%86%E8%BF%87%E6%B8%A1%E6%9C%9F",
+    "original_link": "",
+    "title": "涉企重大政策调整留出合理过渡期",
+    "body": "12月9日至10日，中央经济工作会议在北京举行。会议指出，要加强各类政策统筹协调，强化宏观政策取向一致性评估的约束力。涉企重大政策调整将充分听取地方和企业意见，并留出合理过渡期。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "1556794",
+    "simhash": 7937409975115945438
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "涉企重大政策调整留出合理过渡期",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "涉企重大政策调整将充分听取地方和企业意见，并留出合理过渡期"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "涉企重大政策调整留出合理过渡期",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B6%89%E4%BC%81%E9%87%8D%E5%A4%A7%E6%94%BF%E7%AD%96%E8%B0%83%E6%95%B4%E7%95%99%E5%87%BA%E5%90%88%E7%90%86%E8%BF%87%E6%B8%A1%E6%9C%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "涉企重大政策调整留出合理",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "涉企重大政策调整留出合理过渡期",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B6%89%E4%BC%81%E9%87%8D%E5%A4%A7%E6%94%BF%E7%AD%96%E8%B0%83%E6%95%B4%E7%95%99%E5%87%BA%E5%90%88%E7%90%86%E8%BF%87%E6%B8%A1%E6%9C%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "981becf77b3d"
+  }
+}

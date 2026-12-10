@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "bab46e4a33aa",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__4ed92416188b9413dfb677839d16e75a5fcec89b",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__4ed92416188b9413dfb677839d16e75a5fcec89b/",
+    "original_link": "https://apnews.com/article/far-right-alternative-for-germany-afd-63c1dbc6dbec88a96ea8d3eb9b52163e",
+    "title": "111. AfD赢得州长职位，德国震动：这是纳粹以来极右翼政党首次获此职位 - AP News",
+    "body": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis ( apnews.com ) 12-09 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-09T17:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 16644875981996623006
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "111. AfD赢得州长职位，德国震动：这是纳粹以来极右翼政党首次获此职位 - AP News",
+      "when": "2026-12-09T17:44:00+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "111. AfD赢得州长职位，德国震动：这是纳粹以来极右翼政党首次获此职位 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/far-right-alternative-for-germany-afd-63c1dbc6dbec88a96ea8d3eb9b52163e"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "111. AfD赢得州长",
+      "keywords": [
+        "News",
+        "since",
+        "com",
+        "governor",
+        "wins",
+        "德国",
+        "party",
+        "Nazis",
+        "Germany",
+        "apnews",
+        "state",
+        "far",
+        "for",
+        "right",
+        "post",
+        "first",
+        "AfD",
+        "shaken"
+      ],
+      "start_hint": "2026-12-09T17:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "111. AfD赢得州长职位，德国震动：这是纳粹以来极右翼政党首次获此职位 - AP News",
+        "happened_at": "2026-12-09T17:44:00+08:00",
+        "reported_at": "2026-12-09T17:44:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__4ed92416188b9413dfb677839d16e75a5fcec89b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bab46e4a33aa"
+  }
+}

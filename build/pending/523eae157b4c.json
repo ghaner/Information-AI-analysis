@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "523eae157b4c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%8B%9F%E5%B0%86%E5%88%91%E4%BA%8B%E8%B4%A3%E4%BB%BB%E5%B9%B4%E9%BE%84%E4%B8%8B%E8%B0%83%E8%87%B313%E5%B2%81",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%8B%9F%E5%B0%86%E5%88%91%E4%BA%8B%E8%B4%A3%E4%BB%BB%E5%B9%B4%E9%BE%84%E4%B8%8B%E8%B0%83%E8%87%B313%E5%B2%81",
+    "original_link": "",
+    "title": "韩国为何拟将刑事责任年龄下调至13岁",
+    "body": "近日，韩国法务部提议将刑事责任年龄从14岁下调至13岁，并拟引入不得假释的终身监禁，为70多年来首次调整。诱因是10至13岁触法少年四年增约八成、群体暴力和性犯罪频发。总统李在明同意先降一岁、观察两三年再定；专家则质疑严惩无助于减少再犯。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9927c3d6a81a069f6ae9dc4e2a5e21cb",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "2160529",
+    "simhash": 152183512158833589
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "韩国为何拟将刑事责任年龄下调至13岁",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "诱因是10至13岁触法少年四年增约八成、群体暴力和性犯罪频发"
+      ],
+      "how": [
+        "韩国为何拟将刑事责任年龄下调至13岁 近日，韩国法务部提议将刑事责任年龄从14岁下调至13岁，并拟引入不得假释的终身监禁，为70多年来首次调整"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩国为何拟将刑事责任年龄下调至13岁",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%8B%9F%E5%B0%86%E5%88%91%E4%BA%8B%E8%B4%A3%E4%BB%BB%E5%B9%B4%E9%BE%84%E4%B8%8B%E8%B0%83%E8%87%B313%E5%B2%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩国为何拟将刑事责任年龄",
+      "keywords": [
+        "韩国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩国为何拟将刑事责任年龄下调至13岁",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%8B%9F%E5%B0%86%E5%88%91%E4%BA%8B%E8%B4%A3%E4%BB%BB%E5%B9%B4%E9%BE%84%E4%B8%8B%E8%B0%83%E8%87%B313%E5%B2%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "523eae157b4c"
+  }
+}

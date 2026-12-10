@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "f26620c739f3",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E8%B0%88%E4%BD%95%E6%97%B6%E7%BB%93%E6%9D%9F%E7%89%B9%E5%88%AB%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E8%B0%88%E4%BD%95%E6%97%B6%E7%BB%93%E6%9D%9F%E7%89%B9%E5%88%AB%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8",
+    "original_link": "",
+    "title": "普京谈何时结束特别军事行动",
+    "body": "12月10日，俄罗斯总统普京在回答特别军事行动结束时间时表示，俄军控制顿涅茨克地区是必然的，俄方将在完全控制该地区后再决定下一步举动和达成何种协议。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3fe36571d84fbf3bcde43a3d98e0f0a0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "4529019",
+    "simhash": 3008771300380415267
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京谈何时结束特别军事行动",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "普京谈何时结束特别军事行动 12月10日，俄罗斯总统普京在回答特别军事行动结束时间时表示，俄军控制顿涅茨克地区是必然的，俄方将在完全控制该地区后再决定下一步举动和达成何种协议"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京谈何时结束特别军事行动",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E8%B0%88%E4%BD%95%E6%97%B6%E7%BB%93%E6%9D%9F%E7%89%B9%E5%88%AB%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京谈何时结束特别军事行",
+      "keywords": [
+        "普京",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京谈何时结束特别军事行动",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E8%B0%88%E4%BD%95%E6%97%B6%E7%BB%93%E6%9D%9F%E7%89%B9%E5%88%AB%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f26620c739f3"
+  }
+}

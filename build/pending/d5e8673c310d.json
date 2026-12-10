@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "d5e8673c310d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E9%81%B5%E5%AE%88%E5%9B%BD%E9%99%85%E7%BB%8F%E8%B4%B8%E8%A7%84%E5%88%99",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E9%81%B5%E5%AE%88%E5%9B%BD%E9%99%85%E7%BB%8F%E8%B4%B8%E8%A7%84%E5%88%99",
+    "original_link": "",
+    "title": "中方：强烈敦促美方遵守国际经贸规则",
+    "body": "近日，商务部就美国会公布《2027财年国防授权法案》审议文本纳入多项涉华消极法案答记者问。商务部指出相关法案性质极其恶劣，中方强烈不满、坚决反对。其一旦成法将严重破坏国际经贸秩序。中方敦促美方停止错误做法，如一意孤行中方必将坚决反制。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7dc7175b28ced3ae66ae3b76b60b8f75",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "4059425",
+    "simhash": 16870685805300874416
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方：强烈敦促美方遵守国际经贸规则",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "其一旦成法将严重破坏国际经贸秩序",
+        "中方敦促美方停止错误做法，如一意孤行中方必将坚决反制"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方：强烈敦促美方遵守国际经贸规则",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E9%81%B5%E5%AE%88%E5%9B%BD%E9%99%85%E7%BB%8F%E8%B4%B8%E8%A7%84%E5%88%99"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方：强烈敦促美方遵守国",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方：强烈敦促美方遵守国际经贸规则",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E9%81%B5%E5%AE%88%E5%9B%BD%E9%99%85%E7%BB%8F%E8%B4%B8%E8%A7%84%E5%88%99"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d5e8673c310d"
+  }
+}

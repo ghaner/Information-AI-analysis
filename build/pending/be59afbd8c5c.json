@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "be59afbd8c5c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e00cc84e3c98bd7d40707f5f861fa57c1cc5d386",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e00cc84e3c98bd7d40707f5f861fa57c1cc5d386/",
+    "original_link": "https://www.foxnews.com/politics/trump-admin-launches-probe-foreign-owned-meatpacking-cartel",
+    "title": "35. 特朗普政府启动对外资肉类加工“卡特尔”的调查 - Fox News",
+    "body": "Trump admin launches probe into foreign-owned meatpacking 'cartel' ( www.foxnews.com ) 06:44 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T06:44:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 4711117341198091334
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "特朗普政府"
+      ],
+      "what": "35. 特朗普政府启动对外资肉类加工“卡特尔”的调查 - Fox News",
+      "when": "2026-12-10T06:44:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "35. 特朗普政府启动对外资肉类加工“卡特尔”的调查 - Fox News Trump admin launches probe into foreign-owned meatpacking 'cartel' ( www.foxnews.com ) 06:44 #Fox News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "35. 特朗普政府启动对外资肉类加工“卡特尔”的调查 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/politics/trump-admin-launches-probe-foreign-owned-meatpacking-cartel"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普政府",
+      "keywords": [
+        "News",
+        "probe",
+        "Trump",
+        "特朗普",
+        "com",
+        "into",
+        "Fox",
+        "admin",
+        "launches",
+        "owned",
+        "特朗普政府",
+        "cartel",
+        "foxnews",
+        "meatpacking",
+        "www",
+        "foreign"
+      ],
+      "start_hint": "2026-12-10T06:44:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "35. 特朗普政府启动对外资肉类加工“卡特尔”的调查 - Fox News",
+        "happened_at": "2026-12-10T06:44:24+08:00",
+        "reported_at": "2026-12-10T06:44:24+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e00cc84e3c98bd7d40707f5f861fa57c1cc5d386/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "be59afbd8c5c"
+  }
+}

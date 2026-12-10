@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "0c07424561ae",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__5cb59143f48139ca6c3ca7678377ed1774e3f3ea",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__5cb59143f48139ca6c3ca7678377ed1774e3f3ea/",
+    "original_link": "https://apnews.com/article/canada-india-carney-modi-toronto-rally-trade-deal-c2466133c4b419d10a0b360b8fa4749d",
+    "title": "50. 加拿大总理马克·卡尼将缺席多伦多的集会，印度总理纳伦德拉·莫迪将出席 - AP News",
+    "body": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi ( apnews.com ) 04:54 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T04:54:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:16+08:00",
+    "hot_score": "",
+    "simhash": 17473237297973038534
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "50. 加拿大总理马克·卡尼将缺席多伦多的集会，印度总理纳伦德拉·莫迪将出席 - AP News",
+      "when": "2026-12-10T04:54:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "50. 加拿大总理马克·卡尼将缺席多伦多的集会，印度总理纳伦德拉·莫迪将出席 - AP News Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi ( apnews.com ) 04:54 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "50. 加拿大总理马克·卡尼将缺席多伦多的集会，印度总理纳伦德拉·莫迪将出席 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/canada-india-carney-modi-toronto-rally-trade-deal-c2466133c4b419d10a0b360b8fa4749d"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "50. 加拿大总理马克·",
+      "keywords": [
+        "News",
+        "Canadian",
+        "rally",
+        "Prime",
+        "will",
+        "Narendra",
+        "Carney",
+        "Minister",
+        "Toronto",
+        "Indian",
+        "apnews",
+        "com",
+        "skip",
+        "Modi",
+        "印度",
+        "for",
+        "Mark"
+      ],
+      "start_hint": "2026-12-10T04:54:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50. 加拿大总理马克·卡尼将缺席多伦多的集会，印度总理纳伦德拉·莫迪将出席 - AP News",
+        "happened_at": "2026-12-10T04:54:00+08:00",
+        "reported_at": "2026-12-10T04:54:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_09__5cb59143f48139ca6c3ca7678377ed1774e3f3ea/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0c07424561ae"
+  }
+}

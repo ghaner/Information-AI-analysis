@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "66c3b7419b9e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cebd609d3051b507440e7f02616b08cc6cf1e196",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cebd609d3051b507440e7f02616b08cc6cf1e196/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+    "title": "80. 英伟达警告称，一家客户和台湾相关事项可能导致“重大”罚款 - Bloomberg",
+    "body": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan ( www.bloomberg.com ) 07:33 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T07:33:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 16552137711109235371
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "80. 英伟达警告称，一家客户和台湾相关事项可能导致“重大”罚款 - Bloomberg",
+      "when": "2026-12-10T07:33:25+08:00",
+      "where": [
+        "台湾"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "80. 英伟达警告称，一家客户和台湾相关事项可能导致“重大”罚款 - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "台湾"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "80. 英伟达警告称，一",
+      "keywords": [
+        "Fines",
+        "com",
+        "Taiwan",
+        "and",
+        "bloomberg",
+        "Tied",
+        "Warns",
+        "英伟达",
+        "Material",
+        "Nvidia",
+        "www",
+        "One",
+        "Customer",
+        "Bloomberg",
+        "台湾"
+      ],
+      "start_hint": "2026-12-10T07:33:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "80. 英伟达警告称，一家客户和台湾相关事项可能导致“重大”罚款 - Bloomberg",
+        "happened_at": "2026-12-10T07:33:25+08:00",
+        "reported_at": "2026-12-10T07:33:25+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cebd609d3051b507440e7f02616b08cc6cf1e196/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "66c3b7419b9e"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0f33b51e4808",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9C%B8%E5%BA%A7%E7%A7%B0%E5%85%BB128%E4%BA%BA%E5%A5%B3%E5%AD%90%E7%B3%BB%E6%97%A0%E4%B8%9A%E4%BA%BA%E5%91%98+%E5%B7%B2%E8%A2%AB%E6%8B%98",
+    "link": "https://www.baidu.com/s?wd=%E9%9C%B8%E5%BA%A7%E7%A7%B0%E5%85%BB128%E4%BA%BA%E5%A5%B3%E5%AD%90%E7%B3%BB%E6%97%A0%E4%B8%9A%E4%BA%BA%E5%91%98+%E5%B7%B2%E8%A2%AB%E6%8B%98",
+    "original_link": "",
+    "title": "霸座称养128人女子系无业人员 已被拘",
+    "body": "近日，一段“女子列车上霸座自称养128个人”的视频在网上传播，引发社会关注。铁路公安机关立案开展调查。经调查，马某某（女，47岁，无业）霸占他人座位且不听劝阻，拒不让出。马某某的行为构成扰乱公共交通工具上的秩序，铁路公安机关已依法对其处以行政拘留处罚。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4f48f40bb9392299a7e3d88abe145631",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:41:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-10T22:41:18+08:00",
+    "hot_score": "6662780",
+    "simhash": 4069613022614552575
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "霸座称养128人女子系无业人员 已被拘",
+      "when": "2026-12-10T22:41:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "女子列车上霸座自称养128个人",
+        "source": "https://www.baidu.com/s?wd=%E9%9C%B8%E5%BA%A7%E7%A7%B0%E5%85%BB128%E4%BA%BA%E5%A5%B3%E5%AD%90%E7%B3%BB%E6%97%A0%E4%B8%9A%E4%BA%BA%E5%91%98+%E5%B7%B2%E8%A2%AB%E6%8B%98"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "霸座称养128人女子系无业人员 已被拘",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9C%B8%E5%BA%A7%E7%A7%B0%E5%85%BB128%E4%BA%BA%E5%A5%B3%E5%AD%90%E7%B3%BB%E6%97%A0%E4%B8%9A%E4%BA%BA%E5%91%98+%E5%B7%B2%E8%A2%AB%E6%8B%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "霸座称养128人女子系无",
+      "keywords": [],
+      "start_hint": "2026-12-10T22:41:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "霸座称养128人女子系无业人员 已被拘",
+        "happened_at": "2026-12-10T22:41:18+08:00",
+        "reported_at": "2026-12-10T22:41:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9C%B8%E5%BA%A7%E7%A7%B0%E5%85%BB128%E4%BA%BA%E5%A5%B3%E5%AD%90%E7%B3%BB%E6%97%A0%E4%B8%9A%E4%BA%BA%E5%91%98+%E5%B7%B2%E8%A2%AB%E6%8B%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f33b51e4808"
+  }
+}

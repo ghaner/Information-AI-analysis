@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "b33f8d13efe9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__934532f279aebdc4cc4a1c9eefde0d5d351ac022",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__934532f279aebdc4cc4a1c9eefde0d5d351ac022/",
+    "original_link": "https://www.businessinsider.com/nvidia-colette-kress-interim-ceo-pay-package-jensen-huang-salary-2026-12",
+    "title": "21. Colette Kress担任Nvidia临时CEO的11天里，折合时薪77,000美元 - Business Insider",
+    "body": "Colette Kress earned the equivalent of 77,000 per hour for her 11 days as interim Nvidia CEO ( www.businessinsider.com ) 08:04 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T08:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-10T22:41:17+08:00",
+    "hot_score": "",
+    "simhash": 15275545555112007627
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. Colette Kress担任Nvidia临时CEO的11天里，折合时薪77,000美元 - Business Insider",
+      "when": "2026-12-10T08:04:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. Colette Kress担任Nvidia临时CEO的11天里，折合时薪77,000美元 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/nvidia-colette-kress-interim-ceo-pay-package-jensen-huang-salary-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. Colette ",
+      "keywords": [
+        "Kress",
+        "Colette",
+        "equivalent",
+        "days",
+        "earned",
+        "com",
+        "Insider",
+        "interim",
+        "Business",
+        "businessinsider",
+        "the",
+        "hour",
+        "Nvidia",
+        "www",
+        "CEO",
+        "per",
+        "for",
+        "her"
+      ],
+      "start_hint": "2026-12-10T08:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. Colette Kress担任Nvidia临时CEO的11天里，折合时薪77,000美元 - Business Insider",
+        "happened_at": "2026-12-10T08:04:00+08:00",
+        "reported_at": "2026-12-10T08:04:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__934532f279aebdc4cc4a1c9eefde0d5d351ac022/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b33f8d13efe9"
+  }
+}
