@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "6eadb9d52292",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81",
+    "original_link": "",
+    "title": "中方回应普京最新涉华表态",
+    "body": "12月11日，外交部发言人毛宁主持例行记者会。此前，俄罗斯总统普京在“年度盘点”活动中表示，发展对华关系是俄外交政策重点方向之一。毛宁对此回应称，在两国元首战略引领下，中俄持续深化战略协作和各领域务实合作。中方愿同俄方继续落实元首重要共识，拓展互利合作，增进两国人民福祉。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c707eeca20a888e4373a68a67e3b6922",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "1381525",
+    "simhash": 130730285131777347
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方回应普京最新涉华表态",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "此前，俄罗斯总统普京在“年度盘点”活动中表示，发展对华关系是俄外交政策重点方向之一"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方回应普京最新涉华表态",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方回应普京最新涉华表态",
+      "keywords": [
+        "普京",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方回应普京最新涉华表态",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6eadb9d52292"
+  }
+}

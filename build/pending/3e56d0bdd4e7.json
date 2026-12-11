@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "3e56d0bdd4e7",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8%E8%B0%88%E5%BD%93AI%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E4%BA%BA%E7%B1%BB%E7%A4%BE%E4%BC%9A",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8%E8%B0%88%E5%BD%93AI%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E4%BA%BA%E7%B1%BB%E7%A4%BE%E4%BC%9A",
+    "original_link": "",
+    "title": "比尔·盖茨谈当AI深度嵌入人类社会",
+    "body": "当地时间12月10日，比尔·盖茨称AI深度嵌入社会后，设“关闭开关”很可笑。他主张设定最高优先级指令，并警告网络攻击将频发。",
+    "image": "http://t14.baidu.com/it/u=868432545,1265836591&fm=225&app=113&f=JPEG?w=1035&h=582&s=E33114C71441BF5710FC8D220300F04A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "2963929",
+    "simhash": 6503046920700265873
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "比尔·盖茨谈当AI深度嵌入人类社会",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "他主张设定最高优先级指令，并警告网络攻击将频发"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "比尔·盖茨谈当AI深度嵌入人类社会",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8%E8%B0%88%E5%BD%93AI%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E4%BA%BA%E7%B1%BB%E7%A4%BE%E4%BC%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比尔·盖茨谈当AI深度嵌",
+      "keywords": [],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "比尔·盖茨谈当AI深度嵌入人类社会",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8%E8%B0%88%E5%BD%93AI%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E4%BA%BA%E7%B1%BB%E7%A4%BE%E4%BC%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3e56d0bdd4e7"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "32fc90eea0f5",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__9e1084bf9b1bacc3de8b5ef9f70341a4d0e4cc77",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__9e1084bf9b1bacc3de8b5ef9f70341a4d0e4cc77/",
+    "original_link": "https://www.nbcnews.com/business/travel/new-zealand-finds-design-problems-airbus-jet-switch-killed-engine-flig-rcna613955",
+    "title": "90. 新西兰发现空客飞机开关存在设计问题，该开关曾在飞行中关闭一台发动机 - NBC News",
+    "body": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight ( www.nbcnews.com ) 04:52 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T04:52:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 5128781451051198371
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "90. 新西兰发现空客飞机开关存在设计问题，该开关曾在飞行中关闭一台发动机 - NBC News",
+      "when": "2026-12-11T04:52:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "90. 新西兰发现空客飞机开关存在设计问题，该开关曾在飞行中关闭一台发动机 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/business/travel/new-zealand-finds-design-problems-airbus-jet-switch-killed-engine-flig-rcna613955"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "90. 新西兰发现空客飞",
+      "keywords": [
+        "switch",
+        "com",
+        "jet",
+        "killed",
+        "News",
+        "that",
+        "Zealand",
+        "New",
+        "NBC",
+        "www",
+        "Airbus",
+        "with",
+        "finds",
+        "nbcnews",
+        "flight",
+        "design",
+        "during",
+        "problems",
+        "engine"
+      ],
+      "start_hint": "2026-12-11T04:52:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "90. 新西兰发现空客飞机开关存在设计问题，该开关曾在飞行中关闭一台发动机 - NBC News",
+        "happened_at": "2026-12-11T04:52:49+08:00",
+        "reported_at": "2026-12-11T04:52:49+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__9e1084bf9b1bacc3de8b5ef9f70341a4d0e4cc77/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "32fc90eea0f5"
+  }
+}

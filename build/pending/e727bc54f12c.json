@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "e727bc54f12c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__bd2d14b5fa447cb182c61f2c3e2ff2af58fe952e",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__bd2d14b5fa447cb182c61f2c3e2ff2af58fe952e/",
+    "original_link": "https://apnews.com/article/india-tiger-injured-aging-search-trackers-rescuers-3a6163ecd33dfd84f5173bbf9a78bf71",
+    "title": "82. 印度一只受伤且年迈的老虎在大规模搜寻第六天躲过数百名追踪人员 - AP News",
+    "body": "An injured and aging tiger in India evades hundreds of trackers on sixth day of massive search ( apnews.com ) 12-10 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T19:27:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 17032995242350048521
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "82. 印度一只受伤且年迈的老虎在大规模搜寻第六天躲过数百名追踪人员 - AP News",
+      "when": "2026-12-10T19:27:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "82. 印度一只受伤且年迈的老虎在大规模搜寻第六天躲过数百名追踪人员 - AP News An injured and aging tiger in India evades hundreds of trackers on sixth day of massive search ( apnews.com ) 12-10 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "82. 印度一只受伤且年迈的老虎在大规模搜寻第六天躲过数百名追踪人员 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/india-tiger-injured-aging-search-trackers-rescuers-3a6163ecd33dfd84f5173bbf9a78bf71"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "82. 印度一只受伤且年",
+      "keywords": [
+        "News",
+        "aging",
+        "day",
+        "and",
+        "massive",
+        "India",
+        "apnews",
+        "印度",
+        "search",
+        "tiger",
+        "evades",
+        "sixth",
+        "com",
+        "injured",
+        "trackers",
+        "hundreds"
+      ],
+      "start_hint": "2026-12-10T19:27:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "82. 印度一只受伤且年迈的老虎在大规模搜寻第六天躲过数百名追踪人员 - AP News",
+        "happened_at": "2026-12-10T19:27:00+08:00",
+        "reported_at": "2026-12-10T19:27:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__bd2d14b5fa447cb182c61f2c3e2ff2af58fe952e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e727bc54f12c"
+  }
+}

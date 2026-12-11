@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "5d086dbb5f86",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__cbf3e4acb15d374600cc9c64949a65a05ef3dc53",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__cbf3e4acb15d374600cc9c64949a65a05ef3dc53/",
+    "original_link": "https://kyivindependent.com/le-pens-surging-challenger-reaffirms-frances-support-for-ukraine/",
+    "title": "4. 勒庞的竞争对手重申对乌克兰的支持 - The Kyiv Independent",
+    "body": "Le Pen's rival reaffirms support for Ukraine ( kyivindependent.com ) 15:52 #The Kyiv Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T15:52:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 2300446228175094567
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 勒庞的竞争对手重申对乌克兰的支持 - The Kyiv Independent",
+      "when": "2026-12-11T15:52:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 勒庞的竞争对手重申对乌克兰的支持 - The Kyiv Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://kyivindependent.com/le-pens-surging-challenger-reaffirms-frances-support-for-ukraine/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 勒庞的竞争对手重申",
+      "keywords": [
+        "reaffirms",
+        "The",
+        "kyivindependent",
+        "rival",
+        "for",
+        "Independent",
+        "com",
+        "Ukraine",
+        "Pen",
+        "support",
+        "乌克兰",
+        "Kyiv"
+      ],
+      "start_hint": "2026-12-11T15:52:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 勒庞的竞争对手重申对乌克兰的支持 - The Kyiv Independent",
+        "happened_at": "2026-12-11T15:52:40+08:00",
+        "reported_at": "2026-12-11T15:52:40+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__cbf3e4acb15d374600cc9c64949a65a05ef3dc53/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5d086dbb5f86"
+  }
+}

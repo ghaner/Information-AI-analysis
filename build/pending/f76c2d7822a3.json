@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "f76c2d7822a3",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__2ec7206d65d1f594093c036c2fa881a2a4e485ba",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__2ec7206d65d1f594093c036c2fa881a2a4e485ba/",
+    "original_link": "https://www.fool.com/investing/2026/12/11/could-investing-10-000-in-nvidia-stock-in-december-make-you-100-000-over-the-next-decade/",
+    "title": "38. 12月投资1万美元买入英伟达股票，未来十年能赚到10万美元吗？ - The Motley Fool",
+    "body": "Could Investing 10,000 in Nvidia Stock in December Make You 100,000 Over the Next Decade? ( www.fool.com ) 14:07 #The Motley Fool",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T14:07:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 11199843618467743650
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. 12月投资1万美元买入英伟达股票，未来十年能赚到10万美元吗？ - The Motley Fool",
+      "when": "2026-12-11T14:07:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. 12月投资1万美元买入英伟达股票，未来十年能赚到10万美元吗？ - The Motley Fool",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.fool.com/investing/2026/12/11/could-investing-10-000-in-nvidia-stock-in-december-make-you-100-000-over-the-next-decade/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. 12月投资1万美",
+      "keywords": [
+        "Over",
+        "英伟达",
+        "Stock",
+        "Decade",
+        "Could",
+        "The",
+        "Make",
+        "www",
+        "December",
+        "com",
+        "Investing",
+        "You",
+        "the",
+        "Next",
+        "Fool",
+        "Motley",
+        "fool",
+        "Nvidia"
+      ],
+      "start_hint": "2026-12-11T14:07:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. 12月投资1万美元买入英伟达股票，未来十年能赚到10万美元吗？ - The Motley Fool",
+        "happened_at": "2026-12-11T14:07:02+08:00",
+        "reported_at": "2026-12-11T14:07:02+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__2ec7206d65d1f594093c036c2fa881a2a4e485ba/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f76c2d7822a3"
+  }
+}

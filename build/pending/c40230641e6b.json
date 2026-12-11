@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "c40230641e6b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__ccf9f3a25260ea09e93a5b8881e7d84a85fc9d42",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__ccf9f3a25260ea09e93a5b8881e7d84a85fc9d42/",
+    "original_link": "https://apnews.com/article/russia-ukraine-war-zelenskyy-putin-7521281d02c9b62857019f89f89c70ca",
+    "title": "67. 泽连斯基称，俄罗斯正准备在欧洲制造更多混乱，并加强其在加里宁格勒的兵力 - AP News",
+    "body": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces ( apnews.com ) 00:07 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T00:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 14979921134095851390
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "67. 泽连斯基称，俄罗斯正准备在欧洲制造更多混乱，并加强其在加里宁格勒的兵力 - AP News",
+      "when": "2026-12-11T00:07:00+08:00",
+      "where": [
+        "欧洲",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "67. 泽连斯基称，俄罗斯正准备在欧洲制造更多混乱，并加强其在加里宁格勒的兵力 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/russia-ukraine-war-zelenskyy-putin-7521281d02c9b62857019f89f89c70ca"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "67. 泽连斯基称，俄罗",
+      "keywords": [
+        "News",
+        "disruption",
+        "Zelenskyy",
+        "Europe",
+        "and",
+        "its",
+        "apnews",
+        "Russia",
+        "com",
+        "preparing",
+        "says",
+        "more",
+        "forces",
+        "Kaliningrad",
+        "俄罗斯",
+        "boosting",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-11T00:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "67. 泽连斯基称，俄罗斯正准备在欧洲制造更多混乱，并加强其在加里宁格勒的兵力 - AP News",
+        "happened_at": "2026-12-11T00:07:00+08:00",
+        "reported_at": "2026-12-11T00:07:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__ccf9f3a25260ea09e93a5b8881e7d84a85fc9d42/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c40230641e6b"
+  }
+}

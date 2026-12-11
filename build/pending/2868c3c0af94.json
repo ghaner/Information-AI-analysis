@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "2868c3c0af94",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%89%AD%E8%85%B0%E8%83%A1%E5%85%88%E7%85%A6%E5%AE%8B%E4%BD%B3%E7%9A%84%E5%8F%8D%E5%BA%94",
+    "link": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%89%AD%E8%85%B0%E8%83%A1%E5%85%88%E7%85%A6%E5%AE%8B%E4%BD%B3%E7%9A%84%E5%8F%8D%E5%BA%94",
+    "original_link": "",
+    "title": "王安宇扭腰胡先煦宋佳的反应",
+    "body": "近日，王安宇在《喜人3》节目中受李飞邀请，当场抽出领带跳扭腰舞，逗笑旁边的宋佳和胡先煦。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f3f87c6df6dee22bd9e80db5d5326fba",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "3979892",
+    "simhash": 9308163668852228133
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "王安宇扭腰胡先煦宋佳的反应",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "王安宇扭腰胡先煦宋佳的反应 近日，王安宇在《喜人3》节目中受李飞邀请，当场抽出领带跳扭腰舞，逗笑旁边的宋佳和胡先煦"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "王安宇扭腰胡先煦宋佳的反应",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%89%AD%E8%85%B0%E8%83%A1%E5%85%88%E7%85%A6%E5%AE%8B%E4%BD%B3%E7%9A%84%E5%8F%8D%E5%BA%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "王安宇扭腰胡先煦宋佳的反",
+      "keywords": [],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "王安宇扭腰胡先煦宋佳的反应",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%89%AD%E8%85%B0%E8%83%A1%E5%85%88%E7%85%A6%E5%AE%8B%E4%BD%B3%E7%9A%84%E5%8F%8D%E5%BA%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2868c3c0af94"
+  }
+}

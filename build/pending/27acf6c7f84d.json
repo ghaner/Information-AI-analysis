@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "27acf6c7f84d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__7e5a5848850572a8fa54660d753a1c162251e154",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__7e5a5848850572a8fa54660d753a1c162251e154/",
+    "original_link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+    "title": "74. 以色列议会将就新政府进行投票，该政府将罢免内塔尼亚胡：实时更新 - The New York Times",
+    "body": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates ( www.nytimes.com ) 02:07 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T02:07:55+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15818595891430810442
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以色列议会将就新政府"
+      ],
+      "what": "74. 以色列议会将就新政府进行投票，该政府将罢免内塔尼亚胡：实时更新 - The New York Times",
+      "when": "2026-12-11T02:07:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "74. 以色列议会将就新政府进行投票，该政府将罢免内塔尼亚胡：实时更新 - The New York Times Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates ( www.nytimes.com ) 02:07 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "74. 以色列议会将就新政府进行投票，该政府将罢免内塔尼亚胡：实时更新 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列议会将就新政府",
+      "keywords": [
+        "That",
+        "以色列议会将就新政府",
+        "Parliament",
+        "com",
+        "York",
+        "Government",
+        "Would",
+        "Oust",
+        "nytimes",
+        "Israel",
+        "Netanyahu",
+        "Times",
+        "New",
+        "The",
+        "www",
+        "以色列",
+        "Updates",
+        "Live",
+        "Vote"
+      ],
+      "start_hint": "2026-12-11T02:07:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "74. 以色列议会将就新政府进行投票，该政府将罢免内塔尼亚胡：实时更新 - The New York Times",
+        "happened_at": "2026-12-11T02:07:55+08:00",
+        "reported_at": "2026-12-11T02:07:55+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__7e5a5848850572a8fa54660d753a1c162251e154/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "27acf6c7f84d"
+  }
+}

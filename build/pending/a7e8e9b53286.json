@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "a7e8e9b53286",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__b89adbf02b010952c4334b65b18d6ed0b39bea8f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__b89adbf02b010952c4334b65b18d6ed0b39bea8f/",
+    "original_link": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
+    "title": "76. 特朗普将股市大幅抛售归咎于美联储，称美联储利率政策“疯狂” - Yahoo Finance",
+    "body": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' ( finance.yahoo.com ) 06:12 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T06:12:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15864601102126488894
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "76. 特朗普将股市大幅抛售归咎于美联储，称美联储利率政策“疯狂” - Yahoo Finance",
+      "when": "2026-12-11T06:12:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "76. 特朗普将股市大幅抛售归咎于美联储，称美联储利率政策“疯狂” - Yahoo Finance Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' ( finance.yahoo.com ) 06:12 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "76. 特朗普将股市大幅抛售归咎于美联储，称美联储利率政策“疯狂” - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "76. 特朗普将股市大幅",
+      "keywords": [
+        "off",
+        "calls",
+        "sell",
+        "com",
+        "policy",
+        "Yahoo",
+        "Fed",
+        "rate",
+        "finance",
+        "steep",
+        "Trump",
+        "for",
+        "blames",
+        "yahoo",
+        "market",
+        "insane",
+        "Finance",
+        "美联储",
+        "stock",
+        "特朗普",
+        "interest"
+      ],
+      "start_hint": "2026-12-11T06:12:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "76. 特朗普将股市大幅抛售归咎于美联储，称美联储利率政策“疯狂” - Yahoo Finance",
+        "happened_at": "2026-12-11T06:12:59+08:00",
+        "reported_at": "2026-12-11T06:12:59+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__b89adbf02b010952c4334b65b18d6ed0b39bea8f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a7e8e9b53286"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "964883fe32d9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%B0%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A+%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E6%83%85%E5%86%B5",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%B0%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A+%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E6%83%85%E5%86%B5",
+    "original_link": "",
+    "title": "中方将出席G20峰会 外交部介绍情况",
+    "body": "12月11日，外交部发言人毛宁在例行记者会上介绍中方出席二十国集团领导人第二十一次峰会情况。毛宁表示，习近平主席将出席峰会并发表重要讲话，围绕促进经济增长和繁荣的主题阐述中方立场主张。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6f66ad33fd00e08b17d11d2661293774",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "611167",
+    "simhash": 298961991021370969
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "上介绍中方出席二十国集团"
+      ],
+      "what": "中方将出席G20峰会 外交部介绍情况",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中方将出席G20峰会 外交部介绍情况 12月11日，外交部发言人毛宁在例行记者会上介绍中方出席二十国集团领导人第二十一次峰会情况",
+        "毛宁表示，习近平主席将出席峰会并发表重要讲话，围绕促进经济增长和繁荣的主题阐述中方立场主张"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方将出席G20峰会 外交部介绍情况",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%B0%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A+%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E6%83%85%E5%86%B5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上介绍中方出席二十国集团",
+      "keywords": [
+        "绍中方出席二十国集团",
+        "G20"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方将出席G20峰会 外交部介绍情况",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%B0%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A+%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E6%83%85%E5%86%B5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "964883fe32d9"
+  }
+}

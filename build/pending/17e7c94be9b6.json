@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "17e7c94be9b6",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A2%AB%E6%AE%B4%E5%8D%8E%E4%BA%BA%E5%BA%97%E4%B8%BB%E6%80%92%E8%AF%89%EF%BC%9A%E8%AD%A6%E5%AF%9F%E8%AF%B4%E6%88%91%E4%BC%A4%E5%BE%97%E4%B8%8D%E9%87%8D",
+    "link": "https://www.baidu.com/s?wd=%E8%A2%AB%E6%AE%B4%E5%8D%8E%E4%BA%BA%E5%BA%97%E4%B8%BB%E6%80%92%E8%AF%89%EF%BC%9A%E8%AD%A6%E5%AF%9F%E8%AF%B4%E6%88%91%E4%BC%A4%E5%BE%97%E4%B8%8D%E9%87%8D",
+    "original_link": "",
+    "title": "被殴华人店主怒诉：警察说我伤得不重",
+    "body": "近日，纽约曼哈顿下东区一家美甲店的华人店主Angel称，她在店内遭到一名顾客殴打。事发时，距离纽约一场声援华人厨师梁杰财的集会只有几个小时。她怒斥：警察说我伤得不严重，难道要我死了才算严重吗？",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e79a48f3fb71dc4a76946c3c57c5b90e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "4530040",
+    "simhash": 14462304170262982330
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "被殴华人店主怒诉：警察说我伤得不重",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "被殴华人店主怒诉：警察说我伤得不重",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A2%AB%E6%AE%B4%E5%8D%8E%E4%BA%BA%E5%BA%97%E4%B8%BB%E6%80%92%E8%AF%89%EF%BC%9A%E8%AD%A6%E5%AF%9F%E8%AF%B4%E6%88%91%E4%BC%A4%E5%BE%97%E4%B8%8D%E9%87%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "被殴华人店主怒诉：警察说",
+      "keywords": [
+        "Angel"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "被殴华人店主怒诉：警察说我伤得不重",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A2%AB%E6%AE%B4%E5%8D%8E%E4%BA%BA%E5%BA%97%E4%B8%BB%E6%80%92%E8%AF%89%EF%BC%9A%E8%AD%A6%E5%AF%9F%E8%AF%B4%E6%88%91%E4%BC%A4%E5%BE%97%E4%B8%8D%E9%87%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "17e7c94be9b6"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ab4cbb04b7e6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A6%96%E4%B8%AA350%E5%85%86%E7%93%A6%E5%8E%8B%E7%BC%A9%E7%A9%BA%E6%B0%94%E5%82%A8%E8%83%BD%E7%94%B5%E7%AB%99%E5%8F%91%E7%94%B5",
+    "link": "https://www.baidu.com/s?wd=%E9%A6%96%E4%B8%AA350%E5%85%86%E7%93%A6%E5%8E%8B%E7%BC%A9%E7%A9%BA%E6%B0%94%E5%82%A8%E8%83%BD%E7%94%B5%E7%AB%99%E5%8F%91%E7%94%B5",
+    "original_link": "",
+    "title": "首个350兆瓦压缩空气储能电站发电",
+    "body": "12月10日，世界首个350兆瓦压缩空气储能电站“能储一号”在山东泰安并网成功，标志全套技术路线打通，为长时储能应用提供样本。",
+    "image": "http://t14.baidu.com/it/u=1279378738,2715235305&fm=225&app=113&f=JPEG?w=381&h=508&s=FCF00689F8CA1CCE348C8DD303005093",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "1839802",
+    "simhash": 17015870624468974823
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "首个350兆瓦压缩空气储能电站发电",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "首个350兆瓦压缩空气储能电站发电",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A6%96%E4%B8%AA350%E5%85%86%E7%93%A6%E5%8E%8B%E7%BC%A9%E7%A9%BA%E6%B0%94%E5%82%A8%E8%83%BD%E7%94%B5%E7%AB%99%E5%8F%91%E7%94%B5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "首个350兆瓦压缩空气储",
+      "keywords": [],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "首个350兆瓦压缩空气储能电站发电",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A6%96%E4%B8%AA350%E5%85%86%E7%93%A6%E5%8E%8B%E7%BC%A9%E7%A9%BA%E6%B0%94%E5%82%A8%E8%83%BD%E7%94%B5%E7%AB%99%E5%8F%91%E7%94%B5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ab4cbb04b7e6"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "dea29a3c0a7e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__4dac1ce9962d51143c88c7915015300c4cbedc35",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__4dac1ce9962d51143c88c7915015300c4cbedc35/",
+    "original_link": "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/",
+    "title": "27. 印度出动无人机、大象和特种部队搜捕一只逃脱的老虎 - Reuters",
+    "body": "India deploys drones, elephants and special forces in the hunt for an escaped tiger ( www.reuters.com ) 14:57 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T14:57:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 9400791033353280383
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "27. 印度出动无人机、大象和特种部队搜捕一只逃脱的老虎 - Reuters",
+      "when": "2026-12-11T14:57:34+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "27. 印度出动无人机、大象和特种部队搜捕一只逃脱的老虎 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "27. 印度出动无人机、",
+      "keywords": [
+        "Reuters",
+        "and",
+        "reuters",
+        "India",
+        "印度",
+        "elephants",
+        "for",
+        "tiger",
+        "escaped",
+        "www",
+        "com",
+        "hunt",
+        "drones",
+        "the",
+        "deploys",
+        "forces",
+        "special"
+      ],
+      "start_hint": "2026-12-11T14:57:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "27. 印度出动无人机、大象和特种部队搜捕一只逃脱的老虎 - Reuters",
+        "happened_at": "2026-12-11T14:57:34+08:00",
+        "reported_at": "2026-12-11T14:57:34+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__4dac1ce9962d51143c88c7915015300c4cbedc35/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dea29a3c0a7e"
+  }
+}

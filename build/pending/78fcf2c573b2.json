@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "78fcf2c573b2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__02bfcaa5bdbafefeac9016649fa55d6d3f8ab3dc",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__02bfcaa5bdbafefeac9016649fa55d6d3f8ab3dc/",
+    "original_link": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+    "title": "42. 艾森科特在以色列掌权，结束内塔尼亚胡长期担任总理的时代 - PBS",
+    "body": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister ( www.pbs.org ) 07:55 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T07:55:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 13781082105302651804
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. 艾森科特在以色列掌权，结束内塔尼亚胡长期担任总理的时代 - PBS",
+      "when": "2026-12-11T07:55:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. 艾森科特在以色列掌权，结束内塔尼亚胡长期担任总理的时代 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. 艾森科特在以色列",
+      "keywords": [
+        "long",
+        "Eisenkot",
+        "Netanyahu",
+        "rule",
+        "pbs",
+        "ending",
+        "PBS",
+        "www",
+        "以色列",
+        "org",
+        "takes",
+        "Israel",
+        "prime",
+        "minister",
+        "power"
+      ],
+      "start_hint": "2026-12-11T07:55:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. 艾森科特在以色列掌权，结束内塔尼亚胡长期担任总理的时代 - PBS",
+        "happened_at": "2026-12-11T07:55:59+08:00",
+        "reported_at": "2026-12-11T07:55:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__02bfcaa5bdbafefeac9016649fa55d6d3f8ab3dc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "78fcf2c573b2"
+  }
+}

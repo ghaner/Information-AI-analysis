@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "99902d518d9d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__f961131a83e0322b9c3dc5b7056491e7268f5b48",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__f961131a83e0322b9c3dc5b7056491e7268f5b48/",
+    "original_link": "https://apnews.com/article/norway-nobel-navi-pillay-international-law-trump-59f410161da668de7e5a9c2bc3ce6204",
+    "title": "61. 诺贝尔和平奖得主皮莱谴责美国和俄罗斯对国际刑事法院的攻击 - AP News",
+    "body": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court ( apnews.com ) 03:25 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T03:25:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 4824866672591982510
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "61. 诺贝尔和平奖得主皮莱谴责美国和俄罗斯对国际刑事法院的攻击 - AP News",
+      "when": "2026-12-11T03:25:00+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "61. 诺贝尔和平奖得主皮莱谴责美国和俄罗斯对国际刑事法院的攻击 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/norway-nobel-navi-pillay-international-law-trump-59f410161da668de7e5a9c2bc3ce6204"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "61. 诺贝尔和平奖得主",
+      "keywords": [
+        "News",
+        "Pillay",
+        "and",
+        "Criminal",
+        "apnews",
+        "attacks",
+        "winner",
+        "诺贝尔",
+        "Peace",
+        "com",
+        "Prize",
+        "Russian",
+        "Nobel",
+        "the",
+        "Court",
+        "International",
+        "俄罗斯",
+        "condemns",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T03:25:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "61. 诺贝尔和平奖得主皮莱谴责美国和俄罗斯对国际刑事法院的攻击 - AP News",
+        "happened_at": "2026-12-11T03:25:00+08:00",
+        "reported_at": "2026-12-11T03:25:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__f961131a83e0322b9c3dc5b7056491e7268f5b48/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "99902d518d9d"
+  }
+}

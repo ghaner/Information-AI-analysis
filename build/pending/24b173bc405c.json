@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "24b173bc405c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__05cd9edba9862c93415b81372a7940d4258b0664",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__05cd9edba9862c93415b81372a7940d4258b0664/",
+    "original_link": "https://www.wsj.com/health/pharma/novo-nordisk-nih-to-study-glp-1-drug-as-treatment-for-long-covid-2bf6b95a",
+    "title": "104. 诺和诺德与美国国立卫生研究院将研究GLP-1药物作为长新冠治疗方案 - WSJ",
+    "body": "Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid ( www.wsj.com ) 12-10 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T23:48:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 13862484802998338378
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "104. 诺和诺德与美国国立卫生研究院将研究GLP-1药物作为长新冠治疗方案 - WSJ",
+      "when": "2026-12-10T23:48:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "104. 诺和诺德与美国国立卫生研究院将研究GLP-1药物作为长新冠治疗方案 - WSJ Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid ( www.wsj.com ) 12-10 #WSJ"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "104. 诺和诺德与美国国立卫生研究院将研究GLP-1药物作为长新冠治疗方案 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/health/pharma/novo-nordisk-nih-to-study-glp-1-drug-as-treatment-for-long-covid-2bf6b95a"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "104. 诺和诺德与美国",
+      "keywords": [
+        "Study",
+        "Covid",
+        "Novo",
+        "GLP",
+        "Long",
+        "Drug",
+        "www",
+        "NIH",
+        "com",
+        "wsj",
+        "for",
+        "Treatment",
+        "Nordisk",
+        "WSJ",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T23:48:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "104. 诺和诺德与美国国立卫生研究院将研究GLP-1药物作为长新冠治疗方案 - WSJ",
+        "happened_at": "2026-12-10T23:48:00+08:00",
+        "reported_at": "2026-12-10T23:48:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__05cd9edba9862c93415b81372a7940d4258b0664/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "24b173bc405c"
+  }
+}

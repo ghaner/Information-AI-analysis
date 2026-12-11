@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "68bcda05e5eb",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B9%BF%E6%9C%9F%E6%89%80%E5%85%AC%E5%BC%80%E5%BE%81%E6%B1%82%E4%B8%89%E9%A1%B9%E4%B8%9A%E5%8A%A1%E8%A7%84%E5%88%99%E4%BF%AE%E8%AE%A2%E6%84%8F%E8%A7%81",
+    "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E6%9C%9F%E6%89%80%E5%85%AC%E5%BC%80%E5%BE%81%E6%B1%82%E4%B8%89%E9%A1%B9%E4%B8%9A%E5%8A%A1%E8%A7%84%E5%88%99%E4%BF%AE%E8%AE%A2%E6%84%8F%E8%A7%81",
+    "original_link": "",
+    "title": "广期所公开征求三项业务规则修订意见",
+    "body": "12月11日，广期所拟修订交易、结算及风险管理三项办法并公开征求意见，以配合做市与衍生品对冲业务回归期货公司经营，反馈截至12月18日。",
+    "image": "http://t15.baidu.com/it/u=2238070907,1550560170&fm=225&app=113&f=JPEG?w=1080&h=1920&s=CD542A8A9ADA0FEF59A4B10B030050D3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "1540630",
+    "simhash": 17184420356836950020
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "生品对冲业务回归期货公司"
+      ],
+      "what": "广期所公开征求三项业务规则修订意见",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "广期所公开征求三项业务规则修订意见",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B9%BF%E6%9C%9F%E6%89%80%E5%85%AC%E5%BC%80%E5%BE%81%E6%B1%82%E4%B8%89%E9%A1%B9%E4%B8%9A%E5%8A%A1%E8%A7%84%E5%88%99%E4%BF%AE%E8%AE%A2%E6%84%8F%E8%A7%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "生品对冲业务回归期货公司",
+      "keywords": [
+        "对冲业务回归期货公司"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "广期所公开征求三项业务规则修订意见",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B9%BF%E6%9C%9F%E6%89%80%E5%85%AC%E5%BC%80%E5%BE%81%E6%B1%82%E4%B8%89%E9%A1%B9%E4%B8%9A%E5%8A%A1%E8%A7%84%E5%88%99%E4%BF%AE%E8%AE%A2%E6%84%8F%E8%A7%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "68bcda05e5eb"
+  }
+}

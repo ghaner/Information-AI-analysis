@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "49a0a40cc20d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9E%81%E5%8F%B3%E7%BF%BC%E8%80%81%E5%AE%B3%E8%99%AB%E8%B7%B3%E5%87%BA%E6%9D%A5%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9E%81%E5%8F%B3%E7%BF%BC%E8%80%81%E5%AE%B3%E8%99%AB%E8%B7%B3%E5%87%BA%E6%9D%A5%E4%BA%86",
+    "original_link": "",
+    "title": "日本极右翼老害虫跳出来了",
+    "body": "日前，日本极右翼头目田母神俊雄抛出美化侵略言论，称日本发动战争是为“驱逐白人殖民者”，引发中美韩等多国网民痛斥。作者痛斥其为日本“老害虫”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/48e6758dd4d032500058c957f4ed0c55",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "2797450",
+    "simhash": 10858513641681365270
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本极右翼老害虫跳出来了",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "驱逐白人殖民者",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9E%81%E5%8F%B3%E7%BF%BC%E8%80%81%E5%AE%B3%E8%99%AB%E8%B7%B3%E5%87%BA%E6%9D%A5%E4%BA%86"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本极右翼老害虫跳出来了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9E%81%E5%8F%B3%E7%BF%BC%E8%80%81%E5%AE%B3%E8%99%AB%E8%B7%B3%E5%87%BA%E6%9D%A5%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本极右翼老害虫跳出来了",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本极右翼老害虫跳出来了",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9E%81%E5%8F%B3%E7%BF%BC%E8%80%81%E5%AE%B3%E8%99%AB%E8%B7%B3%E5%87%BA%E6%9D%A5%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "49a0a40cc20d"
+  }
+}

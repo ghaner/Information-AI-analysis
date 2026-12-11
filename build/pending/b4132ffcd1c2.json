@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "b4132ffcd1c2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__523b22e16df0108d48eacd3265bd33602b1f1c99",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__523b22e16df0108d48eacd3265bd33602b1f1c99/",
+    "original_link": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html",
+    "title": "121. 意见分歧的美联储敲定对银行更宽松的资本规则 - The New York Times",
+    "body": "Divided Fed Finalizes Looser Capital Rules for Banks ( www.nytimes.com ) 01:44 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T01:44:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15530297966995395898
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "见分歧的美联储敲定对银行"
+      ],
+      "what": "121. 意见分歧的美联储敲定对银行更宽松的资本规则 - The New York Times",
+      "when": "2026-12-11T01:44:48+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "121. 意见分歧的美联储敲定对银行更宽松的资本规则 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "见分歧的美联储敲定对银行",
+      "keywords": [
+        "Looser",
+        "Divided",
+        "美联储",
+        "Times",
+        "New",
+        "The",
+        "www",
+        "Fed",
+        "歧的美联储敲定对银行",
+        "com",
+        "Finalizes",
+        "Banks",
+        "nytimes",
+        "Capital",
+        "York",
+        "for",
+        "Rules"
+      ],
+      "start_hint": "2026-12-11T01:44:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "121. 意见分歧的美联储敲定对银行更宽松的资本规则 - The New York Times",
+        "happened_at": "2026-12-11T01:44:48+08:00",
+        "reported_at": "2026-12-11T01:44:48+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__523b22e16df0108d48eacd3265bd33602b1f1c99/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b4132ffcd1c2"
+  }
+}

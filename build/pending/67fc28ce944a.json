@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "67fc28ce944a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%AE%A2%E5%8D%95%E6%8E%92%E5%88%B02030%E5%B9%B4%EF%BC%81%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%88%B9%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95",
+    "link": "https://www.baidu.com/s?wd=%E8%AE%A2%E5%8D%95%E6%8E%92%E5%88%B02030%E5%B9%B4%EF%BC%81%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%88%B9%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95",
+    "original_link": "",
+    "title": "订单排到2030年！中国造船全球爆单",
+    "body": "近日，全球造船订单向中国集聚，中国船企手持订单排期至2030年之后，有企业手握57艘LNG船订单、舱容全球第一。中国造船份额从2019年45%升至2026年8月74%，新船价格指数连续8个月环比上涨。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c95f82a2891590dfbb2dea11a1242866",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "736205",
+    "simhash": 273650213915487658
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "订单排到2030年！中国造船全球爆单",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "订单排到2030年！中国造船全球爆单",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%AE%A2%E5%8D%95%E6%8E%92%E5%88%B02030%E5%B9%B4%EF%BC%81%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%88%B9%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "订单排到2030年！中国",
+      "keywords": [
+        "LNG",
+        "中国"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "订单排到2030年！中国造船全球爆单",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%AE%A2%E5%8D%95%E6%8E%92%E5%88%B02030%E5%B9%B4%EF%BC%81%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%88%B9%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "67fc28ce944a"
+  }
+}

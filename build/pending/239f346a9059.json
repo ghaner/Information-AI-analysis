@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "239f346a9059",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__eb6252fb392195486c5030c90caf6b53edb80842",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__eb6252fb392195486c5030c90caf6b53edb80842/",
+    "original_link": "https://www.cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl",
+    "title": "92. 英国首次禁止某个国家的全体公民入境访问 - CNN",
+    "body": "For the first time, the UK has banned citizens of an entire country from visiting ( www.cnn.com ) 12-10 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T23:04:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 16249079467756176419
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "92. 英国首次禁止某个国家的全体公民入境访问 - CNN",
+      "when": "2026-12-10T23:04:10+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "92. 英国首次禁止某个国家的全体公民入境访问 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "92. 英国首次禁止某个",
+      "keywords": [
+        "has",
+        "cnn",
+        "banned",
+        "first",
+        "visiting",
+        "www",
+        "country",
+        "For",
+        "from",
+        "citizens",
+        "com",
+        "CNN",
+        "time",
+        "the",
+        "entire",
+        "英国"
+      ],
+      "start_hint": "2026-12-10T23:04:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "92. 英国首次禁止某个国家的全体公民入境访问 - CNN",
+        "happened_at": "2026-12-10T23:04:10+08:00",
+        "reported_at": "2026-12-10T23:04:10+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__eb6252fb392195486c5030c90caf6b53edb80842/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "239f346a9059"
+  }
+}

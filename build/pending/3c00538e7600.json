@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "3c00538e7600",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_11__www-sciencealert-com---232874",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_11__www-sciencealert-com---232874/",
+    "original_link": "https://www.sciencealert.com/scientists-identify-sleep-and-activity-patterns-linked-to-nearly-double-the-risk-of-dementia",
+    "title": "3. 科学家发现与痴呆症风险近乎翻倍相关的睡眠和活动模式",
+    "body": "Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia ( www.sciencealert.com ) 19:00",
+    "image": "https://www.sciencealert.com/images/2026/12/PoorSleep.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 11218567493720066026
+  },
+  "analysis": {
+    "background": "3. 科学家发现与痴呆症风险近乎翻倍相关的睡眠和活动模式 Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia ( www.sciencealert.com ) 19:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "3. 科学家发现与痴呆症风险近乎翻倍相关的睡眠和活动模式",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-11T19:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "3. 科学家发现与痴呆症",
+      "keywords": [
+        "Linked",
+        "And",
+        "Identify",
+        "The",
+        "www",
+        "Patterns",
+        "com",
+        "Sleep"
+      ],
+      "start_hint": "2026-12-11T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 科学家发现与痴呆症风险近乎翻倍相关的睡眠和活动模式",
+        "happened_at": "2026-12-11T19:00:00+08:00",
+        "reported_at": "2026-12-11T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_11__www-sciencealert-com---232874/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "3c00538e7600"
+  }
+}

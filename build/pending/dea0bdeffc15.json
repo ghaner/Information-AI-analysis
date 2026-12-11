@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "dea0bdeffc15",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e15fb7547e17345d62165e2caba370ca5df63153",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e15fb7547e17345d62165e2caba370ca5df63153/",
+    "original_link": "https://www.newsnationnow.com/business/your-money/usda-launches-review-2-meatpacking-companies/",
+    "title": "113. 美国农业部启动对两家大型肉类加工公司的审查 - NewsNation",
+    "body": "USDA launches review into 2 large meatpacking companies ( www.newsnationnow.com ) 01:58 #NewsNation",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T01:58:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 5180934392878715879
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "动对两家大型肉类加工公司"
+      ],
+      "what": "113. 美国农业部启动对两家大型肉类加工公司的审查 - NewsNation",
+      "when": "2026-12-11T01:58:36+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "113. 美国农业部启动对两家大型肉类加工公司的审查 - NewsNation USDA launches review into 2 large meatpacking companies ( www.newsnationnow.com ) 01:58 #NewsNation"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "113. 美国农业部启动对两家大型肉类加工公司的审查 - NewsNation",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newsnationnow.com/business/your-money/usda-launches-review-2-meatpacking-companies/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "动对两家大型肉类加工公司",
+      "keywords": [
+        "review",
+        "launches",
+        "companies",
+        "newsnationnow",
+        "into",
+        "www",
+        "com",
+        "meatpacking",
+        "NewsNation",
+        "large",
+        "USDA",
+        "两家大型肉类加工公司",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T01:58:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "113. 美国农业部启动对两家大型肉类加工公司的审查 - NewsNation",
+        "happened_at": "2026-12-11T01:58:36+08:00",
+        "reported_at": "2026-12-11T01:58:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__e15fb7547e17345d62165e2caba370ca5df63153/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dea0bdeffc15"
+  }
+}

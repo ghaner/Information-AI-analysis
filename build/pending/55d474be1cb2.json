@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "55d474be1cb2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__dcf11a4c56b8a350e7a88ad24493881ce1fb5c80",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__dcf11a4c56b8a350e7a88ad24493881ce1fb5c80/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/",
+    "title": "89. 曾遭特朗普诋毁的法官纳维·皮莱领取诺贝尔和平奖 - The Washington Post",
+    "body": "Navi Pillay, a judge vilified by Trump, receives her Nobel Peace Prize ( www.washingtonpost.com ) 12-10 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:32:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15241881209126733578
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "89. 曾遭特朗普诋毁的法官纳维·皮莱领取诺贝尔和平奖 - The Washington Post",
+      "when": "2026-12-10T22:32:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "89. 曾遭特朗普诋毁的法官纳维·皮莱领取诺贝尔和平奖 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "89. 曾遭特朗普诋毁的",
+      "keywords": [
+        "Pillay",
+        "Navi",
+        "The",
+        "诺贝尔",
+        "www",
+        "Peace",
+        "特朗普",
+        "vilified",
+        "com",
+        "washingtonpost",
+        "Post",
+        "Trump",
+        "Prize",
+        "receives",
+        "her",
+        "Nobel",
+        "judge",
+        "Washington"
+      ],
+      "start_hint": "2026-12-10T22:32:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "89. 曾遭特朗普诋毁的法官纳维·皮莱领取诺贝尔和平奖 - The Washington Post",
+        "happened_at": "2026-12-10T22:32:21+08:00",
+        "reported_at": "2026-12-10T22:32:21+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__dcf11a4c56b8a350e7a88ad24493881ce1fb5c80/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "55d474be1cb2"
+  }
+}

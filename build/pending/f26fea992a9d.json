@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "f26fea992a9d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__3b331b4303e1d3787081e02fdadbef94ed332f24",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__3b331b4303e1d3787081e02fdadbef94ed332f24/",
+    "original_link": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+    "title": "5. 随着对人工智能支出的担忧加剧、油价下跌5%，科技股抛售潮进一步加深 - Euronews.com",
+    "body": "Tech sell-off deepens as fears over AI spending grow and oil falls 5% ( www.euronews.com ) 15:18 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T15:18:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15562405060547957482
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 随着对人工智能支出的担忧加剧、油价下跌5%，科技股抛售潮进一步加深 - Euronews.com",
+      "when": "2026-12-11T15:18:53+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 随着对人工智能支出的担忧加剧、油价下跌5%，科技股抛售潮进一步加深 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 随着对人工智能支出",
+      "keywords": [
+        "off",
+        "and",
+        "falls",
+        "euronews",
+        "Tech",
+        "www",
+        "sell",
+        "com",
+        "Euronews",
+        "spending",
+        "grow",
+        "fears",
+        "oil",
+        "over",
+        "deepens"
+      ],
+      "start_hint": "2026-12-11T15:18:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 随着对人工智能支出的担忧加剧、油价下跌5%，科技股抛售潮进一步加深 - Euronews.com",
+        "happened_at": "2026-12-11T15:18:53+08:00",
+        "reported_at": "2026-12-11T15:18:53+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__3b331b4303e1d3787081e02fdadbef94ed332f24/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f26fea992a9d"
+  }
+}

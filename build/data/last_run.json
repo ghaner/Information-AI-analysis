@@ -1,18 +1,24 @@
 {
-  "started_at": "2026-12-10T22:41:16+08:00",
+  "started_at": "2026-12-11T23:31:10+08:00",
   "mode": "ci",
   "sources": [
+    {
+      "id": "buzzing_livescience",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 8
+    },
     {
       "id": "buzzing_news",
       "status": "OK",
       "raw": 300,
-      "fresh": 118
+      "fresh": 100
     },
     {
       "id": "buzzing_nature",
       "status": "OK",
       "raw": 300,
-      "fresh": 53
+      "fresh": 15
     },
     {
       "id": "buzzing_sciencealert",
@@ -21,16 +27,10 @@
       "fresh": 12
     },
     {
-      "id": "buzzing_livescience",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 9
-    },
-    {
       "id": "buzzing_finance",
       "status": "OK",
       "raw": 300,
-      "fresh": 207
+      "fresh": 188
     },
     {
       "id": "baidu_internation",
@@ -51,12 +51,6 @@
       "fresh": 51
     },
     {
-      "id": "cls_1161",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 6
-    },
-    {
       "id": "cls_1141",
       "status": "OK",
       "raw": 20,
@@ -64,6 +58,18 @@
     },
     {
       "id": "cls_1151",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 2
+    },
+    {
+      "id": "cls_1161",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 6
+    },
+    {
+      "id": "cls_1139",
       "status": "OK",
       "raw": 20,
       "fresh": 2
@@ -78,38 +84,32 @@
       "id": "cls_1160",
       "status": "OK",
       "raw": 20,
-      "fresh": 3
-    },
-    {
-      "id": "cls_1139",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 2
-    },
-    {
-      "id": "xuangutong_jihui",
-      "status": "FAIL:URLError:<urlopen error timed out>;RETRY_FAIL:URLError",
-      "raw": 0,
-      "fresh": 0
+      "fresh": 1
     },
     {
       "id": "xuangutong_jingxuan",
       "status": "FAIL:URLError:<urlopen error timed out>;RETRY_FAIL:URLError",
       "raw": 0,
       "fresh": 0
+    },
+    {
+      "id": "xuangutong_jihui",
+      "status": "FAIL:URLError:<urlopen error timed out>;RETRY_FAIL:URLError",
+      "raw": 0,
+      "fresh": 0
     }
   ],
-  "fetched": 527,
-  "after_dedupe": 469,
-  "deduped": 58,
+  "fetched": 449,
+  "after_dedupe": 378,
+  "deduped": 71,
   "analysis_engines": {
-    "rule": 469
+    "rule": 378
   },
-  "events": 1281,
-  "touched": 396,
+  "events": 1378,
+  "touched": 307,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-10T22:54:26+08:00"
+  "finished_at": "2026-12-11T23:44:20+08:00"
 }

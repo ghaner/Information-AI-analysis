@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "4963ef8b657a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__7eb73792c86fac37fe91559616c88083e89a4768",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__7eb73792c86fac37fe91559616c88083e89a4768/",
+    "original_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVk4b1pwODNDYXFEVkI4Q0stNmRiLWNmOHpEUUItaXVvV3lzYUNTT3h3NEJZWE5iQVptZDVRRFJzT1BoQVRraUlwYlJGM25udzh1TWZUTFBxLUdjSmhmakdmaEJzUjRESkFicDhVMU5OakVmakFudDZzbXI3aEdmTndKX0dUSmRIVU4w?oc=5",
+    "title": "18. Punch，这只在日本失去母亲、感动了世界各地许多人的猴子，已经去世 - AP News",
+    "body": "Punch, the orphaned monkey in Japan that moved many worldwide, has died ( news.google.com ) 19:19 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T19:19:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 18416720849636390583
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. Punch，这只在日本失去母亲、感动了世界各地许多人的猴子，已经去世 - AP News",
+      "when": "2026-12-11T19:19:00+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. Punch，这只在日本失去母亲、感动了世界各地许多人的猴子，已经去世 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVk4b1pwODNDYXFEVkI4Q0stNmRiLWNmOHpEUUItaXVvV3lzYUNTT3h3NEJZWE5iQVptZDVRRFJzT1BoQVRraUlwYlJGM25udzh1TWZUTFBxLUdjSmhmakdmaEJzUjRESkFicDhVMU5OakVmakFudDZzbXI3aEdmTndKX0dUSmRIVU4w?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. Punch，这只",
+      "keywords": [
+        "日本",
+        "News",
+        "has",
+        "monkey",
+        "moved",
+        "that",
+        "orphaned",
+        "worldwide",
+        "Punch",
+        "many",
+        "died",
+        "google",
+        "com",
+        "the",
+        "news",
+        "Japan"
+      ],
+      "start_hint": "2026-12-11T19:19:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. Punch，这只在日本失去母亲、感动了世界各地许多人的猴子，已经去世 - AP News",
+        "happened_at": "2026-12-11T19:19:00+08:00",
+        "reported_at": "2026-12-11T19:19:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__7eb73792c86fac37fe91559616c88083e89a4768/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4963ef8b657a"
+  }
+}

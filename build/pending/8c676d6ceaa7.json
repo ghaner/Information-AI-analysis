@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "8c676d6ceaa7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__712d81319ee3f42c54a4a6f4879eb766e125ffb8",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__712d81319ee3f42c54a4a6f4879eb766e125ffb8/",
+    "original_link": "https://www.newsweek.com/america-thought-capitalism-would-change-china-china-changed-capitalism-12812329",
+    "title": "8. 美国曾以为资本主义会改变中国。中国却改变了资本主义 - Newsweek",
+    "body": "America Thought Capitalism Would Change China. China Changed Capitalism ( www.newsweek.com ) 18:00 #Newsweek",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T18:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 3689774809718392110
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 美国曾以为资本主义会改变中国。中国却改变了资本主义 - Newsweek",
+      "when": "2026-12-11T18:00:00+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 美国曾以为资本主义会改变中国。中国却改变了资本主义 - Newsweek",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newsweek.com/america-thought-capitalism-would-change-china-china-changed-capitalism-12812329"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 美国曾以为资本主义",
+      "keywords": [
+        "Newsweek",
+        "Changed",
+        "Would",
+        "Capitalism",
+        "America",
+        "www",
+        "com",
+        "newsweek",
+        "China",
+        "Thought",
+        "Change",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T18:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 美国曾以为资本主义会改变中国。中国却改变了资本主义 - Newsweek",
+        "happened_at": "2026-12-11T18:00:00+08:00",
+        "reported_at": "2026-12-11T18:00:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__712d81319ee3f42c54a4a6f4879eb766e125ffb8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8c676d6ceaa7"
+  }
+}

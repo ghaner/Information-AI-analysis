@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "da8f0795a72e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__a9561c82b34d98eea463b2a80042dca1a0ee595d",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__a9561c82b34d98eea463b2a80042dca1a0ee595d/",
+    "original_link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+    "title": "79. 来自内罗毕市场的问候：西方人不想要的衣服在这里开启第二段生命 - NPR",
+    "body": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life ( www.npr.org ) 12-10 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:58:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 512312949403468561
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "79. 来自内罗毕市场的问候：西方人不想要的衣服在这里开启第二段生命 - NPR",
+      "when": "2026-12-10T22:58:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "79. 来自内罗毕市场的问候：西方人不想要的衣服在这里开启第二段生命 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "79. 来自内罗毕市场的",
+      "keywords": [
+        "unwanted",
+        "market",
+        "npr",
+        "NPR",
+        "Nairobi",
+        "www",
+        "West",
+        "from",
+        "org",
+        "begin",
+        "the",
+        "life",
+        "clothes",
+        "where",
+        "second",
+        "Greetings"
+      ],
+      "start_hint": "2026-12-10T22:58:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "79. 来自内罗毕市场的问候：西方人不想要的衣服在这里开启第二段生命 - NPR",
+        "happened_at": "2026-12-10T22:58:59+08:00",
+        "reported_at": "2026-12-10T22:58:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__a9561c82b34d98eea463b2a80042dca1a0ee595d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "da8f0795a72e"
+  }
+}

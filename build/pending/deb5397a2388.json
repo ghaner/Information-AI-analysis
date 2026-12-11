@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "deb5397a2388",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__1f702f9fa4fea97400d51ba7130966a6d014384e",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__1f702f9fa4fea97400d51ba7130966a6d014384e/",
+    "original_link": "https://apnews.com/article/saudi-crown-prince-g20-summit-houthis-dc815e9bf1d8f3872d8c4c37b4b868a1",
+    "title": "50. 胡塞武装对沙特王国的袭击升级，沙特王储将缺席在佛罗里达州举行的G20峰会 - AP News",
+    "body": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate ( apnews.com ) 08:05 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T08:05:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 13257997630818377702
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "50. 胡塞武装对沙特王国的袭击升级，沙特王储将缺席在佛罗里达州举行的G20峰会 - AP News",
+      "when": "2026-12-11T08:05:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "50. 胡塞武装对沙特王国的袭击升级，沙特王储将缺席在佛罗里达州举行的G20峰会 - AP News Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate ( apnews.com ) 08:05 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "50. 胡塞武装对沙特王国的袭击升级，沙特王储将缺席在佛罗里达州举行的G20峰会 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/saudi-crown-prince-g20-summit-houthis-dc815e9bf1d8f3872d8c4c37b4b868a1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "50. 胡塞武装对沙特王",
+      "keywords": [
+        "News",
+        "will",
+        "Houthi",
+        "G20",
+        "attacks",
+        "kingdom",
+        "apnews",
+        "prince",
+        "crown",
+        "skip",
+        "com",
+        "Saudi",
+        "summit",
+        "Florida",
+        "escalate"
+      ],
+      "start_hint": "2026-12-11T08:05:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50. 胡塞武装对沙特王国的袭击升级，沙特王储将缺席在佛罗里达州举行的G20峰会 - AP News",
+        "happened_at": "2026-12-11T08:05:00+08:00",
+        "reported_at": "2026-12-11T08:05:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__1f702f9fa4fea97400d51ba7130966a6d014384e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "deb5397a2388"
+  }
+}

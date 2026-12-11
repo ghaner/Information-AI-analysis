@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e16d362a4d98",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=OpenAl%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E9%A6%96%E8%AE%BE%E5%AD%90%E5%85%AC%E5%8F%B8",
+    "link": "https://www.baidu.com/s?wd=OpenAl%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E9%A6%96%E8%AE%BE%E5%AD%90%E5%85%AC%E5%8F%B8",
+    "original_link": "",
+    "title": "OpenAl在中国内地首设子公司",
+    "body": "12月11日，据外媒报道，OpenAI在上海自贸区设立其在中国内地的首家子公司奥链（上海）供应链管理有限公司。OpenAI发言人称此举为支持供应链运营。此前天眼查信息显示，该公司成立于2026年10月12日，注册资本50万元人民币，由OpenAI间接控制的美国公司全资持有。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/238d78aebdbc6afcc7073444c72d12ec",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "3737054",
+    "simhash": 4335745283133822935
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "在中国内地首设子公司",
+        "其在中国内地的首家子公司",
+        "供应链管理有限公司",
+        "间接控制的美国公司"
+      ],
+      "what": "OpenAl在中国内地首设子公司",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "OpenAl在中国内地首设子公司",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=OpenAl%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E9%A6%96%E8%AE%BE%E5%AD%90%E5%85%AC%E5%8F%B8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "在中国内地首设子公司",
+      "keywords": [
+        "OpenAI",
+        "OpenAl",
+        "供应链管理有限公司",
+        "间接控制的美国公司",
+        "中国内地的首家子公司",
+        "在中国内地首设子公司",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "OpenAl在中国内地首设子公司",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=OpenAl%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E9%A6%96%E8%AE%BE%E5%AD%90%E5%85%AC%E5%8F%B8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e16d362a4d98"
+  }
+}

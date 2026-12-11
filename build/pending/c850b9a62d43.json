@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c850b9a62d43",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88",
+    "link": "https://www.baidu.com/s?wd=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88",
+    "original_link": "",
+    "title": "哔哩哔哩被约谈",
+    "body": "近期，上海市通信管理局会同上海市公安局反诈中心对哔哩哔哩平台开展现场检查，并约谈相关负责人责令限期整改。事件起因于该平台反诈主体责任落实不力、涉诈风险持续外溢。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d6176aa1cf40be91ac9564dfdfe8e5e5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "4052762",
+    "simhash": 7713905371907588741
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "哔哩哔哩被约谈",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "事件起因于该平台反诈主体责任落实不力、涉诈风险持续外溢"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "哔哩哔哩被约谈",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "哔哩哔哩被约谈",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "哔哩哔哩被约谈",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c850b9a62d43"
+  }
+}

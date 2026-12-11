@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "c6e6684ca274",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__662e4f76e4319ada9860095221f7c6c9d757ff7c",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__662e4f76e4319ada9860095221f7c6c9d757ff7c/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees",
+    "title": "63. 英国因厄立特里亚拒绝“接收”被驱逐者而暂停向厄立特里亚人发放访客签证 - Al Jazeera",
+    "body": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees ( www.aljazeera.com ) 00:05 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T00:05:28+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 4867361698051447698
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "63. 英国因厄立特里亚拒绝“接收”被驱逐者而暂停向厄立特里亚人发放访客签证 - Al Jazeera",
+      "when": "2026-12-11T00:05:28+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "63. 英国因厄立特里亚拒绝“接收”被驱逐者而暂停向厄立特里亚人发放访客签证 - Al Jazeera UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees ( www.aljazeera.com ) 00:05 #Al Jazeera"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "63. 英国因厄立特里亚拒绝“接收”被驱逐者而暂停向厄立特里亚人发放访客签证 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "63. 英国因厄立特里亚",
+      "keywords": [
+        "Jazeera",
+        "back",
+        "deportees",
+        "blocks",
+        "take",
+        "Eritreans",
+        "www",
+        "for",
+        "com",
+        "refusal",
+        "over",
+        "aljazeera",
+        "visas",
+        "visitor",
+        "英国"
+      ],
+      "start_hint": "2026-12-11T00:05:28+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "63. 英国因厄立特里亚拒绝“接收”被驱逐者而暂停向厄立特里亚人发放访客签证 - Al Jazeera",
+        "happened_at": "2026-12-11T00:05:28+08:00",
+        "reported_at": "2026-12-11T00:05:28+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__662e4f76e4319ada9860095221f7c6c9d757ff7c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c6e6684ca274"
+  }
+}

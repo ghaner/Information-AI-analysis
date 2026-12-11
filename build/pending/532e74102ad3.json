@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "532e74102ad3",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__6a1d4ead4af3f6a12e568c81f88f5889633c463a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__6a1d4ead4af3f6a12e568c81f88f5889633c463a/",
+    "original_link": "https://www.reuters.com/business/finance/jpmorgan-plans-pyramid-shaped-london-hq-set-be-among-europes-largest-buildings-2026-12-10/",
+    "title": "138. JPMorgan计划在伦敦建造金字塔形总部，有望跻身欧洲最大建筑之列 - Reuters",
+    "body": "JPMorgan plans pyramid-shaped London HQ set to be among Europe's largest buildings ( www.reuters.com ) 12-10 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:40:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 524121582332171617
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "138. JPMorgan计划在伦敦建造金字塔形总部，有望跻身欧洲最大建筑之列 - Reuters",
+      "when": "2026-12-10T22:40:32+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "138. JPMorgan计划在伦敦建造金字塔形总部，有望跻身欧洲最大建筑之列 - Reuters JPMorgan plans pyramid-shaped London HQ set to be among Europe's largest buildings ( www.reuters.com ) 12-10 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "138. JPMorgan计划在伦敦建造金字塔形总部，有望跻身欧洲最大建筑之列 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/finance/jpmorgan-plans-pyramid-shaped-london-hq-set-be-among-europes-largest-buildings-2026-12-10/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "138. JPMorga",
+      "keywords": [
+        "London",
+        "Reuters",
+        "among",
+        "Europe",
+        "buildings",
+        "reuters",
+        "shaped",
+        "pyramid",
+        "www",
+        "JPMorgan",
+        "com",
+        "set",
+        "largest",
+        "plans",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-10T22:40:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "138. JPMorgan计划在伦敦建造金字塔形总部，有望跻身欧洲最大建筑之列 - Reuters",
+        "happened_at": "2026-12-10T22:40:32+08:00",
+        "reported_at": "2026-12-10T22:40:32+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__6a1d4ead4af3f6a12e568c81f88f5889633c463a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "532e74102ad3"
+  }
+}

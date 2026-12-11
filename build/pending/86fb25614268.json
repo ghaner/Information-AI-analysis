@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "86fb25614268",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__7e069df8a7d897d6b82d65b29a5948f442b8a19f",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__7e069df8a7d897d6b82d65b29a5948f442b8a19f/",
+    "original_link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+    "title": "28. 网络攻击蔓延至银行、零售和政府部门，澳大利亚陷入危机 - The New York Times",
+    "body": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government ( www.nytimes.com ) 14:29 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T14:29:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 6311443820255978786
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "网络攻击蔓延至银行",
+        "零售和政府"
+      ],
+      "what": "28. 网络攻击蔓延至银行、零售和政府部门，澳大利亚陷入危机 - The New York Times",
+      "when": "2026-12-11T14:29:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 网络攻击蔓延至银行、零售和政府部门，澳大利亚陷入危机 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "网络攻击蔓延至银行",
+      "keywords": [
+        "零售和政府",
+        "and",
+        "Times",
+        "New",
+        "Under",
+        "The",
+        "Siege",
+        "Cyberattacks",
+        "www",
+        "Australia",
+        "Banking",
+        "nytimes",
+        "com",
+        "Retail",
+        "York",
+        "Spread",
+        "Government",
+        "网络攻击蔓延至银行"
+      ],
+      "start_hint": "2026-12-11T14:29:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 网络攻击蔓延至银行、零售和政府部门，澳大利亚陷入危机 - The New York Times",
+        "happened_at": "2026-12-11T14:29:27+08:00",
+        "reported_at": "2026-12-11T14:29:27+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__7e069df8a7d897d6b82d65b29a5948f442b8a19f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "86fb25614268"
+  }
+}

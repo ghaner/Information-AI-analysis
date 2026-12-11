@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "f2233a3dc988",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1c1acc398aa02f865b73fcaf871052db15a8ab8a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1c1acc398aa02f865b73fcaf871052db15a8ab8a/",
+    "original_link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108",
+    "title": "115. 美联储在罕见异议声中敲定银行资本规则 - WSJ",
+    "body": "The Fed Finalizes Bank Capital Rules Over Rare Dissent ( www.wsj.com ) 01:38 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T01:38:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15988015767928429026
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "储在罕见异议声中敲定银行"
+      ],
+      "what": "115. 美联储在罕见异议声中敲定银行资本规则 - WSJ",
+      "when": "2026-12-11T01:38:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "115. 美联储在罕见异议声中敲定银行资本规则 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "储在罕见异议声中敲定银行",
+      "keywords": [
+        "Over",
+        "罕见异议声中敲定银行",
+        "Bank",
+        "美联储",
+        "Dissent",
+        "The",
+        "Rare",
+        "www",
+        "Fed",
+        "com",
+        "Finalizes",
+        "wsj",
+        "Capital",
+        "Rules",
+        "WSJ"
+      ],
+      "start_hint": "2026-12-11T01:38:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "115. 美联储在罕见异议声中敲定银行资本规则 - WSJ",
+        "happened_at": "2026-12-11T01:38:00+08:00",
+        "reported_at": "2026-12-11T01:38:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1c1acc398aa02f865b73fcaf871052db15a8ab8a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f2233a3dc988"
+  }
+}

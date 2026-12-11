@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "89924ba3cbb2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__07bec63661c5283c12d08b51b61711bae76e88ba",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__07bec63661c5283c12d08b51b61711bae76e88ba/",
+    "original_link": "https://www.politico.eu/article/eu-summit-delay-chaos-year-arrives-early-emmanuel-macron-budget-agreement-broker-hopes/",
+    "title": "37. 欧盟的混乱之年提前一个月到来 - POLITICO.eu",
+    "body": "The EU’s year of chaos arrives a month early ( www.politico.eu ) 10:37 #POLITICO.eu",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T10:37:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 10660596157873271703
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "37. 欧盟的混乱之年提前一个月到来 - POLITICO.eu",
+      "when": "2026-12-11T10:37:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 欧盟的混乱之年提前一个月到来 - POLITICO.eu",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.eu/article/eu-summit-delay-chaos-year-arrives-early-emmanuel-macron-budget-agreement-broker-hopes/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "37. 欧盟的混乱之年提",
+      "keywords": [
+        "month",
+        "chaos",
+        "The",
+        "欧盟",
+        "www",
+        "year",
+        "arrives",
+        "early",
+        "politico",
+        "POLITICO"
+      ],
+      "start_hint": "2026-12-11T10:37:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 欧盟的混乱之年提前一个月到来 - POLITICO.eu",
+        "happened_at": "2026-12-11T10:37:00+08:00",
+        "reported_at": "2026-12-11T10:37:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__07bec63661c5283c12d08b51b61711bae76e88ba/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "89924ba3cbb2"
+  }
+}

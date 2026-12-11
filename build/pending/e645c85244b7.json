@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "e645c85244b7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cf56542b2161c1798a49ebb78d72e3d1c62f1784",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cf56542b2161c1798a49ebb78d72e3d1c62f1784/",
+    "original_link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "title": "129. Nvidia首席执行官黄仁勋将在10天内第三次出席国会听证会 - CNBC",
+    "body": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days ( www.cnbc.com ) 00:55 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T00:55:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 6170533846257474379
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "129. Nvidia首席执行官黄仁勋将在10天内第三次出席国会听证会 - CNBC",
+      "when": "2026-12-11T00:55:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "129. Nvidia首席执行官黄仁勋将在10天内第三次出席国会听证会 - CNBC Nvidia CEO Jensen Huang to make third congressional appearance in 10 days ( www.cnbc.com ) 00:55 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "129. Nvidia首席执行官黄仁勋将在10天内第三次出席国会听证会 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "129. Nvidia首",
+      "keywords": [
+        "third",
+        "cnbc",
+        "www",
+        "congressional",
+        "com",
+        "Jensen",
+        "CEO",
+        "Huang",
+        "days",
+        "CNBC",
+        "make",
+        "appearance",
+        "Nvidia"
+      ],
+      "start_hint": "2026-12-11T00:55:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "129. Nvidia首席执行官黄仁勋将在10天内第三次出席国会听证会 - CNBC",
+        "happened_at": "2026-12-11T00:55:21+08:00",
+        "reported_at": "2026-12-11T00:55:21+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__cf56542b2161c1798a49ebb78d72e3d1c62f1784/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e645c85244b7"
+  }
+}

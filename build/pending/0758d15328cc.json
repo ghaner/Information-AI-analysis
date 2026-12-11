@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "0758d15328cc",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__43187fbcfdf6f5e221207f9e1c9f0b3027440a00",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__43187fbcfdf6f5e221207f9e1c9f0b3027440a00/",
+    "original_link": "https://www.ndtv.com/world-news/sam-altman-world-leaders-passport-data-exposed-in-security-flaws-across-6-countries-12446733",
+    "title": "32. Sam Altman及多国领导人护照数据因安全漏洞在6个国家遭泄露 - NDTV",
+    "body": "Sam Altman, World Leaders' Passport Data Exposed In Security Flaws Across 6 Countries ( www.ndtv.com ) 00:16 #NDTV",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T00:16:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 17720072180511949467
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. Sam Altman及多国领导人护照数据因安全漏洞在6个国家遭泄露 - NDTV",
+      "when": "2026-12-11T00:16:53+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "32. Sam Altman及多国领导人护照数据因安全漏洞在6个国家遭泄露 - NDTV Sam Altman, World Leaders' Passport Data Exposed In Security Flaws Across 6 Countries ( www.ndtv.com ) 00:16 #NDTV"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. Sam Altman及多国领导人护照数据因安全漏洞在6个国家遭泄露 - NDTV",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ndtv.com/world-news/sam-altman-world-leaders-passport-data-exposed-in-security-flaws-across-6-countries-12446733"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. Sam Altm",
+      "keywords": [
+        "NDTV",
+        "Sam",
+        "Across",
+        "Flaws",
+        "World",
+        "Exposed",
+        "www",
+        "Passport",
+        "com",
+        "Countries",
+        "ndtv",
+        "Data",
+        "Leaders",
+        "Altman",
+        "Security"
+      ],
+      "start_hint": "2026-12-11T00:16:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. Sam Altman及多国领导人护照数据因安全漏洞在6个国家遭泄露 - NDTV",
+        "happened_at": "2026-12-11T00:16:53+08:00",
+        "reported_at": "2026-12-11T00:16:53+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__43187fbcfdf6f5e221207f9e1c9f0b3027440a00/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0758d15328cc"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "45fb93b01c17",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__f94fc7fd65e6ab3a396527a35822241534d8d1b5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__f94fc7fd65e6ab3a396527a35822241534d8d1b5/",
+    "original_link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "title": "162. 美国消费者价格11月小幅下降，但年度涨幅仍为3.7% - CNBC",
+    "body": "U.S. consumer prices dip in November, but annual rate still 3.7% ( www.cnbc.com ) 12-10 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T21:31:11+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15159700810785573488
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "162. 美国消费者价格11月小幅下降，但年度涨幅仍为3.7% - CNBC",
+      "when": "2026-12-10T21:31:11+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "162. 美国消费者价格11月小幅下降，但年度涨幅仍为3.7% - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "162. 美国消费者价格",
+      "keywords": [
+        "November",
+        "but",
+        "cnbc",
+        "still",
+        "www",
+        "rate",
+        "com",
+        "dip",
+        "CNBC",
+        "prices",
+        "annual",
+        "consumer",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T21:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "162. 美国消费者价格11月小幅下降，但年度涨幅仍为3.7% - CNBC",
+        "happened_at": "2026-12-10T21:31:11+08:00",
+        "reported_at": "2026-12-10T21:31:11+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__f94fc7fd65e6ab3a396527a35822241534d8d1b5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "45fb93b01c17"
+  }
+}

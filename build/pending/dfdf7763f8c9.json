@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "dfdf7763f8c9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__86c5d87371cded269d4810259fa94e693682faf5",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__86c5d87371cded269d4810259fa94e693682faf5/",
+    "original_link": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
+    "title": "13. 警方称，基辅市中心汽车爆炸起火，造成4人死亡 - NBC News",
+    "body": "Four dead after car blast and fire in central Kyiv, police say ( www.nbcnews.com ) 19:21 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T19:21:19+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 6640635360688362178
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "13. 警方称，基辅市中心汽车爆炸起火，造成4人死亡 - NBC News",
+      "when": "2026-12-11T19:21:19+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 警方称，基辅市中心汽车爆炸起火，造成4人死亡 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "13. 警方称，基辅市中",
+      "keywords": [
+        "News",
+        "dead",
+        "car",
+        "blast",
+        "and",
+        "say",
+        "NBC",
+        "fire",
+        "www",
+        "com",
+        "central",
+        "police",
+        "after",
+        "Four",
+        "nbcnews",
+        "Kyiv"
+      ],
+      "start_hint": "2026-12-11T19:21:19+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 警方称，基辅市中心汽车爆炸起火，造成4人死亡 - NBC News",
+        "happened_at": "2026-12-11T19:21:19+08:00",
+        "reported_at": "2026-12-11T19:21:19+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__86c5d87371cded269d4810259fa94e693682faf5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dfdf7763f8c9"
+  }
+}

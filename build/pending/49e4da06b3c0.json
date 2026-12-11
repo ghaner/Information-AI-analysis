@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "49e4da06b3c0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__e6b98ca1016cf0e3d0cbd74c47b2e89368a8184d",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__e6b98ca1016cf0e3d0cbd74c47b2e89368a8184d/",
+    "original_link": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
+    "title": "23. 英国调查护照数据泄露事件：系统缺陷导致哈里和梅根的记录曝光 - Reuters",
+    "body": "UK probes passport data breach after flaws expose Harry and Meghan records ( www.reuters.com ) 18:14 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T18:14:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 11705162063205517891
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "23. 英国调查护照数据泄露事件：系统缺陷导致哈里和梅根的记录曝光 - Reuters",
+      "when": "2026-12-11T18:14:15+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "23. 英国调查护照数据泄露事件：系统缺陷导致哈里和梅根的记录曝光 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "23. 英国调查护照数据",
+      "keywords": [
+        "Reuters",
+        "data",
+        "passport",
+        "expose",
+        "breach",
+        "Harry",
+        "and",
+        "Meghan",
+        "reuters",
+        "www",
+        "records",
+        "com",
+        "probes",
+        "flaws",
+        "after",
+        "英国"
+      ],
+      "start_hint": "2026-12-11T18:14:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "23. 英国调查护照数据泄露事件：系统缺陷导致哈里和梅根的记录曝光 - Reuters",
+        "happened_at": "2026-12-11T18:14:15+08:00",
+        "reported_at": "2026-12-11T18:14:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__e6b98ca1016cf0e3d0cbd74c47b2e89368a8184d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "49e4da06b3c0"
+  }
+}

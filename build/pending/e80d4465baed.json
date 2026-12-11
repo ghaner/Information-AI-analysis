@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "e80d4465baed",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__3f6b992171f029396f728c3ebdecada3244d180b",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__3f6b992171f029396f728c3ebdecada3244d180b/",
+    "original_link": "https://www.nbcnews.com/world/japan/punch-monkey-gained-global-fame-cuddling-orangutan-stuffie-dies-1-rcna614036",
+    "title": "21. 因抱着红毛猩猩毛绒玩具而风靡全球的猴子Punch去世，年仅1岁 - NBC News",
+    "body": "Punch the monkey, who gained global fame for cuddling orangutan stuffie, dies at 1 ( www.nbcnews.com ) 17:48 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T17:48:51+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 11639505472821093166
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 因抱着红毛猩猩毛绒玩具而风靡全球的猴子Punch去世，年仅1岁 - NBC News",
+      "when": "2026-12-11T17:48:51+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "21. 因抱着红毛猩猩毛绒玩具而风靡全球的猴子Punch去世，年仅1岁 - NBC News Punch the monkey, who gained global fame for cuddling orangutan stuffie, dies at 1 ( www.nbcnews.com ) 17:48 #NBC News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 因抱着红毛猩猩毛绒玩具而风靡全球的猴子Punch去世，年仅1岁 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/japan/punch-monkey-gained-global-fame-cuddling-orangutan-stuffie-dies-1-rcna614036"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 因抱着红毛猩猩毛",
+      "keywords": [
+        "News",
+        "gained",
+        "stuffie",
+        "monkey",
+        "orangutan",
+        "cuddling",
+        "NBC",
+        "Punch",
+        "for",
+        "www",
+        "com",
+        "dies",
+        "the",
+        "global",
+        "who",
+        "fame",
+        "nbcnews"
+      ],
+      "start_hint": "2026-12-11T17:48:51+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 因抱着红毛猩猩毛绒玩具而风靡全球的猴子Punch去世，年仅1岁 - NBC News",
+        "happened_at": "2026-12-11T17:48:51+08:00",
+        "reported_at": "2026-12-11T17:48:51+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__3f6b992171f029396f728c3ebdecada3244d180b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e80d4465baed"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "3bd5a068bd7e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%80%E5%AE%B3%E6%A2%81%E6%9D%B0%E8%B4%A213%E5%B2%81%E5%AB%8C%E7%8A%AF%E9%A6%96%E5%BA%A6%E4%BC%A0%E8%AF%9D%EF%BC%9A%E5%BE%88%E6%8A%B1%E6%AD%89",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%80%E5%AE%B3%E6%A2%81%E6%9D%B0%E8%B4%A213%E5%B2%81%E5%AB%8C%E7%8A%AF%E9%A6%96%E5%BA%A6%E4%BC%A0%E8%AF%9D%EF%BC%9A%E5%BE%88%E6%8A%B1%E6%AD%89",
+    "original_link": "",
+    "title": "杀害梁杰财13岁嫌犯首度传话：很抱歉",
+    "body": "据《纽约邮报》12月11日报道，杀害中国厨师梁杰财的13岁嫌犯罗德里格斯在少管所通过朋友首次传话，称自己“很抱歉”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6d0fa278c93e9bafab81ec10cfa74e35",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "4843214",
+    "simhash": 70972551601819697
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "杀害梁杰财13岁嫌犯首度传话：很抱歉",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "杀害梁杰财13岁嫌犯首度传话：很抱歉 据《纽约邮报》12月11日报道，杀害中国厨师梁杰财的13岁嫌犯罗德里格斯在少管所通过朋友首次传话，称自己“很抱歉”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "杀害梁杰财13岁嫌犯首度传话：很抱歉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%80%E5%AE%B3%E6%A2%81%E6%9D%B0%E8%B4%A213%E5%B2%81%E5%AB%8C%E7%8A%AF%E9%A6%96%E5%BA%A6%E4%BC%A0%E8%AF%9D%EF%BC%9A%E5%BE%88%E6%8A%B1%E6%AD%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "杀害梁杰财13岁嫌犯首度",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "杀害梁杰财13岁嫌犯首度传话：很抱歉",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%80%E5%AE%B3%E6%A2%81%E6%9D%B0%E8%B4%A213%E5%B2%81%E5%AB%8C%E7%8A%AF%E9%A6%96%E5%BA%A6%E4%BC%A0%E8%AF%9D%EF%BC%9A%E5%BE%88%E6%8A%B1%E6%AD%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3bd5a068bd7e"
+  }
+}

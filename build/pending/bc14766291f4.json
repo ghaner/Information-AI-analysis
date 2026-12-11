@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "bc14766291f4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__6acd4ec622b8237c711c72db5dfeadea862bb6e3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__6acd4ec622b8237c711c72db5dfeadea862bb6e3/",
+    "original_link": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
+    "title": "161. 随着对 AI 芯片销售的调查不断深入，Nvidia 首席执行官黄仁勋将重返国会山 - AP News",
+    "body": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen ( apnews.com ) 12-10 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T21:40:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 6158054971178181578
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "161. 随着对 AI 芯片销售的调查不断深入，Nvidia 首席执行官黄仁勋将重返国会山 - AP News",
+      "when": "2026-12-10T21:40:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "161. 随着对 AI 芯片销售的调查不断深入，Nvidia 首席执行官黄仁勋将重返国会山 - AP News Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen ( apnews.com ) 12-10 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "161. 随着对 AI 芯片销售的调查不断深入，Nvidia 首席执行官黄仁勋将重返国会山 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "161. 随着对 AI ",
+      "keywords": [
+        "News",
+        "returning",
+        "deepen",
+        "apnews",
+        "sales",
+        "Hill",
+        "com",
+        "Capitol",
+        "CEO",
+        "Jensen",
+        "Huang",
+        "probes",
+        "chip",
+        "into",
+        "Nvidia"
+      ],
+      "start_hint": "2026-12-10T21:40:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "161. 随着对 AI 芯片销售的调查不断深入，Nvidia 首席执行官黄仁勋将重返国会山 - AP News",
+        "happened_at": "2026-12-10T21:40:00+08:00",
+        "reported_at": "2026-12-10T21:40:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__6acd4ec622b8237c711c72db5dfeadea862bb6e3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bc14766291f4"
+  }
+}

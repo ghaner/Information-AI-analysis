@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "827dd10fb4d7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__0a8906841f568aa7546fe63aac4f0f1d4005d8ee",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__0a8906841f568aa7546fe63aac4f0f1d4005d8ee/",
+    "original_link": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
+    "title": "93. 诺贝尔和平奖得主皮莱表示，亲历种族隔离制度让她明白改变是可能的 - Reuters",
+    "body": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible ( www.reuters.com ) 12-10 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T21:44:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 10543523355510130495
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "93. 诺贝尔和平奖得主皮莱表示，亲历种族隔离制度让她明白改变是可能的 - Reuters",
+      "when": "2026-12-10T21:44:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "93. 诺贝尔和平奖得主皮莱表示，亲历种族隔离制度让她明白改变是可能的 - Reuters Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible ( www.reuters.com ) 12-10 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "93. 诺贝尔和平奖得主皮莱表示，亲历种族隔离制度让她明白改变是可能的 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "93. 诺贝尔和平奖得主",
+      "keywords": [
+        "Reuters",
+        "Pillay",
+        "reuters",
+        "possible",
+        "living",
+        "诺贝尔",
+        "taught",
+        "apartheid",
+        "Peace",
+        "www",
+        "com",
+        "Prize",
+        "Nobel",
+        "says",
+        "through",
+        "her",
+        "change",
+        "laureate"
+      ],
+      "start_hint": "2026-12-10T21:44:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "93. 诺贝尔和平奖得主皮莱表示，亲历种族隔离制度让她明白改变是可能的 - Reuters",
+        "happened_at": "2026-12-10T21:44:45+08:00",
+        "reported_at": "2026-12-10T21:44:45+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__0a8906841f568aa7546fe63aac4f0f1d4005d8ee/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "827dd10fb4d7"
+  }
+}

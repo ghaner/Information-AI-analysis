@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "e283970f809d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__ae9af868267a985b18d851a27503e894b2fc8d06",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__ae9af868267a985b18d851a27503e894b2fc8d06/",
+    "original_link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+    "title": "3. 以色列新政府承诺恢复遏制定居者暴力的关键手段 - The New York Times",
+    "body": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence ( www.nytimes.com ) 18:14 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T18:14:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 14881724126744272810
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以色列新政府"
+      ],
+      "what": "3. 以色列新政府承诺恢复遏制定居者暴力的关键手段 - The New York Times",
+      "when": "2026-12-11T18:14:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 以色列新政府承诺恢复遏制定居者暴力的关键手段 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列新政府",
+      "keywords": [
+        "Curb",
+        "Key",
+        "以色列新政府",
+        "Times",
+        "New",
+        "The",
+        "www",
+        "以色列",
+        "nytimes",
+        "com",
+        "Settler",
+        "Violence",
+        "Israel",
+        "Vows",
+        "York",
+        "Reinstate",
+        "Government",
+        "Tool"
+      ],
+      "start_hint": "2026-12-11T18:14:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 以色列新政府承诺恢复遏制定居者暴力的关键手段 - The New York Times",
+        "happened_at": "2026-12-11T18:14:23+08:00",
+        "reported_at": "2026-12-11T18:14:23+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__ae9af868267a985b18d851a27503e894b2fc8d06/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e283970f809d"
+  }
+}

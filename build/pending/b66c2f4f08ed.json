@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "b66c2f4f08ed",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__fa5e350734698fb12d288bed86741a179dc04f9e",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__fa5e350734698fb12d288bed86741a179dc04f9e/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+    "title": "10. 因与毛绒玩具结缘而赢得人们喜爱的猴子Punch在日本去世 - The Guardian",
+    "body": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan ( www.theguardian.com ) 19:58 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T19:58:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 14376799642146910502
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 因与毛绒玩具结缘而赢得人们喜爱的猴子Punch在日本去世 - The Guardian",
+      "when": "2026-12-11T19:58:00+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "10. 因与毛绒玩具结缘而赢得人们喜爱的猴子Punch在日本去世 - The Guardian Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan ( www.theguardian.com ) 19:58 #The Guardian"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 因与毛绒玩具结缘而赢得人们喜爱的猴子Punch在日本去世 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 因与毛绒玩具结缘",
+      "keywords": [
+        "com",
+        "toy",
+        "Guardian",
+        "who",
+        "monkey",
+        "bonding",
+        "dies",
+        "theguardian",
+        "for",
+        "日本",
+        "The",
+        "www",
+        "with",
+        "Japan",
+        "hearts",
+        "Punch",
+        "won",
+        "cuddly",
+        "the"
+      ],
+      "start_hint": "2026-12-11T19:58:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 因与毛绒玩具结缘而赢得人们喜爱的猴子Punch在日本去世 - The Guardian",
+        "happened_at": "2026-12-11T19:58:00+08:00",
+        "reported_at": "2026-12-11T19:58:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__fa5e350734698fb12d288bed86741a179dc04f9e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b66c2f4f08ed"
+  }
+}

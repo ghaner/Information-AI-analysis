@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "6ba0611c5869",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__f6823d6e86475725e3301f6bd2e787052d6549b8",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__f6823d6e86475725e3301f6bd2e787052d6549b8/",
+    "original_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkk4aUo3UEtTbExMN2lxNHd0U1czeHAzcFQwZ2wzR0hkV0RZX1ZFRmQyQ3g4WW0zcGVUUmVQQjVoTnlJUmUwYmVpaXB6VFRkdVlSSEJhaDhQNkstUXZ1RVdOdGE4NnhDQ3ZKYU1KZF9mS0xRRHhETVNOa3NwMlJHcjMwUmQ?oc=5",
+    "title": "11. 汽车炸弹在基辅爆炸，这是乌克兰首都发生的一种新型袭击 - The New York Times",
+    "body": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital ( news.google.com ) 19:54 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T19:54:07+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15962675440963396907
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 汽车炸弹在基辅爆炸，这是乌克兰首都发生的一种新型袭击 - The New York Times",
+      "when": "2026-12-11T19:54:07+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 汽车炸弹在基辅爆炸，这是乌克兰首都发生的一种新型袭击 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkk4aUo3UEtTbExMN2lxNHd0U1czeHAzcFQwZ2wzR0hkV0RZX1ZFRmQyQ3g4WW0zcGVUUmVQQjVoTnlJUmUwYmVpaXB6VFRkdVlSSEJhaDhQNkstUXZ1RVdOdGE4NnhDQ3ZKYU1KZF9mS0xRRHhETVNOa3NwMlJHcjMwUmQ?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 汽车炸弹在基辅爆",
+      "keywords": [
+        "Attack",
+        "Bomb",
+        "Times",
+        "New",
+        "Car",
+        "The",
+        "google",
+        "com",
+        "Ukraine",
+        "Capital",
+        "York",
+        "news",
+        "Explodes",
+        "Type",
+        "乌克兰",
+        "Kyiv"
+      ],
+      "start_hint": "2026-12-11T19:54:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 汽车炸弹在基辅爆炸，这是乌克兰首都发生的一种新型袭击 - The New York Times",
+        "happened_at": "2026-12-11T19:54:07+08:00",
+        "reported_at": "2026-12-11T19:54:07+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__f6823d6e86475725e3301f6bd2e787052d6549b8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6ba0611c5869"
+  }
+}

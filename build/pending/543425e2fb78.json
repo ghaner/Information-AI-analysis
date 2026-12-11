@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "543425e2fb78",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__b3fbe6575fc6c3b3a594ef502e547ffaec49b9c5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__b3fbe6575fc6c3b3a594ef502e547ffaec49b9c5/",
+    "original_link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-pregnancy-fourth-child-photo-2026-12",
+    "title": "108. 马克·扎克伯格和普莉希拉·陈宣布将迎来第四个孩子 - Business Insider",
+    "body": "Mark Zuckerberg and Priscilla Chan announce a fourth little Zuck ( www.businessinsider.com ) 03:01 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T03:01:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 7149257378155757678
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "108. 马克·扎克伯格和普莉希拉·陈宣布将迎来第四个孩子 - Business Insider",
+      "when": "2026-12-11T03:01:44+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "108. 马克·扎克伯格和普莉希拉·陈宣布将迎来第四个孩子 - Business Insider Mark Zuckerberg and Priscilla Chan announce a fourth little Zuck ( www.businessinsider.com ) 03:01 #Business Insider"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "108. 马克·扎克伯格和普莉希拉·陈宣布将迎来第四个孩子 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-pregnancy-fourth-child-photo-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "108. 马克·扎克伯格",
+      "keywords": [
+        "Business",
+        "Zuckerberg",
+        "Priscilla",
+        "and",
+        "little",
+        "announce",
+        "www",
+        "fourth",
+        "Insider",
+        "Zuck",
+        "businessinsider",
+        "com",
+        "Mark",
+        "Chan"
+      ],
+      "start_hint": "2026-12-11T03:01:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "108. 马克·扎克伯格和普莉希拉·陈宣布将迎来第四个孩子 - Business Insider",
+        "happened_at": "2026-12-11T03:01:44+08:00",
+        "reported_at": "2026-12-11T03:01:44+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__b3fbe6575fc6c3b3a594ef502e547ffaec49b9c5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "543425e2fb78"
+  }
+}

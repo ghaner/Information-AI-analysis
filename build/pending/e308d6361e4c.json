@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "e308d6361e4c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__94535d839e31f0aa1ef0818eda00aff64d0604c7",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__94535d839e31f0aa1ef0818eda00aff64d0604c7/",
+    "original_link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+    "title": "59. 蚊子喜欢喝啤酒的人吗？会躲着用防晒霜的人吗？一项另类研究深入探究 - NPR",
+    "body": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in ( www.npr.org ) 03:01 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T03:01:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 5769495938989835232
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "59. 蚊子喜欢喝啤酒的人吗？会躲着用防晒霜的人吗？一项另类研究深入探究 - NPR",
+      "when": "2026-12-11T03:01:50+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "59. 蚊子喜欢喝啤酒的人吗？会躲着用防晒霜的人吗？一项另类研究深入探究 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "59. 蚊子喜欢喝啤酒的",
+      "keywords": [
+        "dives",
+        "beer",
+        "drinkers",
+        "NPR",
+        "like",
+        "www",
+        "study",
+        "mosquitoes",
+        "Shun",
+        "sunscreen",
+        "offbeat",
+        "org",
+        "npr",
+        "users"
+      ],
+      "start_hint": "2026-12-11T03:01:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "59. 蚊子喜欢喝啤酒的人吗？会躲着用防晒霜的人吗？一项另类研究深入探究 - NPR",
+        "happened_at": "2026-12-11T03:01:50+08:00",
+        "reported_at": "2026-12-11T03:01:50+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__94535d839e31f0aa1ef0818eda00aff64d0604c7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e308d6361e4c"
+  }
+}

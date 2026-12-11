@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "51bfd8b45ed0",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%A2%E4%BC%9F%E5%86%B0%EF%BC%9A%E6%AF%8F%E4%B8%AA%E6%89%8B%E6%9C%BA%E5%8E%82%E5%95%86%E9%83%BD%E5%9C%A8%E5%B7%A8%E9%A2%9D%E4%BA%8F%E6%8D%9F",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%A2%E4%BC%9F%E5%86%B0%EF%BC%9A%E6%AF%8F%E4%B8%AA%E6%89%8B%E6%9C%BA%E5%8E%82%E5%95%86%E9%83%BD%E5%9C%A8%E5%B7%A8%E9%A2%9D%E4%BA%8F%E6%8D%9F",
+    "original_link": "",
+    "title": "卢伟冰：每个手机厂商都在巨额亏损",
+    "body": "12月10日晚，小米18发布会公布起售价为5499元，较上一代上涨1000元。小米集团总裁卢伟冰表示，因手机内存成本暴涨近4倍，每个手机厂商都在承受巨额亏损，预计手机价格后续还会上涨。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e61d6e3d66931962d253770e623f53e8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "607622",
+    "simhash": 11583632661975670880
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "小米集团"
+      ],
+      "what": "卢伟冰：每个手机厂商都在巨额亏损",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "小米集团总裁卢伟冰表示，因手机内存成本暴涨近4倍，每个手机厂商都在承受巨额亏损，预计手机价格后续还会上涨"
+      ],
+      "how": [
+        "小米集团总裁卢伟冰表示，因手机内存成本暴涨近4倍，每个手机厂商都在承受巨额亏损，预计手机价格后续还会上涨"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "卢伟冰：每个手机厂商都在巨额亏损",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%A2%E4%BC%9F%E5%86%B0%EF%BC%9A%E6%AF%8F%E4%B8%AA%E6%89%8B%E6%9C%BA%E5%8E%82%E5%95%86%E9%83%BD%E5%9C%A8%E5%B7%A8%E9%A2%9D%E4%BA%8F%E6%8D%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "小米集团",
+      "keywords": [
+        "小米集团",
+        "小米"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "卢伟冰：每个手机厂商都在巨额亏损",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%A2%E4%BC%9F%E5%86%B0%EF%BC%9A%E6%AF%8F%E4%B8%AA%E6%89%8B%E6%9C%BA%E5%8E%82%E5%95%86%E9%83%BD%E5%9C%A8%E5%B7%A8%E9%A2%9D%E4%BA%8F%E6%8D%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "51bfd8b45ed0"
+  }
+}

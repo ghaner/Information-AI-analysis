@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "8bcea0d5891d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__1b44664c48710c80327f89b7141c8e25e583331d",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__1b44664c48710c80327f89b7141c8e25e583331d/",
+    "original_link": "https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/",
+    "title": "69. 普京谈乌克兰战争、俄罗斯经济及与美国的关系 - Reuters",
+    "body": "Putin on Ukraine war, the Russian economy and relations with the US ( www.reuters.com ) 12-10 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:53:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 10289631852489816354
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "69. 普京谈乌克兰战争、俄罗斯经济及与美国的关系 - Reuters",
+      "when": "2026-12-10T22:53:58+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "69. 普京谈乌克兰战争、俄罗斯经济及与美国的关系 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "69. 普京谈乌克兰战争",
+      "keywords": [
+        "Reuters",
+        "Putin",
+        "and",
+        "reuters",
+        "economy",
+        "www",
+        "com",
+        "Ukraine",
+        "war",
+        "relations",
+        "with",
+        "普京",
+        "the",
+        "俄罗斯",
+        "Russian",
+        "乌克兰",
+        "美国"
+      ],
+      "start_hint": "2026-12-10T22:53:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "69. 普京谈乌克兰战争、俄罗斯经济及与美国的关系 - Reuters",
+        "happened_at": "2026-12-10T22:53:58+08:00",
+        "reported_at": "2026-12-10T22:53:58+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__1b44664c48710c80327f89b7141c8e25e583331d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8bcea0d5891d"
+  }
+}

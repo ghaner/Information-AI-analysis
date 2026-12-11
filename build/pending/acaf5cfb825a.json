@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "acaf5cfb825a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__2eccde2c6d39c31ce56b6ae6509b3f742afaec9e",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__2eccde2c6d39c31ce56b6ae6509b3f742afaec9e/",
+    "original_link": "https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792",
+    "title": "94. 英国因厄立特里亚拒绝接收被遣返移民，对其实施全面签证禁令 - ABC News - 突发新闻、最新新闻和视频",
+    "body": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 12-10",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T20:43:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 17044388116593001133
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "94. 英国因厄立特里亚拒绝接收被遣返移民，对其实施全面签证禁令 - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2026-12-10T20:43:29+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "94. 英国因厄立特里亚拒绝接收被遣返移民，对其实施全面签证禁令 - ABC News - 突发新闻、最新新闻和视频 Britain hits Eritrea with a sweeping visa ban over refused migrant returns - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 12-10"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "94. 英国因厄立特里亚拒绝接收被遣返移民，对其实施全面签证禁令 - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "94. 英国因厄立特里亚",
+      "keywords": [
+        "ABC",
+        "com",
+        "Latest",
+        "News",
+        "Eritrea",
+        "and",
+        "ban",
+        "visa",
+        "英国",
+        "refused",
+        "hits",
+        "with",
+        "sweeping",
+        "returns",
+        "abcnews",
+        "over",
+        "Britain",
+        "migrant",
+        "Videos",
+        "Breaking"
+      ],
+      "start_hint": "2026-12-10T20:43:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "94. 英国因厄立特里亚拒绝接收被遣返移民，对其实施全面签证禁令 - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2026-12-10T20:43:29+08:00",
+        "reported_at": "2026-12-10T20:43:29+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_10__2eccde2c6d39c31ce56b6ae6509b3f742afaec9e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "acaf5cfb825a"
+  }
+}

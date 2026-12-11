@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "9989ec8849d2",
+    "source_id": "cls_1141",
+    "source_name": "财联社·每日投资预警",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2559244",
+    "link": "https://www.cls.cn/detail/2559244",
+    "original_link": "",
+    "title": "12月11日投资避雷针：美股三大指数均大跌约3% 科技股抛售加剧",
+    "body": "①中汽协发布数据显示，11月燃油车市场同比跌幅超五成； ②6天3板东信和平表示，截至目前尚未产生后量子密码领域相关收入； ③美股三大指数均大跌约3%，科技股抛售加剧，英伟达逼近年内低点。",
+    "image": "https://image.cls.cn/images/20261211/EJ78QEW1mB_1000x667.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T08:31:14+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-11T23:31:12+08:00",
+    "hot_score": "",
+    "simhash": 15204679652105145573
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12月11日投资避雷针：美股三大指数均大跌约3% 科技股抛售加剧",
+      "when": "2026-12-11T08:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "12月11日投资避雷针：美股三大指数均大跌约3% 科技股抛售加剧 ①中汽协发布数据显示，11月燃油车市场同比跌幅超五成； ②6天3板东信和平表示，截至目前尚未产生后量子密码领域相关收入； ③美股三大指数均大跌约3%，科技股抛售加剧，英伟达逼近年内低点"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12月11日投资避雷针：美股三大指数均大跌约3% 科技股抛售加剧",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·每日投资预警",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2559244"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12月11日投资避雷针：",
+      "keywords": [
+        "英伟达"
+      ],
+      "start_hint": "2026-12-11T08:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12月11日投资避雷针：美股三大指数均大跌约3% 科技股抛售加剧",
+        "happened_at": "2026-12-11T08:31:14+08:00",
+        "reported_at": "2026-12-11T08:31:14+08:00",
+        "source": "https://www.cls.cn/detail/2559244"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9989ec8849d2"
+  }
+}

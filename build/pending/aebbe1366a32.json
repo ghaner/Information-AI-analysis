@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "aebbe1366a32",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=12306%E7%AA%81%E7%8E%B00.5%E5%85%83%E9%AB%98%E9%93%81%E7%A5%A8+%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94",
+    "link": "https://www.baidu.com/s?wd=12306%E7%AA%81%E7%8E%B00.5%E5%85%83%E9%AB%98%E9%93%81%E7%A5%A8+%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94",
+    "original_link": "",
+    "title": "12306突现0.5元高铁票 官方回应",
+    "body": "12月11日，广州铁路12306客服回应“0.5元高铁票”称，票价问题已反馈核实，若平台仍显示该价格旅客可先购买，但“以平台价格为准”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2b8bf03f12bd81b74f48090e73e08e75",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "5421180",
+    "simhash": 3728146507097741775
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12306突现0.5元高铁票 官方回应",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "0.5元高铁票",
+        "source": "https://www.baidu.com/s?wd=12306%E7%AA%81%E7%8E%B00.5%E5%85%83%E9%AB%98%E9%93%81%E7%A5%A8+%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94"
+      },
+      {
+        "text": "以平台价格为准",
+        "source": "https://www.baidu.com/s?wd=12306%E7%AA%81%E7%8E%B00.5%E5%85%83%E9%AB%98%E9%93%81%E7%A5%A8+%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12306突现0.5元高铁票 官方回应",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=12306%E7%AA%81%E7%8E%B00.5%E5%85%83%E9%AB%98%E9%93%81%E7%A5%A8+%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12306突现0.5元高",
+      "keywords": [
+        "广州"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12306突现0.5元高铁票 官方回应",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=12306%E7%AA%81%E7%8E%B00.5%E5%85%83%E9%AB%98%E9%93%81%E7%A5%A8+%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aebbe1366a32"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "01b79f6af164",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__eef045778d3a129c2240e0efc2800a330aaa80ce",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__eef045778d3a129c2240e0efc2800a330aaa80ce/",
+    "original_link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3",
+    "title": "82. Nscale 暂停数据中心项目引发 AI 抛售潮 - WSJ",
+    "body": "Nscale’s Data-Center Pause Sparks AI Selloff ( www.wsj.com ) 05:21 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T05:21:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 14772162725017078146
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "82. Nscale 暂停数据中心项目引发 AI 抛售潮 - WSJ",
+      "when": "2026-12-11T05:21:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "82. Nscale 暂停数据中心项目引发 AI 抛售潮 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "82. Nscale 暂",
+      "keywords": [
+        "Center",
+        "Sparks",
+        "www",
+        "Pause",
+        "com",
+        "Nscale",
+        "wsj",
+        "Data",
+        "Selloff",
+        "WSJ"
+      ],
+      "start_hint": "2026-12-11T05:21:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "82. Nscale 暂停数据中心项目引发 AI 抛售潮 - WSJ",
+        "happened_at": "2026-12-11T05:21:00+08:00",
+        "reported_at": "2026-12-11T05:21:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__eef045778d3a129c2240e0efc2800a330aaa80ce/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "01b79f6af164"
+  }
+}

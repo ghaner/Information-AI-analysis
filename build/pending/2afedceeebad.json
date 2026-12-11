@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "2afedceeebad",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__9e9fe65e8aa16fdc44c81ff1360a7092abf0b24f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__9e9fe65e8aa16fdc44c81ff1360a7092abf0b24f/",
+    "original_link": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
+    "title": "30. Anthropic上调灾难性AI风险评估，CEO批评科技行业领袖 - Reuters",
+    "body": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders ( www.reuters.com ) 18:26 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T18:26:04+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 14128308747554938727
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "批评科技"
+      ],
+      "what": "30. Anthropic上调灾难性AI风险评估，CEO批评科技行业领袖 - Reuters",
+      "when": "2026-12-11T18:26:04+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. Anthropic上调灾难性AI风险评估，CEO批评科技行业领袖 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "批评科技",
+      "keywords": [
+        "Reuters",
+        "Anthropic",
+        "reuters",
+        "criticizes",
+        "tech",
+        "risk",
+        "catastrophic",
+        "www",
+        "com",
+        "CEO",
+        "raises",
+        "assessment",
+        "leaders",
+        "批评科技"
+      ],
+      "start_hint": "2026-12-11T18:26:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. Anthropic上调灾难性AI风险评估，CEO批评科技行业领袖 - Reuters",
+        "happened_at": "2026-12-11T18:26:04+08:00",
+        "reported_at": "2026-12-11T18:26:04+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__9e9fe65e8aa16fdc44c81ff1360a7092abf0b24f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2afedceeebad"
+  }
+}

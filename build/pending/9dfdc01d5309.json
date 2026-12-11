@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "9dfdc01d5309",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E8%81%94%E4%BA%A4%E6%89%80%E6%8B%9F%E5%B0%86GEM%E5%B9%B6%E5%85%A5%E4%B8%BB%E6%9D%BF",
+    "link": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E8%81%94%E4%BA%A4%E6%89%80%E6%8B%9F%E5%B0%86GEM%E5%B9%B6%E5%85%A5%E4%B8%BB%E6%9D%BF",
+    "original_link": "",
+    "title": "香港联交所拟将GEM并入主板",
+    "body": "12月11日，港交所建议将GEM并入主板。主板将增设第18D章供中小企业上市，现有GEM发行人重新归类并保留原代号，但相关证券不符合纳入港股通资格。",
+    "image": "http://t13.baidu.com/it/u=2482921515,2707967973&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F746F4A5C4D407EB4C90300A0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "904292",
+    "simhash": 12687769726729631272
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "香港联交所拟将GEM并入主板",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "香港联交所拟将GEM并入主板 12月11日，港交所建议将GEM并入主板",
+        "主板将增设第18D章供中小企业上市，现有GEM发行人重新归类并保留原代号，但相关证券不符合纳入港股通资格"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "香港联交所拟将GEM并入主板",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E8%81%94%E4%BA%A4%E6%89%80%E6%8B%9F%E5%B0%86GEM%E5%B9%B6%E5%85%A5%E4%B8%BB%E6%9D%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "香港联交所拟将GEM并入",
+      "keywords": [
+        "GEM",
+        "香港"
+      ],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "香港联交所拟将GEM并入主板",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E8%81%94%E4%BA%A4%E6%89%80%E6%8B%9F%E5%B0%86GEM%E5%B9%B6%E5%85%A5%E4%B8%BB%E6%9D%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9dfdc01d5309"
+  }
+}

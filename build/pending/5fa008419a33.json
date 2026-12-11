@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "5fa008419a33",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__7c376102ef2e98c7879dd27928e06bea11b25f04",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__7c376102ef2e98c7879dd27928e06bea11b25f04/",
+    "original_link": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/",
+    "title": "3. SpaceX与特斯拉合并案破裂震惊华尔街，但证券律师并不意外 - New York Post",
+    "body": "Wall Street was shocked by implosion of SpaceX-Tesla merger — but securities lawyers weren’t ( nypost.com ) 19:00 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 6041142073717724803
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. SpaceX与特斯拉合并案破裂震惊华尔街，但证券律师并不意外 - New York Post",
+      "when": "2026-12-11T19:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. SpaceX与特斯拉合并案破裂震惊华尔街，但证券律师并不意外 - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. SpaceX与特斯",
+      "keywords": [
+        "Street",
+        "SpaceX",
+        "lawyers",
+        "weren",
+        "merger",
+        "but",
+        "New",
+        "Tesla",
+        "特斯拉",
+        "securities",
+        "com",
+        "Wall",
+        "Post",
+        "York",
+        "implosion",
+        "shocked",
+        "nypost",
+        "was"
+      ],
+      "start_hint": "2026-12-11T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. SpaceX与特斯拉合并案破裂震惊华尔街，但证券律师并不意外 - New York Post",
+        "happened_at": "2026-12-11T19:00:00+08:00",
+        "reported_at": "2026-12-11T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__7c376102ef2e98c7879dd27928e06bea11b25f04/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5fa008419a33"
+  }
+}

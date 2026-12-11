@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "b50fca20e802",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__7d7f73b75a2879c83463305a6dd41c3932b60302",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__7d7f73b75a2879c83463305a6dd41c3932b60302/",
+    "original_link": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+    "title": "134. 新数据显示，随着能源成本下降，美国11月通胀放缓 - CBS News",
+    "body": "U.S. inflation eased in November as energy costs drop, new CPI data shows ( www.cbsnews.com ) 01:01 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T01:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 12190050943190779443
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "134. 新数据显示，随着能源成本下降，美国11月通胀放缓 - CBS News",
+      "when": "2026-12-11T01:01:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "134. 新数据显示，随着能源成本下降，美国11月通胀放缓 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "134. 新数据显示，随",
+      "keywords": [
+        "News",
+        "data",
+        "new",
+        "November",
+        "drop",
+        "www",
+        "shows",
+        "com",
+        "eased",
+        "CPI",
+        "costs",
+        "CBS",
+        "inflation",
+        "energy",
+        "cbsnews",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T01:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "134. 新数据显示，随着能源成本下降，美国11月通胀放缓 - CBS News",
+        "happened_at": "2026-12-11T01:01:00+08:00",
+        "reported_at": "2026-12-11T01:01:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__7d7f73b75a2879c83463305a6dd41c3932b60302/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b50fca20e802"
+  }
+}

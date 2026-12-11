@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "90e1ad22a6e0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__c6249db7b326d26f6431dbb446ee725a2c38004d",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__c6249db7b326d26f6431dbb446ee725a2c38004d/",
+    "original_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONm15dTdwbkg3WEJ1dWdtc1NQRW81UHhCb3Q1bUZRQ3FsaVU1bU52Zklab3FwbW40MWl6Nm9mQ3Fla3FTMEhrSFhTVkNLUnp0ZHhoYzNsNHI5NjZkY2Q2WWItWFdzaElqLUNpXzcwWmVJOTJzcnhFOHFwU241TDFWWWdNZjNnTGZKY2x3MnNlRGZZa2FmczRMMHhld2lYQ1oxdUE?oc=5",
+    "title": "34. 日本在俄罗斯岛屿附近部署远程超高速武器 - USNI News",
+    "body": "Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands ( news.google.com ) 03:33 #USNI News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T03:33:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 17905572136082956719
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "34. 日本在俄罗斯岛屿附近部署远程超高速武器 - USNI News",
+      "when": "2026-12-11T03:33:00+08:00",
+      "where": [
+        "日本",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "34. 日本在俄罗斯岛屿附近部署远程超高速武器 - USNI News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxONm15dTdwbkg3WEJ1dWdtc1NQRW81UHhCb3Q1bUZRQ3FsaVU1bU52Zklab3FwbW40MWl6Nm9mQ3Fla3FTMEhrSFhTVkNLUnp0ZHhoYzNsNHI5NjZkY2Q2WWItWFdzaElqLUNpXzcwWmVJOTJzcnhFOHFwU241TDFWWWdNZjNnTGZKY2x3MnNlRGZZa2FmczRMMHhld2lYQ1oxdUE?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "34. 日本在俄罗斯岛屿",
+      "keywords": [
+        "日本",
+        "News",
+        "Velocity",
+        "Deploys",
+        "Near",
+        "Hyper",
+        "Long",
+        "google",
+        "Weapon",
+        "com",
+        "USNI",
+        "range",
+        "Islands",
+        "Russian",
+        "news",
+        "Japan",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-11T03:33:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "34. 日本在俄罗斯岛屿附近部署远程超高速武器 - USNI News",
+        "happened_at": "2026-12-11T03:33:00+08:00",
+        "reported_at": "2026-12-11T03:33:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__c6249db7b326d26f6431dbb446ee725a2c38004d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "90e1ad22a6e0"
+  }
+}

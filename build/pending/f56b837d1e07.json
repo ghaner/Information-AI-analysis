@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "f56b837d1e07",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%AD%8F%E5%BB%BA%E5%86%9B%E8%B0%88%E7%A6%81%E6%91%A9%E4%B8%8E%E5%BC%BA%E5%88%B6%E6%8A%A5%E5%BA%9F",
+    "link": "https://www.baidu.com/s?wd=%E9%AD%8F%E5%BB%BA%E5%86%9B%E8%B0%88%E7%A6%81%E6%91%A9%E4%B8%8E%E5%BC%BA%E5%88%B6%E6%8A%A5%E5%BA%9F",
+    "original_link": "",
+    "title": "魏建军谈禁摩与强制报废",
+    "body": "12月11日，长城汽车董事长魏建军发视频呼吁审视摩托车13年强制报废与禁摩政策。他认为老政策制约产业竞争力，管理应聚焦规范危险骑行。",
+    "image": "http://t13.baidu.com/it/u=3839309902,942285120&fm=225&app=113&f=JPEG?w=381&h=508&s=F03B31D6CA6EBCCC5CFA8F990300408B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:31:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-11T23:31:11+08:00",
+    "hot_score": "2021698",
+    "simhash": 937596671653775504
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "魏建军谈禁摩与强制报废",
+      "when": "2026-12-11T23:31:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "魏建军谈禁摩与强制报废",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%AD%8F%E5%BB%BA%E5%86%9B%E8%B0%88%E7%A6%81%E6%91%A9%E4%B8%8E%E5%BC%BA%E5%88%B6%E6%8A%A5%E5%BA%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "魏建军谈禁摩与强制报废",
+      "keywords": [],
+      "start_hint": "2026-12-11T23:31:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "魏建军谈禁摩与强制报废",
+        "happened_at": "2026-12-11T23:31:11+08:00",
+        "reported_at": "2026-12-11T23:31:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%AD%8F%E5%BB%BA%E5%86%9B%E8%B0%88%E7%A6%81%E6%91%A9%E4%B8%8E%E5%BC%BA%E5%88%B6%E6%8A%A5%E5%BA%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f56b837d1e07"
+  }
+}

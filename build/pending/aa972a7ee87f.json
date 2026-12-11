@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "aa972a7ee87f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1ab6b8d6ee320c4326986cd5efa9f09a8c92acba",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1ab6b8d6ee320c4326986cd5efa9f09a8c92acba/",
+    "original_link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+    "title": "158. 特朗普称美联储主席沃什“不想与理事会对抗” - CNBC",
+    "body": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’ ( www.cnbc.com ) 12-10 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-10T22:24:38+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-11T23:31:10+08:00",
+    "hot_score": "",
+    "simhash": 15484562542331948376
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "158. 特朗普称美联储主席沃什“不想与理事会对抗” - CNBC",
+      "when": "2026-12-10T22:24:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "不想与理事会对抗",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1ab6b8d6ee320c4326986cd5efa9f09a8c92acba/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "158. 特朗普称美联储主席沃什“不想与理事会对抗” - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "158. 特朗普称美联储",
+      "keywords": [
+        "board",
+        "want",
+        "美联储",
+        "cnbc",
+        "take",
+        "www",
+        "Fed",
+        "特朗普",
+        "Warsh",
+        "doesn",
+        "com",
+        "Trump",
+        "CNBC",
+        "the",
+        "says",
+        "Chairman"
+      ],
+      "start_hint": "2026-12-10T22:24:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "158. 特朗普称美联储主席沃什“不想与理事会对抗” - CNBC",
+        "happened_at": "2026-12-10T22:24:38+08:00",
+        "reported_at": "2026-12-10T22:24:38+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_10__1ab6b8d6ee320c4326986cd5efa9f09a8c92acba/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aa972a7ee87f"
+  }
+}
