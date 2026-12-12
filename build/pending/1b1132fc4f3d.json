@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "1b1132fc4f3d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__932bcc59efa0901b7323b274506da0572a8095cc",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__932bcc59efa0901b7323b274506da0572a8095cc/",
+    "original_link": "https://apnews.com/article/oldest-person-ethel-caterham-dies-21cbdbb8165cd2b84b695c26b9c7076b",
+    "title": "8. 世界上最长寿的人埃塞尔·卡特勒姆逝世，享年117岁；这一头衔由一名美国人接任 - AP News",
+    "body": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American ( apnews.com ) 18:23 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T18:23:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 8715836588898612602
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 世界上最长寿的人埃塞尔·卡特勒姆逝世，享年117岁；这一头衔由一名美国人接任 - AP News",
+      "when": "2026-12-12T18:23:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 世界上最长寿的人埃塞尔·卡特勒姆逝世，享年117岁；这一头衔由一名美国人接任 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/oldest-person-ethel-caterham-dies-21cbdbb8165cd2b84b695c26b9c7076b"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 世界上最长寿的人埃",
+      "keywords": [
+        "dies",
+        "Ethel",
+        "oldest",
+        "apnews",
+        "News",
+        "com",
+        "title",
+        "person",
+        "world",
+        "the",
+        "passes",
+        "American",
+        "Caterham",
+        "美国"
+      ],
+      "start_hint": "2026-12-12T18:23:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 世界上最长寿的人埃塞尔·卡特勒姆逝世，享年117岁；这一头衔由一名美国人接任 - AP News",
+        "happened_at": "2026-12-12T18:23:00+08:00",
+        "reported_at": "2026-12-12T18:23:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__932bcc59efa0901b7323b274506da0572a8095cc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1b1132fc4f3d"
+  }
+}

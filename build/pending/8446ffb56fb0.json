@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "8446ffb56fb0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__9b89dd15ba71351f82f5d78d9b196c01e0c27ded",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__9b89dd15ba71351f82f5d78d9b196c01e0c27ded/",
+    "original_link": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+    "title": "17. 突发新闻：塞尔维亚发生重大爆炸，数百人受伤，一座村庄已疏散 - Euronews.com",
+    "body": "Breaking news. - Major explosion in Serbia: Hundreds injured, village evacuated ( www.euronews.com ) 16:11 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T16:11:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 14891476253364409248
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 突发新闻：塞尔维亚发生重大爆炸，数百人受伤，一座村庄已疏散 - Euronews.com",
+      "when": "2026-12-12T16:11:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "17. 突发新闻：塞尔维亚发生重大爆炸，数百人受伤，一座村庄已疏散 - Euronews.com Breaking news. - Major explosion in Serbia: Hundreds injured, village evacuated ( www.euronews.com ) 16:11 #Euronews.com"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 突发新闻：塞尔维亚发生重大爆炸，数百人受伤，一座村庄已疏散 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 突发新闻：塞尔维",
+      "keywords": [
+        "Serbia",
+        "Hundreds",
+        "euronews",
+        "com",
+        "injured",
+        "Euronews",
+        "explosion",
+        "evacuated",
+        "village",
+        "www",
+        "Breaking",
+        "Major",
+        "news"
+      ],
+      "start_hint": "2026-12-12T16:11:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 突发新闻：塞尔维亚发生重大爆炸，数百人受伤，一座村庄已疏散 - Euronews.com",
+        "happened_at": "2026-12-12T16:11:27+08:00",
+        "reported_at": "2026-12-12T16:11:27+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__9b89dd15ba71351f82f5d78d9b196c01e0c27ded/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8446ffb56fb0"
+  }
+}

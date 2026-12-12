@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "ed3a472d8036",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__8042b3c72d9b33c86628cb177675c8d5d11bb9cf",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__8042b3c72d9b33c86628cb177675c8d5d11bb9cf/",
+    "original_link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+    "title": "49. 美国对伊朗实施海上封锁，德黑兰石油收入告急，局势可能升级 - CNBC",
+    "body": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue ( www.cnbc.com ) 02:52 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T02:52:51+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 17411516464012592991
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "49. 美国对伊朗实施海上封锁，德黑兰石油收入告急，局势可能升级 - CNBC",
+      "when": "2026-12-12T02:52:51+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "49. 美国对伊朗实施海上封锁，德黑兰石油收入告急，局势可能升级 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "49. 美国对伊朗实施海",
+      "keywords": [
+        "Tehran",
+        "blockade",
+        "naval",
+        "against",
+        "com",
+        "out",
+        "revenue",
+        "Iran",
+        "oil",
+        "trigger",
+        "runs",
+        "could",
+        "CNBC",
+        "escalation",
+        "伊朗",
+        "cnbc",
+        "www",
+        "美国"
+      ],
+      "start_hint": "2026-12-12T02:52:51+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "49. 美国对伊朗实施海上封锁，德黑兰石油收入告急，局势可能升级 - CNBC",
+        "happened_at": "2026-12-12T02:52:51+08:00",
+        "reported_at": "2026-12-12T02:52:51+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__8042b3c72d9b33c86628cb177675c8d5d11bb9cf/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ed3a472d8036"
+  }
+}

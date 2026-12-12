@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "59b05de38ca1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__4e342cd127eee7a0a74d92444506930b32bad407",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__4e342cd127eee7a0a74d92444506930b32bad407/",
+    "original_link": "https://www.bbc.com/news/articles/cxq6e15l223vo",
+    "title": "52. 加拿大卡尼与印度莫迪如何修复破裂的关系 - BBC",
+    "body": "How Canada's Carney and India's Modi are mending ruptured ties ( www.bbc.com ) 01:18 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T01:18:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 5707769967267104144
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "52. 加拿大卡尼与印度莫迪如何修复破裂的关系 - BBC",
+      "when": "2026-12-12T01:18:35+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 加拿大卡尼与印度莫迪如何修复破裂的关系 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/cxq6e15l223vo"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "52. 加拿大卡尼与印度",
+      "keywords": [
+        "Modi",
+        "mending",
+        "India",
+        "BBC",
+        "com",
+        "are",
+        "and",
+        "ties",
+        "Canada",
+        "How",
+        "印度",
+        "bbc",
+        "Carney",
+        "ruptured",
+        "www"
+      ],
+      "start_hint": "2026-12-12T01:18:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 加拿大卡尼与印度莫迪如何修复破裂的关系 - BBC",
+        "happened_at": "2026-12-12T01:18:35+08:00",
+        "reported_at": "2026-12-12T01:18:35+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__4e342cd127eee7a0a74d92444506930b32bad407/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "59b05de38ca1"
+  }
+}

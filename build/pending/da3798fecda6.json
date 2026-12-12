@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "da3798fecda6",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_12__www-sciencealert-com---232864",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_12__www-sciencealert-com---232864/",
+    "original_link": "https://www.sciencealert.com/2-annoying-dog-habits-are-linked-to-longer-lives-major-study-finds",
+    "title": "4. 一项大型研究发现，狗狗的两种恼人习惯与更长寿命有关",
+    "body": "2 Annoying Dog Habits Are Linked to Longer Lives, Major Study Finds ( www.sciencealert.com ) 10:00",
+    "image": "https://www.sciencealert.com/images/2026/12/BrownDogLookingOverShoulder-1200x675.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T10:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 14813841803339876218
+  },
+  "analysis": {
+    "background": "4. 一项大型研究发现，狗狗的两种恼人习惯与更长寿命有关 2 Annoying Dog Habits Are Linked to Longer Lives, Major Study Finds ( www.sciencealert.com ) 10:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "4. 一项大型研究发现，狗狗的两种恼人习惯与更长寿命有关",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-12T10:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "4. 一项大型研究发现，",
+      "keywords": [
+        "Linked",
+        "Finds",
+        "Longer",
+        "sciencealert",
+        "com",
+        "Dog",
+        "Are",
+        "Lives"
+      ],
+      "start_hint": "2026-12-12T10:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 一项大型研究发现，狗狗的两种恼人习惯与更长寿命有关",
+        "happened_at": "2026-12-12T10:00:00+08:00",
+        "reported_at": "2026-12-12T10:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/50/en_rss_2026_12_12__www-sciencealert-com---232864/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "da3798fecda6"
+  }
+}

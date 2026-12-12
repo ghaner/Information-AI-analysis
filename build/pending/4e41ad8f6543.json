@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "4e41ad8f6543",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__56adf02529b1bc6a04d71659a6cf62576fae4977",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__56adf02529b1bc6a04d71659a6cf62576fae4977/",
+    "original_link": "https://www.wsj.com/health/pharma/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes-22c14117",
+    "title": "54. 礼来公司的 GLP-1 口服药获批用于治疗 2 型糖尿病 - WSJ",
+    "body": "Eli Lilly’s GLP-1 Pill Wins Approval for Type 2 Diabetes ( www.wsj.com ) 05:08 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T05:08:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 15663645651692375006
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "礼来公司"
+      ],
+      "what": "54. 礼来公司的 GLP-1 口服药获批用于治疗 2 型糖尿病 - WSJ",
+      "when": "2026-12-12T05:08:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "54. 礼来公司的 GLP-1 口服药获批用于治疗 2 型糖尿病 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/health/pharma/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes-22c14117"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "礼来公司",
+      "keywords": [
+        "Lilly",
+        "Approval",
+        "GLP",
+        "com",
+        "for",
+        "WSJ",
+        "Type",
+        "Pill",
+        "Eli",
+        "Diabetes",
+        "wsj",
+        "礼来公司",
+        "Wins",
+        "www"
+      ],
+      "start_hint": "2026-12-12T05:08:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "54. 礼来公司的 GLP-1 口服药获批用于治疗 2 型糖尿病 - WSJ",
+        "happened_at": "2026-12-12T05:08:00+08:00",
+        "reported_at": "2026-12-12T05:08:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__56adf02529b1bc6a04d71659a6cf62576fae4977/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4e41ad8f6543"
+  }
+}

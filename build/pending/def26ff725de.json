@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "def26ff725de",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__f93d9758d7f0ffd50c770c426b96ebd52d14412d",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__f93d9758d7f0ffd50c770c426b96ebd52d14412d/",
+    "original_link": "https://www.forbes.com/sites/siladityaray/2026/12/11/bill-gates-sam-altman-and-prince-harry-among-millions-with-passport-data-exposed-by-security-flaws/",
+    "title": "6. 比尔·盖茨、萨姆·奥特曼和哈里王子等数百万人护照数据因安全漏洞泄露 - Forbes",
+    "body": "Bill Gates, Sam Altman And Prince Harry Among Millions With Passport Data Exposed By Security Flaws ( www.forbes.com ) 12-11 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T18:35:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 9599511537550241329
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 比尔·盖茨、萨姆·奥特曼和哈里王子等数百万人护照数据因安全漏洞泄露 - Forbes",
+      "when": "2026-12-11T18:35:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "6. 比尔·盖茨、萨姆·奥特曼和哈里王子等数百万人护照数据因安全漏洞泄露 - Forbes Bill Gates, Sam Altman And Prince Harry Among Millions With Passport Data Exposed By Security Flaws ( www.forbes.com ) 12-11 #Forbes"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 比尔·盖茨、萨姆·奥特曼和哈里王子等数百万人护照数据因安全漏洞泄露 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/11/bill-gates-sam-altman-and-prince-harry-among-millions-with-passport-data-exposed-by-security-flaws/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 比尔·盖茨、萨姆·",
+      "keywords": [
+        "Exposed",
+        "Bill",
+        "Prince",
+        "Forbes",
+        "Millions",
+        "And",
+        "Altman",
+        "com",
+        "Gates",
+        "Harry",
+        "Sam",
+        "With",
+        "Flaws",
+        "www",
+        "Passport",
+        "Security",
+        "Among",
+        "Data",
+        "forbes"
+      ],
+      "start_hint": "2026-12-11T18:35:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 比尔·盖茨、萨姆·奥特曼和哈里王子等数百万人护照数据因安全漏洞泄露 - Forbes",
+        "happened_at": "2026-12-11T18:35:00+08:00",
+        "reported_at": "2026-12-11T18:35:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__f93d9758d7f0ffd50c770c426b96ebd52d14412d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "def26ff725de"
+  }
+}

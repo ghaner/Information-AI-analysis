@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "1640d9fc3a6d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__a0671e1cbf64f9a0c12269496cb44c512e74f515",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__a0671e1cbf64f9a0c12269496cb44c512e74f515/",
+    "original_link": "https://www.businessinsider.com/principal-customers-furious-outage-locked-retirement-accounts-furious-2026-12",
+    "title": "17. “简直太可怕了”：网络事件导致 Principal 退休账户被锁，客户怒不可遏 - Business Insider",
+    "body": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts ( www.businessinsider.com ) 09:35 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T09:35:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 5874753395071420083
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. “简直太可怕了”：网络事件导致 Principal 退休账户被锁，客户怒不可遏 - Business Insider",
+      "when": "2026-12-12T09:35:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "简直太可怕了",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__a0671e1cbf64f9a0c12269496cb44c512e74f515/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. “简直太可怕了”：网络事件导致 Principal 退休账户被锁，客户怒不可遏 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/principal-customers-furious-outage-locked-retirement-accounts-furious-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. “简直太可怕了”",
+      "keywords": [
+        "terrifying",
+        "accounts",
+        "Business",
+        "down",
+        "about",
+        "com",
+        "incident",
+        "are",
+        "Insider",
+        "locking",
+        "retirement",
+        "Just",
+        "Customers",
+        "Principal",
+        "furious",
+        "cyber",
+        "businessinsider",
+        "www"
+      ],
+      "start_hint": "2026-12-12T09:35:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. “简直太可怕了”：网络事件导致 Principal 退休账户被锁，客户怒不可遏 - Business Insider",
+        "happened_at": "2026-12-12T09:35:00+08:00",
+        "reported_at": "2026-12-12T09:35:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__a0671e1cbf64f9a0c12269496cb44c512e74f515/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1640d9fc3a6d"
+  }
+}

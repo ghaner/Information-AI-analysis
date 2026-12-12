@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "d83278c085d8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__97817b21c51a0a1ec1149d4b6f414c2058dd1d67",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__97817b21c51a0a1ec1149d4b6f414c2058dd1d67/",
+    "original_link": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/",
+    "title": "76. 得克萨斯州州长格雷格·阿博特因4万亿美元的未建数据中心丢了饭碗。他的新审计揭露的问题远不止缺少客户 - Fortune",
+    "body": "Texas Gov. Greg Abbott lost his job over 4 trillion of unbuilt data centers. His new audit exposes a lot more than missing customers ( fortune.com ) 01:41 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T01:41:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 16186104587065941314
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "76. 得克萨斯州州长格雷格·阿博特因4万亿美元的未建数据中心丢了饭碗。他的新审计揭露的问题远不止缺少客户 - Fortune",
+      "when": "2026-12-12T01:41:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "76. 得克萨斯州州长格雷格·阿博特因4万亿美元的未建数据中心丢了饭碗"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "76. 得克萨斯州州长格雷格·阿博特因4万亿美元的未建数据中心丢了饭碗。他的新审计揭露的问题远不止缺少客户 - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "76. 得克萨斯州州长格",
+      "keywords": [
+        "lost",
+        "Fortune",
+        "new",
+        "audit",
+        "lot",
+        "over",
+        "his",
+        "centers",
+        "com",
+        "data",
+        "missing",
+        "Abbott",
+        "fortune",
+        "trillion",
+        "His",
+        "job",
+        "Greg",
+        "exposes",
+        "Texas",
+        "Gov",
+        "unbuilt",
+        "customers",
+        "than",
+        "more"
+      ],
+      "start_hint": "2026-12-12T01:41:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "76. 得克萨斯州州长格雷格·阿博特因4万亿美元的未建数据中心丢了饭碗。他的新审计揭露的问题远不止缺少客户 - Fortune",
+        "happened_at": "2026-12-12T01:41:00+08:00",
+        "reported_at": "2026-12-12T01:41:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__97817b21c51a0a1ec1149d4b6f414c2058dd1d67/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d83278c085d8"
+  }
+}

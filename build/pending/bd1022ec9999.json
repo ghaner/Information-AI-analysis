@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "bd1022ec9999",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%B7%B7%E5%8F%8C%E5%A4%BA%E5%86%A0",
+    "link": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%B7%B7%E5%8F%8C%E5%A4%BA%E5%86%A0",
+    "original_link": "",
+    "title": "孙颖莎王楚钦混双夺冠",
+    "body": "12日，孙颖莎/王楚钦在混双决赛中以3比1逆转击败林昀儒/郑怡静，以全胜战绩斩获国乒本届赛事首冠。此前对手11比9先下一城，随后孙颖莎/王楚钦以11比7扳回一局，并最终连赢三局完成逆转夺冠。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9fdb4507704781f822ffd5010aae5473",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "5607379",
+    "simhash": 2678824109295258310
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "孙颖莎王楚钦混双夺冠",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "孙颖莎王楚钦混双夺冠",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%B7%B7%E5%8F%8C%E5%A4%BA%E5%86%A0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "孙颖莎王楚钦混双夺冠",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "孙颖莎王楚钦混双夺冠",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%B7%B7%E5%8F%8C%E5%A4%BA%E5%86%A0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bd1022ec9999"
+  }
+}

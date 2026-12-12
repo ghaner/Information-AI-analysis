@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "8120eeb57a72",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B4%B5%E5%B7%9E%E6%8C%91%E6%88%98625%E7%B1%B3%E9%AB%98%E7%A9%BA%E8%B9%A6%E6%9E%81",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B4%B5%E5%B7%9E%E6%8C%91%E6%88%98625%E7%B1%B3%E9%AB%98%E7%A9%BA%E8%B9%A6%E6%9E%81",
+    "original_link": "",
+    "title": "甲亢哥贵州挑战625米高空蹦极",
+    "body": "12月12日，美国千万粉丝博主“甲亢哥”来到贵州，登上世界第一高桥花江峡谷大桥，挑战625米高空蹦极。他从高空一跃而下疯狂尖叫，第一视角画面曝光，令人肾上腺素飙升。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/24458242c4cfea4de2f8f43d59d8a181",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "3592146",
+    "simhash": 6091261437606458499
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "甲亢哥贵州挑战625米高空蹦极",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "甲亢哥贵州挑战625米高空蹦极",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B4%B5%E5%B7%9E%E6%8C%91%E6%88%98625%E7%B1%B3%E9%AB%98%E7%A9%BA%E8%B9%A6%E6%9E%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "甲亢哥贵州挑战625米高",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "甲亢哥贵州挑战625米高空蹦极",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B4%B5%E5%B7%9E%E6%8C%91%E6%88%98625%E7%B1%B3%E9%AB%98%E7%A9%BA%E8%B9%A6%E6%9E%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8120eeb57a72"
+  }
+}

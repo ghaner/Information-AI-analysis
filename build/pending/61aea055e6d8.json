@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "61aea055e6d8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__5d1f6e0b4a0e26b5f980f72a9f5509750675cd3d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__5d1f6e0b4a0e26b5f980f72a9f5509750675cd3d/",
+    "original_link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "title": "67. 加拿大付费让汽车制造商暂时关闭工厂并留住工人，直到特朗普离任 - The New York Times",
+    "body": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves ( www.nytimes.com ) 02:38 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T02:38:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 15258360152592160104
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "67. 加拿大付费让汽车制造商暂时关闭工厂并留住工人，直到特朗普离任 - The New York Times",
+      "when": "2026-12-12T02:38:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "67. 加拿大付费让汽车制造商暂时关闭工厂并留住工人，直到特朗普离任 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "67. 加拿大付费让汽车",
+      "keywords": [
+        "New",
+        "Carmaker",
+        "and",
+        "Leaves",
+        "Times",
+        "Until",
+        "com",
+        "特朗普",
+        "Trump",
+        "The",
+        "Pays",
+        "nytimes",
+        "Plant",
+        "Workers",
+        "Keep",
+        "www",
+        "York",
+        "Mothball",
+        "Canada"
+      ],
+      "start_hint": "2026-12-12T02:38:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "67. 加拿大付费让汽车制造商暂时关闭工厂并留住工人，直到特朗普离任 - The New York Times",
+        "happened_at": "2026-12-12T02:38:08+08:00",
+        "reported_at": "2026-12-12T02:38:08+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__5d1f6e0b4a0e26b5f980f72a9f5509750675cd3d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "61aea055e6d8"
+  }
+}

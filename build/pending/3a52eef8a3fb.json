@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "3a52eef8a3fb",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__dd51282bd3cb5af0a7ac25bde37d89e3a801f83e",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__dd51282bd3cb5af0a7ac25bde37d89e3a801f83e/",
+    "original_link": "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
+    "title": "39. 中国炫耀人形机器人士兵和人工智能武器后，五角大楼拉响警报 - The Independent",
+    "body": "Pentagon sounds alarm after China flaunts humanoid robot soldiers and AI-powered weapons ( www.independent.co.uk ) 12-11 #The Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T17:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 8214919827560708837
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "39. 中国炫耀人形机器人士兵和人工智能武器后，五角大楼拉响警报 - The Independent",
+      "when": "2026-12-11T17:07:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "39. 中国炫耀人形机器人士兵和人工智能武器后，五角大楼拉响警报 - The Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "39. 中国炫耀人形机器",
+      "keywords": [
+        "humanoid",
+        "powered",
+        "China",
+        "independent",
+        "after",
+        "Independent",
+        "weapons",
+        "robot",
+        "soldiers",
+        "and",
+        "sounds",
+        "The",
+        "alarm",
+        "flaunts",
+        "Pentagon",
+        "www",
+        "中国"
+      ],
+      "start_hint": "2026-12-11T17:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "39. 中国炫耀人形机器人士兵和人工智能武器后，五角大楼拉响警报 - The Independent",
+        "happened_at": "2026-12-11T17:07:00+08:00",
+        "reported_at": "2026-12-11T17:07:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__dd51282bd3cb5af0a7ac25bde37d89e3a801f83e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3a52eef8a3fb"
+  }
+}

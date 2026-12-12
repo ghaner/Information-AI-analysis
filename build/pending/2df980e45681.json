@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "2df980e45681",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__1021acb7e86ec02f01d1ebbafc3210b53a33dc7e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__1021acb7e86ec02f01d1ebbafc3210b53a33dc7e/",
+    "original_link": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html",
+    "title": "93. 网络攻击导致州政府工资发放系统瘫痪。目前我们了解到的情况如下。 - Yahoo Tech",
+    "body": "Cyberattacks knocked state payroll systems offline. Here's what we know so far. ( tech.yahoo.com ) 12-11 #Yahoo Tech",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T22:02:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 15091213786833517787
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "网络攻击导致州政府"
+      ],
+      "what": "93. 网络攻击导致州政府工资发放系统瘫痪。目前我们了解到的情况如下。 - Yahoo Tech",
+      "when": "2026-12-11T22:02:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "93. 网络攻击导致州政府工资发放系统瘫痪。目前我们了解到的情况如下。 - Yahoo Tech",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "网络攻击导致州政府",
+      "keywords": [
+        "what",
+        "far",
+        "yahoo",
+        "state",
+        "systems",
+        "com",
+        "网络攻击导致州政府",
+        "Here",
+        "payroll",
+        "offline",
+        "tech",
+        "know",
+        "knocked",
+        "Yahoo",
+        "Tech",
+        "Cyberattacks"
+      ],
+      "start_hint": "2026-12-11T22:02:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "93. 网络攻击导致州政府工资发放系统瘫痪。目前我们了解到的情况如下。 - Yahoo Tech",
+        "happened_at": "2026-12-11T22:02:21+08:00",
+        "reported_at": "2026-12-11T22:02:21+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__1021acb7e86ec02f01d1ebbafc3210b53a33dc7e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2df980e45681"
+  }
+}

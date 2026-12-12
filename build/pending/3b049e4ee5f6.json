@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "3b049e4ee5f6",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__c0ccb17df32a1113c06cd1394acbae7385562176",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__c0ccb17df32a1113c06cd1394acbae7385562176/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+    "title": "73. 俄罗斯袭击乌克兰一辆巴士，造成20人死亡；一名高级将领在基辅汽车爆炸案中丧生 - The Guardian",
+    "body": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing ( www.theguardian.com ) 12-11 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T20:40:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 2154488282095842746
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "73. 俄罗斯袭击乌克兰一辆巴士，造成20人死亡；一名高级将领在基辅汽车爆炸案中丧生 - The Guardian",
+      "when": "2026-12-11T20:40:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "73. 俄罗斯袭击乌克兰一辆巴士，造成20人死亡；一名高级将领在基辅汽车爆炸案中丧生 - The Guardian Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing ( www.theguardian.com ) 12-11 #The Guardian"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 俄罗斯袭击乌克兰一辆巴士，造成20人死亡；一名高级将领在基辅汽车爆炸案中丧生 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "73. 俄罗斯袭击乌克兰",
+      "keywords": [
+        "dies",
+        "car",
+        "theguardian",
+        "com",
+        "Guardian",
+        "Ukraine",
+        "bus",
+        "senior",
+        "kills",
+        "Kyiv",
+        "general",
+        "strike",
+        "俄罗斯",
+        "The",
+        "Russian",
+        "bombing",
+        "乌克兰",
+        "www"
+      ],
+      "start_hint": "2026-12-11T20:40:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 俄罗斯袭击乌克兰一辆巴士，造成20人死亡；一名高级将领在基辅汽车爆炸案中丧生 - The Guardian",
+        "happened_at": "2026-12-11T20:40:00+08:00",
+        "reported_at": "2026-12-11T20:40:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__c0ccb17df32a1113c06cd1394acbae7385562176/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b049e4ee5f6"
+  }
+}

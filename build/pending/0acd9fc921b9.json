@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "0acd9fc921b9",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__d6563c9d5453b636a0f5b0dcc3c83ce71c17e395",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__d6563c9d5453b636a0f5b0dcc3c83ce71c17e395/",
+    "original_link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding",
+    "title": "77. 今日股市：道指、标普500指数和纳斯达克指数走高，有望以收涨为又一个动荡的一周画上句号 - MarketWatch",
+    "body": "Stock Market Today: Dow, S&P 500 and Nasdaq push higher, set to cap off another volatile week in the green ( www.marketwatch.com ) 03:11 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T03:11:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 18287569611051486006
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "77. 今日股市：道指、标普500指数和纳斯达克指数走高，有望以收涨为又一个动荡的一周画上句号 - MarketWatch",
+      "when": "2026-12-12T03:11:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "77. 今日股市：道指、标普500指数和纳斯达克指数走高，有望以收涨为又一个动荡的一周画上句号 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "77. 今日股市：道指、",
+      "keywords": [
+        "Today",
+        "the",
+        "and",
+        "green",
+        "another",
+        "MarketWatch",
+        "Dow",
+        "com",
+        "volatile",
+        "set",
+        "marketwatch",
+        "cap",
+        "push",
+        "off",
+        "Market",
+        "week",
+        "Stock",
+        "www",
+        "higher",
+        "Nasdaq"
+      ],
+      "start_hint": "2026-12-12T03:11:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "77. 今日股市：道指、标普500指数和纳斯达克指数走高，有望以收涨为又一个动荡的一周画上句号 - MarketWatch",
+        "happened_at": "2026-12-12T03:11:00+08:00",
+        "reported_at": "2026-12-12T03:11:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__d6563c9d5453b636a0f5b0dcc3c83ce71c17e395/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0acd9fc921b9"
+  }
+}

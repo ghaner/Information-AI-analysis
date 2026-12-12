@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "088ec7db636d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E9%87%8D%E5%90%AF%E5%82%A8%E5%A4%87%E7%AE%A1%E7%90%86%E8%B4%AD%E5%80%BA%E6%93%8D%E4%BD%9C",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E9%87%8D%E5%90%AF%E5%82%A8%E5%A4%87%E7%AE%A1%E7%90%86%E8%B4%AD%E5%80%BA%E6%93%8D%E4%BD%9C",
+    "original_link": "",
+    "title": "美联储重启储备管理购债操作",
+    "body": "12月12日，美联储重启储备管理购债计划，拟购入约100亿美元短期美国国库券及124亿美元再投资，以增加银行准备金，防范年末资金市场流动性紧张。",
+    "image": "http://t13.baidu.com/it/u=2845139199,4119084882&fm=225&app=113&f=JPEG?w=1080&h=1920&s=2F41DB02C28C3CECD9342423030030C2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "2799219",
+    "simhash": 3461691551895967237
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以增加银行"
+      ],
+      "what": "美联储重启储备管理购债操作",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美联储重启储备管理购债操作 12月12日，美联储重启储备管理购债计划，拟购入约100亿美元短期美国国库券及124亿美元再投资，以增加银行准备金，防范年末资金市场流动性紧张"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美联储重启储备管理购债操作",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E9%87%8D%E5%90%AF%E5%82%A8%E5%A4%87%E7%AE%A1%E7%90%86%E8%B4%AD%E5%80%BA%E6%93%8D%E4%BD%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以增加银行",
+      "keywords": [
+        "以增加银行",
+        "美联储",
+        "美国"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美联储重启储备管理购债操作",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E9%87%8D%E5%90%AF%E5%82%A8%E5%A4%87%E7%AE%A1%E7%90%86%E8%B4%AD%E5%80%BA%E6%93%8D%E4%BD%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "088ec7db636d"
+  }
+}

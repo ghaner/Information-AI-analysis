@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "3a23e7092773",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%A5%E5%B0%94%E7%89%B9%E6%9B%BC%E5%9B%9E%E5%BA%94GPT-6.2%E4%BA%89%E8%AE%AE",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%A5%E5%B0%94%E7%89%B9%E6%9B%BC%E5%9B%9E%E5%BA%94GPT-6.2%E4%BA%89%E8%AE%AE",
+    "original_link": "",
+    "title": "奥尔特曼回应GPT-6.2争议",
+    "body": "12月12日OpenAI发布GPT-6.3，奥尔特曼回应GPT-6.2争议，承认其易用性存短板，称火速迭代是因6.2口碑不佳。",
+    "image": "http://t8.baidu.com/it/u=1849286186,4039575293&fm=217&app=125&f=JPEG?w=660&h=281&s=DA05A944151589D218F7E4990300E08B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "2008765",
+    "simhash": 13369699776604442245
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "奥尔特曼回应GPT-6.2争议",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "奥尔特曼回应GPT-6.2争议 12月12日OpenAI发布GPT-6.3，奥尔特曼回应GPT-6.2争议，承认其易用性存短板，称火速迭代是因6.2口碑不佳"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "奥尔特曼回应GPT-6.2争议",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%A5%E5%B0%94%E7%89%B9%E6%9B%BC%E5%9B%9E%E5%BA%94GPT-6.2%E4%BA%89%E8%AE%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "奥尔特曼回应GPT-6.",
+      "keywords": [
+        "GPT",
+        "OpenAI"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "奥尔特曼回应GPT-6.2争议",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%A5%E5%B0%94%E7%89%B9%E6%9B%BC%E5%9B%9E%E5%BA%94GPT-6.2%E4%BA%89%E8%AE%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3a23e7092773"
+  }
+}

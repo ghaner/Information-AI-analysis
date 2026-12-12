@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "0fbe5486e388",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%8C%87%E6%9C%9B%E6%88%91%E4%BB%AC%E8%B5%A2%E4%B8%AD%E5%9B%BD%EF%BC%9F%E5%BF%85%E8%BE%93",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%8C%87%E6%9C%9B%E6%88%91%E4%BB%AC%E8%B5%A2%E4%B8%AD%E5%9B%BD%EF%BC%9F%E5%BF%85%E8%BE%93",
+    "original_link": "",
+    "title": "美议员：指望我们赢中国？必输",
+    "body": "近日，美国众议院举行针对中国机器人产业的听证会。专家警告中国在机器人部署方面已占主导地位，美国面临落后风险，呼吁国会立法支持。美国议员直言若指望国会在这场竞赛中获胜“必输”，需产业界自行寻找途径。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/dada456f7deaed7e02070e92937e338a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "1210163",
+    "simhash": 8052387158749746
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美议员：指望我们赢中国？必输",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美议员：指望我们赢中国？必输",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%8C%87%E6%9C%9B%E6%88%91%E4%BB%AC%E8%B5%A2%E4%B8%AD%E5%9B%BD%EF%BC%9F%E5%BF%85%E8%BE%93"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美议员：指望我们赢中国？",
+      "keywords": [
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美议员：指望我们赢中国？必输",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%8C%87%E6%9C%9B%E6%88%91%E4%BB%AC%E8%B5%A2%E4%B8%AD%E5%9B%BD%EF%BC%9F%E5%BF%85%E8%BE%93"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0fbe5486e388"
+  }
+}

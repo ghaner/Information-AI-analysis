@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "ac9eb6929f23",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__571a30e1c859e5e55eb41c456d2973c3d5187f6f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__571a30e1c859e5e55eb41c456d2973c3d5187f6f/",
+    "original_link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+    "title": "99. 众议员戈特海默称，英伟达CEO“黄仁勋只专注于一件事：金钱高于国家” - CNBC",
+    "body": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says ( www.cnbc.com ) 12-11 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T22:04:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 10817685714088690185
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "99. 众议员戈特海默称，英伟达CEO“黄仁勋只专注于一件事：金钱高于国家” - CNBC",
+      "when": "2026-12-11T22:04:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "黄仁勋只专注于一件事：金钱高于国家",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__571a30e1c859e5e55eb41c456d2973c3d5187f6f/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "99. 众议员戈特海默称，英伟达CEO“黄仁勋只专注于一件事：金钱高于国家” - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "99. 众议员戈特海默称",
+      "keywords": [
+        "Gottheimer",
+        "Jensen",
+        "Huang",
+        "focused",
+        "over",
+        "CNBC",
+        "cnbc",
+        "CEO",
+        "com",
+        "英伟达",
+        "country",
+        "was",
+        "cash",
+        "says",
+        "thing",
+        "www",
+        "Rep",
+        "one",
+        "Nvidia"
+      ],
+      "start_hint": "2026-12-11T22:04:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "99. 众议员戈特海默称，英伟达CEO“黄仁勋只专注于一件事：金钱高于国家” - CNBC",
+        "happened_at": "2026-12-11T22:04:45+08:00",
+        "reported_at": "2026-12-11T22:04:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__571a30e1c859e5e55eb41c456d2973c3d5187f6f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ac9eb6929f23"
+  }
+}

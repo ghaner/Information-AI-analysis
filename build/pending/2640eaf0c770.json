@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "2640eaf0c770",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%A5%B3%E5%AB%8C%E7%8A%AF%E4%B8%8B%E5%91%A8%E4%B8%80%E6%88%96%E8%A2%AB%E9%87%8A%E6%94%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%A5%B3%E5%AB%8C%E7%8A%AF%E4%B8%8B%E5%91%A8%E4%B8%80%E6%88%96%E8%A2%AB%E9%87%8A%E6%94%BE",
+    "original_link": "",
+    "title": "梁杰财案女嫌犯下周一或被释放",
+    "body": "当地时间12月11日，美国纽约布鲁克林家庭法院法官推迟梁杰财案15岁女嫌犯庭审，将于下周一决定是否释放她，并认定其非袭击始作俑者。此前，女嫌犯被关押于少年拘留所，其律师称监控显示她未参与犯罪，她也是受害者。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e6104730e16d6994a19057765d3e6c9b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "1367902",
+    "simhash": 7234843679492446552
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "梁杰财案女嫌犯下周一或被释放",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "此前，女嫌犯被关押于少年拘留所，其律师称监控显示她未参与犯罪，她也是受害者"
+      ],
+      "how": [
+        "梁杰财案女嫌犯下周一或被释放 当地时间12月11日，美国纽约布鲁克林家庭法院法官推迟梁杰财案15岁女嫌犯庭审，将于下周一决定是否释放她，并认定其非袭击始作俑者"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "梁杰财案女嫌犯下周一或被释放",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%A5%B3%E5%AB%8C%E7%8A%AF%E4%B8%8B%E5%91%A8%E4%B8%80%E6%88%96%E8%A2%AB%E9%87%8A%E6%94%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "梁杰财案女嫌犯下周一或被",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "梁杰财案女嫌犯下周一或被释放",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%A5%B3%E5%AB%8C%E7%8A%AF%E4%B8%8B%E5%91%A8%E4%B8%80%E6%88%96%E8%A2%AB%E9%87%8A%E6%94%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2640eaf0c770"
+  }
+}

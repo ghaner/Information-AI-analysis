@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "60473c8215aa",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__bbffd25f85c412925178caed83f54a8a063558ab",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__bbffd25f85c412925178caed83f54a8a063558ab/",
+    "original_link": "https://finance.yahoo.com/markets/article/bank-stocks-are-crashing-8-of-americas-biggest-banks-are-now-in-a-bear-market-142551050.html",
+    "title": "113. 银行股正在暴跌。美国最大的银行中有8家已进入熊市。 - Yahoo Finance",
+    "body": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. ( finance.yahoo.com ) 12-11 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T21:26:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 10211422504054113302
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国最大的银行"
+      ],
+      "what": "113. 银行股正在暴跌。美国最大的银行中有8家已进入熊市。 - Yahoo Finance",
+      "when": "2026-12-11T21:26:53+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "113. 银行股正在暴跌。美国最大的银行中有8家已进入熊市。 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/bank-stocks-are-crashing-8-of-americas-biggest-banks-are-now-in-a-bear-market-142551050.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国最大的银行",
+      "keywords": [
+        "Finance",
+        "finance",
+        "banks",
+        "biggest",
+        "yahoo",
+        "com",
+        "Bank",
+        "are",
+        "crashing",
+        "now",
+        "stocks",
+        "美国最大的银行",
+        "America",
+        "bear",
+        "market",
+        "Yahoo",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T21:26:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "113. 银行股正在暴跌。美国最大的银行中有8家已进入熊市。 - Yahoo Finance",
+        "happened_at": "2026-12-11T21:26:53+08:00",
+        "reported_at": "2026-12-11T21:26:53+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__bbffd25f85c412925178caed83f54a8a063558ab/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "60473c8215aa"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "da326b263b78",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E7%A7%B0%E4%B8%8D%E4%BC%9A%E4%BA%BA%E4%B8%BA%E9%99%90%E4%BA%A7%E6%88%96%E5%80%9F%E6%9C%BA%E6%B6%A8%E4%BB%B7",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E7%A7%B0%E4%B8%8D%E4%BC%9A%E4%BA%BA%E4%B8%BA%E9%99%90%E4%BA%A7%E6%88%96%E5%80%9F%E6%9C%BA%E6%B6%A8%E4%BB%B7",
+    "original_link": "",
+    "title": "保时捷称不会人为限产或借机涨价",
+    "body": "当地时间12月9日，保时捷北美CEO蒂莫·雷施表示，品牌不会人为限产或借机涨价，并保留纯电718等入门车型。",
+    "image": "http://t7.baidu.com/it/u=614017706,2266922173&fm=217&app=125&f=JPEG?w=640&h=360&s=F186985456CB1F4562951536030010C0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "605206",
+    "simhash": 8150392889022305052
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "保时捷称不会人为限产或借机涨价",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "保时捷称不会人为限产或借机涨价 当地时间12月9日，保时捷北美CEO蒂莫·雷施表示，品牌不会人为限产或借机涨价，并保留纯电718等入门车型"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "保时捷称不会人为限产或借机涨价",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E7%A7%B0%E4%B8%8D%E4%BC%9A%E4%BA%BA%E4%B8%BA%E9%99%90%E4%BA%A7%E6%88%96%E5%80%9F%E6%9C%BA%E6%B6%A8%E4%BB%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "保时捷称不会人为限产或借",
+      "keywords": [
+        "CEO"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "保时捷称不会人为限产或借机涨价",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E7%A7%B0%E4%B8%8D%E4%BC%9A%E4%BA%BA%E4%B8%BA%E9%99%90%E4%BA%A7%E6%88%96%E5%80%9F%E6%9C%BA%E6%B6%A8%E4%BB%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "da326b263b78"
+  }
+}

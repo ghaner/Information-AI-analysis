@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "b468e5e192bc",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__60d8deb7743b04a7f8def060b4fffae704c17581",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__60d8deb7743b04a7f8def060b4fffae704c17581/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-market-withstand-another-111215629.html",
+    "title": "95. 美国股市能否经受住美联储再次加息两次？瑞银发表看法 - Yahoo Finance",
+    "body": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in ( finance.yahoo.com ) 12-11 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T19:12:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 18269788319772011575
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "95. 美国股市能否经受住美联储再次加息两次？瑞银发表看法 - Yahoo Finance",
+      "when": "2026-12-11T19:12:15+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "95. 美国股市能否经受住美联储再次加息两次"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "95. 美国股市能否经受住美联储再次加息两次？瑞银发表看法 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/u-stock-market-withstand-another-111215629.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "95. 美国股市能否经受",
+      "keywords": [
+        "Finance",
+        "finance",
+        "withstand",
+        "rate",
+        "yahoo",
+        "com",
+        "Can",
+        "美联储",
+        "stock",
+        "UBS",
+        "the",
+        "hikes",
+        "weighs",
+        "market",
+        "Yahoo",
+        "Fed",
+        "another",
+        "two",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T19:12:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "95. 美国股市能否经受住美联储再次加息两次？瑞银发表看法 - Yahoo Finance",
+        "happened_at": "2026-12-11T19:12:15+08:00",
+        "reported_at": "2026-12-11T19:12:15+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__60d8deb7743b04a7f8def060b4fffae704c17581/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b468e5e192bc"
+  }
+}

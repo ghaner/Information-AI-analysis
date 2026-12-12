@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "27f07e2f8ce4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3",
+    "link": "https://www.baidu.com/s?wd=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3",
+    "original_link": "",
+    "title": "聚焦发展 “G20时间”的中国声音",
+    "body": "应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。“G20时间”即将开启。建设一个共同发展的公正世界，中国挺膺担当，与时偕行。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "7904675",
+    "simhash": 12444749934839269128
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "日赴迈阿密出席二十国集团"
+      ],
+      "what": "聚焦发展 “G20时间”的中国声音",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "聚焦发展 “G20时间”的中国声音 应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会",
+        "“G20时间”即将开启"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "聚焦发展 “G20时间”的中国声音",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日赴迈阿密出席二十国集团",
+      "keywords": [
+        "迈阿密出席二十国集团",
+        "G20",
+        "特朗普",
+        "中国"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "聚焦发展 “G20时间”的中国声音",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "27f07e2f8ce4"
+  }
+}

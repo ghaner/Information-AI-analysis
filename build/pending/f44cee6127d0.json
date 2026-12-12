@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "f44cee6127d0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__90596d67a4ed864ff0c1a82c4568be4e5007020a",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__90596d67a4ed864ff0c1a82c4568be4e5007020a/",
+    "original_link": "https://apnews.com/article/canada-india-modi-visit-carney-04764c626bb9d83a1aa1f2711492f429",
+    "title": "23. 外交驱逐事件两年后，印度总理莫迪抵达加拿大，贸易协议有望达成 - AP News",
+    "body": "India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions ( apnews.com ) 11:08 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T11:08:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 7599145608610853263
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "23. 外交驱逐事件两年后，印度总理莫迪抵达加拿大，贸易协议有望达成 - AP News",
+      "when": "2026-12-12T11:08:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "23. 外交驱逐事件两年后，印度总理莫迪抵达加拿大，贸易协议有望达成 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/canada-india-modi-visit-carney-04764c626bb9d83a1aa1f2711492f429"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "23. 外交驱逐事件两年",
+      "keywords": [
+        "Modi",
+        "trade",
+        "arrives",
+        "India",
+        "News",
+        "sight",
+        "after",
+        "with",
+        "deal",
+        "diplomatic",
+        "apnews",
+        "com",
+        "Canada",
+        "expulsions",
+        "印度",
+        "years"
+      ],
+      "start_hint": "2026-12-12T11:08:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "23. 外交驱逐事件两年后，印度总理莫迪抵达加拿大，贸易协议有望达成 - AP News",
+        "happened_at": "2026-12-12T11:08:00+08:00",
+        "reported_at": "2026-12-12T11:08:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__90596d67a4ed864ff0c1a82c4568be4e5007020a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f44cee6127d0"
+  }
+}

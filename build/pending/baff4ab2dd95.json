@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "baff4ab2dd95",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__9e7afdcc91aec63590fc56b0d260c13333bcbf39",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__9e7afdcc91aec63590fc56b0d260c13333bcbf39/",
+    "original_link": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+    "title": "80. Anthropic 联合创始人 Tom Brown 将通过 Trump Accounts 向近 2000 万名儿童捐赠股份 - CNBC",
+    "body": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts ( www.cnbc.com ) 12-11 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:58:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 13898714380797871097
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "80. Anthropic 联合创始人 Tom Brown 将通过 Trump Accounts 向近 2000 万名儿童捐赠股份 - CNBC",
+      "when": "2026-12-11T23:58:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "80. Anthropic 联合创始人 Tom Brown 将通过 Trump Accounts 向近 2000 万名儿童捐赠股份 - CNBC Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts ( www.cnbc.com ) 12-11 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "80. Anthropic 联合创始人 Tom Brown 将通过 Trump Accounts 向近 2000 万名儿童捐赠股份 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "80. Anthropi",
+      "keywords": [
+        "shares",
+        "Anthropic",
+        "Accounts",
+        "com",
+        "Trump",
+        "Brown",
+        "via",
+        "million",
+        "founder",
+        "donate",
+        "Tom",
+        "CNBC",
+        "nearly",
+        "children",
+        "cnbc",
+        "www"
+      ],
+      "start_hint": "2026-12-11T23:58:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "80. Anthropic 联合创始人 Tom Brown 将通过 Trump Accounts 向近 2000 万名儿童捐赠股份 - CNBC",
+        "happened_at": "2026-12-11T23:58:58+08:00",
+        "reported_at": "2026-12-11T23:58:58+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__9e7afdcc91aec63590fc56b0d260c13333bcbf39/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "baff4ab2dd95"
+  }
+}

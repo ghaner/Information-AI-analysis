@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "bfe39edbfd53",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E4%BA%B2%E7%AC%94%E5%86%99%E4%B8%8B%EF%BC%9A%E5%8D%97%E4%BA%AC%E5%8F%AA%E5%89%A9%E4%B8%80%E5%BA%A7%E6%AD%BB%E5%9F%8E",
+    "link": "https://www.baidu.com/s?wd=%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E4%BA%B2%E7%AC%94%E5%86%99%E4%B8%8B%EF%BC%9A%E5%8D%97%E4%BA%AC%E5%8F%AA%E5%89%A9%E4%B8%80%E5%BA%A7%E6%AD%BB%E5%9F%8E",
+    "original_link": "",
+    "title": "侵华日军亲笔写下：南京只剩一座死城",
+    "body": "12月3日，吉林长春师范大学日本侵华战争记忆陈列馆展出侵华日军“军事邮便”等史料。一封日军士兵内野贞一亲笔信写道：“南京已是一座死城”。“军事邮便”是日军战时专用通信，虽经审查仍留有战争痕迹。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/dd8ee8c9e7e3e213346d1bdf8b9d58da",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "5522985",
+    "simhash": 334308849674109237
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "吉林长春师范大学"
+      ],
+      "what": "侵华日军亲笔写下：南京只剩一座死城",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "南京已是一座死城",
+        "source": "https://www.baidu.com/s?wd=%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E4%BA%B2%E7%AC%94%E5%86%99%E4%B8%8B%EF%BC%9A%E5%8D%97%E4%BA%AC%E5%8F%AA%E5%89%A9%E4%B8%80%E5%BA%A7%E6%AD%BB%E5%9F%8E"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "侵华日军亲笔写下：南京只剩一座死城",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E4%BA%B2%E7%AC%94%E5%86%99%E4%B8%8B%EF%BC%9A%E5%8D%97%E4%BA%AC%E5%8F%AA%E5%89%A9%E4%B8%80%E5%BA%A7%E6%AD%BB%E5%9F%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "吉林长春师范大学",
+      "keywords": [
+        "日本",
+        "吉林长春师范大学"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "侵华日军亲笔写下：南京只剩一座死城",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E4%BA%B2%E7%AC%94%E5%86%99%E4%B8%8B%EF%BC%9A%E5%8D%97%E4%BA%AC%E5%8F%AA%E5%89%A9%E4%B8%80%E5%BA%A7%E6%AD%BB%E5%9F%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bfe39edbfd53"
+  }
+}

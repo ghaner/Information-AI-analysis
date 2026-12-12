@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "215a6f22f244",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E5%90%8E%E8%B0%A2%E4%BC%8A%E6%9C%97%E4%BA%BA%E6%B0%91",
+    "link": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E5%90%8E%E8%B0%A2%E4%BC%8A%E6%9C%97%E4%BA%BA%E6%B0%91",
+    "original_link": "",
+    "title": "内塔尼亚胡下台后谢伊朗人民",
+    "body": "内塔尼亚胡卸任以色列总理后发文，先感谢伊朗人民支持并称将继续与伊政权作斗争，随后感谢以色列人民，表示将领导反对派推翻现政府。",
+    "image": "http://t15.baidu.com/it/u=232709850,2769248703&fm=225&app=113&f=JPEG?w=1120&h=630&s=65541FC6058000FC52E948380300D052",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "745887",
+    "simhash": 1313125796034683009
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "示将领导反对派推翻现政府"
+      ],
+      "what": "内塔尼亚胡下台后谢伊朗人民",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "内塔尼亚胡下台后谢伊朗人民 内塔尼亚胡卸任以色列总理后发文，先感谢伊朗人民支持并称将继续与伊政权作斗争，随后感谢以色列人民，表示将领导反对派推翻现政府"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "内塔尼亚胡下台后谢伊朗人民",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E5%90%8E%E8%B0%A2%E4%BC%8A%E6%9C%97%E4%BA%BA%E6%B0%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "示将领导反对派推翻现政府",
+      "keywords": [
+        "领导反对派推翻现政府",
+        "以色列",
+        "伊朗"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "内塔尼亚胡下台后谢伊朗人民",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E5%90%8E%E8%B0%A2%E4%BC%8A%E6%9C%97%E4%BA%BA%E6%B0%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "215a6f22f244"
+  }
+}

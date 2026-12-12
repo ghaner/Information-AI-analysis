@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "4e15f33c7e7c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__7a1b8a2a2c6144f2115ffb782346e8be07c7699f",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__7a1b8a2a2c6144f2115ffb782346e8be07c7699f/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
+    "title": "25. 哈里、梅根、奥特曼：我们对全球护照数据泄露事件的了解 - Al Jazeera",
+    "body": "Harry, Meghan, Altman: What we know about the global passport data exposure ( www.aljazeera.com ) 09:44 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T09:44:20+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 12078899041176546202
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 哈里、梅根、奥特曼：我们对全球护照数据泄露事件的了解 - Al Jazeera",
+      "when": "2026-12-12T09:44:20+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 哈里、梅根、奥特曼：我们对全球护照数据泄露事件的了解 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 哈里、梅根、奥特",
+      "keywords": [
+        "Meghan",
+        "Jazeera",
+        "passport",
+        "exposure",
+        "Altman",
+        "about",
+        "com",
+        "data",
+        "the",
+        "know",
+        "Harry",
+        "What",
+        "global",
+        "aljazeera",
+        "www"
+      ],
+      "start_hint": "2026-12-12T09:44:20+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 哈里、梅根、奥特曼：我们对全球护照数据泄露事件的了解 - Al Jazeera",
+        "happened_at": "2026-12-12T09:44:20+08:00",
+        "reported_at": "2026-12-12T09:44:20+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__7a1b8a2a2c6144f2115ffb782346e8be07c7699f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4e15f33c7e7c"
+  }
+}

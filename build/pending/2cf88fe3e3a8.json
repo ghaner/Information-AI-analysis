@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "2cf88fe3e3a8",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%87%BA%E5%BA%AD%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E4%BA%89%E5%84%BF%E5%AD%90%E6%8A%9A%E5%85%BB%E6%9D%83",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%87%BA%E5%BA%AD%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E4%BA%89%E5%84%BF%E5%AD%90%E6%8A%9A%E5%85%BB%E6%9D%83",
+    "original_link": "",
+    "title": "马斯克出庭与前女友争儿子抚养权",
+    "body": "当地时间2026年12月11日，马斯克与28岁前女友现身纽约曼哈顿高等法院争夺2岁儿子罗慕路斯的抚养权，庭审后双方达成和解。此前女方于2025年2月起诉，并拒绝马斯克1500万美元保密和解方案；2026年1月马斯克反诉，担忧女方让儿子“转换性别”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fdf3abae05ad98cd58e78b4daf66e8aa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "4684684",
+    "simhash": 4774300900627138961
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马斯克出庭与前女友争儿子抚养权",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马斯克出庭与前女友争儿子抚养权",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%87%BA%E5%BA%AD%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E4%BA%89%E5%84%BF%E5%AD%90%E6%8A%9A%E5%85%BB%E6%9D%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马斯克出庭与前女友争儿子",
+      "keywords": [
+        "马斯克"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马斯克出庭与前女友争儿子抚养权",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%87%BA%E5%BA%AD%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E4%BA%89%E5%84%BF%E5%AD%90%E6%8A%9A%E5%85%BB%E6%9D%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2cf88fe3e3a8"
+  }
+}

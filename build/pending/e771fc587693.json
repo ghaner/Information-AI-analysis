@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e771fc587693",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%8E%E4%BA%BA%E5%A4%AB%E5%A6%87%E5%9C%A8%E7%BE%8E%E5%A4%B1%E8%B8%AA%E8%B6%85%E4%B8%80%E5%B9%B4+%E9%95%BF%E5%AD%90%E5%8F%91%E5%A3%B0",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%BA%BA%E5%A4%AB%E5%A6%87%E5%9C%A8%E7%BE%8E%E5%A4%B1%E8%B8%AA%E8%B6%85%E4%B8%80%E5%B9%B4+%E9%95%BF%E5%AD%90%E5%8F%91%E5%A3%B0",
+    "original_link": "",
+    "title": "华人夫妇在美失踪超一年 长子发声",
+    "body": "2025年3月，纽约长岛一对华人夫妇离奇失踪超一年，名下留有巨额存款与豪宅。警方调查陷入僵局，其长子近日首度公开谈及失踪经过。",
+    "image": "http://t13.baidu.com/it/u=696780675,3583421976&fm=225&app=113&f=JPEG?w=1080&h=1920&s=DCD065844CC234DE1B04719A0300F091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "3114804",
+    "simhash": 3844068706974234108
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "华人夫妇在美失踪超一年 长子发声",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "华人夫妇在美失踪超一年 长子发声",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%8E%E4%BA%BA%E5%A4%AB%E5%A6%87%E5%9C%A8%E7%BE%8E%E5%A4%B1%E8%B8%AA%E8%B6%85%E4%B8%80%E5%B9%B4+%E9%95%BF%E5%AD%90%E5%8F%91%E5%A3%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "华人夫妇在美失踪超一年 ",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "华人夫妇在美失踪超一年 长子发声",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%BA%BA%E5%A4%AB%E5%A6%87%E5%9C%A8%E7%BE%8E%E5%A4%B1%E8%B8%AA%E8%B6%85%E4%B8%80%E5%B9%B4+%E9%95%BF%E5%AD%90%E5%8F%91%E5%A3%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e771fc587693"
+  }
+}

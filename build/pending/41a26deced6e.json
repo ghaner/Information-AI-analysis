@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "41a26deced6e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__5079cdcee542bbc14a45208671f2cb04f18b5fd5",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__5079cdcee542bbc14a45208671f2cb04f18b5fd5/",
+    "original_link": "https://apnews.com/article/supreme-court-immigration-trump-59975399036a21d3ed57fd6d9e2c3ebd",
+    "title": "37. 最高法院暂时叫停可能恢复委内瑞拉人驱逐保护措施的命令 - AP News",
+    "body": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans ( apnews.com ) 05:29 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T05:29:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 12368092421038264270
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "37. 最高法院暂时叫停可能恢复委内瑞拉人驱逐保护措施的命令 - AP News",
+      "when": "2026-12-12T05:29:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 最高法院暂时叫停可能恢复委内瑞拉人驱逐保护措施的命令 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/supreme-court-immigration-trump-59975399036a21d3ed57fd6d9e2c3ebd"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "37. 最高法院暂时叫停",
+      "keywords": [
+        "temporarily",
+        "protections",
+        "apnews",
+        "News",
+        "Court",
+        "com",
+        "for",
+        "that",
+        "order",
+        "Supreme",
+        "Venezuelans",
+        "deportation",
+        "could",
+        "reinstate",
+        "halts"
+      ],
+      "start_hint": "2026-12-12T05:29:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 最高法院暂时叫停可能恢复委内瑞拉人驱逐保护措施的命令 - AP News",
+        "happened_at": "2026-12-12T05:29:15+08:00",
+        "reported_at": "2026-12-12T05:29:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__5079cdcee542bbc14a45208671f2cb04f18b5fd5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "41a26deced6e"
+  }
+}

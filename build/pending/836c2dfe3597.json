@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "836c2dfe3597",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E8%BF%98%E5%9C%A8+%E4%BD%86%E5%8F%98%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E8%BF%98%E5%9C%A8+%E4%BD%86%E5%8F%98%E4%BA%86",
+    "original_link": "",
+    "title": "国补还在 但变了",
+    "body": "近日中央经济工作会议提出优化消费品以旧换新政策，2027年国补将延续但转向定向引导。政策调整在供给端精简品类，资金向一级能效产品集中，以倒逼产业提质、整治内卷。同时资金规模调减，转向财政金融协同，并强调提高居民收入以托底消费信心。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7931e98e685dc9c385d4e78a4ce28244",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "7139762",
+    "simhash": 17920830998234898448
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "国补还在 但变了",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "国补还在 但变了 近日中央经济工作会议提出优化消费品以旧换新政策，2027年国补将延续但转向定向引导"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国补还在 但变了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E8%BF%98%E5%9C%A8+%E4%BD%86%E5%8F%98%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国补还在 但变了",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国补还在 但变了",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E8%BF%98%E5%9C%A8+%E4%BD%86%E5%8F%98%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "836c2dfe3597"
+  }
+}

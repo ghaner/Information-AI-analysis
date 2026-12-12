@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "bae854ab347a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88",
+    "link": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88",
+    "original_link": "",
+    "title": "顺丰真正的问题是什么",
+    "body": "近日，顺丰因“代收货款掏空老人”等违规事件频发引发关注。作者指出，顺丰真正的问题并非个别网点道德滑坡，而是运营管理存在系统性缺陷：通过考核与外包体制将合规风险层层压至末端。顺丰应重构考核逻辑，证明“贵有贵的道理”，而非仅做形象修补。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/74a5c47856520dd6957b60229e37a2f2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "4843292",
+    "simhash": 9600612940631904798
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "顺丰真正的问题是什么",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "顺丰真正的问题是什么 近日，顺丰因“代收货款掏空老人”等违规事件频发引发关注"
+      ],
+      "how": [
+        "作者指出，顺丰真正的问题并非个别网点道德滑坡，而是运营管理存在系统性缺陷：通过考核与外包体制将合规风险层层压至末端"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "代收货款掏空老人",
+        "source": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88"
+      },
+      {
+        "text": "贵有贵的道理",
+        "source": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "顺丰真正的问题是什么",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "顺丰真正的问题是什么",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "顺丰真正的问题是什么",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bae854ab347a"
+  }
+}

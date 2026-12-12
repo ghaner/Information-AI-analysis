@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "0d7682f789e6",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__a31ba76f09ec6445c65c67f81de4e27cd43a9464",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__a31ba76f09ec6445c65c67f81de4e27cd43a9464/",
+    "original_link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+    "title": "14. 一位亲商派市长正在搅动法国总统竞选 - CNBC",
+    "body": "A pro-business mayor is shaking up France’s presidential race ( www.cnbc.com ) 14:00 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T14:00:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 14907605154246233081
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 一位亲商派市长正在搅动法国总统竞选 - CNBC",
+      "when": "2026-12-12T14:00:01+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 一位亲商派市长正在搅动法国总统竞选 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 一位亲商派市长正",
+      "keywords": [
+        "mayor",
+        "France",
+        "shaking",
+        "法国",
+        "com",
+        "race",
+        "presidential",
+        "business",
+        "CNBC",
+        "pro",
+        "cnbc",
+        "www"
+      ],
+      "start_hint": "2026-12-12T14:00:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 一位亲商派市长正在搅动法国总统竞选 - CNBC",
+        "happened_at": "2026-12-12T14:00:01+08:00",
+        "reported_at": "2026-12-12T14:00:01+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__a31ba76f09ec6445c65c67f81de4e27cd43a9464/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0d7682f789e6"
+  }
+}

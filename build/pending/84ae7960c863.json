@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "84ae7960c863",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__b42f62be599bb940b5abd0c0d093e625d5241b9a",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__b42f62be599bb940b5abd0c0d093e625d5241b9a/",
+    "original_link": "https://www.jpost.com/israel-news/defense-news/article-917871",
+    "title": "42. 国防部长阿维格多·利伯曼恢复对定居者实施行政拘留 - The Jerusalem Post",
+    "body": "Defense Minister Avigdor Liberman reinstates administrative detention for settlers ( www.jpost.com ) 12-11 #The Jerusalem Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T23:25:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 2100496629810008362
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. 国防部长阿维格多·利伯曼恢复对定居者实施行政拘留 - The Jerusalem Post",
+      "when": "2026-12-11T23:25:35+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. 国防部长阿维格多·利伯曼恢复对定居者实施行政拘留 - The Jerusalem Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.jpost.com/israel-news/defense-news/article-917871"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. 国防部长阿维格多",
+      "keywords": [
+        "Liberman",
+        "administrative",
+        "Post",
+        "Avigdor",
+        "jpost",
+        "settlers",
+        "for",
+        "com",
+        "Defense",
+        "detention",
+        "The",
+        "Jerusalem",
+        "reinstates",
+        "Minister",
+        "www"
+      ],
+      "start_hint": "2026-12-11T23:25:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. 国防部长阿维格多·利伯曼恢复对定居者实施行政拘留 - The Jerusalem Post",
+        "happened_at": "2026-12-11T23:25:35+08:00",
+        "reported_at": "2026-12-11T23:25:35+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__b42f62be599bb940b5abd0c0d093e625d5241b9a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "84ae7960c863"
+  }
+}

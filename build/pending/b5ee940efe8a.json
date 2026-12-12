@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "b5ee940efe8a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%E7%A7%B0%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6%E5%AD%98%E7%96%91",
+    "link": "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%E7%A7%B0%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6%E5%AD%98%E7%96%91",
+    "original_link": "",
+    "title": "武契奇称塞尔维亚军工厂爆炸事件存疑",
+    "body": "当地时间12月12日，塞尔维亚前总统武契奇就巴里奇军工厂爆炸事件发表讲话，表示此次爆炸给塞尔维亚国家及国防工业造成沉重打击，事件存在诸多疑点，必须查明责任人。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1d1ba9827d6d7689803956eced6b08c5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "4053076",
+    "simhash": 10879886821722130321
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "武契奇称塞尔维亚军工厂爆炸事件存疑",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "武契奇称塞尔维亚军工厂爆炸事件存疑 当地时间12月12日，塞尔维亚前总统武契奇就巴里奇军工厂爆炸事件发表讲话，表示此次爆炸给塞尔维亚国家及国防工业造成沉重打击，事件存在诸多疑点，必须查明责任人"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "武契奇称塞尔维亚军工厂爆炸事件存疑",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%E7%A7%B0%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6%E5%AD%98%E7%96%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "武契奇称塞尔维亚军工厂爆",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "武契奇称塞尔维亚军工厂爆炸事件存疑",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%E7%A7%B0%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6%E5%AD%98%E7%96%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b5ee940efe8a"
+  }
+}

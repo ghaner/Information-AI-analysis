@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d82227d37ef5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__95dc6ebc3550bdab68ceb633ed4beb73de65475d",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__95dc6ebc3550bdab68ceb633ed4beb73de65475d/",
+    "original_link": "https://www.reuters.com/world/asia-pacific/japan-sets-410-billion-defence-plan-us-presses-allies-more-2026-12-11/",
+    "title": "83. 日本制定4100亿美元国防计划，美国施压盟友增加国防开支 - Reuters",
+    "body": "Japan sets 410 billion defence plan as US presses allies for more ( www.reuters.com ) 12-11 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-11T21:57:11+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 16324796467974494706
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "83. 日本制定4100亿美元国防计划，美国施压盟友增加国防开支 - Reuters",
+      "when": "2026-12-11T21:57:11+08:00",
+      "where": [
+        "美国",
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "83. 日本制定4100亿美元国防计划，美国施压盟友增加国防开支 - Reuters Japan sets 410 billion defence plan as US presses allies for more ( www.reuters.com ) 12-11 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "83. 日本制定4100亿美元国防计划，美国施压盟友增加国防开支 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/asia-pacific/japan-sets-410-billion-defence-plan-us-presses-allies-more-2026-12-11/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "83. 日本制定4100",
+      "keywords": [
+        "allies",
+        "billion",
+        "sets",
+        "com",
+        "for",
+        "defence",
+        "日本",
+        "presses",
+        "reuters",
+        "www",
+        "plan",
+        "more",
+        "Japan",
+        "Reuters",
+        "美国"
+      ],
+      "start_hint": "2026-12-11T21:57:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "83. 日本制定4100亿美元国防计划，美国施压盟友增加国防开支 - Reuters",
+        "happened_at": "2026-12-11T21:57:11+08:00",
+        "reported_at": "2026-12-11T21:57:11+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_11__95dc6ebc3550bdab68ceb633ed4beb73de65475d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d82227d37ef5"
+  }
+}

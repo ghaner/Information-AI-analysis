@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "28db33425288",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__27308210075ea6a45f1d970b4365027cd31a0dc0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__27308210075ea6a45f1d970b4365027cd31a0dc0/",
+    "original_link": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+    "title": "83. 联邦政府禁止大麻衍生产品，令 THC 食用产品和饮料行业陷入混乱 - The Guardian",
+    "body": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil ( www.theguardian.com ) 02:49 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T02:49:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 16571126286114695102
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "联邦政府"
+      ],
+      "what": "83. 联邦政府禁止大麻衍生产品，令 THC 食用产品和饮料行业陷入混乱 - The Guardian",
+      "when": "2026-12-12T02:49:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "83. 联邦政府禁止大麻衍生产品，令 THC 食用产品和饮料行业陷入混乱 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "联邦政府",
+      "keywords": [
+        "联邦政府",
+        "theguardian",
+        "throws",
+        "products",
+        "and",
+        "THC",
+        "com",
+        "Guardian",
+        "Federal",
+        "edibles",
+        "The",
+        "into",
+        "hemp",
+        "ban",
+        "www",
+        "industry",
+        "derived",
+        "beverage",
+        "turmoil"
+      ],
+      "start_hint": "2026-12-12T02:49:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "83. 联邦政府禁止大麻衍生产品，令 THC 食用产品和饮料行业陷入混乱 - The Guardian",
+        "happened_at": "2026-12-12T02:49:00+08:00",
+        "reported_at": "2026-12-12T02:49:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_11__27308210075ea6a45f1d970b4365027cd31a0dc0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "28db33425288"
+  }
+}

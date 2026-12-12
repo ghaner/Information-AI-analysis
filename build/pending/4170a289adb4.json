@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "4170a289adb4",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=IEA%E9%A2%84%E8%AE%A12027%E5%B9%B4%E7%9F%B3%E6%B2%B9%E4%BE%9B%E9%9C%80%E8%BF%87%E5%89%A9%E6%94%B6%E7%AA%84",
+    "link": "https://www.baidu.com/s?wd=IEA%E9%A2%84%E8%AE%A12027%E5%B9%B4%E7%9F%B3%E6%B2%B9%E4%BE%9B%E9%9C%80%E8%BF%87%E5%89%A9%E6%94%B6%E7%AA%84",
+    "original_link": "",
+    "title": "IEA预计2027年石油供需过剩收窄",
+    "body": "当地时间12月11日，国际能源署将2027年石油供应预期下调至1.069亿桶/日，过剩规模收窄至250万桶/日，预计需求反弹220万桶/日。",
+    "image": "http://t14.baidu.com/it/u=2207196620,2596349766&fm=225&app=113&f=JPEG?w=658&h=370&s=503507740D585CC80CF411DE0300C0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "3265541",
+    "simhash": 3976925382830828836
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "IEA预计2027年石油供需过剩收窄",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "IEA预计2027年石油供需过剩收窄 当地时间12月11日，国际能源署将2027年石油供应预期下调至1.069亿桶/日，过剩规模收窄至250万桶/日，预计需求反弹220万桶/日"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "IEA预计2027年石油供需过剩收窄",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=IEA%E9%A2%84%E8%AE%A12027%E5%B9%B4%E7%9F%B3%E6%B2%B9%E4%BE%9B%E9%9C%80%E8%BF%87%E5%89%A9%E6%94%B6%E7%AA%84"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "IEA预计2027年石油",
+      "keywords": [
+        "IEA"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "IEA预计2027年石油供需过剩收窄",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=IEA%E9%A2%84%E8%AE%A12027%E5%B9%B4%E7%9F%B3%E6%B2%B9%E4%BE%9B%E9%9C%80%E8%BF%87%E5%89%A9%E6%94%B6%E7%AA%84"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4170a289adb4"
+  }
+}

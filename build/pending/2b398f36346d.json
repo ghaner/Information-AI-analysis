@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "2b398f36346d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__a2c0014fa0c2c0e91fa25d3be4a3dc627da46810",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__a2c0014fa0c2c0e91fa25d3be4a3dc627da46810/",
+    "original_link": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5",
+    "title": "21. 印度总理备受礼遇的加拿大之行，标志着令人目眩的外交关系重启 - WSJ",
+    "body": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset ( www.wsj.com ) 08:52 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T08:52:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 14656196129289208206
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 印度总理备受礼遇的加拿大之行，标志着令人目眩的外交关系重启 - WSJ",
+      "when": "2026-12-12T08:52:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "21. 印度总理备受礼遇的加拿大之行，标志着令人目眩的外交关系重启 - WSJ Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset ( www.wsj.com ) 08:52 #WSJ"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 印度总理备受礼遇的加拿大之行，标志着令人目眩的外交关系重启 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 印度总理备受礼遇",
+      "keywords": [
+        "Dizzying",
+        "wsj",
+        "Indian",
+        "Reset",
+        "Feted",
+        "com",
+        "Diplomatic",
+        "WSJ",
+        "Represents",
+        "Canada",
+        "Trip",
+        "Prime",
+        "印度",
+        "Minister",
+        "www"
+      ],
+      "start_hint": "2026-12-12T08:52:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 印度总理备受礼遇的加拿大之行，标志着令人目眩的外交关系重启 - WSJ",
+        "happened_at": "2026-12-12T08:52:00+08:00",
+        "reported_at": "2026-12-12T08:52:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__a2c0014fa0c2c0e91fa25d3be4a3dc627da46810/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2b398f36346d"
+  }
+}

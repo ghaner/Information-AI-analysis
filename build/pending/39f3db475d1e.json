@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "39f3db475d1e",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2560360",
+    "link": "https://www.cls.cn/detail/2560360",
+    "original_link": "",
+    "title": "【早报】深夜，热门中概股全线爆发；多位美联储官员，呼吁继续加息；国际原油，大跌6%",
+    "body": "①国常会：要靠前发力保持明年经济平稳运行②何立峰：健全用好资本市场稳市机制，促进资本市场平稳运行③美股纳指涨超1%④央行：综合运用降准降息等多种货币政策工具，保持流动性充裕⑤贵州茅台下周分红320亿元。",
+    "image": "https://image.cls.cn/images/20261212/J5djP72hKw_1000x800.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "",
+    "simhash": 3075057542966305365
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "【早报】深夜，热门中概股全线爆发；多位美联储官员，呼吁继续加息；国际原油，大跌6%",
+      "when": "2026-12-12T07:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】深夜，热门中概股全线爆发；多位美联储官员，呼吁继续加息；国际原油，大跌6%",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "石油石化"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2560360"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "【早报】深夜，热门中概股",
+      "keywords": [
+        "央行",
+        "美联储"
+      ],
+      "start_hint": "2026-12-12T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】深夜，热门中概股全线爆发；多位美联储官员，呼吁继续加息；国际原油，大跌6%",
+        "happened_at": "2026-12-12T07:00:00+08:00",
+        "reported_at": "2026-12-12T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2560360"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "39f3db475d1e"
+  }
+}

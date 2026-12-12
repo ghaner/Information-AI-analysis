@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "3b19d1310d3f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__8fcb5ffd4427f6f496ec9bb2da87b7621d88ed0c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__8fcb5ffd4427f6f496ec9bb2da87b7621d88ed0c/",
+    "original_link": "https://www.usatoday.com/story/cars/news/2026/12/11/chinese-car-ban-senate-rand-paul-mercedes/93194055007/",
+    "title": "41. 中国汽车禁令遭遇阻碍，梅赛德斯-奔驰成为焦点 - USA Today",
+    "body": "Chinese car ban hits a snag. Mercedes-Benz is at the center of it ( www.usatoday.com ) 07:32 #USA Today",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T07:32:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 3855317783510454831
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "41. 中国汽车禁令遭遇阻碍，梅赛德斯-奔驰成为焦点 - USA Today",
+      "when": "2026-12-12T07:32:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "41. 中国汽车禁令遭遇阻碍，梅赛德斯-奔驰成为焦点 - USA Today",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.usatoday.com/story/cars/news/2026/12/11/chinese-car-ban-senate-rand-paul-mercedes/93194055007/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "41. 中国汽车禁令遭遇",
+      "keywords": [
+        "Today",
+        "car",
+        "usatoday",
+        "Mercedes",
+        "com",
+        "hits",
+        "the",
+        "USA",
+        "center",
+        "ban",
+        "Benz",
+        "snag",
+        "Chinese",
+        "www",
+        "中国"
+      ],
+      "start_hint": "2026-12-12T07:32:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "41. 中国汽车禁令遭遇阻碍，梅赛德斯-奔驰成为焦点 - USA Today",
+        "happened_at": "2026-12-12T07:32:00+08:00",
+        "reported_at": "2026-12-12T07:32:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__8fcb5ffd4427f6f496ec9bb2da87b7621d88ed0c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b19d1310d3f"
+  }
+}

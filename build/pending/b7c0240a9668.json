@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "b7c0240a9668",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%A7%E4%BC%97%E6%B1%BD%E8%BD%A6%E6%8E%A8%E5%87%BA%E2%80%9C%E5%BF%AB%E9%80%9F%E7%A6%BB%E8%81%8C%E5%A5%96%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%A7%E4%BC%97%E6%B1%BD%E8%BD%A6%E6%8E%A8%E5%87%BA%E2%80%9C%E5%BF%AB%E9%80%9F%E7%A6%BB%E8%81%8C%E5%A5%96%E2%80%9D",
+    "original_link": "",
+    "title": "大众汽车推出“快速离职奖”",
+    "body": "据英媒12月9日报道，大众汽车公司向同意提前离职的员工提供5万欧元的“快速离职奖”。这是这家陷入困境的德国车企为应对市场竞争而推行的一个激进重组安排。该制造商希望通过重组节省逾30亿欧元，到2030年将削减10万个岗位。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5b13308d953325938da8a74ec6114b5c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "3109446",
+    "simhash": 13377566213804043347
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "大众汽车公司"
+      ],
+      "what": "大众汽车推出“快速离职奖”",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "该制造商希望通过重组节省逾30亿欧元，到2030年将削减10万个岗位"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "大众汽车推出“快速离职奖”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%A7%E4%BC%97%E6%B1%BD%E8%BD%A6%E6%8E%A8%E5%87%BA%E2%80%9C%E5%BF%AB%E9%80%9F%E7%A6%BB%E8%81%8C%E5%A5%96%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "大众汽车公司",
+      "keywords": [
+        "德国",
+        "大众汽车公司"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "大众汽车推出“快速离职奖”",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%A7%E4%BC%97%E6%B1%BD%E8%BD%A6%E6%8E%A8%E5%87%BA%E2%80%9C%E5%BF%AB%E9%80%9F%E7%A6%BB%E8%81%8C%E5%A5%96%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b7c0240a9668"
+  }
+}

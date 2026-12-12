@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "befd2b98bf0b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%81%E4%BA%BA%E5%BA%A6%E5%81%87%E6%9D%91%E4%BD%95%E4%BB%A5%E6%88%90G20%E4%B8%BB%E4%BC%9A%E5%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%81%E4%BA%BA%E5%BA%A6%E5%81%87%E6%9D%91%E4%BD%95%E4%BB%A5%E6%88%90G20%E4%B8%BB%E4%BC%9A%E5%9C%BA",
+    "original_link": "",
+    "title": "特朗普私人度假村何以成G20主会场",
+    "body": "美国总统特朗普旗下的多拉尔高尔夫俱乐部将于12月14日至15日承办G20峰会。这是美国时隔17年再度主办，打破常规选址私人度假村引发关注。",
+    "image": "http://t8.baidu.com/it/u=1034989123,3423865840&fm=217&app=125&f=JPEG?w=800&h=323&s=D9282FD074FB3C2164B0EF240300F055",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "593166",
+    "simhash": 12836659974928961712
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普私人度假村何以成G20主会场",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "特朗普私人度假村何以成G20主会场 美国总统特朗普旗下的多拉尔高尔夫俱乐部将于12月14日至15日承办G20峰会"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普私人度假村何以成G20主会场",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%81%E4%BA%BA%E5%BA%A6%E5%81%87%E6%9D%91%E4%BD%95%E4%BB%A5%E6%88%90G20%E4%B8%BB%E4%BC%9A%E5%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普私人度假村何以成G",
+      "keywords": [
+        "G20",
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普私人度假村何以成G20主会场",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%81%E4%BA%BA%E5%BA%A6%E5%81%87%E6%9D%91%E4%BD%95%E4%BB%A5%E6%88%90G20%E4%B8%BB%E4%BC%9A%E5%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "befd2b98bf0b"
+  }
+}

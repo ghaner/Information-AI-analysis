@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "c2638d679835",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__4a45c3c1cf3bdf6bc98d3b03b4eed5e6ba82ac7f",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__4a45c3c1cf3bdf6bc98d3b03b4eed5e6ba82ac7f/",
+    "original_link": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+    "title": "18. 塞尔维亚一家炸药厂发生巨大爆炸，造成多人受伤并迫使人员疏散 - AP News",
+    "body": "A huge blast at a Serbian explosives factory injures many, forcing evacuations ( apnews.com ) 14:36 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T14:36:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-12T22:57:51+08:00",
+    "hot_score": "",
+    "simhash": 8795893073138983936
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 塞尔维亚一家炸药厂发生巨大爆炸，造成多人受伤并迫使人员疏散 - AP News",
+      "when": "2026-12-12T14:36:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "18. 塞尔维亚一家炸药厂发生巨大爆炸，造成多人受伤并迫使人员疏散 - AP News A huge blast at a Serbian explosives factory injures many, forcing evacuations ( apnews.com ) 14:36 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 塞尔维亚一家炸药厂发生巨大爆炸，造成多人受伤并迫使人员疏散 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 塞尔维亚一家炸药",
+      "keywords": [
+        "blast",
+        "factory",
+        "Serbian",
+        "News",
+        "many",
+        "apnews",
+        "com",
+        "evacuations",
+        "huge",
+        "injures",
+        "explosives",
+        "forcing"
+      ],
+      "start_hint": "2026-12-12T14:36:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 塞尔维亚一家炸药厂发生巨大爆炸，造成多人受伤并迫使人员疏散 - AP News",
+        "happened_at": "2026-12-12T14:36:00+08:00",
+        "reported_at": "2026-12-12T14:36:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__4a45c3c1cf3bdf6bc98d3b03b4eed5e6ba82ac7f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c2638d679835"
+  }
+}

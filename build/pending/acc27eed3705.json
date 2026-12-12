@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "acc27eed3705",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=OpenAI+CEO%E7%94%A8%E6%96%B0%E6%A8%A1%E5%9E%8B%E2%80%9C%E6%B1%82%E5%8E%9F%E8%B0%85%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=OpenAI+CEO%E7%94%A8%E6%96%B0%E6%A8%A1%E5%9E%8B%E2%80%9C%E6%B1%82%E5%8E%9F%E8%B0%85%E2%80%9D",
+    "original_link": "",
+    "title": "OpenAI CEO用新模型“求原谅”",
+    "body": "当地时间12月11日，OpenAI发布新一代旗舰模型GPT-6.3 Astra，重点升级代码与音视频理解能力，CEO萨姆·奥尔特曼发文为此前模型表现致歉。此前，OpenAI第四季度企业产品收入低于内部目标42%，部分高端客户支出骤降。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/67e9d97e6de982ad19a77626eb1ab602",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "4210350",
+    "simhash": 18386854623251305862
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "OpenAI CEO用新模型“求原谅”",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "OpenAI CEO用新模型“求原谅”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=OpenAI+CEO%E7%94%A8%E6%96%B0%E6%A8%A1%E5%9E%8B%E2%80%9C%E6%B1%82%E5%8E%9F%E8%B0%85%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "OpenAI CEO用新",
+      "keywords": [
+        "GPT",
+        "Astra",
+        "OpenAI",
+        "CEO"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "OpenAI CEO用新模型“求原谅”",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=OpenAI+CEO%E7%94%A8%E6%96%B0%E6%A8%A1%E5%9E%8B%E2%80%9C%E6%B1%82%E5%8E%9F%E8%B0%85%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "acc27eed3705"
+  }
+}

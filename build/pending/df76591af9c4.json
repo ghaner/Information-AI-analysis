@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "df76591af9c4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%E5%8F%96%E6%B6%88%E6%BC%94%E5%94%B1%E4%BC%9A",
+    "link": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%E5%8F%96%E6%B6%88%E6%BC%94%E5%94%B1%E4%BC%9A",
+    "original_link": "",
+    "title": "王嘉尔突发身体不适取消演唱会",
+    "body": "12月12日，队王音乐官方发布取消公告：因王嘉尔突发身体不适，经医生诊断需留医观察，原定当晚在成都举行的巡演取消。官方表示，演出票款将全额原路退回，且将承担观众机票及酒店损失。此前，王嘉尔已抵达场馆完成彩排，但身体状况始终未达演出条件。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/eb8a82776c19f67d82a206293f7158e0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "4174777",
+    "simhash": 4667910751997037596
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "王嘉尔突发身体不适取消演唱会",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "王嘉尔突发身体不适取消演唱会 12月12日，队王音乐官方发布取消公告：因王嘉尔突发身体不适，经医生诊断需留医观察，原定当晚在成都举行的巡演取消"
+      ],
+      "how": [
+        "官方表示，演出票款将全额原路退回，且将承担观众机票及酒店损失"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "王嘉尔突发身体不适取消演唱会",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%E5%8F%96%E6%B6%88%E6%BC%94%E5%94%B1%E4%BC%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "王嘉尔突发身体不适取消演",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "王嘉尔突发身体不适取消演唱会",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%E5%8F%96%E6%B6%88%E6%BC%94%E5%94%B1%E4%BC%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "df76591af9c4"
+  }
+}

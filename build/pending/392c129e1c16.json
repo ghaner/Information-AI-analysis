@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "392c129e1c16",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9C%B0%E6%96%B9%E5%9B%BD%E8%B5%84%E6%8B%9B%E6%A0%87%E7%94%9F%E5%8F%98",
+    "link": "https://www.baidu.com/s?wd=%E5%9C%B0%E6%96%B9%E5%9B%BD%E8%B5%84%E6%8B%9B%E6%A0%87%E7%94%9F%E5%8F%98",
+    "original_link": "",
+    "title": "地方国资招标生变",
+    "body": "近日，上海、天津等多地相继暂停建设工程招投标中地方自建信用评价加分。此举系落实国办清理要求，取消加分后外地企业门槛有望降低，但地方国企招标人风控压力上升，正研讨替代评审方式。此前上海明确自2026年12月1日起执行，国家统一规则将于2027年施行，目前行业等待细则落地。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a9072bc6b909be60fd59c98fddc2d3de",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "3585980",
+    "simhash": 13898352169281445504
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "地方国资招标生变",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "此前上海明确自2026年12月1日起执行，国家统一规则将于2027年施行，目前行业等待细则落地"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "地方国资招标生变",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9C%B0%E6%96%B9%E5%9B%BD%E8%B5%84%E6%8B%9B%E6%A0%87%E7%94%9F%E5%8F%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "地方国资招标生变",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "地方国资招标生变",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9C%B0%E6%96%B9%E5%9B%BD%E8%B5%84%E6%8B%9B%E6%A0%87%E7%94%9F%E5%8F%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "392c129e1c16"
+  }
+}

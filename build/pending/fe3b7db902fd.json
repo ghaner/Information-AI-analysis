@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "fe3b7db902fd",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E4%BA%A7%E5%8F%91%E5%B8%83%E5%85%A8%E6%96%B0Xterra%E9%A2%84%E5%91%8A%E5%9B%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E4%BA%A7%E5%8F%91%E5%B8%83%E5%85%A8%E6%96%B0Xterra%E9%A2%84%E5%91%8A%E5%9B%BE",
+    "original_link": "",
+    "title": "日产发布全新Xterra预告图",
+    "body": "12月12日，日产发布全新Xterra预告图。该车定位非承载式硬派SUV，预计2029年推出，起售价低于4万美元，提供V6燃油与混动方案，主攻美国市场。",
+    "image": "http://t9.baidu.com/it/u=8309571,2353751892&fm=217&app=125&f=JPEG?w=800&h=425&s=E6049D464B63020988DD1C3703005044",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "2164298",
+    "simhash": 5076606892138103431
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日产发布全新Xterra预告图",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日产发布全新Xterra预告图",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E4%BA%A7%E5%8F%91%E5%B8%83%E5%85%A8%E6%96%B0Xterra%E9%A2%84%E5%91%8A%E5%9B%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日产发布全新Xterra",
+      "keywords": [
+        "SUV",
+        "Xterra",
+        "美国"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日产发布全新Xterra预告图",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E4%BA%A7%E5%8F%91%E5%B8%83%E5%85%A8%E6%96%B0Xterra%E9%A2%84%E5%91%8A%E5%9B%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fe3b7db902fd"
+  }
+}

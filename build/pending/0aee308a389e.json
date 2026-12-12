@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0aee308a389e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E4%B8%80%E7%94%B7%E5%AD%90%E5%B8%A6%E7%94%B5%E9%94%AF%E5%8F%82%E5%8A%A0%E6%80%BB%E7%BB%9F%E6%B4%BB%E5%8A%A8%E8%A2%AB%E6%8D%95",
+    "link": "https://www.baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E4%B8%80%E7%94%B7%E5%AD%90%E5%B8%A6%E7%94%B5%E9%94%AF%E5%8F%82%E5%8A%A0%E6%80%BB%E7%BB%9F%E6%B4%BB%E5%8A%A8%E8%A2%AB%E6%8D%95",
+    "original_link": "",
+    "title": "阿根廷一男子带电锯参加总统活动被捕",
+    "body": "12月11日，阿根廷总统米莱在马德普拉塔市出席活动时，一名50岁的执政联盟支持者携带电锯到场并与示威者冲突，试图启动时被警方逮捕。",
+    "image": "http://gips1.baidu.com/it/u=433607446,3919441889&fm=3041&app=3041&f=JPEG?w=690&h=460&s=8D504984C36318A47EC9E9060300A081",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "1533801",
+    "simhash": 10127705026376904772
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "阿根廷一男子带电锯参加总统活动被捕",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "阿根廷一男子带电锯参加总统活动被捕 12月11日，阿根廷总统米莱在马德普拉塔市出席活动时，一名50岁的执政联盟支持者携带电锯到场并与示威者冲突，试图启动时被警方逮捕"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "阿根廷一男子带电锯参加总统活动被捕",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E4%B8%80%E7%94%B7%E5%AD%90%E5%B8%A6%E7%94%B5%E9%94%AF%E5%8F%82%E5%8A%A0%E6%80%BB%E7%BB%9F%E6%B4%BB%E5%8A%A8%E8%A2%AB%E6%8D%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "阿根廷一男子带电锯参加总",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "阿根廷一男子带电锯参加总统活动被捕",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%98%BF%E6%A0%B9%E5%BB%B7%E4%B8%80%E7%94%B7%E5%AD%90%E5%B8%A6%E7%94%B5%E9%94%AF%E5%8F%82%E5%8A%A0%E6%80%BB%E7%BB%9F%E6%B4%BB%E5%8A%A8%E8%A2%AB%E6%8D%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0aee308a389e"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "81a769f8d735",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%AD%E9%A4%90%E5%8E%85%E8%80%81%E6%9D%BF%E8%B0%88%E8%83%8C%E6%9E%AA%E7%82%92%E8%8F%9C",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%AD%E9%A4%90%E5%8E%85%E8%80%81%E6%9D%BF%E8%B0%88%E8%83%8C%E6%9E%AA%E7%82%92%E8%8F%9C",
+    "original_link": "",
+    "title": "美国中餐厅老板谈背枪炒菜",
+    "body": "北京时间12月12日，在加州旧金山经营中餐馆的胡先生受访表示，为保护店铺与家人，他去店里时均会带枪，有时挂着炒菜有时放柜台，称有枪心里更有底气。梁杰财遇害案发生后，当地不少华人餐馆经营者也开始加强自我保护。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4cdbe46700c36cda3dc38ed01765e803",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "3501678",
+    "simhash": 2389461626668450984
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国中餐厅老板谈背枪炒菜",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "美国",
+        "北京"
+      ],
+      "why": [
+        "美国中餐厅老板谈背枪炒菜 北京时间12月12日，在加州旧金山经营中餐馆的胡先生受访表示，为保护店铺与家人，他去店里时均会带枪，有时挂着炒菜有时放柜台，称有枪心里更有底气"
+      ],
+      "how": [
+        "美国中餐厅老板谈背枪炒菜 北京时间12月12日，在加州旧金山经营中餐馆的胡先生受访表示，为保护店铺与家人，他去店里时均会带枪，有时挂着炒菜有时放柜台，称有枪心里更有底气"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国中餐厅老板谈背枪炒菜",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%AD%E9%A4%90%E5%8E%85%E8%80%81%E6%9D%BF%E8%B0%88%E8%83%8C%E6%9E%AA%E7%82%92%E8%8F%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国中餐厅老板谈背枪炒菜",
+      "keywords": [
+        "美国",
+        "北京"
+      ],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国中餐厅老板谈背枪炒菜",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%B8%AD%E9%A4%90%E5%8E%85%E8%80%81%E6%9D%BF%E8%B0%88%E8%83%8C%E6%9E%AA%E7%82%92%E8%8F%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "81a769f8d735"
+  }
+}

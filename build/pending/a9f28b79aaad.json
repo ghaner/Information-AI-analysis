@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "a9f28b79aaad",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%8D%B7%E5%85%8B%E5%86%85%E5%8A%A1%E9%83%A8%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB",
+    "link": "https://www.baidu.com/s?wd=%E6%8D%B7%E5%85%8B%E5%86%85%E5%8A%A1%E9%83%A8%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB",
+    "original_link": "",
+    "title": "捷克内务部遭网络攻击",
+    "body": "12月10日，捷克内务部网络系统遭攻击，多个政务系统预防性下线。内务部长称攻击猛烈但估计未泄露数据，受影响系统预计最迟14日恢复。",
+    "image": "http://t8.baidu.com/it/u=2850175797,4195045225&fm=217&app=125&f=JPEG?w=690&h=458&s=08324D9302A34ABC3890386003007030",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:55+08:00",
+    "hot_score": "1857322",
+    "simhash": 4210838653603909540
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "捷克内务部遭网络攻击",
+      "when": "2026-12-12T22:57:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "内务部长称攻击猛烈但估计未泄露数据，受影响系统预计最迟14日恢复"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "捷克内务部遭网络攻击",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%8D%B7%E5%85%8B%E5%86%85%E5%8A%A1%E9%83%A8%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "捷克内务部遭网络攻击",
+      "keywords": [],
+      "start_hint": "2026-12-12T22:57:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "捷克内务部遭网络攻击",
+        "happened_at": "2026-12-12T22:57:55+08:00",
+        "reported_at": "2026-12-12T22:57:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%8D%B7%E5%85%8B%E5%86%85%E5%8A%A1%E9%83%A8%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a9f28b79aaad"
+  }
+}

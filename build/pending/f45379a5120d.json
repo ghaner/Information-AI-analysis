@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "f45379a5120d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%8F%E5%AD%90%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A%E5%A4%A7%E4%BC%9A%E5%BC%80%E5%B9%95",
+    "link": "https://www.baidu.com/s?wd=%E9%87%8F%E5%AD%90%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A%E5%A4%A7%E4%BC%9A%E5%BC%80%E5%B9%95",
+    "original_link": "",
+    "title": "量子科技产业大会开幕",
+    "body": "12月12日，2026量子科技和产业大会在合肥开幕。大会主题为“强基策源 量启未来”，汇聚全国20余省份6000余名专业人士，将发布多项重大科技与产业成果。",
+    "image": "http://t15.baidu.com/it/u=1279788004,406901807&fm=225&app=113&f=JPEG?w=788&h=1051&s=10AB48B4CA7EBACC10A74D8103009088",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T22:57:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-12T22:57:54+08:00",
+    "hot_score": "2631396",
+    "simhash": 3377941619192997504
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "量子科技",
+        "量子科技",
+        "将发布多项重大科技"
+      ],
+      "what": "量子科技产业大会开幕",
+      "when": "2026-12-12T22:57:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "大会主题为“强基策源 量启未来”，汇聚全国20余省份6000余名专业人士，将发布多项重大科技与产业成果"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "强基策源 量启未来",
+        "source": "https://www.baidu.com/s?wd=%E9%87%8F%E5%AD%90%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A%E5%A4%A7%E4%BC%9A%E5%BC%80%E5%B9%95"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "量子科技产业大会开幕",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%8F%E5%AD%90%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A%E5%A4%A7%E4%BC%9A%E5%BC%80%E5%B9%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "量子科技",
+      "keywords": [
+        "将发布多项重大科技",
+        "量子科技"
+      ],
+      "start_hint": "2026-12-12T22:57:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "量子科技产业大会开幕",
+        "happened_at": "2026-12-12T22:57:54+08:00",
+        "reported_at": "2026-12-12T22:57:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%8F%E5%AD%90%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A%E5%A4%A7%E4%BC%9A%E5%BC%80%E5%B9%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f45379a5120d"
+  }
+}
