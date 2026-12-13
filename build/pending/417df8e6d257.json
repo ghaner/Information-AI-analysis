@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "417df8e6d257",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE",
+    "original_link": "",
+    "title": "湖北多地紧急通知可临时停课",
+    "body": "13日，湖北省气象台发布低温雨雪冰冻黄色预警，预计至15日该省降雪及冻雨强度增强。受此影响，武汉、随州、宜昌、荆州等多地教育局紧急通知，必要时可实施弹性上下学或临时停课。其中随州明确，14日起全市幼儿园停课，14日至16日义务教育阶段学校停课。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c84e0666e49f7eaa4e3ae3d76a6c1f4e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "7427509",
+    "simhash": 9502815520099249052
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "湖北多地紧急通知可临时停课",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "受此影响，武汉、随州、宜昌、荆州等多地教育局紧急通知，必要时可实施弹性上下学或临时停课"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "湖北多地紧急通知可临时停课",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "湖北多地紧急通知可临时停",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "湖北多地紧急通知可临时停课",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "417df8e6d257"
+  }
+}

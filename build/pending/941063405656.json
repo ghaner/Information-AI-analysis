@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "941063405656",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%AE%98%E7%BD%91%E6%92%A4%E4%B8%8B%E4%B8%A4%E5%90%8D%E9%99%A2%E5%A3%AB%E7%AE%80%E5%8E%86",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%AE%98%E7%BD%91%E6%92%A4%E4%B8%8B%E4%B8%A4%E5%90%8D%E9%99%A2%E5%A3%AB%E7%AE%80%E5%8E%86",
+    "original_link": "",
+    "title": "中国科学院官网撤下两名院士简历",
+    "body": "截至2026年12月12日，中国科学院官网“全体院士名单”中已查询不到陈学思、徐红星两名院士，其个人信息疑似已被撤下。此前，徐红星于11月28日前后卸任河南省科学院院长一职。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3e3358951f2bc5b700c65510db4adcbd",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "5889997",
+    "simhash": 11737732475403856132
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国科学院官网撤下两名院士简历",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "全体院士名单",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%AE%98%E7%BD%91%E6%92%A4%E4%B8%8B%E4%B8%A4%E5%90%8D%E9%99%A2%E5%A3%AB%E7%AE%80%E5%8E%86"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国科学院官网撤下两名院士简历",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%AE%98%E7%BD%91%E6%92%A4%E4%B8%8B%E4%B8%A4%E5%90%8D%E9%99%A2%E5%A3%AB%E7%AE%80%E5%8E%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国科学院官网撤下两名院",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国科学院官网撤下两名院士简历",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%AE%98%E7%BD%91%E6%92%A4%E4%B8%8B%E4%B8%A4%E5%90%8D%E9%99%A2%E5%A3%AB%E7%AE%80%E5%8E%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "941063405656"
+  }
+}

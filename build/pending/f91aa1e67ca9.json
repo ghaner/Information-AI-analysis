@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f91aa1e67ca9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9F%83%E6%96%87%E5%87%AF%E5%B0%94%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E6%9D%A5%E5%8D%97%E4%BA%AC%E6%82%BC%E5%BF%B5%E9%81%87%E9%9A%BE%E8%80%85",
+    "link": "https://www.baidu.com/s?wd=%E5%9F%83%E6%96%87%E5%87%AF%E5%B0%94%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E6%9D%A5%E5%8D%97%E4%BA%AC%E6%82%BC%E5%BF%B5%E9%81%87%E9%9A%BE%E8%80%85",
+    "original_link": "",
+    "title": "埃文凯尔连续三年来南京悼念遇难者",
+    "body": "12月13日，美国青年埃文·凯尔连续第三年现身南京公祭日现场，在中山码头丛葬地向死难者献花，践行每年赴宁悼念承诺。",
+    "image": "http://gips0.baidu.com/it/u=409510573,2771982591&fm=3066&app=3066&f=JPEG?w=2000&h=1124",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "2803248",
+    "simhash": 8035407670742294864
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "埃文凯尔连续三年来南京悼念遇难者",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "埃文凯尔连续三年来南京悼念遇难者",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9F%83%E6%96%87%E5%87%AF%E5%B0%94%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E6%9D%A5%E5%8D%97%E4%BA%AC%E6%82%BC%E5%BF%B5%E9%81%87%E9%9A%BE%E8%80%85"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "埃文凯尔连续三年来南京悼",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "埃文凯尔连续三年来南京悼念遇难者",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9F%83%E6%96%87%E5%87%AF%E5%B0%94%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E6%9D%A5%E5%8D%97%E4%BA%AC%E6%82%BC%E5%BF%B5%E9%81%87%E9%9A%BE%E8%80%85"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f91aa1e67ca9"
+  }
+}

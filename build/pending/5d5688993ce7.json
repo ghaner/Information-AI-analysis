@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "5d5688993ce7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__e0adfed916b036d7dc32049c3f5405aa05789227",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__e0adfed916b036d7dc32049c3f5405aa05789227/",
+    "original_link": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
+    "title": "36. 以色列外交重启内幕：艾森科特政府寻求重建美以关系、重塑中东联盟 - Fox News",
+    "body": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances ( www.foxnews.com ) 12-12 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T23:00:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 9621665300980307862
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "艾森科特政府"
+      ],
+      "what": "36. 以色列外交重启内幕：艾森科特政府寻求重建美以关系、重塑中东联盟 - Fox News",
+      "when": "2026-12-12T23:00:33+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "36. 以色列外交重启内幕：艾森科特政府寻求重建美以关系、重塑中东联盟 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "艾森科特政府",
+      "keywords": [
+        "alliances",
+        "East",
+        "www",
+        "ties",
+        "以色列",
+        "looks",
+        "Eisenkot",
+        "rebuild",
+        "Israel",
+        "艾森科特政府",
+        "Middle",
+        "reset",
+        "foxnews",
+        "com",
+        "Fox",
+        "diplomatic",
+        "government",
+        "reshape",
+        "News",
+        "Inside",
+        "中东"
+      ],
+      "start_hint": "2026-12-12T23:00:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "36. 以色列外交重启内幕：艾森科特政府寻求重建美以关系、重塑中东联盟 - Fox News",
+        "happened_at": "2026-12-12T23:00:33+08:00",
+        "reported_at": "2026-12-12T23:00:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__e0adfed916b036d7dc32049c3f5405aa05789227/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5d5688993ce7"
+  }
+}

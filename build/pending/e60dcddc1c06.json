@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "e60dcddc1c06",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%96%B0%E6%94%BF%E5%BA%9C%E5%88%9A%E6%88%90%E7%AB%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%B1%E9%97%B9%E8%B5%B7%E6%9D%A5%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E6%96%B0%E6%94%BF%E5%BA%9C%E5%88%9A%E6%88%90%E7%AB%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%B1%E9%97%B9%E8%B5%B7%E6%9D%A5%E4%BA%86",
+    "original_link": "",
+    "title": "新政府刚成立以色列就闹起来了",
+    "body": "13日凌晨2时30分左右，以色列阿亚隆高速公路重新通车。此前10日晚以色列新政府成立，12日晚支持和反对新政府的两派在特拉维夫举行集会打擂台。随后，反对新政府的抗议演变为暴力骚乱，致5名警察受伤。警方用高压水炮驱散抗议者并逮捕30人。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f28d0db417d10a3d464f5dd4683089ac",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "3108698",
+    "simhash": 9323040871134818624
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "日晚以色列新政府",
+        "日晚支持和反对新政府",
+        "反对新政府"
+      ],
+      "what": "新政府刚成立以色列就闹起来了",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "随后，反对新政府的抗议演变为暴力骚乱，致5名警察受伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "新政府刚成立以色列就闹起来了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%96%B0%E6%94%BF%E5%BA%9C%E5%88%9A%E6%88%90%E7%AB%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%B1%E9%97%B9%E8%B5%B7%E6%9D%A5%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日晚以色列新政府",
+      "keywords": [
+        "日晚支持和反对新政府",
+        "反对新政府",
+        "以色列",
+        "日晚以色列新政府"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "新政府刚成立以色列就闹起来了",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%96%B0%E6%94%BF%E5%BA%9C%E5%88%9A%E6%88%90%E7%AB%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%B1%E9%97%B9%E8%B5%B7%E6%9D%A5%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e60dcddc1c06"
+  }
+}

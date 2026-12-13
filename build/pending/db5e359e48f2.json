@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "db5e359e48f2",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E8%AE%A9%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%BF%98%E8%AE%B0%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E8%AE%A9%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%BF%98%E8%AE%B0%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80",
+    "original_link": "",
+    "title": "日本右翼让年轻人忘记南京大屠杀",
+    "body": "12月13日是南京大屠杀89周年公祭日。日本右翼通过修改教科书和展馆表述等手段对年轻人进行‌认知操控‌，试图掩盖‌南京大屠杀‌历史真相，引发国际社会警惕。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d73531b1a97b2a91d0eb44f7e7bd5e53",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "1070941",
+    "simhash": 4776078082204543229
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本右翼让年轻人忘记南京大屠杀",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日本右翼通过修改教科书和展馆表述等手段对年轻人进行‌认知操控‌，试图掩盖‌南京大屠杀‌历史真相，引发国际社会警惕"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本右翼让年轻人忘记南京大屠杀",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E8%AE%A9%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%BF%98%E8%AE%B0%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本右翼让年轻人忘记南京",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本右翼让年轻人忘记南京大屠杀",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E8%AE%A9%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%BF%98%E8%AE%B0%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "db5e359e48f2"
+  }
+}

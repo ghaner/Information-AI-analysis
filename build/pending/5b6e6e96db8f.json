@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "5b6e6e96db8f",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86",
+    "link": "https://www.baidu.com/s?wd=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86",
+    "original_link": "",
+    "title": "60秒看G20峰会举办地迈阿密",
+    "body": "二十国集团领导人第二十一次峰会即将在美国佛罗里达州迈阿密举行。60秒看G20峰会举办地迈阿密！这里位于美国东南角，濒临大西洋，以明媚阳光、绮丽海滨风光和多元交融文化闻名，因地处美国对接拉美加勒比海地区交汇地带，有“美洲门户”之称。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cb0dee14adeb3de1ad80c231b1e142d3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "3586848",
+    "simhash": 10933861183111905664
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "二十国集团"
+      ],
+      "what": "60秒看G20峰会举办地迈阿密",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "这里位于美国东南角，濒临大西洋，以明媚阳光、绮丽海滨风光和多元交融文化闻名，因地处美国对接拉美加勒比海地区交汇地带，有“美洲门户”之称"
+      ],
+      "how": [
+        "60秒看G20峰会举办地迈阿密 二十国集团领导人第二十一次峰会即将在美国佛罗里达州迈阿密举行"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60秒看G20峰会举办地迈阿密",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "二十国集团",
+      "keywords": [
+        "G20",
+        "二十国集团",
+        "美国"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60秒看G20峰会举办地迈阿密",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5b6e6e96db8f"
+  }
+}

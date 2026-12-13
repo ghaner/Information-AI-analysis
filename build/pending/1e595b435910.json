@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1e595b435910",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B1%A1%E5%B8%9D%E5%85%88%E5%BC%A0%E7%8F%A9%E8%B0%88%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B7%AE%E8%B7%9D",
+    "link": "https://www.baidu.com/s?wd=%E8%B1%A1%E5%B8%9D%E5%85%88%E5%BC%A0%E7%8F%A9%E8%B0%88%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B7%AE%E8%B7%9D",
+    "original_link": "",
+    "title": "象帝先张珩谈中国半导体差距",
+    "body": "12月11日至13日，象帝先计算技术总经理张珩在《中国企业家》年会上表示，中国半导体与国际领先存在差距，需更多投入，但预计未来五到十年将赶超国际领先水平。",
+    "image": "http://t15.baidu.com/it/u=2872995909,1488795685&fm=225&app=113&f=JPEG?w=1080&h=1920&s=01C1F906C4448CEFC507B013030050D9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "1384895",
+    "simhash": 12213144384764155878
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "象帝先张珩谈中国半导体差距",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "象帝先张珩谈中国半导体差距 12月11日至13日，象帝先计算技术总经理张珩在《中国企业家》年会上表示，中国半导体与国际领先存在差距，需更多投入，但预计未来五到十年将赶超国际领先水平"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "象帝先张珩谈中国半导体差距",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B1%A1%E5%B8%9D%E5%85%88%E5%BC%A0%E7%8F%A9%E8%B0%88%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B7%AE%E8%B7%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "象帝先张珩谈中国半导体差",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "象帝先张珩谈中国半导体差距",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B1%A1%E5%B8%9D%E5%85%88%E5%BC%A0%E7%8F%A9%E8%B0%88%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B7%AE%E8%B7%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1e595b435910"
+  }
+}

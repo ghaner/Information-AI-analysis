@@ -1,36 +1,36 @@
 {
-  "started_at": "2026-12-12T22:57:51+08:00",
+  "started_at": "2026-12-13T21:42:14+08:00",
   "mode": "ci",
   "sources": [
     {
       "id": "buzzing_news",
       "status": "OK",
       "raw": 300,
-      "fresh": 89
-    },
-    {
-      "id": "buzzing_nature",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 9
+      "fresh": 60
     },
     {
       "id": "buzzing_finance",
       "status": "OK",
       "raw": 300,
-      "fresh": 135
+      "fresh": 41
+    },
+    {
+      "id": "buzzing_nature",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 1
     },
     {
       "id": "buzzing_sciencealert",
       "status": "OK",
       "raw": 300,
-      "fresh": 12
+      "fresh": 7
     },
     {
       "id": "buzzing_livescience",
       "status": "OK",
       "raw": 300,
-      "fresh": 8
+      "fresh": 5
     },
     {
       "id": "cls_1141",
@@ -51,13 +51,13 @@
       "fresh": 3
     },
     {
-      "id": "baidu_finance",
+      "id": "baidu_internation",
       "status": "OK",
       "raw": 30,
       "fresh": 30
     },
     {
-      "id": "baidu_internation",
+      "id": "baidu_finance",
       "status": "OK",
       "raw": 30,
       "fresh": 30
@@ -69,6 +69,12 @@
       "fresh": 51
     },
     {
+      "id": "cls_1139",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 1
+    },
+    {
       "id": "cls_1135",
       "status": "OK",
       "raw": 20,
@@ -78,38 +84,32 @@
       "id": "cls_1160",
       "status": "OK",
       "raw": 20,
-      "fresh": 1
-    },
-    {
-      "id": "cls_1139",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 1
-    },
-    {
-      "id": "xuangutong_jingxuan",
-      "status": "FAIL:URLError:<urlopen error timed out>;RETRY_FAIL:URLError",
-      "raw": 0,
-      "fresh": 0
+      "fresh": 2
     },
     {
       "id": "xuangutong_jihui",
       "status": "FAIL:URLError:<urlopen error timed out>;RETRY_FAIL:URLError",
       "raw": 0,
       "fresh": 0
+    },
+    {
+      "id": "xuangutong_jingxuan",
+      "status": "FAIL:URLError:<urlopen error timed out>;RETRY_FAIL:URLError",
+      "raw": 0,
+      "fresh": 0
     }
   ],
-  "fetched": 373,
-  "after_dedupe": 299,
-  "deduped": 74,
+  "fetched": 235,
+  "after_dedupe": 194,
+  "deduped": 41,
   "analysis_engines": {
-    "rule": 299
+    "rule": 194
   },
-  "events": 1470,
-  "touched": 269,
+  "events": 1560,
+  "touched": 176,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-12T23:10:13+08:00"
+  "finished_at": "2026-12-13T21:53:22+08:00"
 }

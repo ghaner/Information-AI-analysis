@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "924db1563018",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__c180bd7057d9b9b39730123ce83f8145e0de64dc",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__c180bd7057d9b9b39730123ce83f8145e0de64dc/",
+    "original_link": "https://www.dw.com/en/serbia-declares-three-days-of-mourning-after-explosives-factory-blast/a-80206839",
+    "title": "42. 塞尔维亚宣布为期三天的哀悼日，炸药工厂爆炸致11人死亡、逾1,770人受伤 - DW.com",
+    "body": "Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770 ( www.dw.com ) 02:46 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T02:46:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 6564966970095396591
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. 塞尔维亚宣布为期三天的哀悼日，炸药工厂爆炸致11人死亡、逾1,770人受伤 - DW.com",
+      "when": "2026-12-13T02:46:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "42. 塞尔维亚宣布为期三天的哀悼日，炸药工厂爆炸致11人死亡、逾1,770人受伤 - DW.com Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770 ( www.dw.com ) 02:46 #DW.com"
+      ],
+      "how": [
+        "42. 塞尔维亚宣布为期三天的哀悼日，炸药工厂爆炸致11人死亡、逾1,770人受伤 - DW.com Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770 ( www.dw.com ) 02:46 #DW.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. 塞尔维亚宣布为期三天的哀悼日，炸药工厂爆炸致11人死亡、逾1,770人受伤 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/serbia-declares-three-days-of-mourning-after-explosives-factory-blast/a-80206839"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. 塞尔维亚宣布为期",
+      "keywords": [
+        "three",
+        "explosives",
+        "Serbia",
+        "mourning",
+        "declares",
+        "blast",
+        "after",
+        "over",
+        "factory",
+        "injures",
+        "days",
+        "kills",
+        "com",
+        "and",
+        "www"
+      ],
+      "start_hint": "2026-12-13T02:46:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. 塞尔维亚宣布为期三天的哀悼日，炸药工厂爆炸致11人死亡、逾1,770人受伤 - DW.com",
+        "happened_at": "2026-12-13T02:46:08+08:00",
+        "reported_at": "2026-12-13T02:46:08+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__c180bd7057d9b9b39730123ce83f8145e0de64dc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "924db1563018"
+  }
+}

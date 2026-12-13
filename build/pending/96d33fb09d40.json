@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "96d33fb09d40",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD",
+    "link": "https://www.baidu.com/s?wd=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD",
+    "original_link": "",
+    "title": "罕见暴雪预警！多条铁路停运景区闭园",
+    "body": "12月13日10时，中央气象台继续发布暴雪蓝色预警，预计13日至15日中东部雨雪冰冻天气持续，14日至15日迎最强降雪，局地降雪量同期罕见具极端性。受此影响，长三角铁路对部分线路采取临时停运，河南、陕西等多地高速实施临时管控，神农架等多家景区临时闭园。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a0588f5576cced6eb18db6e88d9ad211",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "4858079",
+    "simhash": 13851351805361210248
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "罕见暴雪预警！多条铁路停运景区闭园",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "受此影响，长三角铁路对部分线路采取临时停运，河南、陕西等多地高速实施临时管控，神农架等多家景区临时闭园"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "罕见暴雪预警！多条铁路停运景区闭园",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "罕见暴雪预警！多条铁路停",
+      "keywords": [
+        "中东"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "罕见暴雪预警！多条铁路停运景区闭园",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "96d33fb09d40"
+  }
+}

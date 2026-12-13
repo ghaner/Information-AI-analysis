@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "b12f68fb99f9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%8E%E5%8D%B0%E5%BA%A6%E7%AD%BE%E7%BD%B2%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E4%B8%8B%E8%B0%83%E5%85%B3%E7%A8%8E",
+    "link": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%8E%E5%8D%B0%E5%BA%A6%E7%AD%BE%E7%BD%B2%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E4%B8%8B%E8%B0%83%E5%85%B3%E7%A8%8E",
+    "original_link": "",
+    "title": "加拿大与印度签署贸易协定下调关税",
+    "body": "12月12日，加拿大总理卡尼与印度总理莫迪在渥太华宣布完成《全面经济伙伴关系协定》谈判，超95%双边贸易关税将下调或取消，以推动加拿大贸易多元化。",
+    "image": "http://t14.baidu.com/it/u=2365899547,2554062550&fm=225&app=113&f=JPEG?w=1080&h=1920&s=45517B864104BDEF09C5351B0300C0D0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "773416",
+    "simhash": 10931517869869028214
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "加拿大与印度签署贸易协定下调关税",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "加拿大与印度签署贸易协定下调关税 12月12日，加拿大总理卡尼与印度总理莫迪在渥太华宣布完成《全面经济伙伴关系协定》谈判，超95%双边贸易关税将下调或取消，以推动加拿大贸易多元化"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "加拿大与印度签署贸易协定下调关税",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%8E%E5%8D%B0%E5%BA%A6%E7%AD%BE%E7%BD%B2%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E4%B8%8B%E8%B0%83%E5%85%B3%E7%A8%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "加拿大与印度签署贸易协定",
+      "keywords": [
+        "印度"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "加拿大与印度签署贸易协定下调关税",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%8E%E5%8D%B0%E5%BA%A6%E7%AD%BE%E7%BD%B2%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E4%B8%8B%E8%B0%83%E5%85%B3%E7%A8%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b12f68fb99f9"
+  }
+}

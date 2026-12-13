@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "4516a8c33493",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%8E%E6%B3%89%E5%BF%97%E8%B5%B4%E6%B3%B0%E5%9B%BD%E6%B4%BD%E8%B0%88%E4%B8%9A%E5%8A%A1%E8%87%B3%E4%BB%8A%E5%A4%B1%E8%81%94",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%B3%89%E5%BF%97%E8%B5%B4%E6%B3%B0%E5%9B%BD%E6%B4%BD%E8%B0%88%E4%B8%9A%E5%8A%A1%E8%87%B3%E4%BB%8A%E5%A4%B1%E8%81%94",
+    "original_link": "",
+    "title": "李泉志赴泰国洽谈业务至今失联",
+    "body": "近日，河北沧州业务员李泉志赴泰国曼谷洽谈业务至今失联。11月28日他抵达曼谷，12月1日早上9点多电话打不通。此前他曾发微信称“事情办完就回去”且感觉急促，随后便一直无音信。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b29d5189517c94daf9182a5b6ac665b6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "2026358",
+    "simhash": 15787315622801230963
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "李泉志赴泰国洽谈业务至今失联",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "事情办完就回去",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%B3%89%E5%BF%97%E8%B5%B4%E6%B3%B0%E5%9B%BD%E6%B4%BD%E8%B0%88%E4%B8%9A%E5%8A%A1%E8%87%B3%E4%BB%8A%E5%A4%B1%E8%81%94"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "李泉志赴泰国洽谈业务至今失联",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%8E%E6%B3%89%E5%BF%97%E8%B5%B4%E6%B3%B0%E5%9B%BD%E6%B4%BD%E8%B0%88%E4%B8%9A%E5%8A%A1%E8%87%B3%E4%BB%8A%E5%A4%B1%E8%81%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "李泉志赴泰国洽谈业务至今",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "李泉志赴泰国洽谈业务至今失联",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%B3%89%E5%BF%97%E8%B5%B4%E6%B3%B0%E5%9B%BD%E6%B4%BD%E8%B0%88%E4%B8%9A%E5%8A%A1%E8%87%B3%E4%BB%8A%E5%A4%B1%E8%81%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4516a8c33493"
+  }
+}

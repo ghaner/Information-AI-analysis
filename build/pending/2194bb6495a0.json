@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "2194bb6495a0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__1eadfe4541b2f1916aadc557dae7db2f3fc0f201",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__1eadfe4541b2f1916aadc557dae7db2f3fc0f201/",
+    "original_link": "https://www.independent.co.uk/news/world/americas/us-politics/vance-rubio-2028-election-race-president-b3101412.html",
+    "title": "38. JD·万斯和马尔科·卢比奥不肯说自己将在2028年竞选总统——但他们看起来确实像是要参选 - The Independent",
+    "body": "JD Vance and Marco Rubio won’t say they are running for president in 2028 — but they sure look like they are ( www.independent.co.uk ) 12-12 #The Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T21:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 17692911682314295098
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. JD·万斯和马尔科·卢比奥不肯说自己将在2028年竞选总统——但他们看起来确实像是要参选 - The Independent",
+      "when": "2026-12-12T21:44:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "38. JD·万斯和马尔科·卢比奥不肯说自己将在2028年竞选总统——但他们看起来确实像是要参选 - The Independent JD Vance and Marco Rubio won’t say they are running for president in 2028 — but they sure look like they are ( www.independent.co.uk ) 12-12 #The Independent"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. JD·万斯和马尔科·卢比奥不肯说自己将在2028年竞选总统——但他们看起来确实像是要参选 - The Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.independent.co.uk/news/world/americas/us-politics/vance-rubio-2028-election-race-president-b3101412.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. JD·万斯和马尔",
+      "keywords": [
+        "say",
+        "Marco",
+        "won",
+        "they",
+        "www",
+        "Rubio",
+        "The",
+        "running",
+        "but",
+        "and",
+        "for",
+        "like",
+        "are",
+        "independent",
+        "sure",
+        "Vance",
+        "look",
+        "president",
+        "Independent"
+      ],
+      "start_hint": "2026-12-12T21:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. JD·万斯和马尔科·卢比奥不肯说自己将在2028年竞选总统——但他们看起来确实像是要参选 - The Independent",
+        "happened_at": "2026-12-12T21:44:00+08:00",
+        "reported_at": "2026-12-12T21:44:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__1eadfe4541b2f1916aadc557dae7db2f3fc0f201/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2194bb6495a0"
+  }
+}

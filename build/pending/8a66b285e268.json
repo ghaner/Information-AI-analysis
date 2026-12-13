@@ -1,0 +1,132 @@
+{
+  "article": {
+    "id": "8a66b285e268",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__4756595abf90286badb0a3690e68cb0b2b57308c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__4756595abf90286badb0a3690e68cb0b2b57308c/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/stock-selloff-feature-not-bug-213553163.html",
+    "title": "12. 股市抛售是加息“有意为之，而非漏洞”：美联储需要制造负财富效应。加息过度后，明年或将降息 - Yahoo Finance",
+    "body": "A stock selloff is ‘a feature, not a bug’ of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it ( finance.yahoo.com ) 05:35 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T05:35:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 14541352505777085441
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12. 股市抛售是加息“有意为之，而非漏洞”：美联储需要制造负财富效应。加息过度后，明年或将降息 - Yahoo Finance",
+      "when": "2026-12-13T05:35:53+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "加息过度后，明年或将降息 - Yahoo Finance A stock selloff is ‘a feature, not a bug’ of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it ( finance.yahoo.com ) 05:35 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "有意为之，而非漏洞",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__4756595abf90286badb0a3690e68cb0b2b57308c/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. 股市抛售是加息“有意为之，而非漏洞”：美联储需要制造负财富效应。加息过度后，明年或将降息 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/stock-selloff-feature-not-bug-213553163.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12. 股市抛售是加息“",
+      "keywords": [
+        "Yahoo",
+        "yahoo",
+        "美联储",
+        "the",
+        "after",
+        "rate",
+        "negative",
+        "finance",
+        "not",
+        "overdoing",
+        "stock",
+        "Cuts",
+        "next",
+        "bug",
+        "Finance",
+        "feature",
+        "wealth",
+        "com",
+        "needs",
+        "selloff",
+        "may",
+        "hikes",
+        "year",
+        "come",
+        "Fed",
+        "create",
+        "effects"
+      ],
+      "start_hint": "2026-12-13T05:35:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. 股市抛售是加息“有意为之，而非漏洞”：美联储需要制造负财富效应。加息过度后，明年或将降息 - Yahoo Finance",
+        "happened_at": "2026-12-13T05:35:53+08:00",
+        "reported_at": "2026-12-13T05:35:53+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__4756595abf90286badb0a3690e68cb0b2b57308c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8a66b285e268"
+  }
+}

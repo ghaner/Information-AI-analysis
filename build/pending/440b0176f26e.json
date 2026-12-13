@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "440b0176f26e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__bfdbeadf90a9e8a29f404c881dd6876b7b7fcb60",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__bfdbeadf90a9e8a29f404c881dd6876b7b7fcb60/",
+    "original_link": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+    "title": "2. 致命工厂爆炸事故后，塞尔维亚开始全国哀悼 - Euronews.com",
+    "body": "Serbia begins national mourning after deadly factory blast ( www.euronews.com ) 14:52 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T14:52:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 13984071426039041002
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. 致命工厂爆炸事故后，塞尔维亚开始全国哀悼 - Euronews.com",
+      "when": "2026-12-13T14:52:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. 致命工厂爆炸事故后，塞尔维亚开始全国哀悼 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. 致命工厂爆炸事故后",
+      "keywords": [
+        "Euronews",
+        "begins",
+        "Serbia",
+        "mourning",
+        "blast",
+        "factory",
+        "euronews",
+        "national",
+        "after",
+        "deadly",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-13T14:52:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 致命工厂爆炸事故后，塞尔维亚开始全国哀悼 - Euronews.com",
+        "happened_at": "2026-12-13T14:52:37+08:00",
+        "reported_at": "2026-12-13T14:52:37+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__bfdbeadf90a9e8a29f404c881dd6876b7b7fcb60/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "440b0176f26e"
+  }
+}

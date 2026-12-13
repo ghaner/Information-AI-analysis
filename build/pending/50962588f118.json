@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "50962588f118",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=DeepSeek%E4%B8%8A%E5%B8%82%E4%BC%A0%E9%97%BB%E5%BC%95%E5%8F%91%E6%A6%82%E5%BF%B5%E8%82%A1%E8%BA%81%E5%8A%A8",
+    "link": "https://www.baidu.com/s?wd=DeepSeek%E4%B8%8A%E5%B8%82%E4%BC%A0%E9%97%BB%E5%BC%95%E5%8F%91%E6%A6%82%E5%BF%B5%E8%82%A1%E8%BA%81%E5%8A%A8",
+    "original_link": "",
+    "title": "DeepSeek上市传闻引发概念股躁动",
+    "body": "12月11日，受市场传闻DeepSeek寻求IPO且目标估值约1.67万亿元影响，A股5只DeepSeek概念股集体涨停。此前传闻称，其计划于2027年2月前提交申请文件。目前目标估值等均处初步讨论阶段，公司未作回应。若顺利上市，其将成为A股市值第一大AI企业。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ca2f4a4be9622ef4b73a352bdf3d8611",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "4371180",
+    "simhash": 4928500948269517524
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "DeepSeek上市传闻引发概念股躁动",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "DeepSeek上市传闻引发概念股躁动 12月11日，受市场传闻DeepSeek寻求IPO且目标估值约1.67万亿元影响，A股5只DeepSeek概念股集体涨停"
+      ],
+      "how": [
+        "此前传闻称，其计划于2027年2月前提交申请文件",
+        "若顺利上市，其将成为A股市值第一大AI企业"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "DeepSeek上市传闻引发概念股躁动",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "DeepSeek"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=DeepSeek%E4%B8%8A%E5%B8%82%E4%BC%A0%E9%97%BB%E5%BC%95%E5%8F%91%E6%A6%82%E5%BF%B5%E8%82%A1%E8%BA%81%E5%8A%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "DeepSeek上市传闻",
+      "keywords": [
+        "IPO",
+        "DeepSeek"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "DeepSeek上市传闻引发概念股躁动",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=DeepSeek%E4%B8%8A%E5%B8%82%E4%BC%A0%E9%97%BB%E5%BC%95%E5%8F%91%E6%A6%82%E5%BF%B5%E8%82%A1%E8%BA%81%E5%8A%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "50962588f118"
+  }
+}

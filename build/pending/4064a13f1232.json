@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "4064a13f1232",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%AC%AC%E5%8D%81%E5%85%AB%E5%B1%8A%E4%B8%AD%E5%9B%BDMBA%E5%B9%B4%E4%BC%9A%E5%9C%A8%E9%95%BF%E6%B2%99%E4%B8%BE%E8%A1%8C",
+    "link": "https://www.baidu.com/s?wd=%E7%AC%AC%E5%8D%81%E5%85%AB%E5%B1%8A%E4%B8%AD%E5%9B%BDMBA%E5%B9%B4%E4%BC%9A%E5%9C%A8%E9%95%BF%E6%B2%99%E4%B8%BE%E8%A1%8C",
+    "original_link": "",
+    "title": "第十八届中国MBA年会在长沙举行",
+    "body": "12月12日，第十八届中国MBA年会暨2026商学院年度盛典在长沙启幕。大会聚焦科技商学与AI时代商业重构，汇聚全国300余所院校代表，共探商科教育变革。",
+    "image": "http://t7.baidu.com/it/u=793720146,2906240304&fm=3035&app=3035&f=JPEG?w=700&h=393&s=87404BA16FF90C847BADA19B03005092",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "2634226",
+    "simhash": 171836862951386533
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "大会聚焦科技"
+      ],
+      "what": "第十八届中国MBA年会在长沙举行",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "第十八届中国MBA年会在长沙举行",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%AC%AC%E5%8D%81%E5%85%AB%E5%B1%8A%E4%B8%AD%E5%9B%BDMBA%E5%B9%B4%E4%BC%9A%E5%9C%A8%E9%95%BF%E6%B2%99%E4%B8%BE%E8%A1%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "大会聚焦科技",
+      "keywords": [
+        "MBA",
+        "大会聚焦科技",
+        "中国"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "第十八届中国MBA年会在长沙举行",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%AC%AC%E5%8D%81%E5%85%AB%E5%B1%8A%E4%B8%AD%E5%9B%BDMBA%E5%B9%B4%E4%BC%9A%E5%9C%A8%E9%95%BF%E6%B2%99%E4%B8%BE%E8%A1%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4064a13f1232"
+  }
+}

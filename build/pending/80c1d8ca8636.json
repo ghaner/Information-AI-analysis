@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "80c1d8ca8636",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%ACAI%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7%E6%8A%B9%E9%99%A4%E5%8D%97%E4%BA%AC%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%ACAI%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7%E6%8A%B9%E9%99%A4%E5%8D%97%E4%BA%AC%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0",
+    "original_link": "",
+    "title": "日本AI教学工具抹除南京遇难人数",
+    "body": "12月13日，日本政务AI系统“源内”被曝其教学应用抹除南京大屠杀历史。此前日本政府将“源内”开源。谭主测试其生成的60份教案发现，0次提及“30万以上遇难者”等词汇，并以“南京事件”指代南京大屠杀。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a6ee41be675712fb5053fbfdeb9a2e3e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "4686916",
+    "simhash": 15472415045039037233
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "此前日本政府"
+      ],
+      "what": "日本AI教学工具抹除南京遇难人数",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "此前日本政府将“源内”开源"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "30万以上遇难者",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%ACAI%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7%E6%8A%B9%E9%99%A4%E5%8D%97%E4%BA%AC%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本AI教学工具抹除南京遇难人数",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%ACAI%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7%E6%8A%B9%E9%99%A4%E5%8D%97%E4%BA%AC%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "此前日本政府",
+      "keywords": [
+        "日本",
+        "此前日本政府"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本AI教学工具抹除南京遇难人数",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%ACAI%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7%E6%8A%B9%E9%99%A4%E5%8D%97%E4%BA%AC%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "80c1d8ca8636"
+  }
+}

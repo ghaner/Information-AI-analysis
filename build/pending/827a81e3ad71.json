@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "827a81e3ad71",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%89%E6%98%9FDX%E9%83%A8%E9%97%A8%E5%B0%86%E5%8F%AC%E5%BC%80%E5%85%A8%E7%90%83%E6%88%98%E7%95%A5%E4%BC%9A%E8%AE%AE",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9FDX%E9%83%A8%E9%97%A8%E5%B0%86%E5%8F%AC%E5%BC%80%E5%85%A8%E7%90%83%E6%88%98%E7%95%A5%E4%BC%9A%E8%AE%AE",
+    "original_link": "",
+    "title": "三星DX部门将召开全球战略会议",
+    "body": "三星电子DX部门将于12月16日至18日召开全球战略会议制定明年计划，聚焦机器人等新兴业务。DS部门会议定于12月23日举行。",
+    "image": "http://t15.baidu.com/it/u=1068160678,2326487356&fm=225&app=113&f=JPEG?w=1080&h=1920&s=A17371864BF486C85267758B0300108A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "892301",
+    "simhash": 11256012629908493818
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "三星DX部门将召开全球战略会议",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "三星DX部门将召开全球战略会议 三星电子DX部门将于12月16日至18日召开全球战略会议制定明年计划，聚焦机器人等新兴业务"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "三星DX部门将召开全球战略会议",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9FDX%E9%83%A8%E9%97%A8%E5%B0%86%E5%8F%AC%E5%BC%80%E5%85%A8%E7%90%83%E6%88%98%E7%95%A5%E4%BC%9A%E8%AE%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "三星DX部门将召开全球战",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "三星DX部门将召开全球战略会议",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9FDX%E9%83%A8%E9%97%A8%E5%B0%86%E5%8F%AC%E5%BC%80%E5%85%A8%E7%90%83%E6%88%98%E7%95%A5%E4%BC%9A%E8%AE%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "827a81e3ad71"
+  }
+}

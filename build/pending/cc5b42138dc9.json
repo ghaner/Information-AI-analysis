@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "cc5b42138dc9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%94%AF%E6%8C%81%E8%80%85%E7%BA%B5%E7%81%AB%E7%84%9A%E7%83%A7%E5%85%AC%E8%B7%AF",
+    "link": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%94%AF%E6%8C%81%E8%80%85%E7%BA%B5%E7%81%AB%E7%84%9A%E7%83%A7%E5%85%AC%E8%B7%AF",
+    "original_link": "",
+    "title": "内塔尼亚胡支持者纵火焚烧公路",
+    "body": "当地时间12月12日晚，以色列特拉维夫爆发冲突。数千名内塔尼亚胡支持者封锁并纵火焚烧公路，与警方激烈对峙，导致数十人被捕及多名警员受伤。",
+    "image": "http://t13.baidu.com/it/u=2255623197,3664818771&fm=225&app=113&f=JPEG?w=360&h=480&s=FCF02DC4CA36BACE0ACD5D9103001090",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "3273742",
+    "simhash": 263693829414617739
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "内塔尼亚胡支持者纵火焚烧公路",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "数千名内塔尼亚胡支持者封锁并纵火焚烧公路，与警方激烈对峙，导致数十人被捕及多名警员受伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "内塔尼亚胡支持者纵火焚烧公路",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%94%AF%E6%8C%81%E8%80%85%E7%BA%B5%E7%81%AB%E7%84%9A%E7%83%A7%E5%85%AC%E8%B7%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "内塔尼亚胡支持者纵火焚烧",
+      "keywords": [
+        "以色列"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "内塔尼亚胡支持者纵火焚烧公路",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%94%AF%E6%8C%81%E8%80%85%E7%BA%B5%E7%81%AB%E7%84%9A%E7%83%A7%E5%85%AC%E8%B7%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cc5b42138dc9"
+  }
+}

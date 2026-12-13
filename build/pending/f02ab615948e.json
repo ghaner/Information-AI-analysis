@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "f02ab615948e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%98%9F%E9%A6%96%E5%A4%BA%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AB%9E%E9%80%9F%E9%94%A6%E6%A0%87%E8%B5%9B%E5%9B%A2%E4%BD%93%E5%86%A0%E5%86%9B",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%98%9F%E9%A6%96%E5%A4%BA%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AB%9E%E9%80%9F%E9%94%A6%E6%A0%87%E8%B5%9B%E5%9B%A2%E4%BD%93%E5%86%A0%E5%86%9B",
+    "original_link": "",
+    "title": "中国队首夺无人机竞速锦标赛团体冠军",
+    "body": "12月12日，2026年世界无人机竞速锦标赛在位于广州市的广东奥林匹克体育中心落下帷幕，中国队首次斩获团体冠军，实现中国在该项目世锦赛团体金牌零的突破；另获女子组冠军、亚军，青少年组亚军、季军，公开组季军。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e832331577c0926e83eacae524ac8989",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "1845459",
+    "simhash": 7459745476297835792
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国队首夺无人机竞速锦标赛团体冠军",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "中国",
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国队首夺无人机竞速锦标赛团体冠军",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%98%9F%E9%A6%96%E5%A4%BA%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AB%9E%E9%80%9F%E9%94%A6%E6%A0%87%E8%B5%9B%E5%9B%A2%E4%BD%93%E5%86%A0%E5%86%9B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国队首夺无人机竞速锦标",
+      "keywords": [
+        "中国",
+        "广州"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国队首夺无人机竞速锦标赛团体冠军",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%98%9F%E9%A6%96%E5%A4%BA%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AB%9E%E9%80%9F%E9%94%A6%E6%A0%87%E8%B5%9B%E5%9B%A2%E4%BD%93%E5%86%A0%E5%86%9B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f02ab615948e"
+  }
+}

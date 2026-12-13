@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "ff7a4de39597",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%A7%E5%8D%AB%C2%B7%E5%B8%83%E8%8E%B1%E5%B0%94%E7%9C%8B%E5%A5%BD%E4%B8%AD%E5%9B%BDAI%E5%BA%94%E7%94%A8%E4%BC%98%E5%8A%BF",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%8D%AB%C2%B7%E5%B8%83%E8%8E%B1%E5%B0%94%E7%9C%8B%E5%A5%BD%E4%B8%AD%E5%9B%BDAI%E5%BA%94%E7%94%A8%E4%BC%98%E5%8A%BF",
+    "original_link": "",
+    "title": "大卫·布莱尔看好中国AI应用优势",
+    "body": "大卫·布莱尔在深圳举办的第四届国际智库论坛上表示，中国AI在应用领域领跑全球，此优势将成未来巨大优势。他乐见中国参与竞争以避免技术垄断。",
+    "image": "http://t14.baidu.com/it/u=3086655216,2713613144&fm=225&app=113&f=JPEG?w=381&h=508&s=E2D2158C46CE07EF102029A2030080B3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "3276676",
+    "simhash": 3380254372143361
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "大卫·布莱尔看好中国AI应用优势",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "中国",
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "大卫·布莱尔看好中国AI应用优势 大卫·布莱尔在深圳举办的第四届国际智库论坛上表示，中国AI在应用领域领跑全球，此优势将成未来巨大优势"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "大卫·布莱尔看好中国AI应用优势",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%A7%E5%8D%AB%C2%B7%E5%B8%83%E8%8E%B1%E5%B0%94%E7%9C%8B%E5%A5%BD%E4%B8%AD%E5%9B%BDAI%E5%BA%94%E7%94%A8%E4%BC%98%E5%8A%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "大卫·布莱尔看好中国AI",
+      "keywords": [
+        "中国",
+        "深圳"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "大卫·布莱尔看好中国AI应用优势",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%8D%AB%C2%B7%E5%B8%83%E8%8E%B1%E5%B0%94%E7%9C%8B%E5%A5%BD%E4%B8%AD%E5%9B%BDAI%E5%BA%94%E7%94%A8%E4%BC%98%E5%8A%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ff7a4de39597"
+  }
+}

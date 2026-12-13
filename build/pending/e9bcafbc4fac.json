@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "e9bcafbc4fac",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7885fc509a4ef85998d351dfc448bf596434f61d",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7885fc509a4ef85998d351dfc448bf596434f61d/",
+    "original_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5",
+    "title": "3. 新法律禁止日本公主成为女天皇。她的粉丝走上街头抗议 - AP News",
+    "body": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest ( news.google.com ) 16:07 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T16:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 9069925147449188782
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 新法律禁止日本公主成为女天皇。她的粉丝走上街头抗议 - AP News",
+      "when": "2026-12-13T16:07:00+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 新法律禁止日本公主成为女天皇。她的粉丝走上街头抗议 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 新法律禁止日本公主",
+      "keywords": [
+        "empress",
+        "protest",
+        "the",
+        "Her",
+        "princess",
+        "fans",
+        "New",
+        "news",
+        "日本",
+        "bans",
+        "are",
+        "from",
+        "com",
+        "streets",
+        "google",
+        "Japanese",
+        "taking",
+        "News",
+        "law",
+        "becoming"
+      ],
+      "start_hint": "2026-12-13T16:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 新法律禁止日本公主成为女天皇。她的粉丝走上街头抗议 - AP News",
+        "happened_at": "2026-12-13T16:07:00+08:00",
+        "reported_at": "2026-12-13T16:07:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7885fc509a4ef85998d351dfc448bf596434f61d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e9bcafbc4fac"
+  }
+}

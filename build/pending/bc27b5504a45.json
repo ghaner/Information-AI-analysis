@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "bc27b5504a45",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%80%BB%E7%90%86%E4%BB%BB%E5%91%BD%E6%96%B0%E4%BB%BB%E9%A9%BB%E7%BE%8E%E5%A4%A7%E4%BD%BF",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%80%BB%E7%90%86%E4%BB%BB%E5%91%BD%E6%96%B0%E4%BB%BB%E9%A9%BB%E7%BE%8E%E5%A4%A7%E4%BD%BF",
+    "original_link": "",
+    "title": "以色列总理任命新任驻美大使",
+    "body": "当地时间12月12日，以色列总理埃森科特任命普罗索尔为驻美国大使，由外长拉皮德协同决定，接替辞职的前任大使莱特。",
+    "image": "http://t15.baidu.com/it/u=2237614699,975897753&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1578F741F0A7E4D407E94C9030080BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "1547199",
+    "simhash": 40907056159920536
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "以色列总理任命新任驻美大使",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以色列总理任命新任驻美大使",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%80%BB%E7%90%86%E4%BB%BB%E5%91%BD%E6%96%B0%E4%BB%BB%E9%A9%BB%E7%BE%8E%E5%A4%A7%E4%BD%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列总理任命新任驻美大",
+      "keywords": [
+        "以色列",
+        "美国"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以色列总理任命新任驻美大使",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%80%BB%E7%90%86%E4%BB%BB%E5%91%BD%E6%96%B0%E4%BB%BB%E9%A9%BB%E7%BE%8E%E5%A4%A7%E4%BD%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bc27b5504a45"
+  }
+}

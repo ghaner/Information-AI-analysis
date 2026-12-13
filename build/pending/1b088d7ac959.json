@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1b088d7ac959",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%A1%E9%80%9A%E9%99%A2%EF%BC%9A11%E6%9C%88%E6%89%8B%E6%9C%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%90%8C%E6%AF%94%E9%99%8D30.7%25",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%A1%E9%80%9A%E9%99%A2%EF%BC%9A11%E6%9C%88%E6%89%8B%E6%9C%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%90%8C%E6%AF%94%E9%99%8D30.7%25",
+    "original_link": "",
+    "title": "信通院：11月手机出货量同比降30.7%",
+    "body": "11月，国内手机出货量2090.3万部，同比下降30.7%，5G手机占比92.2%。1-11月累计出货2.39亿部，同比下降15.2%。",
+    "image": "http://t14.baidu.com/it/u=1372522144,2854052210&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F740F0B5C4D407EB4C90300A0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "2008360",
+    "simhash": 8253175092691751458
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "信通院：11月手机出货量同比降30.7%",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "信通院：11月手机出货量同比降30.7%",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%A1%E9%80%9A%E9%99%A2%EF%BC%9A11%E6%9C%88%E6%89%8B%E6%9C%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%90%8C%E6%AF%94%E9%99%8D30.7%25"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "信通院：11月手机出货量",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "信通院：11月手机出货量同比降30.7%",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%A1%E9%80%9A%E9%99%A2%EF%BC%9A11%E6%9C%88%E6%89%8B%E6%9C%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%90%8C%E6%AF%94%E9%99%8D30.7%25"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1b088d7ac959"
+  }
+}

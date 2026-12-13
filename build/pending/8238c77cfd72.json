@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "8238c77cfd72",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%9E%E6%94%B6%E5%BA%9F%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E8%AD%A6%E6%83%95%E9%B9%A6%E9%B9%89%E7%83%AD",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%9E%E6%94%B6%E5%BA%9F%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E8%AD%A6%E6%83%95%E9%B9%A6%E9%B9%89%E7%83%AD",
+    "original_link": "",
+    "title": "回收废鹅毛自制羽绒服 警惕鹦鹉热",
+    "body": "近日，“女子买2斤废弃鹅毛自制羽绒服”话题登社交平台热搜。此前，湖北十堰周女士收集废弃鹅毛，花一年时间清洗挑绒制成羽绒服。医生提醒，禽类羽毛可能携带“鹦鹉热”衣原体，家庭环境难完成规范消杀，处理扬尘时病原体易被吸入引发感染，切勿盲目模仿。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/90dcab8d71416f570b78f94466bd8d42",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "3778429",
+    "simhash": 17412705786796991667
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "回收废鹅毛自制羽绒服 警惕鹦鹉热",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "女子买2斤废弃鹅毛自制羽绒服",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%9E%E6%94%B6%E5%BA%9F%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E8%AD%A6%E6%83%95%E9%B9%A6%E9%B9%89%E7%83%AD"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "回收废鹅毛自制羽绒服 警惕鹦鹉热",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%9E%E6%94%B6%E5%BA%9F%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E8%AD%A6%E6%83%95%E9%B9%A6%E9%B9%89%E7%83%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "回收废鹅毛自制羽绒服 警",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "回收废鹅毛自制羽绒服 警惕鹦鹉热",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%9E%E6%94%B6%E5%BA%9F%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E8%AD%A6%E6%83%95%E9%B9%A6%E9%B9%89%E7%83%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8238c77cfd72"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "592cdc48a7a1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__de6d080673795867a9c04dc328a86d6ed563f80a",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__de6d080673795867a9c04dc328a86d6ed563f80a/",
+    "original_link": "https://www.nbcnews.com/world/europe/belgian-government-collapses-premier-quits-budget-spat-rcna614203",
+    "title": "37. 比利时政府垮台，首相德韦弗因预算争端辞职 - NBC News",
+    "body": "Belgian government collapses, Premier De Wever quits amid budget spat ( www.nbcnews.com ) 12-12 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T23:14:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 10376782383071777395
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "比利时政府"
+      ],
+      "what": "37. 比利时政府垮台，首相德韦弗因预算争端辞职 - NBC News",
+      "when": "2026-12-12T23:14:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "37. 比利时政府垮台，首相德韦弗因预算争端辞职 - NBC News Belgian government collapses, Premier De Wever quits amid budget spat ( www.nbcnews.com ) 12-12 #NBC News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 比利时政府垮台，首相德韦弗因预算争端辞职 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/europe/belgian-government-collapses-premier-quits-budget-spat-rcna614203"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比利时政府",
+      "keywords": [
+        "spat",
+        "Wever",
+        "比利时政府",
+        "NBC",
+        "Belgian",
+        "Premier",
+        "amid",
+        "government",
+        "budget",
+        "collapses",
+        "News",
+        "nbcnews",
+        "com",
+        "quits",
+        "www"
+      ],
+      "start_hint": "2026-12-12T23:14:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 比利时政府垮台，首相德韦弗因预算争端辞职 - NBC News",
+        "happened_at": "2026-12-12T23:14:02+08:00",
+        "reported_at": "2026-12-12T23:14:02+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_12__de6d080673795867a9c04dc328a86d6ed563f80a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "592cdc48a7a1"
+  }
+}

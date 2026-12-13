@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "0575a9359909",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__22abe8ddc1f066cf20bcf2eef1246461fa8bf8e5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__22abe8ddc1f066cf20bcf2eef1246461fa8bf8e5/",
+    "original_link": "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185",
+    "title": "20. 服务商系统故障，几家大型公司的员工无法访问 401(k) - ABC News - 突发新闻、最新新闻和视频",
+    "body": "Employees at several large companies shut out from 401(k) access amid provider outage - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 12-12",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T14:52:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 11416859224741200311
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "几家大型公司"
+      ],
+      "what": "20. 服务商系统故障，几家大型公司的员工无法访问 401(k) - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2026-12-12T14:52:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "20. 服务商系统故障，几家大型公司的员工无法访问 401(k) - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "几家大型公司",
+      "keywords": [
+        "out",
+        "ABC",
+        "abcnews",
+        "Videos",
+        "provider",
+        "Employees",
+        "and",
+        "several",
+        "Latest",
+        "large",
+        "companies",
+        "outage",
+        "from",
+        "Breaking",
+        "com",
+        "几家大型公司",
+        "amid",
+        "shut",
+        "News",
+        "access"
+      ],
+      "start_hint": "2026-12-12T14:52:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "20. 服务商系统故障，几家大型公司的员工无法访问 401(k) - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2026-12-12T14:52:45+08:00",
+        "reported_at": "2026-12-12T14:52:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__22abe8ddc1f066cf20bcf2eef1246461fa8bf8e5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0575a9359909"
+  }
+}

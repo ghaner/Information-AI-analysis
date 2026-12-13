@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "0d2da1850c22",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7c9c1feec37a5246667ce3d11e51ebd0eac05d7c",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7c9c1feec37a5246667ce3d11e51ebd0eac05d7c/",
+    "original_link": "https://www.reuters.com/business/aerospace-defense/north-korea-warns-japans-missile-deployments-will-become-targets-its-strategic-2026-12-12/",
+    "title": "11. 朝鲜警告称，日本部署的导弹将成为其战略武器的打击目标 - Reuters",
+    "body": "North Korea warns Japan's missile deployments will become targets for its strategic weapons ( www.reuters.com ) 05:33 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T05:33:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 7099774908228062963
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 朝鲜警告称，日本部署的导弹将成为其战略武器的打击目标 - Reuters",
+      "when": "2026-12-13T05:33:32+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "11. 朝鲜警告称，日本部署的导弹将成为其战略武器的打击目标 - Reuters North Korea warns Japan's missile deployments will become targets for its strategic weapons ( www.reuters.com ) 05:33 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 朝鲜警告称，日本部署的导弹将成为其战略武器的打击目标 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/aerospace-defense/north-korea-warns-japans-missile-deployments-will-become-targets-its-strategic-2026-12-12/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 朝鲜警告称，日本",
+      "keywords": [
+        "targets",
+        "for",
+        "North",
+        "its",
+        "strategic",
+        "reuters",
+        "日本",
+        "missile",
+        "Korea",
+        "Japan",
+        "deployments",
+        "will",
+        "warns",
+        "become",
+        "Reuters",
+        "com",
+        "weapons",
+        "www"
+      ],
+      "start_hint": "2026-12-13T05:33:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 朝鲜警告称，日本部署的导弹将成为其战略武器的打击目标 - Reuters",
+        "happened_at": "2026-12-13T05:33:32+08:00",
+        "reported_at": "2026-12-13T05:33:32+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7c9c1feec37a5246667ce3d11e51ebd0eac05d7c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0d2da1850c22"
+  }
+}

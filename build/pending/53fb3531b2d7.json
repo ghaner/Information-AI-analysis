@@ -1,0 +1,128 @@
+{
+  "article": {
+    "id": "53fb3531b2d7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__1124a96df456bef60d9c4c6cfad2013043ae47d7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__1124a96df456bef60d9c4c6cfad2013043ae47d7/",
+    "original_link": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/",
+    "title": "31. Alice“黄老板”在正式离职后，仍经营一家与 Megaspeed 有关联的中国公司数月。结果并不理想。 - Reuters",
+    "body": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. ( www.reuters.com ) 12-12 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-12T20:31:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-13T21:42:14+08:00",
+    "hot_score": "",
+    "simhash": 15245005668076112755
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "有关联的中国公司"
+      ],
+      "what": "31. Alice“黄老板”在正式离职后，仍经营一家与 Megaspeed 有关联的中国公司数月。结果并不理想。 - Reuters",
+      "when": "2026-12-12T20:31:14+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. Alice“黄老板”在正式离职后，仍经营一家与 Megaspeed 有关联的中国公司数月。结果并不理想。 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "有关联的中国公司",
+      "keywords": [
+        "departure",
+        "after",
+        "Megaspeed",
+        "www",
+        "ran",
+        "Boss",
+        "months",
+        "for",
+        "reuters",
+        "official",
+        "well",
+        "有关联的中国公司",
+        "end",
+        "didn",
+        "com",
+        "her",
+        "Huang",
+        "Alice",
+        "linked",
+        "Reuters",
+        "Chinese",
+        "firm",
+        "中国"
+      ],
+      "start_hint": "2026-12-12T20:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. Alice“黄老板”在正式离职后，仍经营一家与 Megaspeed 有关联的中国公司数月。结果并不理想。 - Reuters",
+        "happened_at": "2026-12-12T20:31:14+08:00",
+        "reported_at": "2026-12-12T20:31:14+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_12__1124a96df456bef60d9c4c6cfad2013043ae47d7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "53fb3531b2d7"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "6b9ff48db1d4",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC+%E2%80%9C%E8%AE%A4%E7%9F%A5%E6%93%8D%E6%8E%A7%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC+%E2%80%9C%E8%AE%A4%E7%9F%A5%E6%93%8D%E6%8E%A7%E2%80%9D",
+    "original_link": "",
+    "title": "日本右翼 “认知操控”",
+    "body": "近年来，日本右翼在南京大屠杀问题上用四步对年轻人进行“认知操控”：灭迹销痕、谎言惑众、培植势力、强推立法，借“国家正常化”名义扩军修宪，复活军国主义。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4e465e0338896d2410de90032c317f8c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "4371153",
+    "simhash": 509760342588869396
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本右翼 “认知操控”",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本右翼 “认知操控”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC+%E2%80%9C%E8%AE%A4%E7%9F%A5%E6%93%8D%E6%8E%A7%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本右翼 “认知操控”",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本右翼 “认知操控”",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC+%E2%80%9C%E8%AE%A4%E7%9F%A5%E6%93%8D%E6%8E%A7%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6b9ff48db1d4"
+  }
+}

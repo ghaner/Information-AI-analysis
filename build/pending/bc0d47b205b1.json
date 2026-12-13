@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "bc0d47b205b1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E8%8A%B120%E4%B8%87%E5%8C%85%E6%B0%B4%E4%B8%8A%E9%A3%9E%E6%9C%BA%E7%A6%BB%E5%BC%80%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E8%8A%B120%E4%B8%87%E5%8C%85%E6%B0%B4%E4%B8%8A%E9%A3%9E%E6%9C%BA%E7%A6%BB%E5%BC%80%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB",
+    "original_link": "",
+    "title": "有人花20万包水上飞机离开马尔代夫",
+    "body": "12月10日，马尔代夫总统宣布全国进入灾害状态并叫停水上项目。11日，马尔代夫遭遇近150年来首个气旋风暴。大量游客紧急撤离度假岛，有人包机包水飞花20万元从度假岛撤回到马累。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/01137cc45a0a3e4a0d5d800eec38a3f4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "1391970",
+    "simhash": 5469919488542326280
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "有人花20万包水上飞机离开马尔代夫",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "有人花20万包水上飞机离开马尔代夫 12月10日，马尔代夫总统宣布全国进入灾害状态并叫停水上项目"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "有人花20万包水上飞机离开马尔代夫",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E8%8A%B120%E4%B8%87%E5%8C%85%E6%B0%B4%E4%B8%8A%E9%A3%9E%E6%9C%BA%E7%A6%BB%E5%BC%80%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "有人花20万包水上飞机离",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "有人花20万包水上飞机离开马尔代夫",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E8%8A%B120%E4%B8%87%E5%8C%85%E6%B0%B4%E4%B8%8A%E9%A3%9E%E6%9C%BA%E7%A6%BB%E5%BC%80%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bc0d47b205b1"
+  }
+}

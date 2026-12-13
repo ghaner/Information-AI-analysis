@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "cb768ecc71fe",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9",
+    "original_link": "",
+    "title": "英国首相囤大量水和狗粮备战风险",
+    "body": "日前，英国首相伯纳姆受访称，为应对网络攻击等威胁，自己已囤积大量瓶装水和狗粮，计划下周公布发展规划及增强国家韧性行动蓝图。被问及未来是否征召年轻人服兵役时，他称无法排除此可能性。此前，英国政府曾建议家庭储备三天物资，军方亦请退伍军人更新信息以备战时。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/93b69ec8082f7e33bc5fe8f3fdd41124",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "4842871",
+    "simhash": 9542901042646090070
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "英国政府"
+      ],
+      "what": "英国首相囤大量水和狗粮备战风险",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "英国首相囤大量水和狗粮备战风险 日前，英国首相伯纳姆受访称，为应对网络攻击等威胁，自己已囤积大量瓶装水和狗粮，计划下周公布发展规划及增强国家韧性行动蓝图"
+      ],
+      "how": [
+        "英国首相囤大量水和狗粮备战风险 日前，英国首相伯纳姆受访称，为应对网络攻击等威胁，自己已囤积大量瓶装水和狗粮，计划下周公布发展规划及增强国家韧性行动蓝图"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英国首相囤大量水和狗粮备战风险",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英国政府",
+      "keywords": [
+        "英国政府",
+        "英国"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英国首相囤大量水和狗粮备战风险",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cb768ecc71fe"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "a4ca6e52ad34",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E9%A6%96%E6%AC%BE%E4%BA%A7%E5%93%81%E5%B0%86%E6%8B%8D%E5%8D%96+%E4%B9%94%E5%B8%83%E6%96%AF%E4%BA%B2%E7%AC%94%E7%BC%96%E5%8F%B7",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E9%A6%96%E6%AC%BE%E4%BA%A7%E5%93%81%E5%B0%86%E6%8B%8D%E5%8D%96+%E4%B9%94%E5%B8%83%E6%96%AF%E4%BA%B2%E7%AC%94%E7%BC%96%E5%8F%B7",
+    "original_link": "",
+    "title": "苹果首款产品将拍卖 乔布斯亲笔编号",
+    "body": "为纪念苹果公司成立50周年，一台由公司联合创始人之一史蒂夫·乔布斯亲笔写下编号的Apple-1电脑将于明年1月16日拍卖，预计拍价将达到100万美元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/17d67628c93530c4c4172a7e94c24ad7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "3586974",
+    "simhash": 3470772014300186497
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "为纪念苹果公司",
+        "一台由公司"
+      ],
+      "what": "苹果首款产品将拍卖 乔布斯亲笔编号",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "苹果首款产品将拍卖 乔布斯亲笔编号 为纪念苹果公司成立50周年，一台由公司联合创始人之一史蒂夫·乔布斯亲笔写下编号的Apple-1电脑将于明年1月16日拍卖，预计拍价将达到100万美元"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "苹果首款产品将拍卖 乔布斯亲笔编号",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E9%A6%96%E6%AC%BE%E4%BA%A7%E5%93%81%E5%B0%86%E6%8B%8D%E5%8D%96+%E4%B9%94%E5%B8%83%E6%96%AF%E4%BA%B2%E7%AC%94%E7%BC%96%E5%8F%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "为纪念苹果公司",
+      "keywords": [
+        "苹果",
+        "一台由公司",
+        "为纪念苹果公司",
+        "Apple"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "苹果首款产品将拍卖 乔布斯亲笔编号",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E9%A6%96%E6%AC%BE%E4%BA%A7%E5%93%81%E5%B0%86%E6%8B%8D%E5%8D%96+%E4%B9%94%E5%B8%83%E6%96%AF%E4%BA%B2%E7%AC%94%E7%BC%96%E5%8F%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a4ca6e52ad34"
+  }
+}

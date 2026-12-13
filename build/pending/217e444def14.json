@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "217e444def14",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8F%B2%E8%BF%90%E9%92%9E%E8%BD%A6%E8%A2%AB%E5%8A%AB2%E4%BA%BF%E6%AF%94%E7%B4%A2+7%E4%BA%BA%E5%9C%A8%E9%80%83",
+    "link": "https://www.baidu.com/s?wd=%E8%8F%B2%E8%BF%90%E9%92%9E%E8%BD%A6%E8%A2%AB%E5%8A%AB2%E4%BA%BF%E6%AF%94%E7%B4%A2+7%E4%BA%BA%E5%9C%A8%E9%80%83",
+    "original_link": "",
+    "title": "菲运钞车被劫2亿比索 7人在逃",
+    "body": "当地时间12月10日晚，菲律宾甲米地省发生一起运钞车劫案。7名武装嫌疑人劫持4名运钞员，抢走约2亿比索现金后逃逸，目前警方正全力搜捕",
+    "image": "http://t13.baidu.com/it/u=3555697244,2666983975&fm=225&app=113&f=JPEG?w=1080&h=1920&s=45743FC20956B4CC1E5C54330300D0C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "1698926",
+    "simhash": 8283909754405638072
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "菲运钞车被劫2亿比索 7人在逃",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "菲运钞车被劫2亿比索 7人在逃",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8F%B2%E8%BF%90%E9%92%9E%E8%BD%A6%E8%A2%AB%E5%8A%AB2%E4%BA%BF%E6%AF%94%E7%B4%A2+7%E4%BA%BA%E5%9C%A8%E9%80%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "菲运钞车被劫2亿比索 7",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "菲运钞车被劫2亿比索 7人在逃",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8F%B2%E8%BF%90%E9%92%9E%E8%BD%A6%E8%A2%AB%E5%8A%AB2%E4%BA%BF%E6%AF%94%E7%B4%A2+7%E4%BA%BA%E5%9C%A8%E9%80%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "217e444def14"
+  }
+}

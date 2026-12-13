@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "7904def0e245",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%96%91%E4%BC%BC%E5%85%A8%E6%96%B0%E8%94%9A%E6%9D%A5ES6%E8%B0%8D%E7%85%A7%E6%9B%9D%E5%85%89",
+    "link": "https://www.baidu.com/s?wd=%E7%96%91%E4%BC%BC%E5%85%A8%E6%96%B0%E8%94%9A%E6%9D%A5ES6%E8%B0%8D%E7%85%A7%E6%9B%9D%E5%85%89",
+    "original_link": "",
+    "title": "疑似全新蔚来ES6谍照曝光",
+    "body": "蔚来第三代ES6谍照曝光。新车基于NT3.0平台，车长超5米，搭载900V高压与5C超充，预计2027年4月亮相。",
+    "image": "http://gips1.baidu.com/it/u=3096855561,1402541587&fm=3041&app=3041&f=JPEG?w=690&h=501&s=F9962CD0025729CC8A0DC11B0300E0D3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "2801223",
+    "simhash": 7217107308688546006
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "疑似全新蔚来ES6谍照曝光",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "疑似全新蔚来ES6谍照曝光",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%96%91%E4%BC%BC%E5%85%A8%E6%96%B0%E8%94%9A%E6%9D%A5ES6%E8%B0%8D%E7%85%A7%E6%9B%9D%E5%85%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "疑似全新蔚来ES6谍照曝",
+      "keywords": [
+        "ES6",
+        "NT3"
+      ],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "疑似全新蔚来ES6谍照曝光",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%96%91%E4%BC%BC%E5%85%A8%E6%96%B0%E8%94%9A%E6%9D%A5ES6%E8%B0%8D%E7%85%A7%E6%9B%9D%E5%85%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7904def0e245"
+  }
+}

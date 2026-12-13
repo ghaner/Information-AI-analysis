@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "2f64f00c6a19",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2560581",
+    "link": "https://www.cls.cn/detail/2560581",
+    "original_link": "",
+    "title": "【早报】财政部：明年实施更加积极有效的财政政策；华为昇腾2026年发货量突破百万",
+    "body": "①财政部：明年实施更加积极有效的财政政策②国务院国资委：深入推进国有经济布局优化和结构调整，大力推进科技创新③华为昇腾2026年发货量突破百万④美国参议院已通过众议院支持的临时拨款法案，避免政府停摆⑤国家医保局：支持医保个账资金购买符合条件的商保产品。",
+    "image": "https://image.cls.cn/images/20261213/IB7BadDdrF_1000x800.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-13T21:42:17+08:00",
+    "hot_score": "",
+    "simhash": 3764065610902834717
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "大力推进科技",
+        "避免政府"
+      ],
+      "what": "【早报】财政部：明年实施更加积极有效的财政政策；华为昇腾2026年发货量突破百万",
+      "when": "2026-12-13T07:00:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "【早报】财政部：明年实施更加积极有效的财政政策；华为昇腾2026年发货量突破百万 ①财政部：明年实施更加积极有效的财政政策②国务院国资委：深入推进国有经济布局优化和结构调整，大力推进科技创新③华为昇腾2026年发货量突破百万④美国参议院已通过众议院支持的临时拨款法案，避免政府停摆⑤国家医保局：支持医保个账资金购买符合条件的商保产品"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】财政部：明年实施更加积极有效的财政政策；华为昇腾2026年发货量突破百万",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "国产算力"
+        ],
+        "stocks": [
+          "昇腾"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2560581"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "大力推进科技",
+      "keywords": [
+        "华为",
+        "避免政府",
+        "大力推进科技",
+        "昇腾",
+        "美国"
+      ],
+      "start_hint": "2026-12-13T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】财政部：明年实施更加积极有效的财政政策；华为昇腾2026年发货量突破百万",
+        "happened_at": "2026-12-13T07:00:00+08:00",
+        "reported_at": "2026-12-13T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2560581"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2f64f00c6a19"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "da6564177b46",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%B8%80%E5%91%A8%E5%86%85%E4%B8%A4%E6%AC%A1%E5%8F%91%E6%96%87%E5%9B%9E%E9%A1%BE%E4%BA%BA%E7%94%9F",
+    "link": "https://www.baidu.com/s?wd=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%B8%80%E5%91%A8%E5%86%85%E4%B8%A4%E6%AC%A1%E5%8F%91%E6%96%87%E5%9B%9E%E9%A1%BE%E4%BA%BA%E7%94%9F",
+    "original_link": "",
+    "title": "于东来一周内两次发文回顾人生",
+    "body": "12月13日上午，胖东来创始人于东来发文回顾近30年岁月，称其像有趣且有意义的游戏。他表示，面对人们因传统认知拼命怀疑和攻击，自己仍拼命思考如何让他们懂得生命的快乐和文明的美好。这是他一周内第二次发文回顾自己的人生。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6af8e73657fd3c67e36aaa241db1c614",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T21:42:18+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-13T21:42:18+08:00",
+    "hot_score": "4055473",
+    "simhash": 11552883584346899142
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "于东来一周内两次发文回顾人生",
+      "when": "2026-12-13T21:42:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "他表示，面对人们因传统认知拼命怀疑和攻击，自己仍拼命思考如何让他们懂得生命的快乐和文明的美好"
+      ],
+      "how": [
+        "他表示，面对人们因传统认知拼命怀疑和攻击，自己仍拼命思考如何让他们懂得生命的快乐和文明的美好"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "于东来一周内两次发文回顾人生",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%B8%80%E5%91%A8%E5%86%85%E4%B8%A4%E6%AC%A1%E5%8F%91%E6%96%87%E5%9B%9E%E9%A1%BE%E4%BA%BA%E7%94%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "于东来一周内两次发文回顾",
+      "keywords": [],
+      "start_hint": "2026-12-13T21:42:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "于东来一周内两次发文回顾人生",
+        "happened_at": "2026-12-13T21:42:18+08:00",
+        "reported_at": "2026-12-13T21:42:18+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%B8%80%E5%91%A8%E5%86%85%E4%B8%A4%E6%AC%A1%E5%8F%91%E6%96%87%E5%9B%9E%E9%A1%BE%E4%BA%BA%E7%94%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "da6564177b46"
+  }
+}
