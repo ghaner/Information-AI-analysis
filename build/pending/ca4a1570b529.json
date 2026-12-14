@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ca4a1570b529",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B1%B1%E5%A7%86399%E5%85%83%E7%9A%84%E6%8A%97%E7%82%8E%E4%B8%89%E4%BB%B6%E5%A5%97%E7%81%AB%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%B1%B1%E5%A7%86399%E5%85%83%E7%9A%84%E6%8A%97%E7%82%8E%E4%B8%89%E4%BB%B6%E5%A5%97%E7%81%AB%E4%BA%86",
+    "original_link": "",
+    "title": "山姆399元的抗炎三件套火了",
+    "body": "近日，山姆399元的Purasana组合套装被网友归入“抗炎三件套”而爆火，评价超2000条。分析指出，因合规红线与科学不确定性，品牌未主动标注抗炎；且存在误导食疗替代诊疗的风险，缺乏评价体系易积累泡沫。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0b7f4998b2dd752a3aa3f3853568cb57",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "7332127",
+    "simhash": 10092599570097405687
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "山姆399元的抗炎三件套火了",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "分析指出，因合规红线与科学不确定性，品牌未主动标注抗炎；且存在误导食疗替代诊疗的风险，缺乏评价体系易积累泡沫"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "山姆399元的抗炎三件套火了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B1%B1%E5%A7%86399%E5%85%83%E7%9A%84%E6%8A%97%E7%82%8E%E4%B8%89%E4%BB%B6%E5%A5%97%E7%81%AB%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "山姆399元的抗炎三件套",
+      "keywords": [
+        "Purasana"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "山姆399元的抗炎三件套火了",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B1%B1%E5%A7%86399%E5%85%83%E7%9A%84%E6%8A%97%E7%82%8E%E4%B8%89%E4%BB%B6%E5%A5%97%E7%81%AB%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ca4a1570b529"
+  }
+}

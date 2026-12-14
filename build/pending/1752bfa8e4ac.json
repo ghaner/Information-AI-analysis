@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1752bfa8e4ac",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=AI+%E7%8F%8D%E5%A6%AE%E6%9C%BA",
+    "link": "https://www.baidu.com/s?wd=AI+%E7%8F%8D%E5%A6%AE%E6%9C%BA",
+    "original_link": "",
+    "title": "AI 珍妮机",
+    "body": "AI类比为珍妮机，把反对AI和认为应该重视AI带来的负面影响的人类比为破坏珍妮机的纺织工人。AI绘画未被单一公司垄断，属于新生产工具，如同纺纱机淘汰旧生产力。部分绘圈画功一般，却揽下社区发展功劳，观感较差。牧民抵制进口牛肉是维护自身利益，新生产工具淘汰部分职业是普遍现象。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ea5e37a68dba1cb0969f44eb1639f9b7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:26+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:26+08:00",
+    "hot_score": "2331746",
+    "simhash": 7207965320242037095
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "绘画未被单一公司"
+      ],
+      "what": "AI 珍妮机",
+      "when": "2026-12-14T22:39:26+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "AI 珍妮机",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=AI+%E7%8F%8D%E5%A6%AE%E6%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "绘画未被单一公司",
+      "keywords": [
+        "绘画未被单一公司"
+      ],
+      "start_hint": "2026-12-14T22:39:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "AI 珍妮机",
+        "happened_at": "2026-12-14T22:39:26+08:00",
+        "reported_at": "2026-12-14T22:39:26+08:00",
+        "source": "https://www.baidu.com/s?wd=AI+%E7%8F%8D%E5%A6%AE%E6%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1752bfa8e4ac"
+  }
+}

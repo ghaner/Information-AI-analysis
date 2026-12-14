@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "5dc77029b502",
+    "source_id": "cls_1141",
+    "source_name": "财联社·每日投资预警",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2560843",
+    "link": "https://www.cls.cn/detail/2560843",
+    "original_link": "",
+    "title": "12月14日投资避雷针：中国证监会严肃查处 这家公司或启动退市程序",
+    "body": "①中信建投研报称，市场已经从流动性危机中走出，但反弹进入验证期； ②中国证监会严肃查处晶华微财务造假案件，上交所将依法启动退市程序； ③上周五国际原油期货结算价大幅收跌约6%。",
+    "image": "https://image.cls.cn/images/20261214/jSo7UzW84z_1000x667.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T08:21:57+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-14T22:39:25+08:00",
+    "hot_score": "",
+    "simhash": 4665914232578173269
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "这家公司"
+      ],
+      "what": "12月14日投资避雷针：中国证监会严肃查处 这家公司或启动退市程序",
+      "when": "2026-12-14T08:21:57+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "12月14日投资避雷针：中国证监会严肃查处 这家公司或启动退市程序 ①中信建投研报称，市场已经从流动性危机中走出，但反弹进入验证期； ②中国证监会严肃查处晶华微财务造假案件，上交所将依法启动退市程序； ③上周五国际原油期货结算价大幅收跌约6%"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12月14日投资避雷针：中国证监会严肃查处 这家公司或启动退市程序",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "石油石化"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·每日投资预警",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2560843"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "这家公司",
+      "keywords": [
+        "证监会",
+        "这家公司",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T08:21:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12月14日投资避雷针：中国证监会严肃查处 这家公司或启动退市程序",
+        "happened_at": "2026-12-14T08:21:57+08:00",
+        "reported_at": "2026-12-14T08:21:57+08:00",
+        "source": "https://www.cls.cn/detail/2560843"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5dc77029b502"
+  }
+}

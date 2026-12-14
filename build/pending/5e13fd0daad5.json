@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "5e13fd0daad5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__aef43b04340290c8b993d52f9cac4bc1ae0c87a9",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__aef43b04340290c8b993d52f9cac4bc1ae0c87a9/",
+    "original_link": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c",
+    "title": "13. 以色列新政府批准对10月7日袭击事件相关安全失误展开官方调查 - AP News",
+    "body": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks ( apnews.com ) 18:10 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T18:10:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 174928378016081834
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以色列新政府"
+      ],
+      "what": "13. 以色列新政府批准对10月7日袭击事件相关安全失误展开官方调查 - AP News",
+      "when": "2026-12-14T18:10:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 以色列新政府批准对10月7日袭击事件相关安全失误展开官方调查 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列新政府",
+      "keywords": [
+        "attacks",
+        "Israel",
+        "government",
+        "inquiry",
+        "apnews",
+        "com",
+        "into",
+        "official",
+        "approves",
+        "security",
+        "以色列新政府",
+        "以色列",
+        "News",
+        "the",
+        "around",
+        "new",
+        "failures",
+        "Oct"
+      ],
+      "start_hint": "2026-12-14T18:10:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 以色列新政府批准对10月7日袭击事件相关安全失误展开官方调查 - AP News",
+        "happened_at": "2026-12-14T18:10:00+08:00",
+        "reported_at": "2026-12-14T18:10:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__aef43b04340290c8b993d52f9cac4bc1ae0c87a9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5e13fd0daad5"
+  }
+}

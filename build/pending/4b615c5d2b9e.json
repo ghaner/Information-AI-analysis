@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "4b615c5d2b9e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB",
+    "original_link": "",
+    "title": "迈阿密迎来G20峰会时刻",
+    "body": "二十国集团（G20）领导人第二十一次峰会在美国佛罗里达州迈阿密举行。连日来，迈阿密街头巷尾装点一新，迎接峰会时刻到来。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/250e7d9d0d4fc8f51cee3cbe3a3ce3fa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "7616276",
+    "simhash": 9811795767731537440
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "二十国集团"
+      ],
+      "what": "迈阿密迎来G20峰会时刻",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "迈阿密迎来G20峰会时刻",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "二十国集团",
+      "keywords": [
+        "G20",
+        "二十国集团",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "迈阿密迎来G20峰会时刻",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4b615c5d2b9e"
+  }
+}

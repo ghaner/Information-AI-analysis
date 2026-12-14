@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "caa89aa50bd1",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__d561303bd15a2a044afdf6919f15007af1923790",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__d561303bd15a2a044afdf6919f15007af1923790/",
+    "original_link": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
+    "title": "35. 华尔街银行称，美国股市将在2027年消除对AI的担忧，实现两位数涨幅 - Financial Times",
+    "body": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks ( www.ft.com ) 13:00 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T13:00:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 16082626910331474582
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "华尔街银行"
+      ],
+      "what": "35. 华尔街银行称，美国股市将在2027年消除对AI的担忧，实现两位数涨幅 - Financial Times",
+      "when": "2026-12-14T13:00:10+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "35. 华尔街银行称，美国股市将在2027年消除对AI的担忧，实现两位数涨幅 - Financial Times US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks ( www.ft.com ) 13:00 #Financial Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "35. 华尔街银行称，美国股市将在2027年消除对AI的担忧，实现两位数涨幅 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "华尔街银行",
+      "keywords": [
+        "Financial",
+        "stocks",
+        "Street",
+        "say",
+        "com",
+        "shake",
+        "jitters",
+        "华尔街银行",
+        "gains",
+        "off",
+        "double",
+        "Wall",
+        "with",
+        "Times",
+        "banks",
+        "digit",
+        "www",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T13:00:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "35. 华尔街银行称，美国股市将在2027年消除对AI的担忧，实现两位数涨幅 - Financial Times",
+        "happened_at": "2026-12-14T13:00:10+08:00",
+        "reported_at": "2026-12-14T13:00:10+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__d561303bd15a2a044afdf6919f15007af1923790/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "caa89aa50bd1"
+  }
+}

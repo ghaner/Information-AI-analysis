@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "f2f92e533079",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__1ab84537e39bda4b42d3e1b4b980a0e2452fab0a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__1ab84537e39bda4b42d3e1b4b980a0e2452fab0a/",
+    "original_link": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+    "title": "49. Downdetector显示，Instagram、WhatsApp及其他Meta产品在美国数千名用户中出现故障 - Reuters",
+    "body": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows ( www.reuters.com ) 13:58 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T13:58:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 15227881591771125463
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "49. Downdetector显示，Instagram、WhatsApp及其他Meta产品在美国数千名用户中出现故障 - Reuters",
+      "when": "2026-12-14T13:58:57+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "49. Downdetector显示，Instagram、WhatsApp及其他Meta产品在美国数千名用户中出现故障 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "49. Downdete",
+      "keywords": [
+        "www",
+        "Downdetector",
+        "shows",
+        "WhatsApp",
+        "Reuters",
+        "com",
+        "for",
+        "reuters",
+        "users",
+        "thousands",
+        "products",
+        "down",
+        "Whatsapp",
+        "Instagram",
+        "Meta",
+        "other",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T13:58:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "49. Downdetector显示，Instagram、WhatsApp及其他Meta产品在美国数千名用户中出现故障 - Reuters",
+        "happened_at": "2026-12-14T13:58:57+08:00",
+        "reported_at": "2026-12-14T13:58:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__1ab84537e39bda4b42d3e1b4b980a0e2452fab0a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f2f92e533079"
+  }
+}

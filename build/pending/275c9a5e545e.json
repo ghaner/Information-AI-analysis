@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "275c9a5e545e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA%E6%90%9C%E6%95%91%E4%BB%BB%E5%8A%A1%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9D%9F",
+    "link": "https://www.baidu.com/s?wd=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA%E6%90%9C%E6%95%91%E4%BB%BB%E5%8A%A1%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9D%9F",
+    "original_link": "",
+    "title": "会宁5.8级地震灾区搜救任务基本结束",
+    "body": "",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5043b18d49e1959124dec74094fe84ac",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "5420985",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "会宁5.8级地震灾区搜救任务基本结束",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "会宁5.8级地震灾区搜救任务基本结束",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA%E6%90%9C%E6%95%91%E4%BB%BB%E5%8A%A1%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9D%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "会宁5.8级地震灾区搜救",
+      "keywords": [],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "会宁5.8级地震灾区搜救任务基本结束",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA%E6%90%9C%E6%95%91%E4%BB%BB%E5%8A%A1%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9D%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "275c9a5e545e"
+  }
+}

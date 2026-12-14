@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "43e99c825b2c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__7d915134cb46e8f45b1344e5bdbcb1d779c25d83",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__7d915134cb46e8f45b1344e5bdbcb1d779c25d83/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
+    "title": "44. 内塔尼亚胡如今已卸任总理，号召支持者反对以色列新领导人 - The Washington Post",
+    "body": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader ( www.washingtonpost.com ) 08:32 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T08:32:17+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 15786928812620231674
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 内塔尼亚胡如今已卸任总理，号召支持者反对以色列新领导人 - The Washington Post",
+      "when": "2026-12-14T08:32:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 内塔尼亚胡如今已卸任总理，号召支持者反对以色列新领导人 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 内塔尼亚胡如今已",
+      "keywords": [
+        "prime",
+        "against",
+        "rallies",
+        "Israel",
+        "washingtonpost",
+        "The",
+        "com",
+        "Post",
+        "minister",
+        "Netanyahu",
+        "now",
+        "以色列",
+        "Washington",
+        "new",
+        "leader",
+        "supporters",
+        "www"
+      ],
+      "start_hint": "2026-12-14T08:32:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 内塔尼亚胡如今已卸任总理，号召支持者反对以色列新领导人 - The Washington Post",
+        "happened_at": "2026-12-14T08:32:17+08:00",
+        "reported_at": "2026-12-14T08:32:17+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__7d915134cb46e8f45b1344e5bdbcb1d779c25d83/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "43e99c825b2c"
+  }
+}

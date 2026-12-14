@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "6d0ba8eebcb8",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
+    "link": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
+    "original_link": "",
+    "title": "习近平对甘肃会宁地震作出重要指示",
+    "body": "12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。地震发生后，党中央、国务院高度重视。正在美国出席二十国集团领导人第二十一次峰会的中共中央总书记、国家主席、中央军委主席习近平立即作出重要指示。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "7904378",
+    "simhash": 1023742914970387179
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "正在美国出席二十国集团"
+      ],
+      "what": "习近平对甘肃会宁地震作出重要指示",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "习近平对甘肃会宁地震作出重要指示",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "正在美国出席二十国集团",
+      "keywords": [
+        "在美国出席二十国集团",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "习近平对甘肃会宁地震作出重要指示",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6d0ba8eebcb8"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "7b661c75643e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E7%AC%AC%E4%B8%80%E5%9F%8E+%E5%8F%88%E8%BF%8E%E2%80%9C%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E7%AC%AC%E4%B8%80%E5%9F%8E+%E5%8F%88%E8%BF%8E%E2%80%9C%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5%E2%80%9D",
+    "original_link": "",
+    "title": "东北第一城 又迎“榜一大哥”",
+    "body": "近日，上海与大连联合印发《“十五五”对口合作实施方案》。解读指出，此举并非上海单向“帮扶”大连，而是为其产业链寻找北方支点，双方实现跨区域产业咬合。此前，两地自2016年建立对口合作机制，2025年大连GDP突破万亿成东北首座万亿城市。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/114aa3efa3d1b25f19543cd91739f3c3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "6176815",
+    "simhash": 7068611592070580442
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "东北第一城 又迎“榜一大哥”",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "东北第一城 又迎“榜一大哥”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E7%AC%AC%E4%B8%80%E5%9F%8E+%E5%8F%88%E8%BF%8E%E2%80%9C%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "东北第一城 又迎“榜一大",
+      "keywords": [
+        "GDP",
+        "上海"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "东北第一城 又迎“榜一大哥”",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E7%AC%AC%E4%B8%80%E5%9F%8E+%E5%8F%88%E8%BF%8E%E2%80%9C%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7b661c75643e"
+  }
+}

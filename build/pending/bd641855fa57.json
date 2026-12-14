@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "bd641855fa57",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__0d565fe27701c537b5bb28c7429c9babf4e88e93",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__0d565fe27701c537b5bb28c7429c9babf4e88e93/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade",
+    "title": "56. Prva Iskra 炸药厂爆炸：是什么推动了塞尔维亚的军火贸易？ - Al Jazeera",
+    "body": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade? ( www.aljazeera.com ) 03:42 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T03:42:11+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 4988429302195677758
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. Prva Iskra 炸药厂爆炸：是什么推动了塞尔维亚的军火贸易？ - Al Jazeera",
+      "when": "2026-12-14T03:42:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. Prva Iskra 炸药厂爆炸：是什么推动了塞尔维亚的军火贸易？ - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. Prva Isk",
+      "keywords": [
+        "aljazeera",
+        "Iskra",
+        "Jazeera",
+        "trade",
+        "com",
+        "Prva",
+        "explosives",
+        "drives",
+        "factory",
+        "arms",
+        "What",
+        "Serbia",
+        "blast",
+        "www"
+      ],
+      "start_hint": "2026-12-14T03:42:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. Prva Iskra 炸药厂爆炸：是什么推动了塞尔维亚的军火贸易？ - Al Jazeera",
+        "happened_at": "2026-12-14T03:42:11+08:00",
+        "reported_at": "2026-12-14T03:42:11+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__0d565fe27701c537b5bb28c7429c9babf4e88e93/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bd641855fa57"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "cc19560ddf93",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%AF%81%E7%9B%91%E4%BC%9A%EF%BC%9A%E5%8A%A0%E5%8A%9B%E5%8F%91%E6%8C%A5%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D%E7%A8%B3%E5%B8%82%E4%BD%9C%E7%94%A8",
+    "link": "https://www.baidu.com/s?wd=%E8%AF%81%E7%9B%91%E4%BC%9A%EF%BC%9A%E5%8A%A0%E5%8A%9B%E5%8F%91%E6%8C%A5%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D%E7%A8%B3%E5%B8%82%E4%BD%9C%E7%94%A8",
+    "original_link": "",
+    "title": "证监会：加力发挥“国家队”稳市作用",
+    "body": "近日，中国证监会召开党委（扩大）会议强调坚持稳字当头，健全稳市机制。会议指出，加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能，用好用足两项结构性货币政策工具以保障流动性。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/86bec102deb99650c4ab745ede2bfc2c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:26+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:26+08:00",
+    "hot_score": "2496695",
+    "simhash": 12546944360922335562
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "支持中央汇金公司"
+      ],
+      "what": "证监会：加力发挥“国家队”稳市作用",
+      "when": "2026-12-14T22:39:26+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "证监会：加力发挥“国家队”稳市作用",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%AF%81%E7%9B%91%E4%BC%9A%EF%BC%9A%E5%8A%A0%E5%8A%9B%E5%8F%91%E6%8C%A5%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D%E7%A8%B3%E5%B8%82%E4%BD%9C%E7%94%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "支持中央汇金公司",
+      "keywords": [
+        "支持中央汇金公司",
+        "证监会",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T22:39:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "证监会：加力发挥“国家队”稳市作用",
+        "happened_at": "2026-12-14T22:39:26+08:00",
+        "reported_at": "2026-12-14T22:39:26+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%AF%81%E7%9B%91%E4%BC%9A%EF%BC%9A%E5%8A%A0%E5%8A%9B%E5%8F%91%E6%8C%A5%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D%E7%A8%B3%E5%B8%82%E4%BD%9C%E7%94%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cc19560ddf93"
+  }
+}

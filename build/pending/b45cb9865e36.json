@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "b45cb9865e36",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%9C%AA%E6%9D%A5%E4%B8%A4%E5%A4%A9%E5%B0%86%E9%9D%9E%E5%B8%B8%E6%9C%89%E8%B6%A3",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%9C%AA%E6%9D%A5%E4%B8%A4%E5%A4%A9%E5%B0%86%E9%9D%9E%E5%B8%B8%E6%9C%89%E8%B6%A3",
+    "original_link": "",
+    "title": "特朗普：未来两天将非常有趣",
+    "body": "当地时间12月13日晚，特朗普抵达迈阿密出席G20峰会。他表示多国领导人已抵达，称未来两天将非常有趣，将聚焦和平而非战争。",
+    "image": "http://t13.baidu.com/it/u=2060818849,4178282588&fm=225&app=113&f=JPEG?w=381&h=509&s=0561FB06C50630FD4770BDA00300A011",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:25+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:25+08:00",
+    "hot_score": "2643653",
+    "simhash": 4946307560781742880
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普：未来两天将非常有趣",
+      "when": "2026-12-14T22:39:25+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "特朗普：未来两天将非常有趣 当地时间12月13日晚，特朗普抵达迈阿密出席G20峰会",
+        "他表示多国领导人已抵达，称未来两天将非常有趣，将聚焦和平而非战争"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普：未来两天将非常有趣",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%9C%AA%E6%9D%A5%E4%B8%A4%E5%A4%A9%E5%B0%86%E9%9D%9E%E5%B8%B8%E6%9C%89%E8%B6%A3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普：未来两天将非常有",
+      "keywords": [
+        "G20",
+        "特朗普"
+      ],
+      "start_hint": "2026-12-14T22:39:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普：未来两天将非常有趣",
+        "happened_at": "2026-12-14T22:39:25+08:00",
+        "reported_at": "2026-12-14T22:39:25+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%9C%AA%E6%9D%A5%E4%B8%A4%E5%A4%A9%E5%B0%86%E9%9D%9E%E5%B8%B8%E6%9C%89%E8%B6%A3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b45cb9865e36"
+  }
+}

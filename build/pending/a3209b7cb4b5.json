@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "a3209b7cb4b5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E4%B8%BE%E5%8A%9E%E4%BE%B5%E5%8D%8E%E5%8E%86%E5%8F%B2%E4%B8%BB%E9%A2%98%E8%AE%B2%E5%BA%A7",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E4%B8%BE%E5%8A%9E%E4%BE%B5%E5%8D%8E%E5%8E%86%E5%8F%B2%E4%B8%BB%E9%A2%98%E8%AE%B2%E5%BA%A7",
+    "original_link": "",
+    "title": "日本民间团体举办侵华历史主题讲座",
+    "body": "12月13日，日本民间团体在明治大学举办侵华历史讲座，批判日军侵略暴行。5日，相关团体在横滨举办演讲会揭露二战罪行，呼吁正视历史并警惕军国主义。",
+    "image": "http://t14.baidu.com/it/u=4154447361,3884874700&fm=225&app=113&f=JPEG?w=1280&h=720&s=1822E11708F07A88F4653CE50300B031",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:25+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:25+08:00",
+    "hot_score": "2496087",
+    "simhash": 13971358043127869
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "日本民间团体在明治大学"
+      ],
+      "what": "日本民间团体举办侵华历史主题讲座",
+      "when": "2026-12-14T22:39:25+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本民间团体举办侵华历史主题讲座",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E4%B8%BE%E5%8A%9E%E4%BE%B5%E5%8D%8E%E5%8E%86%E5%8F%B2%E4%B8%BB%E9%A2%98%E8%AE%B2%E5%BA%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本民间团体在明治大学",
+      "keywords": [
+        "本民间团体在明治大学",
+        "日本"
+      ],
+      "start_hint": "2026-12-14T22:39:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本民间团体举办侵华历史主题讲座",
+        "happened_at": "2026-12-14T22:39:25+08:00",
+        "reported_at": "2026-12-14T22:39:25+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E9%97%B4%E5%9B%A2%E4%BD%93%E4%B8%BE%E5%8A%9E%E4%BE%B5%E5%8D%8E%E5%8E%86%E5%8F%B2%E4%B8%BB%E9%A2%98%E8%AE%B2%E5%BA%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a3209b7cb4b5"
+  }
+}

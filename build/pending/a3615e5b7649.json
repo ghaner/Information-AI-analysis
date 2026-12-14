@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "a3615e5b7649",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=C919%E6%80%BB%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%B0%88%E5%A4%A7%E9%A3%9E%E6%9C%BA%E5%8F%91%E5%B1%95",
+    "link": "https://www.baidu.com/s?wd=C919%E6%80%BB%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%B0%88%E5%A4%A7%E9%A3%9E%E6%9C%BA%E5%8F%91%E5%B1%95",
+    "original_link": "",
+    "title": "C919总设计师谈大飞机发展",
+    "body": "12月13日，C919总师吴光辉表示将推动大飞机从样机飞成日常，该机型首次以在役客机亮相。张彦仲院士指出C919已交付20架，未来将研制更大飞机。",
+    "image": "http://t15.baidu.com/it/u=2704048180,1752442691&fm=225&app=113&f=JPEG?w=1172&h=659&s=4314508458BB2B8AF45F59DC030010BC",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:26+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:26+08:00",
+    "hot_score": "1870249",
+    "simhash": 16796700926603410299
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "C919总设计师谈大飞机发展",
+      "when": "2026-12-14T22:39:26+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "C919总设计师谈大飞机发展 12月13日，C919总师吴光辉表示将推动大飞机从样机飞成日常，该机型首次以在役客机亮相",
+        "张彦仲院士指出C919已交付20架，未来将研制更大飞机"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "C919总设计师谈大飞机发展",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=C919%E6%80%BB%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%B0%88%E5%A4%A7%E9%A3%9E%E6%9C%BA%E5%8F%91%E5%B1%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "C919总设计师谈大飞机",
+      "keywords": [
+        "C919"
+      ],
+      "start_hint": "2026-12-14T22:39:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "C919总设计师谈大飞机发展",
+        "happened_at": "2026-12-14T22:39:26+08:00",
+        "reported_at": "2026-12-14T22:39:26+08:00",
+        "source": "https://www.baidu.com/s?wd=C919%E6%80%BB%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%B0%88%E5%A4%A7%E9%A3%9E%E6%9C%BA%E5%8F%91%E5%B1%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a3615e5b7649"
+  }
+}

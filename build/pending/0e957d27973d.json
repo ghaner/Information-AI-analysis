@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "0e957d27973d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__00da9a84f29a7212dbcd8304639b14f5977af252",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__00da9a84f29a7212dbcd8304639b14f5977af252/",
+    "original_link": "https://www.cnn.com/2026/12/13/middleeast/israel-foreign-minister-gaza-intl",
+    "title": "104. 以色列新任外交部长在首次讲话中承诺将进行重大变革 - CNN",
+    "body": "Israel’s new foreign minister promises dramatic changes in first remarks ( www.cnn.com ) 12-13 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T23:24:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 13948056697131399618
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "104. 以色列新任外交部长在首次讲话中承诺将进行重大变革 - CNN",
+      "when": "2026-12-13T23:24:47+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "104. 以色列新任外交部长在首次讲话中承诺将进行重大变革 - CNN Israel’s new foreign minister promises dramatic changes in first remarks ( www.cnn.com ) 12-13 #CNN"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "104. 以色列新任外交部长在首次讲话中承诺将进行重大变革 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/13/middleeast/israel-foreign-minister-gaza-intl"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "104. 以色列新任外交",
+      "keywords": [
+        "remarks",
+        "changes",
+        "Israel",
+        "CNN",
+        "com",
+        "foreign",
+        "minister",
+        "cnn",
+        "dramatic",
+        "promises",
+        "以色列",
+        "first",
+        "new",
+        "www"
+      ],
+      "start_hint": "2026-12-13T23:24:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "104. 以色列新任外交部长在首次讲话中承诺将进行重大变革 - CNN",
+        "happened_at": "2026-12-13T23:24:47+08:00",
+        "reported_at": "2026-12-13T23:24:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__00da9a84f29a7212dbcd8304639b14f5977af252/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0e957d27973d"
+  }
+}

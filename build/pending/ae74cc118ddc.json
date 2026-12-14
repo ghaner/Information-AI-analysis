@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "ae74cc118ddc",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__cb1cb982cc5611dcb01362fd789eee164bb30b73",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__cb1cb982cc5611dcb01362fd789eee164bb30b73/",
+    "original_link": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
+    "title": "41. 特朗普敦促对普京表示“尊重”，英国则誓言在G20峰会上与这位俄罗斯领导人对峙 - France 24",
+    "body": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20 ( www.france24.com ) 08:20 #France 24",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T08:20:38+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 2514225362262809528
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "41. 特朗普敦促对普京表示“尊重”，英国则誓言在G20峰会上与这位俄罗斯领导人对峙 - France 24",
+      "when": "2026-12-14T08:20:38+08:00",
+      "where": [
+        "俄罗斯",
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "41. 特朗普敦促对普京表示“尊重”，英国则誓言在G20峰会上与这位俄罗斯领导人对峙 - France 24 Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20 ( www.france24.com ) 08:20 #France 24"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "41. 特朗普敦促对普京表示“尊重”，英国则誓言在G20峰会上与这位俄罗斯领导人对峙 - France 24",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯",
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "41. 特朗普敦促对普京",
+      "keywords": [
+        "www",
+        "Russian",
+        "俄罗斯",
+        "英国",
+        "France",
+        "Putin",
+        "com",
+        "respect",
+        "for",
+        "G20",
+        "普京",
+        "france24",
+        "特朗普",
+        "confront",
+        "urges",
+        "vows",
+        "leader",
+        "Trump"
+      ],
+      "start_hint": "2026-12-14T08:20:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "41. 特朗普敦促对普京表示“尊重”，英国则誓言在G20峰会上与这位俄罗斯领导人对峙 - France 24",
+        "happened_at": "2026-12-14T08:20:38+08:00",
+        "reported_at": "2026-12-14T08:20:38+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__cb1cb982cc5611dcb01362fd789eee164bb30b73/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ae74cc118ddc"
+  }
+}

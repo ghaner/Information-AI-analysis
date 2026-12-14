@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "128bc6e3dfea",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%92%B1%E6%B2%A1%E5%88%B0%E8%B4%A6+%E7%AE%97%E5%93%AA%E9%97%A8%E5%AD%90%E2%80%9C%E9%80%80%E6%AC%BE%E6%88%90%E5%8A%9F%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E9%92%B1%E6%B2%A1%E5%88%B0%E8%B4%A6+%E7%AE%97%E5%93%AA%E9%97%A8%E5%AD%90%E2%80%9C%E9%80%80%E6%AC%BE%E6%88%90%E5%8A%9F%E2%80%9D",
+    "original_link": "",
+    "title": "钱没到账 算哪门子“退款成功”",
+    "body": "近日，有读者向《人民日报》反映，使用共享寄存柜、共享充电宝后，押金未实际到账平台却显示“退款成功”。这种人为设置退款门槛以提高用户遗忘概率从中牟利的做法，涉嫌触碰法律红线，损害平台信任。媒体呼吁监管出手规制，在资金未到账前平台不得使用“成功”等误导性表述，让退款真正对应资金实际到账。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8b27e3fcedd949ce1170a8e9613ce101",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "3869628",
+    "simhash": 4758097884725575835
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "钱没到账 算哪门子“退款成功”",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "钱没到账 算哪门子“退款成功”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%92%B1%E6%B2%A1%E5%88%B0%E8%B4%A6+%E7%AE%97%E5%93%AA%E9%97%A8%E5%AD%90%E2%80%9C%E9%80%80%E6%AC%BE%E6%88%90%E5%8A%9F%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "钱没到账 算哪门子“退款",
+      "keywords": [],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "钱没到账 算哪门子“退款成功”",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%92%B1%E6%B2%A1%E5%88%B0%E8%B4%A6+%E7%AE%97%E5%93%AA%E9%97%A8%E5%AD%90%E2%80%9C%E9%80%80%E6%AC%BE%E6%88%90%E5%8A%9F%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "128bc6e3dfea"
+  }
+}

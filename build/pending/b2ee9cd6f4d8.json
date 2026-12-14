@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "b2ee9cd6f4d8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__3c2c5d559822bf3d040b395f1f5d588f83915e2e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__3c2c5d559822bf3d040b395f1f5d588f83915e2e/",
+    "original_link": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1",
+    "title": "51. 日本企业界报告称，乐观情绪达到30年来最高水平 - Financial Times",
+    "body": "Japan Inc reports most bullish sentiment in three decades ( www.ft.com ) 12:18 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T12:18:55+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 5770451995951904146
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "51. 日本企业界报告称，乐观情绪达到30年来最高水平 - Financial Times",
+      "when": "2026-12-14T12:18:55+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "51. 日本企业界报告称，乐观情绪达到30年来最高水平 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "51. 日本企业界报告称",
+      "keywords": [
+        "Financial",
+        "www",
+        "decades",
+        "bullish",
+        "three",
+        "com",
+        "most",
+        "Inc",
+        "reports",
+        "Japan",
+        "Times",
+        "日本",
+        "sentiment"
+      ],
+      "start_hint": "2026-12-14T12:18:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "51. 日本企业界报告称，乐观情绪达到30年来最高水平 - Financial Times",
+        "happened_at": "2026-12-14T12:18:55+08:00",
+        "reported_at": "2026-12-14T12:18:55+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__3c2c5d559822bf3d040b395f1f5d588f83915e2e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b2ee9cd6f4d8"
+  }
+}

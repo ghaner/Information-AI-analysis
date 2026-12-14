@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "b3934ad39357",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E4%B8%A4%E5%8F%AA%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%8C%85%E5%90%8C%E6%A1%86",
+    "link": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E4%B8%A4%E5%8F%AA%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%8C%85%E5%90%8C%E6%A1%86",
+    "original_link": "",
+    "title": "G20峰会两只中国媒体包同框",
+    "body": "当地时间12月14日凌晨，在美国迈阿密的G20峰会现场，数十个国家记者接受安检时，两只中国媒体包同框了。它们分别来自2022年北京冬奥会和2026年深圳APEC，出现在外国记者背上。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/661cde0774e207f6d5ea59297c2898eb",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "6762194",
+    "simhash": 17215383760477983009
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "G20峰会两只中国媒体包同框",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "北京",
+        "深圳"
+      ],
+      "why": [
+        "G20峰会两只中国媒体包同框 当地时间12月14日凌晨，在美国迈阿密的G20峰会现场，数十个国家记者接受安检时，两只中国媒体包同框了"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "G20峰会两只中国媒体包同框",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E4%B8%A4%E5%8F%AA%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%8C%85%E5%90%8C%E6%A1%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "G20峰会两只中国媒体包",
+      "keywords": [
+        "G20",
+        "APEC",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "G20峰会两只中国媒体包同框",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E4%B8%A4%E5%8F%AA%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%8C%85%E5%90%8C%E6%A1%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b3934ad39357"
+  }
+}

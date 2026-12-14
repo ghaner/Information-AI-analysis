@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "21f8d0a0ffa4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__5519c2b193d0d4d1d83759dd646ae739a5675e81",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__5519c2b193d0d4d1d83759dd646ae739a5675e81/",
+    "original_link": "https://www.inc.com/kevin-haynes/lawmakers-push-a-novel-high-tech-fix-to-keep-nvidias-ai-chips-out-of-china/91450910",
+    "title": "48. 议员推动一项新颖的高科技方案，阻止 Nvidia 的 AI 芯片流入中国 - Inc.com",
+    "body": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China ( www.inc.com ) 08:38 #Inc.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T08:38:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 5806281827248264940
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "议员推动一项新颖的高科技"
+      ],
+      "what": "48. 议员推动一项新颖的高科技方案，阻止 Nvidia 的 AI 芯片流入中国 - Inc.com",
+      "when": "2026-12-14T08:38:14+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "48. 议员推动一项新颖的高科技方案，阻止 Nvidia 的 AI 芯片流入中国 - Inc.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.inc.com/kevin-haynes/lawmakers-push-a-novel-high-tech-fix-to-keep-nvidias-ai-chips-out-of-china/91450910"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "议员推动一项新颖的高科技",
+      "keywords": [
+        "China",
+        "www",
+        "Nvidia",
+        "Fix",
+        "Novel",
+        "Lawmakers",
+        "Inc",
+        "Chips",
+        "Push",
+        "Keep",
+        "Out",
+        "inc",
+        "Tech",
+        "推动一项新颖的高科技",
+        "High",
+        "com",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T08:38:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "48. 议员推动一项新颖的高科技方案，阻止 Nvidia 的 AI 芯片流入中国 - Inc.com",
+        "happened_at": "2026-12-14T08:38:14+08:00",
+        "reported_at": "2026-12-14T08:38:14+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__5519c2b193d0d4d1d83759dd646ae739a5675e81/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "21f8d0a0ffa4"
+  }
+}

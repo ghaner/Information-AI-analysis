@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "a0cee9865a58",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__0ebac1e872336369db30461c22f8062f832ed096",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__0ebac1e872336369db30461c22f8062f832ed096/",
+    "original_link": "https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933",
+    "title": "57. BP同意以最高36亿美元出售其英国北海业务 - WSJ",
+    "body": "BP Agrees to Sell U.K. North Sea Business for Up to 3.6 Billion ( www.wsj.com ) 07:44 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T07:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 5341782867673205754
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. BP同意以最高36亿美元出售其英国北海业务 - WSJ",
+      "when": "2026-12-14T07:44:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. BP同意以最高36亿美元出售其英国北海业务 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. BP同意以最高3",
+      "keywords": [
+        "WSJ",
+        "Sea",
+        "Business",
+        "英国",
+        "com",
+        "Sell",
+        "Billion",
+        "for",
+        "Agrees",
+        "wsj",
+        "North",
+        "www"
+      ],
+      "start_hint": "2026-12-14T07:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. BP同意以最高36亿美元出售其英国北海业务 - WSJ",
+        "happened_at": "2026-12-14T07:44:00+08:00",
+        "reported_at": "2026-12-14T07:44:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__0ebac1e872336369db30461c22f8062f832ed096/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a0cee9865a58"
+  }
+}

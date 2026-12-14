@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "feb518189fe5",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88",
+    "original_link": "",
+    "title": "特朗普没时间与高市早苗正式会谈",
+    "body": "据媒体14日报道，美国政府高级官员表示，因时间有限，预计特朗普不会在此次G20峰会期间与已抵达美国迈阿密的高市早苗举行正式会谈。此前，高市早苗仍在寻求与特朗普单独接触的机会。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ad4c4b2f4a78d30e654f56af8d10d7eb",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "3712120",
+    "simhash": 16910140018722504272
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国政府"
+      ],
+      "what": "特朗普没时间与高市早苗正式会谈",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "特朗普没时间与高市早苗正式会谈 据媒体14日报道，美国政府高级官员表示，因时间有限，预计特朗普不会在此次G20峰会期间与已抵达美国迈阿密的高市早苗举行正式会谈"
+      ],
+      "how": [
+        "特朗普没时间与高市早苗正式会谈 据媒体14日报道，美国政府高级官员表示，因时间有限，预计特朗普不会在此次G20峰会期间与已抵达美国迈阿密的高市早苗举行正式会谈"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普没时间与高市早苗正式会谈",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国政府",
+      "keywords": [
+        "美国政府",
+        "G20",
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普没时间与高市早苗正式会谈",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "feb518189fe5"
+  }
+}

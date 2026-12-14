@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "5b70f79821c3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__4029925347f229c301a6c258159fab887d0de459",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__4029925347f229c301a6c258159fab887d0de459/",
+    "original_link": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84",
+    "title": "110. 代理总统称，塞尔维亚在致命爆炸发生后加强军事设施安保 - AP News",
+    "body": "Serbia increases security at military facilities following deadly blasts, acting president says ( apnews.com ) 12-13 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T20:50:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 13326567762677679678
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "110. 代理总统称，塞尔维亚在致命爆炸发生后加强军事设施安保 - AP News",
+      "when": "2026-12-13T20:50:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "110. 代理总统称，塞尔维亚在致命爆炸发生后加强军事设施安保 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "110. 代理总统称，塞",
+      "keywords": [
+        "blasts",
+        "president",
+        "facilities",
+        "apnews",
+        "acting",
+        "following",
+        "says",
+        "deadly",
+        "security",
+        "military",
+        "News",
+        "increases",
+        "Serbia",
+        "com"
+      ],
+      "start_hint": "2026-12-13T20:50:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "110. 代理总统称，塞尔维亚在致命爆炸发生后加强军事设施安保 - AP News",
+        "happened_at": "2026-12-13T20:50:00+08:00",
+        "reported_at": "2026-12-13T20:50:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__4029925347f229c301a6c258159fab887d0de459/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5b70f79821c3"
+  }
+}

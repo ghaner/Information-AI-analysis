@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "f8edaca330bc",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__a1e4834c5c917c84d37265d9ab0b51938c90c5ff",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__a1e4834c5c917c84d37265d9ab0b51938c90c5ff/",
+    "original_link": "https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b",
+    "title": "101. 艾森科特宣布以色列将调查10月7日的安全失误，及其他中东新闻 - AP News",
+    "body": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news ( apnews.com ) 00:25 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T00:25:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 14878024960748102799
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "101. 艾森科特宣布以色列将调查10月7日的安全失误，及其他中东新闻 - AP News",
+      "when": "2026-12-14T00:25:00+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "101. 艾森科特宣布以色列将调查10月7日的安全失误，及其他中东新闻 - AP News Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news ( apnews.com ) 00:25 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "101. 艾森科特宣布以色列将调查10月7日的安全失误，及其他中东新闻 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "101. 艾森科特宣布以",
+      "keywords": [
+        "Israeli",
+        "inquiry",
+        "apnews",
+        "Mideast",
+        "com",
+        "into",
+        "Eisenkot",
+        "news",
+        "announces",
+        "other",
+        "security",
+        "以色列",
+        "News",
+        "and",
+        "failures",
+        "Oct",
+        "中东"
+      ],
+      "start_hint": "2026-12-14T00:25:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "101. 艾森科特宣布以色列将调查10月7日的安全失误，及其他中东新闻 - AP News",
+        "happened_at": "2026-12-14T00:25:00+08:00",
+        "reported_at": "2026-12-14T00:25:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__a1e4834c5c917c84d37265d9ab0b51938c90c5ff/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f8edaca330bc"
+  }
+}

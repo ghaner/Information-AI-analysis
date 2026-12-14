@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "8a2ed33b794b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E8%AE%A2%E9%98%85%E5%9C%B0%E5%8C%BA%E5%90%8D%E5%8D%95%E6%96%B0%E5%A2%9E%E4%B8%AD%E5%9B%BD",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E8%AE%A2%E9%98%85%E5%9C%B0%E5%8C%BA%E5%90%8D%E5%8D%95%E6%96%B0%E5%A2%9E%E4%B8%AD%E5%9B%BD",
+    "original_link": "",
+    "title": "特斯拉FSD订阅地区名单新增中国",
+    "body": "12月14日，特斯拉全球官网FSD订阅名单新增中国，国内官网暂未上线，客服称未收到通知。此前12月4日，特斯拉已向国内分批推送6.4万元买断版辅助驾驶。",
+    "image": "http://t15.baidu.com/it/u=3788126095,2144813891&fm=225&app=113&f=JPEG?w=720&h=1280&s=A9F265861BF2B0DA405C8C1C0300D0C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:26+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:26+08:00",
+    "hot_score": "747953",
+    "simhash": 13848712582086554138
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特斯拉FSD订阅地区名单新增中国",
+      "when": "2026-12-14T22:39:26+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特斯拉FSD订阅地区名单新增中国",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E8%AE%A2%E9%98%85%E5%9C%B0%E5%8C%BA%E5%90%8D%E5%8D%95%E6%96%B0%E5%A2%9E%E4%B8%AD%E5%9B%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特斯拉FSD订阅地区名单",
+      "keywords": [
+        "特斯拉",
+        "FSD",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T22:39:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特斯拉FSD订阅地区名单新增中国",
+        "happened_at": "2026-12-14T22:39:26+08:00",
+        "reported_at": "2026-12-14T22:39:26+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E8%AE%A2%E9%98%85%E5%9C%B0%E5%8C%BA%E5%90%8D%E5%8D%95%E6%96%B0%E5%A2%9E%E4%B8%AD%E5%9B%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8a2ed33b794b"
+  }
+}

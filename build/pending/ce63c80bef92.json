@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "ce63c80bef92",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__d1d71a3bed6f25b9d4241239c94cd39d9b7c765a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__d1d71a3bed6f25b9d4241239c94cd39d9b7c765a/",
+    "original_link": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
+    "title": "83. 警方称，Cybercab 与皮卡在迈阿密相撞 - NBC 6 South Florida",
+    "body": "Cybercab and pickup truck collide in Miami, police say ( www.nbcmiami.com ) 03:22 #NBC 6 South Florida",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T03:22:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 6784011737071302758
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "83. 警方称，Cybercab 与皮卡在迈阿密相撞 - NBC 6 South Florida",
+      "when": "2026-12-14T03:22:50+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "83. 警方称，Cybercab 与皮卡在迈阿密相撞 - NBC 6 South Florida",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "83. 警方称，Cybe",
+      "keywords": [
+        "Cybercab",
+        "pickup",
+        "truck",
+        "NBC",
+        "say",
+        "police",
+        "com",
+        "Miami",
+        "Florida",
+        "South",
+        "nbcmiami",
+        "collide",
+        "and",
+        "www"
+      ],
+      "start_hint": "2026-12-14T03:22:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "83. 警方称，Cybercab 与皮卡在迈阿密相撞 - NBC 6 South Florida",
+        "happened_at": "2026-12-14T03:22:50+08:00",
+        "reported_at": "2026-12-14T03:22:50+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__d1d71a3bed6f25b9d4241239c94cd39d9b7c765a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ce63c80bef92"
+  }
+}

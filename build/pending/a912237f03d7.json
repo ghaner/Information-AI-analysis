@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "a912237f03d7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__a9f07ca207dc0cde9e17b14f0d529e8b7947d251",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__a9f07ca207dc0cde9e17b14f0d529e8b7947d251/",
+    "original_link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+    "title": "80. 旨在阻止 Nvidia AI 芯片流入中国的一毫秒测试 - WSJ",
+    "body": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China ( www.wsj.com ) 01:00 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T01:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 10971292057073714056
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "80. 旨在阻止 Nvidia AI 芯片流入中国的一毫秒测试 - WSJ",
+      "when": "2026-12-14T01:00:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "80. 旨在阻止 Nvidia AI 芯片流入中国的一毫秒测试 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "80. 旨在阻止 Nvi",
+      "keywords": [
+        "WSJ",
+        "Test",
+        "China",
+        "www",
+        "Millisecond",
+        "Nvidia",
+        "One",
+        "The",
+        "com",
+        "Chips",
+        "wsj",
+        "Out",
+        "Designed",
+        "Keep",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T01:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "80. 旨在阻止 Nvidia AI 芯片流入中国的一毫秒测试 - WSJ",
+        "happened_at": "2026-12-14T01:00:00+08:00",
+        "reported_at": "2026-12-14T01:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__a9f07ca207dc0cde9e17b14f0d529e8b7947d251/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a912237f03d7"
+  }
+}

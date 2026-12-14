@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "aedc0ca284aa",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__f83ba20fb020d4c62c5614591216cf10fadd2501",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__f83ba20fb020d4c62c5614591216cf10fadd2501/",
+    "original_link": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+    "title": "108. 旧金山举办黄仁勋模仿大赛 - The New York Times",
+    "body": "San Francisco Hosts a Jensen Huang Look-Alike Contest ( www.nytimes.com ) 12-13 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T07:50:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 17552415880429884194
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "108. 旧金山举办黄仁勋模仿大赛 - The New York Times",
+      "when": "2026-12-13T07:50:57+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "108. 旧金山举办黄仁勋模仿大赛 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "108. 旧金山举办黄仁",
+      "keywords": [
+        "Alike",
+        "San",
+        "Look",
+        "The",
+        "Jensen",
+        "com",
+        "Francisco",
+        "nytimes",
+        "Hosts",
+        "Huang",
+        "Times",
+        "Contest",
+        "New",
+        "York",
+        "www"
+      ],
+      "start_hint": "2026-12-13T07:50:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "108. 旧金山举办黄仁勋模仿大赛 - The New York Times",
+        "happened_at": "2026-12-13T07:50:57+08:00",
+        "reported_at": "2026-12-13T07:50:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__f83ba20fb020d4c62c5614591216cf10fadd2501/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aedc0ca284aa"
+  }
+}

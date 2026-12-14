@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "9fc82d621865",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__6e60bd49d28f401ee7dfbdbe77cf7975f67b8389",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__6e60bd49d28f401ee7dfbdbe77cf7975f67b8389/",
+    "original_link": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+    "title": "37. Microsoft Azure 故障扰乱云存储服务，导致航班取消 - WSJ",
+    "body": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations ( www.wsj.com ) 10:31 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T10:31:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 14411890629060412266
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "37. Microsoft Azure 故障扰乱云存储服务，导致航班取消 - WSJ",
+      "when": "2026-12-14T10:31:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. Microsoft Azure 故障扰乱云存储服务，导致航班取消 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "37. Microsof",
+      "keywords": [
+        "WSJ",
+        "www",
+        "Flight",
+        "Cancellations",
+        "com",
+        "Outage",
+        "Prompts",
+        "Azure",
+        "Storage",
+        "Microsoft",
+        "wsj",
+        "Disrupts",
+        "Cloud"
+      ],
+      "start_hint": "2026-12-14T10:31:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. Microsoft Azure 故障扰乱云存储服务，导致航班取消 - WSJ",
+        "happened_at": "2026-12-14T10:31:00+08:00",
+        "reported_at": "2026-12-14T10:31:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__6e60bd49d28f401ee7dfbdbe77cf7975f67b8389/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9fc82d621865"
+  }
+}

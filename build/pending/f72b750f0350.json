@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f72b750f0350",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%80%E6%97%A5%E6%9C%AC%E6%88%98%E7%8A%AF%E5%A2%93%E5%9C%B0%E8%A2%AB%E5%8C%85%E8%A3%85%E6%88%90%E5%85%AC%E5%9B%AD",
+    "link": "https://www.baidu.com/s?wd=%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%80%E6%97%A5%E6%9C%AC%E6%88%98%E7%8A%AF%E5%A2%93%E5%9C%B0%E8%A2%AB%E5%8C%85%E8%A3%85%E6%88%90%E5%85%AC%E5%9B%AD",
+    "original_link": "",
+    "title": "新加坡一日本战犯墓地被包装成公园",
+    "body": "近日，日本驻新使馆等机构在新加坡举办文化活动，将当地日本人墓地公园作为日新历史内容推介。该园内设有侵华日军甲级战犯寺内寿一衣冠冢，还安葬多名樟宜监狱处决的日本战犯，但园区标识刻意隐瞒相关史实。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/583bee4d92568ad16db905822d906a8e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:26+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:26+08:00",
+    "hot_score": "1076639",
+    "simhash": 14994751702826028194
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "新加坡一日本战犯墓地被包装成公园",
+      "when": "2026-12-14T22:39:26+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "新加坡一日本战犯墓地被包装成公园 近日，日本驻新使馆等机构在新加坡举办文化活动，将当地日本人墓地公园作为日新历史内容推介"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "新加坡一日本战犯墓地被包装成公园",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%80%E6%97%A5%E6%9C%AC%E6%88%98%E7%8A%AF%E5%A2%93%E5%9C%B0%E8%A2%AB%E5%8C%85%E8%A3%85%E6%88%90%E5%85%AC%E5%9B%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "新加坡一日本战犯墓地被包",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-14T22:39:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "新加坡一日本战犯墓地被包装成公园",
+        "happened_at": "2026-12-14T22:39:26+08:00",
+        "reported_at": "2026-12-14T22:39:26+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%80%E6%97%A5%E6%9C%AC%E6%88%98%E7%8A%AF%E5%A2%93%E5%9C%B0%E8%A2%AB%E5%8C%85%E8%A3%85%E6%88%90%E5%85%AC%E5%9B%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f72b750f0350"
+  }
+}

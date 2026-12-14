@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "858fcf889b7d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__3bd07d25346b693f58b818bd0be8c815f1dd13dc",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__3bd07d25346b693f58b818bd0be8c815f1dd13dc/",
+    "original_link": "https://www.cleveland.com/news/2026/12/credit-card-bills-might-go-up-for-millions-unwelcome-news.html",
+    "title": "92. 数百万人的信用卡账单可能上涨：“令人不快的消息” - Cleveland.com",
+    "body": "Credit card bills might go up for millions: ‘Unwelcome news’ ( www.cleveland.com ) 01:00 #Cleveland.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T01:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 6787344433362224894
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "92. 数百万人的信用卡账单可能上涨：“令人不快的消息” - Cleveland.com",
+      "when": "2026-12-14T01:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "令人不快的消息",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__3bd07d25346b693f58b818bd0be8c815f1dd13dc/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "92. 数百万人的信用卡账单可能上涨：“令人不快的消息” - Cleveland.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cleveland.com/news/2026/12/credit-card-bills-might-go-up-for-millions-unwelcome-news.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "92. 数百万人的信用卡",
+      "keywords": [
+        "www",
+        "bills",
+        "might",
+        "Unwelcome",
+        "cleveland",
+        "news",
+        "Credit",
+        "for",
+        "millions",
+        "Cleveland",
+        "card",
+        "com"
+      ],
+      "start_hint": "2026-12-14T01:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "92. 数百万人的信用卡账单可能上涨：“令人不快的消息” - Cleveland.com",
+        "happened_at": "2026-12-14T01:00:00+08:00",
+        "reported_at": "2026-12-14T01:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__3bd07d25346b693f58b818bd0be8c815f1dd13dc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "858fcf889b7d"
+  }
+}

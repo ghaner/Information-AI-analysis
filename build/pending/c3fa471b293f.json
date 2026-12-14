@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "c3fa471b293f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__0c97236efba2e87f4614fb2ecf145f52c7766a1f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__0c97236efba2e87f4614fb2ecf145f52c7766a1f/",
+    "original_link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+    "title": "5. 黄仁勋丑闻酝酿多年——而没有特朗普，这一切就不可能发生 - WIRED",
+    "body": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump ( www.wired.com ) 19:00 #WIRED",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 17349769181320512302
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 黄仁勋丑闻酝酿多年——而没有特朗普，这一切就不可能发生 - WIRED",
+      "when": "2026-12-14T19:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 黄仁勋丑闻酝酿多年——而没有特朗普，这一切就不可能发生 - WIRED",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 黄仁勋丑闻酝酿多年",
+      "keywords": [
+        "Was",
+        "Years",
+        "The",
+        "Trump",
+        "Jensen",
+        "Making",
+        "特朗普",
+        "wired",
+        "www",
+        "com",
+        "Scandal",
+        "Huang",
+        "Without",
+        "WIRED",
+        "Have",
+        "Couldn",
+        "the",
+        "and",
+        "Happened"
+      ],
+      "start_hint": "2026-12-14T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 黄仁勋丑闻酝酿多年——而没有特朗普，这一切就不可能发生 - WIRED",
+        "happened_at": "2026-12-14T19:00:00+08:00",
+        "reported_at": "2026-12-14T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__0c97236efba2e87f4614fb2ecf145f52c7766a1f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3fa471b293f"
+  }
+}

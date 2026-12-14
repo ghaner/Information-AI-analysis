@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "f86d8f545168",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__80d2cd05745fc9d0392bbaed865507656dcd26de",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__80d2cd05745fc9d0392bbaed865507656dcd26de/",
+    "original_link": "https://news.cgtn.com/news/2026-12-14/President-Xi-meets-EU-s-Costa-and-von-der-Leyen-in-Miami-1SRe54f7KEw/p.html",
+    "title": "12. 习近平表示，中国始终将欧盟视为合作伙伴，支持欧盟的战略自主 - CGTN",
+    "body": "Xi Jinping says China always views EU as partner, supports its strategic autonomy ( news.cgtn.com ) 07:11 #CGTN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T07:11:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 6674468296544642599
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12. 习近平表示，中国始终将欧盟视为合作伙伴，支持欧盟的战略自主 - CGTN",
+      "when": "2026-12-14T07:11:37+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "12. 习近平表示，中国始终将欧盟视为合作伙伴，支持欧盟的战略自主 - CGTN Xi Jinping says China always views EU as partner, supports its strategic autonomy ( news.cgtn.com ) 07:11 #CGTN"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. 习近平表示，中国始终将欧盟视为合作伙伴，支持欧盟的战略自主 - CGTN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.cgtn.com/news/2026-12-14/President-Xi-meets-EU-s-Costa-and-von-der-Leyen-in-Miami-1SRe54f7KEw/p.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12. 习近平表示，中国",
+      "keywords": [
+        "China",
+        "欧盟",
+        "strategic",
+        "cgtn",
+        "always",
+        "Jinping",
+        "views",
+        "supports",
+        "news",
+        "partner",
+        "CGTN",
+        "autonomy",
+        "says",
+        "its",
+        "com",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T07:11:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. 习近平表示，中国始终将欧盟视为合作伙伴，支持欧盟的战略自主 - CGTN",
+        "happened_at": "2026-12-14T07:11:37+08:00",
+        "reported_at": "2026-12-14T07:11:37+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__80d2cd05745fc9d0392bbaed865507656dcd26de/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f86d8f545168"
+  }
+}

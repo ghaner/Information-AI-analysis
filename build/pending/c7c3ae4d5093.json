@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "c7c3ae4d5093",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__98f989d8e4654c272b87a0e49f6f28950847154d",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__98f989d8e4654c272b87a0e49f6f28950847154d/",
+    "original_link": "https://www.scmp.com/news/china/diplomacy/article/3377946/china-commits-dynamic-balance-trade-xi-jinping-tells-eu-leaders-g20-sidelines",
+    "title": "18. 习近平在G20期间会晤欧盟领导人时表示，中国承诺实现贸易“动态平衡” - South China Morning Post",
+    "body": "China commits to ‘dynamic balance’ in trade, Xi tells EU leaders on G20 sideline ( www.scmp.com ) 16:46 #South China Morning Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T16:46:54+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 6899004485842178350
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 习近平在G20期间会晤欧盟领导人时表示，中国承诺实现贸易“动态平衡” - South China Morning Post",
+      "when": "2026-12-14T16:46:54+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "18. 习近平在G20期间会晤欧盟领导人时表示，中国承诺实现贸易“动态平衡” - South China Morning Post China commits to ‘dynamic balance’ in trade, Xi tells EU leaders on G20 sideline ( www.scmp.com ) 16:46 #South China Morning Post"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 习近平在G20期间会晤欧盟领导人时表示，中国承诺实现贸易“动态平衡” - South China Morning Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.scmp.com/news/china/diplomacy/article/3377946/china-commits-dynamic-balance-trade-xi-jinping-tells-eu-leaders-g20-sidelines"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 习近平在G20期",
+      "keywords": [
+        "China",
+        "欧盟",
+        "scmp",
+        "commits",
+        "trade",
+        "balance",
+        "com",
+        "Post",
+        "Morning",
+        "tells",
+        "G20",
+        "South",
+        "leaders",
+        "sideline",
+        "dynamic",
+        "www",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T16:46:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 习近平在G20期间会晤欧盟领导人时表示，中国承诺实现贸易“动态平衡” - South China Morning Post",
+        "happened_at": "2026-12-14T16:46:54+08:00",
+        "reported_at": "2026-12-14T16:46:54+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__98f989d8e4654c272b87a0e49f6f28950847154d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c7c3ae4d5093"
+  }
+}

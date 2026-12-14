@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "36a46f0560e6",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__04bf165ee4c75092292965c1d186219a1becbd10",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__04bf165ee4c75092292965c1d186219a1becbd10/",
+    "original_link": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
+    "title": "62. 伯纳姆称将在G20视频通话中尝试与普京对质 - POLITICO.eu",
+    "body": "Burnham says he will try to confront Putin over video call at G20 ( www.politico.eu ) 04:01 #POLITICO.eu",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T04:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 13398251281210557335
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "62. 伯纳姆称将在G20视频通话中尝试与普京对质 - POLITICO.eu",
+      "when": "2026-12-14T04:01:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "62. 伯纳姆称将在G20视频通话中尝试与普京对质 - POLITICO.eu Burnham says he will try to confront Putin over video call at G20 ( www.politico.eu ) 04:01 #POLITICO.eu"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "62. 伯纳姆称将在G20视频通话中尝试与普京对质 - POLITICO.eu",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "62. 伯纳姆称将在G2",
+      "keywords": [
+        "try",
+        "call",
+        "POLITICO",
+        "politico",
+        "over",
+        "Putin",
+        "will",
+        "G20",
+        "普京",
+        "video",
+        "Burnham",
+        "confront",
+        "says",
+        "www"
+      ],
+      "start_hint": "2026-12-14T04:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "62. 伯纳姆称将在G20视频通话中尝试与普京对质 - POLITICO.eu",
+        "happened_at": "2026-12-14T04:01:00+08:00",
+        "reported_at": "2026-12-14T04:01:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__04bf165ee4c75092292965c1d186219a1becbd10/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "36a46f0560e6"
+  }
+}

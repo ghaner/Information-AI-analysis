@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "fa5b2ad58251",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__7f973563c16279dbb7310aa55e9dc0e902a6b5a9",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__7f973563c16279dbb7310aa55e9dc0e902a6b5a9/",
+    "original_link": "https://www.bbc.com/news/articles/c6p9d30727jro",
+    "title": "39. 中国西北部地震已致14人死亡 - 官方媒体 - BBC",
+    "body": "14 dead in earthquake in north-west China - state media ( www.bbc.com ) 09:32 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T09:32:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 2215254356373161392
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "39. 中国西北部地震已致14人死亡 - 官方媒体 - BBC",
+      "when": "2026-12-14T09:32:35+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "39. 中国西北部地震已致14人死亡 - 官方媒体 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/c6p9d30727jro"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "39. 中国西北部地震已",
+      "keywords": [
+        "state",
+        "China",
+        "www",
+        "west",
+        "BBC",
+        "com",
+        "dead",
+        "north",
+        "bbc",
+        "media",
+        "earthquake",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T09:32:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "39. 中国西北部地震已致14人死亡 - 官方媒体 - BBC",
+        "happened_at": "2026-12-14T09:32:35+08:00",
+        "reported_at": "2026-12-14T09:32:35+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__7f973563c16279dbb7310aa55e9dc0e902a6b5a9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa5b2ad58251"
+  }
+}

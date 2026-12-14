@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "c87dd7dbd765",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__6f02d3de3e316a889e8e084cd5489369ead0cc87",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__6f02d3de3e316a889e8e084cd5489369ead0cc87/",
+    "original_link": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057",
+    "title": "16. 以色列新任总理艾森科特将启动对10月7日袭击事件的独立调查 - DW.com",
+    "body": "New Israeli Prime Minister Eisenkot to launch independent probe into October 7 attacks ( www.dw.com ) 07:37 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T07:37:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 16672682265323018219
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "16. 以色列新任总理艾森科特将启动对10月7日袭击事件的独立调查 - DW.com",
+      "when": "2026-12-14T07:37:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "16. 以色列新任总理艾森科特将启动对10月7日袭击事件的独立调查 - DW.com New Israeli Prime Minister Eisenkot to launch independent probe into October 7 attacks ( www.dw.com ) 07:37 #DW.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "16. 以色列新任总理艾森科特将启动对10月7日袭击事件的独立调查 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "16. 以色列新任总理艾",
+      "keywords": [
+        "Minister",
+        "attacks",
+        "www",
+        "launch",
+        "Israeli",
+        "probe",
+        "into",
+        "Eisenkot",
+        "independent",
+        "以色列",
+        "October",
+        "New",
+        "Prime",
+        "com"
+      ],
+      "start_hint": "2026-12-14T07:37:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "16. 以色列新任总理艾森科特将启动对10月7日袭击事件的独立调查 - DW.com",
+        "happened_at": "2026-12-14T07:37:59+08:00",
+        "reported_at": "2026-12-14T07:37:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__6f02d3de3e316a889e8e084cd5489369ead0cc87/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c87dd7dbd765"
+  }
+}

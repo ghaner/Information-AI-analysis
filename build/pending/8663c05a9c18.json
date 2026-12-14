@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "8663c05a9c18",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%9F%AD%E5%89%A7%E5%A4%A7%E6%B4%97%E7%89%8C",
+    "link": "https://www.baidu.com/s?wd=%E7%9F%AD%E5%89%A7%E5%A4%A7%E6%B4%97%E7%89%8C",
+    "original_link": "",
+    "title": "短剧大洗牌",
+    "body": "日前，广电总局部署微短剧专项治理八大举措。这场“史上最严”监管迅速传导至全产业链引发洗牌。受此影响，平台下线部分题材标签，短剧掀起改名潮，审核周期拉长至一个月起步。靠“以量换概率”的批量生产型公司承压最大，纷纷调整团队转型。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/87aefebe346dfa9565d65a88f178741c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "6088975",
+    "simhash": 8194301341464998726
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "的批量生产型公司"
+      ],
+      "what": "短剧大洗牌",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "受此影响，平台下线部分题材标签，短剧掀起改名潮，审核周期拉长至一个月起步"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "短剧大洗牌",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%9F%AD%E5%89%A7%E5%A4%A7%E6%B4%97%E7%89%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "的批量生产型公司",
+      "keywords": [
+        "的批量生产型公司"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "短剧大洗牌",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%9F%AD%E5%89%A7%E5%A4%A7%E6%B4%97%E7%89%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8663c05a9c18"
+  }
+}

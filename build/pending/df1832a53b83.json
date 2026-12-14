@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "df1832a53b83",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__f6caf78b27beaece0c048913076a7a1c2ddf5d95",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__f6caf78b27beaece0c048913076a7a1c2ddf5d95/",
+    "original_link": "https://www.reuters.com/world/europe/pope-leo-appoint-seven-new-cardinals-february-including-new-york-archbishop-2026-12-13/",
+    "title": "24. 教皇利奥将任命其任内首批七位枢机主教，其中包括纽约总主教 - Reuters",
+    "body": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop ( www.reuters.com ) 15:36 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T15:36:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 17510673419382768099
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "24. 教皇利奥将任命其任内首批七位枢机主教，其中包括纽约总主教 - Reuters",
+      "when": "2026-12-14T15:36:44+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "24. 教皇利奥将任命其任内首批七位枢机主教，其中包括纽约总主教 - Reuters Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop ( www.reuters.com ) 15:36 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 教皇利奥将任命其任内首批七位枢机主教，其中包括纽约总主教 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/europe/pope-leo-appoint-seven-new-cardinals-february-including-new-york-archbishop-2026-12-13/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "24. 教皇利奥将任命其",
+      "keywords": [
+        "his",
+        "Pope",
+        "cardinals",
+        "archbishop",
+        "Reuters",
+        "com",
+        "Leo",
+        "seven",
+        "papacy",
+        "including",
+        "New",
+        "appoint",
+        "reuters",
+        "first",
+        "York",
+        "www"
+      ],
+      "start_hint": "2026-12-14T15:36:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 教皇利奥将任命其任内首批七位枢机主教，其中包括纽约总主教 - Reuters",
+        "happened_at": "2026-12-14T15:36:44+08:00",
+        "reported_at": "2026-12-14T15:36:44+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__f6caf78b27beaece0c048913076a7a1c2ddf5d95/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "df1832a53b83"
+  }
+}

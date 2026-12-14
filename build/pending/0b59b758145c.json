@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0b59b758145c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96+%E4%B8%80%E6%AD%A5%E8%87%AD%E6%A3%8B%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96+%E4%B8%80%E6%AD%A5%E8%87%AD%E6%A3%8B%E2%80%9D",
+    "original_link": "",
+    "title": "“苹果糖 一步臭棋”",
+    "body": "近日，茶百道新品“苹果糖”遭网友抵制下架。起因是该产品品控差且制作难度大，一线员工爆料熬糖易糊易烫伤。如今，消费者不再自视为“上帝”，转而共情同为“打工人”的店员，拒绝为以消耗员工为代价的跟风单品买单，反映出茶饮行业存量竞争下消费关系的结构性变化。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/391d51aa512983a562f7a0cd3663a21a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "7426749",
+    "simhash": 5916783029468906053
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“苹果糖 一步臭棋”",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "起因是该产品品控差且制作难度大，一线员工爆料熬糖易糊易烫伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "苹果糖 一步臭棋",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96+%E4%B8%80%E6%AD%A5%E8%87%AD%E6%A3%8B%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“苹果糖 一步臭棋”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96+%E4%B8%80%E6%AD%A5%E8%87%AD%E6%A3%8B%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“苹果糖 一步臭棋”",
+      "keywords": [
+        "苹果"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“苹果糖 一步臭棋”",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96+%E4%B8%80%E6%AD%A5%E8%87%AD%E6%A3%8B%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0b59b758145c"
+  }
+}

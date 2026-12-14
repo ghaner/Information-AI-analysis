@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "79c29a638282",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E8%B7%9D%E5%8F%88%E6%8B%89%E5%BC%80%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E8%B7%9D%E5%8F%88%E6%8B%89%E5%BC%80%E4%BA%86",
+    "original_link": "",
+    "title": "中美大模型差距又拉开了",
+    "body": "截至12月8日，Epoch AI综合能力评估显示，中美大模型最高分差距拉大到约12分。分析指出，受英伟达设备停供及美国远程算力新规影响，中国公司面临算力挑战。目前中国电信、美团等已公开用国产芯片完成整轮预训练的记录，国产算力需跨越预训练关卡以缩小差距。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e1be5b3475d5377ef2dd551053217632",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "4378595",
+    "simhash": 1477311785958050080
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "中国公司"
+      ],
+      "what": "中美大模型差距又拉开了",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "分析指出，受英伟达设备停供及美国远程算力新规影响，中国公司面临算力挑战"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中美大模型差距又拉开了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体",
+          "算力"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E8%B7%9D%E5%8F%88%E6%8B%89%E5%BC%80%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国公司",
+      "keywords": [
+        "英伟达",
+        "中国公司",
+        "Epoch",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中美大模型差距又拉开了",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E8%B7%9D%E5%8F%88%E6%8B%89%E5%BC%80%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "79c29a638282"
+  }
+}

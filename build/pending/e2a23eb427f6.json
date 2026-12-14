@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "e2a23eb427f6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__cb95e8069a8e0209c79a41061e152f9c7d1412eb",
+    "link": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__cb95e8069a8e0209c79a41061e152f9c7d1412eb/",
+    "original_link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    "title": "111. 什么是神经语？为什么微软担心 AI 智能体的沟通方式 - CNBC",
+    "body": "What is neuralese? Why Microsoft is worried about how AI agents communicate ( www.cnbc.com ) 12-13 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-13T22:48:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 4791938560622838618
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "111. 什么是神经语？为什么微软担心 AI 智能体的沟通方式 - CNBC",
+      "when": "2026-12-13T22:48:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "111. 什么是神经语？为什么微软担心 AI 智能体的沟通方式 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "111. 什么是神经语？",
+      "keywords": [
+        "Why",
+        "how",
+        "about",
+        "com",
+        "CNBC",
+        "cnbc",
+        "agents",
+        "Microsoft",
+        "communicate",
+        "What",
+        "neuralese",
+        "微软",
+        "worried",
+        "www"
+      ],
+      "start_hint": "2026-12-13T22:48:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "111. 什么是神经语？为什么微软担心 AI 智能体的沟通方式 - CNBC",
+        "happened_at": "2026-12-13T22:48:12+08:00",
+        "reported_at": "2026-12-13T22:48:12+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/50/en_googlenews_2026_12_13__cb95e8069a8e0209c79a41061e152f9c7d1412eb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e2a23eb427f6"
+  }
+}

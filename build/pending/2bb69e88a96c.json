@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "2bb69e88a96c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E6%8A%B5%E7%BE%8E+%E7%A9%BF%E7%9F%AD%E8%A2%96%E7%89%9B%E4%BB%94%E8%A3%A4%E8%B5%B0%E4%B8%8B%E8%88%B7%E6%A2%AF",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E6%8A%B5%E7%BE%8E+%E7%A9%BF%E7%9F%AD%E8%A2%96%E7%89%9B%E4%BB%94%E8%A3%A4%E8%B5%B0%E4%B8%8B%E8%88%B7%E6%A2%AF",
+    "original_link": "",
+    "title": "俄外长抵美 穿短袖牛仔裤走下舷梯",
+    "body": "俄媒14日报道，受普京委托，俄外长拉夫罗夫率俄代表团抵达美国迈阿密。拉夫罗夫身着短袖、牛仔裤走下舷梯，将出席12月14日至15日的G20峰会。代表团专机绕飞俄方所谓“不友好国家”空域，从莫斯科飞抵迈阿密耗时21小时20分钟。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c447c1613c6e4500c1e05e95e5cbda6d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:26+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:26+08:00",
+    "hot_score": "450811",
+    "simhash": 12159352160596262768
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄外长抵美 穿短袖牛仔裤走下舷梯",
+      "when": "2026-12-14T22:39:26+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "俄外长抵美 穿短袖牛仔裤走下舷梯 俄媒14日报道，受普京委托，俄外长拉夫罗夫率俄代表团抵达美国迈阿密"
+      ],
+      "how": [
+        "拉夫罗夫身着短袖、牛仔裤走下舷梯，将出席12月14日至15日的G20峰会"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄外长抵美 穿短袖牛仔裤走下舷梯",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E6%8A%B5%E7%BE%8E+%E7%A9%BF%E7%9F%AD%E8%A2%96%E7%89%9B%E4%BB%94%E8%A3%A4%E8%B5%B0%E4%B8%8B%E8%88%B7%E6%A2%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄外长抵美 穿短袖牛仔裤",
+      "keywords": [
+        "G20",
+        "普京",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T22:39:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄外长抵美 穿短袖牛仔裤走下舷梯",
+        "happened_at": "2026-12-14T22:39:26+08:00",
+        "reported_at": "2026-12-14T22:39:26+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E6%8A%B5%E7%BE%8E+%E7%A9%BF%E7%9F%AD%E8%A2%96%E7%89%9B%E4%BB%94%E8%A3%A4%E8%B5%B0%E4%B8%8B%E8%88%B7%E6%A2%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2bb69e88a96c"
+  }
+}

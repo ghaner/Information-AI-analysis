@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "ff3323d89a86",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__e77a98ee35b8e6e0b1642dd46509cbe18261bc9f",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__e77a98ee35b8e6e0b1642dd46509cbe18261bc9f/",
+    "original_link": "https://apnews.com/article/trump-saudi-arabia-houthis-abraham-accords-g20-7f1523cf68d6c746cd9815d9b2ac705c",
+    "title": "32. 特朗普再次敦促沙特阿拉伯与以色列实现关系正常化 - AP News",
+    "body": "Trump again urges Saudi Arabia to normalize relations with Israel ( apnews.com ) 11:03 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T11:03:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 9398192973891966284
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 特朗普再次敦促沙特阿拉伯与以色列实现关系正常化 - AP News",
+      "when": "2026-12-14T11:03:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 特朗普再次敦促沙特阿拉伯与以色列实现关系正常化 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-saudi-arabia-houthis-abraham-accords-g20-7f1523cf68d6c746cd9815d9b2ac705c"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 特朗普再次敦促沙",
+      "keywords": [
+        "Israel",
+        "apnews",
+        "com",
+        "again",
+        "Saudi",
+        "relations",
+        "normalize",
+        "Arabia",
+        "with",
+        "特朗普",
+        "以色列",
+        "News",
+        "urges",
+        "Trump"
+      ],
+      "start_hint": "2026-12-14T11:03:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 特朗普再次敦促沙特阿拉伯与以色列实现关系正常化 - AP News",
+        "happened_at": "2026-12-14T11:03:00+08:00",
+        "reported_at": "2026-12-14T11:03:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__e77a98ee35b8e6e0b1642dd46509cbe18261bc9f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ff3323d89a86"
+  }
+}

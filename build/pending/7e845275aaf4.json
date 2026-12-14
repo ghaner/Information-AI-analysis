@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "7e845275aaf4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9C%B0%E9%9C%87%E5%8F%97%E7%81%BE%E7%BE%A4%E4%BC%97%E5%90%83%E4%B8%8A%E7%83%AD%E4%B9%8E%E9%A5%AD%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%9C%B0%E9%9C%87%E5%8F%97%E7%81%BE%E7%BE%A4%E4%BC%97%E5%90%83%E4%B8%8A%E7%83%AD%E4%B9%8E%E9%A5%AD%E4%BA%86",
+    "original_link": "",
+    "title": "地震受灾群众吃上热乎饭了",
+    "body": "会宁5.8级地震发生后，甘肃省会宁县老君坡镇柳家岔村迅速设立临时安置点。现场救灾人员及时搭建帐篷，并向群众发放棉被、棉衣、火炉等御寒物资，安置点还设置了两处餐饮保障点，提供羊肉、水饺等餐食，保障受灾群众能吃上一口热饭。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8b33ca4f8d49534176262c99987c358d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:24+08:00",
+    "hot_score": "5505566",
+    "simhash": 815567707904232317
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "地震受灾群众吃上热乎饭了",
+      "when": "2026-12-14T22:39:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "地震受灾群众吃上热乎饭了 会宁5.8级地震发生后，甘肃省会宁县老君坡镇柳家岔村迅速设立临时安置点",
+        "现场救灾人员及时搭建帐篷，并向群众发放棉被、棉衣、火炉等御寒物资，安置点还设置了两处餐饮保障点，提供羊肉、水饺等餐食，保障受灾群众能吃上一口热饭"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "地震受灾群众吃上热乎饭了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9C%B0%E9%9C%87%E5%8F%97%E7%81%BE%E7%BE%A4%E4%BC%97%E5%90%83%E4%B8%8A%E7%83%AD%E4%B9%8E%E9%A5%AD%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "地震受灾群众吃上热乎饭了",
+      "keywords": [],
+      "start_hint": "2026-12-14T22:39:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "地震受灾群众吃上热乎饭了",
+        "happened_at": "2026-12-14T22:39:24+08:00",
+        "reported_at": "2026-12-14T22:39:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9C%B0%E9%9C%87%E5%8F%97%E7%81%BE%E7%BE%A4%E4%BC%97%E5%90%83%E4%B8%8A%E7%83%AD%E4%B9%8E%E9%A5%AD%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7e845275aaf4"
+  }
+}

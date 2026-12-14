@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "6249181280fc",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__2fdbf0e8cd4e198b921c41ccad20a24b4f0f0902",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__2fdbf0e8cd4e198b921c41ccad20a24b4f0f0902/",
+    "original_link": "https://www.reuters.com/world/uk/uks-burnham-vows-call-out-putin-over-ukraine-g20-2026-12-13/",
+    "title": "14. 英国的伯纳姆誓言将在G20峰会上就乌克兰问题公开批评普京 - Reuters",
+    "body": "UK's Burnham vows to call out Putin over Ukraine at G20 ( www.reuters.com ) 12:21 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T12:21:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 12143417519351419826
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 英国的伯纳姆誓言将在G20峰会上就乌克兰问题公开批评普京 - Reuters",
+      "when": "2026-12-14T12:21:45+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "14. 英国的伯纳姆誓言将在G20峰会上就乌克兰问题公开批评普京 - Reuters UK's Burnham vows to call out Putin over Ukraine at G20 ( www.reuters.com ) 12:21 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 英国的伯纳姆誓言将在G20峰会上就乌克兰问题公开批评普京 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/uk/uks-burnham-vows-call-out-putin-over-ukraine-g20-2026-12-13/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 英国的伯纳姆誓言",
+      "keywords": [
+        "Ukraine",
+        "call",
+        "英国",
+        "Reuters",
+        "Putin",
+        "out",
+        "乌克兰",
+        "over",
+        "com",
+        "reuters",
+        "G20",
+        "普京",
+        "Burnham",
+        "vows",
+        "www"
+      ],
+      "start_hint": "2026-12-14T12:21:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 英国的伯纳姆誓言将在G20峰会上就乌克兰问题公开批评普京 - Reuters",
+        "happened_at": "2026-12-14T12:21:45+08:00",
+        "reported_at": "2026-12-14T12:21:45+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__2fdbf0e8cd4e198b921c41ccad20a24b4f0f0902/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6249181280fc"
+  }
+}

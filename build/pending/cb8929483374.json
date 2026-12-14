@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "cb8929483374",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%88%E9%98%BF%E5%AF%86%E9%A6%96%E4%B8%AA%E4%BC%9A%E6%99%A4%E5%AF%B9%E8%B1%A1%E6%98%AF%E4%BF%84%E5%A4%96%E9%95%BF",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%88%E9%98%BF%E5%AF%86%E9%A6%96%E4%B8%AA%E4%BC%9A%E6%99%A4%E5%AF%B9%E8%B1%A1%E6%98%AF%E4%BF%84%E5%A4%96%E9%95%BF",
+    "original_link": "",
+    "title": "特朗普迈阿密首个会晤对象是俄外长",
+    "body": "当地时间12月13日晚，美国总统特朗普抵达迈阿密，宣布G20峰会前首个会晤对象是俄外长拉夫罗夫，并称将聚焦和平而非战争。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/50f1c7d3470624fe1beaea2a7dfa57e9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:39:25+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-14T22:39:25+08:00",
+    "hot_score": "2787143",
+    "simhash": 201559139627125161
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普迈阿密首个会晤对象是俄外长",
+      "when": "2026-12-14T22:39:25+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "特朗普迈阿密首个会晤对象是俄外长 当地时间12月13日晚，美国总统特朗普抵达迈阿密，宣布G20峰会前首个会晤对象是俄外长拉夫罗夫，并称将聚焦和平而非战争"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普迈阿密首个会晤对象是俄外长",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%88%E9%98%BF%E5%AF%86%E9%A6%96%E4%B8%AA%E4%BC%9A%E6%99%A4%E5%AF%B9%E8%B1%A1%E6%98%AF%E4%BF%84%E5%A4%96%E9%95%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普迈阿密首个会晤对象",
+      "keywords": [
+        "G20",
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-14T22:39:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普迈阿密首个会晤对象是俄外长",
+        "happened_at": "2026-12-14T22:39:25+08:00",
+        "reported_at": "2026-12-14T22:39:25+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%88%E9%98%BF%E5%AF%86%E9%A6%96%E4%B8%AA%E4%BC%9A%E6%99%A4%E5%AF%B9%E8%B1%A1%E6%98%AF%E4%BF%84%E5%A4%96%E9%95%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cb8929483374"
+  }
+}

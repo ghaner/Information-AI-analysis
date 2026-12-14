@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "f39b1372110a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7093552ec030d844b0d03a9df08e0eba9dc09eaf",
+    "link": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7093552ec030d844b0d03a9df08e0eba9dc09eaf/",
+    "original_link": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
+    "title": "57. 白宫平息幕僚间争端，驳回阿丽娜·哈巴·米尔登的贪腐指控 - The New York Times",
+    "body": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims ( www.nytimes.com ) 06:02 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T06:02:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 6161105328696704486
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 白宫平息幕僚间争端，驳回阿丽娜·哈巴·米尔登的贪腐指控 - The New York Times",
+      "when": "2026-12-14T06:02:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 白宫平息幕僚间争端，驳回阿丽娜·哈巴·米尔登的贪腐指控 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 白宫平息幕僚间争",
+      "keywords": [
+        "The",
+        "Claims",
+        "York",
+        "Settles",
+        "Among",
+        "Times",
+        "New",
+        "www",
+        "com",
+        "Mildon",
+        "Graft",
+        "Habba",
+        "White",
+        "Dismissing",
+        "nytimes",
+        "Alina",
+        "House",
+        "Spat",
+        "Aides"
+      ],
+      "start_hint": "2026-12-14T06:02:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 白宫平息幕僚间争端，驳回阿丽娜·哈巴·米尔登的贪腐指控 - The New York Times",
+        "happened_at": "2026-12-14T06:02:33+08:00",
+        "reported_at": "2026-12-14T06:02:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/50/en_googlenews_2026_12_13__7093552ec030d844b0d03a9df08e0eba9dc09eaf/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f39b1372110a"
+  }
+}

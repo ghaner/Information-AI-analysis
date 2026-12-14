@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "cbc289b5c3a2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__b595109a7b8c0a04bdaa62be82f3bf23ade1f0fd",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__b595109a7b8c0a04bdaa62be82f3bf23ade1f0fd/",
+    "original_link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+    "title": "60. 全球微软系统故障期间，印度最大航空公司取消数百个航班 - CNBC",
+    "body": "India's largest airline cancels hundreds of flights amid global Microsoft outage ( www.cnbc.com ) 11:17 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T11:17:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 15016134303884116827
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "印度最大航空公司"
+      ],
+      "what": "60. 全球微软系统故障期间，印度最大航空公司取消数百个航班 - CNBC",
+      "when": "2026-12-14T11:17:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 全球微软系统故障期间，印度最大航空公司取消数百个航班 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "印度最大航空公司",
+      "keywords": [
+        "印度",
+        "www",
+        "outage",
+        "cancels",
+        "com",
+        "CNBC",
+        "cnbc",
+        "印度最大航空公司",
+        "hundreds",
+        "flights",
+        "airline",
+        "India",
+        "amid",
+        "Microsoft",
+        "微软",
+        "largest",
+        "global"
+      ],
+      "start_hint": "2026-12-14T11:17:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 全球微软系统故障期间，印度最大航空公司取消数百个航班 - CNBC",
+        "happened_at": "2026-12-14T11:17:00+08:00",
+        "reported_at": "2026-12-14T11:17:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__b595109a7b8c0a04bdaa62be82f3bf23ade1f0fd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cbc289b5c3a2"
+  }
+}

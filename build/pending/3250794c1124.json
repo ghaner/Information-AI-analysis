@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "3250794c1124",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__d3cbfa3e3b6cc67a2d46f5bdc004e29270162a66",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__d3cbfa3e3b6cc67a2d46f5bdc004e29270162a66/",
+    "original_link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+    "title": "21. 中国领导人告诉欧洲，应对贸易紧张局势的答案是扩大贸易 - The New York Times",
+    "body": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade ( www.nytimes.com ) 16:58 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T16:58:09+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 8331376939599388590
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 中国领导人告诉欧洲，应对贸易紧张局势的答案是扩大贸易 - The New York Times",
+      "when": "2026-12-14T16:58:09+08:00",
+      "where": [
+        "中国",
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 中国领导人告诉欧洲，应对贸易紧张局势的答案是扩大贸易 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 中国领导人告诉欧",
+      "keywords": [
+        "China",
+        "Leader",
+        "www",
+        "More",
+        "The",
+        "com",
+        "Tells",
+        "Answer",
+        "Tensions",
+        "nytimes",
+        "the",
+        "Times",
+        "Trade",
+        "New",
+        "York",
+        "Europe",
+        "中国",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-14T16:58:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 中国领导人告诉欧洲，应对贸易紧张局势的答案是扩大贸易 - The New York Times",
+        "happened_at": "2026-12-14T16:58:09+08:00",
+        "reported_at": "2026-12-14T16:58:09+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__d3cbfa3e3b6cc67a2d46f5bdc004e29270162a66/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3250794c1124"
+  }
+}

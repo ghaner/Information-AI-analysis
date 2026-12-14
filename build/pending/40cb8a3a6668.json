@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "40cb8a3a6668",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__07fbbfa8d06d2603ffd5dbfeba87d9c1fe770817",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__07fbbfa8d06d2603ffd5dbfeba87d9c1fe770817/",
+    "original_link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+    "title": "46. 一只逃跑的老虎在印度森林里逃亡8天后被捕获 - NPR",
+    "body": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured ( www.npr.org ) 06:28 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T06:28:54+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-14T22:39:23+08:00",
+    "hot_score": "",
+    "simhash": 5895387335730398119
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 一只逃跑的老虎在印度森林里逃亡8天后被捕获 - NPR",
+      "when": "2026-12-14T06:28:54+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 一只逃跑的老虎在印度森林里逃亡8天后被捕获 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 一只逃跑的老虎在",
+      "keywords": [
+        "印度",
+        "been",
+        "has",
+        "npr",
+        "forest",
+        "captured",
+        "days",
+        "Indian",
+        "NPR",
+        "lam",
+        "escaped",
+        "After",
+        "tiger",
+        "the",
+        "org",
+        "www"
+      ],
+      "start_hint": "2026-12-14T06:28:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 一只逃跑的老虎在印度森林里逃亡8天后被捕获 - NPR",
+        "happened_at": "2026-12-14T06:28:54+08:00",
+        "reported_at": "2026-12-14T06:28:54+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__07fbbfa8d06d2603ffd5dbfeba87d9c1fe770817/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "40cb8a3a6668"
+  }
+}
