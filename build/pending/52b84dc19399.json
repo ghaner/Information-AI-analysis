@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "52b84dc19399",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__9fe5594be52f3b54598ac15df359827e6d21857d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__9fe5594be52f3b54598ac15df359827e6d21857d/",
+    "original_link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+    "title": "70. 两架飞机在肯尼迪机场停机坪相撞；有人员受轻伤 - NBC News",
+    "body": "Two planes collide on JFK airport tarmac; minor injuries reported ( www.nbcnews.com ) 12-15 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T18:27:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 7236825620794458659
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "70. 两架飞机在肯尼迪机场停机坪相撞；有人员受轻伤 - NBC News",
+      "when": "2026-12-15T18:27:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "70. 两架飞机在肯尼迪机场停机坪相撞；有人员受轻伤 - NBC News Two planes collide on JFK airport tarmac; minor injuries reported ( www.nbcnews.com ) 12-15 #NBC News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "70. 两架飞机在肯尼迪机场停机坪相撞；有人员受轻伤 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "70. 两架飞机在肯尼迪",
+      "keywords": [
+        "injuries",
+        "collide",
+        "JFK",
+        "com",
+        "NBC",
+        "News",
+        "minor",
+        "airport",
+        "Two",
+        "reported",
+        "tarmac",
+        "planes",
+        "www",
+        "nbcnews"
+      ],
+      "start_hint": "2026-12-15T18:27:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 两架飞机在肯尼迪机场停机坪相撞；有人员受轻伤 - NBC News",
+        "happened_at": "2026-12-15T18:27:14+08:00",
+        "reported_at": "2026-12-15T18:27:14+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__9fe5594be52f3b54598ac15df359827e6d21857d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "52b84dc19399"
+  }
+}

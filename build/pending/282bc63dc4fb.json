@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "282bc63dc4fb",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__e6185a5e9521a3df6b0cd2925ac2c154acf96dc2",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__e6185a5e9521a3df6b0cd2925ac2c154acf96dc2/",
+    "original_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+    "title": "50. 朝鲜将修订核武扩张计划，将日本列为目标 - Reuters",
+    "body": "North Korea to revise nuclear buildup plans, names Japan as target ( news.google.com ) 12-15 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T12:06:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 2491145877080138547
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "50. 朝鲜将修订核武扩张计划，将日本列为目标 - Reuters",
+      "when": "2026-12-15T12:06:40+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "50. 朝鲜将修订核武扩张计划，将日本列为目标 - Reuters North Korea to revise nuclear buildup plans, names Japan as target ( news.google.com ) 12-15 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "50. 朝鲜将修订核武扩张计划，将日本列为目标 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "50. 朝鲜将修订核武扩",
+      "keywords": [
+        "plans",
+        "com",
+        "revise",
+        "日本",
+        "Reuters",
+        "North",
+        "news",
+        "google",
+        "buildup",
+        "target",
+        "Korea",
+        "nuclear",
+        "names",
+        "Japan"
+      ],
+      "start_hint": "2026-12-15T12:06:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50. 朝鲜将修订核武扩张计划，将日本列为目标 - Reuters",
+        "happened_at": "2026-12-15T12:06:40+08:00",
+        "reported_at": "2026-12-15T12:06:40+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__e6185a5e9521a3df6b0cd2925ac2c154acf96dc2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "282bc63dc4fb"
+  }
+}

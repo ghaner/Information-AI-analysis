@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "415e34d2b1b6",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__eea6538484f26f6a3e674f7d7143c090c93ab55e",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__eea6538484f26f6a3e674f7d7143c090c93ab55e/",
+    "original_link": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
+    "title": "68. 伊朗称霍尔木兹海峡五艘油轮起火，并将原因归咎于水雷 - Reuters",
+    "body": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines ( www.reuters.com ) 12-15 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T00:30:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 13931432316614658426
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "68. 伊朗称霍尔木兹海峡五艘油轮起火，并将原因归咎于水雷 - Reuters",
+      "when": "2026-12-15T00:30:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "68. 伊朗称霍尔木兹海峡五艘油轮起火，并将原因归咎于水雷 - Reuters Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines ( www.reuters.com ) 12-15 #Reuters"
+      ],
+      "how": [
+        "68. 伊朗称霍尔木兹海峡五艘油轮起火，并将原因归咎于水雷 - Reuters Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines ( www.reuters.com ) 12-15 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "68. 伊朗称霍尔木兹海峡五艘油轮起火，并将原因归咎于水雷 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "68. 伊朗称霍尔木兹海",
+      "keywords": [
+        "blaming",
+        "ablaze",
+        "com",
+        "Reuters",
+        "mines",
+        "Iran",
+        "Strait",
+        "伊朗",
+        "Hormuz",
+        "Five",
+        "says",
+        "tankers",
+        "reuters",
+        "www"
+      ],
+      "start_hint": "2026-12-15T00:30:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "68. 伊朗称霍尔木兹海峡五艘油轮起火，并将原因归咎于水雷 - Reuters",
+        "happened_at": "2026-12-15T00:30:59+08:00",
+        "reported_at": "2026-12-15T00:30:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__eea6538484f26f6a3e674f7d7143c090c93ab55e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "415e34d2b1b6"
+  }
+}

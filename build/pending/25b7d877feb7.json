@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "25b7d877feb7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__6a156fd60a8a30958664d66e5845ea63be84a672",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__6a156fd60a8a30958664d66e5845ea63be84a672/",
+    "original_link": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+    "title": "67. 两架飞机在约翰·F·肯尼迪机场滑行道相撞，3人受伤 - CBS News",
+    "body": "3 people injured after 2 aircraft collide on taxiway at John F. Kennedy airport ( www.cbsnews.com ) 12-15 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T19:43:19+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 7304094145315294819
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "67. 两架飞机在约翰·F·肯尼迪机场滑行道相撞，3人受伤 - CBS News",
+      "when": "2026-12-15T19:43:19+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "67. 两架飞机在约翰·F·肯尼迪机场滑行道相撞，3人受伤 - CBS News 3 people injured after 2 aircraft collide on taxiway at John F. Kennedy airport ( www.cbsnews.com ) 12-15 #CBS News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "67. 两架飞机在约翰·F·肯尼迪机场滑行道相撞，3人受伤 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "67. 两架飞机在约翰·",
+      "keywords": [
+        "CBS",
+        "collide",
+        "injured",
+        "people",
+        "com",
+        "cbsnews",
+        "News",
+        "taxiway",
+        "John",
+        "airport",
+        "after",
+        "aircraft",
+        "www",
+        "Kennedy"
+      ],
+      "start_hint": "2026-12-15T19:43:19+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "67. 两架飞机在约翰·F·肯尼迪机场滑行道相撞，3人受伤 - CBS News",
+        "happened_at": "2026-12-15T19:43:19+08:00",
+        "reported_at": "2026-12-15T19:43:19+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__6a156fd60a8a30958664d66e5845ea63be84a672/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "25b7d877feb7"
+  }
+}

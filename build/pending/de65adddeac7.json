@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "de65adddeac7",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%91%A9%E6%B4%9B%E5%93%A5%E5%9B%BD%E7%8E%8B%E4%BB%BB%E5%91%BD%E8%AF%A5%E5%9B%BD%E9%A6%96%E4%BB%BB%E9%A9%BB%E4%BB%A5%E8%89%B2%E5%88%97%E5%A4%A7%E4%BD%BF",
+    "link": "https://www.baidu.com/s?wd=%E6%91%A9%E6%B4%9B%E5%93%A5%E5%9B%BD%E7%8E%8B%E4%BB%BB%E5%91%BD%E8%AF%A5%E5%9B%BD%E9%A6%96%E4%BB%BB%E9%A9%BB%E4%BB%A5%E8%89%B2%E5%88%97%E5%A4%A7%E4%BD%BF",
+    "original_link": "",
+    "title": "摩洛哥国王任命该国首任驻以色列大使",
+    "body": "12月14日，摩洛哥国王穆罕默德六世任命齐娜卜·本特希拉为首任驻以色列大使。两国于9月达成协议，决定将外交机构升格为大使馆并互派大使。",
+    "image": "http://t14.baidu.com/it/u=2663185648,2080906620&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F743F4A5C4D105EB4C90300F0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "732355",
+    "simhash": 14281518762555412808
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "摩洛哥国王任命该国首任驻以色列大使",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "两国于9月达成协议，决定将外交机构升格为大使馆并互派大使"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "摩洛哥国王任命该国首任驻以色列大使",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%91%A9%E6%B4%9B%E5%93%A5%E5%9B%BD%E7%8E%8B%E4%BB%BB%E5%91%BD%E8%AF%A5%E5%9B%BD%E9%A6%96%E4%BB%BB%E9%A9%BB%E4%BB%A5%E8%89%B2%E5%88%97%E5%A4%A7%E4%BD%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "摩洛哥国王任命该国首任驻",
+      "keywords": [
+        "以色列"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "摩洛哥国王任命该国首任驻以色列大使",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%91%A9%E6%B4%9B%E5%93%A5%E5%9B%BD%E7%8E%8B%E4%BB%BB%E5%91%BD%E8%AF%A5%E5%9B%BD%E9%A6%96%E4%BB%BB%E9%A9%BB%E4%BB%A5%E8%89%B2%E5%88%97%E5%A4%A7%E4%BD%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "de65adddeac7"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c2d151f6368b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B0%E9%87%8E%E5%88%9B%E6%96%B0%EF%BC%9A%E8%82%A1%E7%A5%A8%E4%BA%A4%E6%98%93%E4%B8%A5%E9%87%8D%E5%BC%82%E5%B8%B8%E6%B3%A2%E5%8A%A8",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B0%E9%87%8E%E5%88%9B%E6%96%B0%EF%BC%9A%E8%82%A1%E7%A5%A8%E4%BA%A4%E6%98%93%E4%B8%A5%E9%87%8D%E5%BC%82%E5%B8%B8%E6%B3%A2%E5%8A%A8",
+    "original_link": "",
+    "title": "田野创新：股票交易严重异常波动",
+    "body": "田野创新连续6个交易日跌幅偏离值累计达60.61%。因财务造假与欺诈发行收到处罚告知书，面临重大违法强制退市等多重风险。",
+    "image": "http://t7.baidu.com/it/u=3766582162,344401369&fm=217&app=125&f=JPEG?w=660&h=594&s=F9D3CB18B12DF2E65D9475DE0300E0AD",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:08+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:08+08:00",
+    "hot_score": "2963208",
+    "simhash": 1837555810312495135
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "田野创新：股票交易严重异常波动",
+      "when": "2026-12-16T03:43:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因财务造假与欺诈发行收到处罚告知书，面临重大违法强制退市等多重风险"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "田野创新：股票交易严重异常波动",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B0%E9%87%8E%E5%88%9B%E6%96%B0%EF%BC%9A%E8%82%A1%E7%A5%A8%E4%BA%A4%E6%98%93%E4%B8%A5%E9%87%8D%E5%BC%82%E5%B8%B8%E6%B3%A2%E5%8A%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "田野创新：股票交易严重异",
+      "keywords": [],
+      "start_hint": "2026-12-16T03:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "田野创新：股票交易严重异常波动",
+        "happened_at": "2026-12-16T03:43:08+08:00",
+        "reported_at": "2026-12-16T03:43:08+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B0%E9%87%8E%E5%88%9B%E6%96%B0%EF%BC%9A%E8%82%A1%E7%A5%A8%E4%BA%A4%E6%98%93%E4%B8%A5%E9%87%8D%E5%BC%82%E5%B8%B8%E6%B3%A2%E5%8A%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c2d151f6368b"
+  }
+}

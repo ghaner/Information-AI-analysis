@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7f65bb8b5f5e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
+    "link": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
+    "original_link": "",
+    "title": "消费税新政落地带来哪些变化",
+    "body": "买车、买首饰、过年放烟花……这些和生活息息相关的消费将迎来一项税收变化。财政部、海关总署、税务总局14日联合发布公告，自明年1月1日起对部分消费税应税消费品的征收环节、税目和税率作出调整。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a944e06d0093c4e0d3a73d7a7eade0f1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "7619036",
+    "simhash": 8201525357758321839
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "消费税新政落地带来哪些变化",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "消费税新政落地带来哪些变化 买车、买首饰、过年放烟花……这些和生活息息相关的消费将迎来一项税收变化"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "消费税新政落地带来哪些变化",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "消费税新政落地带来哪些变",
+      "keywords": [],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "消费税新政落地带来哪些变化",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7f65bb8b5f5e"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "d8d42b34960d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__b67a5213e1f2452c5868a856dfcae7a9b6a40882",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__b67a5213e1f2452c5868a856dfcae7a9b6a40882/",
+    "original_link": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795",
+    "title": "1. 俄罗斯和乌克兰交换了3,400多名战俘 - DW.com",
+    "body": "Russia and Ukraine exchange more than 3,400 prisoners of war ( www.dw.com ) 03:15 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:15:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 14927588537001876450
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 俄罗斯和乌克兰交换了3,400多名战俘 - DW.com",
+      "when": "2026-12-16T03:15:25+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 俄罗斯和乌克兰交换了3,400多名战俘 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 俄罗斯和乌克兰交换",
+      "keywords": [
+        "and",
+        "war",
+        "乌克兰",
+        "com",
+        "more",
+        "than",
+        "exchange",
+        "prisoners",
+        "Ukraine",
+        "www",
+        "俄罗斯",
+        "Russia"
+      ],
+      "start_hint": "2026-12-16T03:15:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 俄罗斯和乌克兰交换了3,400多名战俘 - DW.com",
+        "happened_at": "2026-12-16T03:15:25+08:00",
+        "reported_at": "2026-12-16T03:15:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__b67a5213e1f2452c5868a856dfcae7a9b6a40882/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d8d42b34960d"
+  }
+}

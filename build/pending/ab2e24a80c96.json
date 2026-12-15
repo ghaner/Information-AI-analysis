@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "ab2e24a80c96",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%8F%88%E5%88%B7%E6%96%B0%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%8F%88%E5%88%B7%E6%96%B0%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
+    "original_link": "",
+    "title": "大国重器又刷新世界纪录",
+    "body": "北京时间2026年12月11日凌晨3时，湖南科技大学万步炎教授团队领衔研发的“海牛Ⅲ号”全海深海底取芯钻机系统圆满完成海上试验任务，成为世界首台可在超7000米水深开展重载工程施工的海底遥控作业工程机械装备。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4c459eb5601183ed0de5238ce047e0ea",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "5140815",
+    "simhash": 13745370022946294772
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "湖南科技大学"
+      ],
+      "what": "大国重器又刷新世界纪录",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "大国重器又刷新世界纪录",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%8F%88%E5%88%B7%E6%96%B0%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "湖南科技大学",
+      "keywords": [
+        "湖南科技大学",
+        "北京"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "大国重器又刷新世界纪录",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%8F%88%E5%88%B7%E6%96%B0%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ab2e24a80c96"
+  }
+}

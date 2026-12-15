@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7371b08d5306",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E7%9B%91%E7%AE%A1%E4%B8%BA%E4%BD%95%E6%80%BB%E5%9C%A8%E6%9B%9D%E5%85%89%E5%90%8E%E8%A1%8C%E5%8A%A8",
+    "link": "https://www.baidu.com/s?wd=%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E7%9B%91%E7%AE%A1%E4%B8%BA%E4%BD%95%E6%80%BB%E5%9C%A8%E6%9B%9D%E5%85%89%E5%90%8E%E8%A1%8C%E5%8A%A8",
+    "original_link": "",
+    "title": "病猪肉事件监管为何总在曝光后行动",
+    "body": "媒体暗访曝光濒死病猪被打假耳标变“合格肉”流入多地，哈尔滨市联合调查组连夜调查并控制责任人。文章对此提出四问：病猪为何能获合格证？监管为何总在曝光后才行动？917.4吨问题肉流向何方？早有曝光为何未查出问题？呼吁公开溯源结果及系统性补漏。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2a33c4bc5060d587832a76cc53c1a873",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "4840682",
+    "simhash": 13613337875489467345
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "病猪肉事件监管为何总在曝光后行动",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "病猪肉事件监管为何总在曝光后行动",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E7%9B%91%E7%AE%A1%E4%B8%BA%E4%BD%95%E6%80%BB%E5%9C%A8%E6%9B%9D%E5%85%89%E5%90%8E%E8%A1%8C%E5%8A%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "病猪肉事件监管为何总在曝",
+      "keywords": [],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "病猪肉事件监管为何总在曝光后行动",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E7%9B%91%E7%AE%A1%E4%B8%BA%E4%BD%95%E6%80%BB%E5%9C%A8%E6%9B%9D%E5%85%89%E5%90%8E%E8%A1%8C%E5%8A%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7371b08d5306"
+  }
+}

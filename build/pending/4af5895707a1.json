@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "4af5895707a1",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB",
+    "link": "https://www.baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB",
+    "original_link": "",
+    "title": "花80元打车只送2瓶水暗藏猫腻",
+    "body": "10月17日，上海一网约车司机接80元运水订单起疑报警，警方查出藏于纸巾内的19张涉诈电话卡，7名办卡人被处罚。同月，重庆陈女士陷“假军官”炒黄金连环骗局，不仅被骗4万还沦为洗钱工具，被警方及时拦截买黄金并暂扣涉案财物。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7860858489b4fef9f78d295b9da43e9b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "6656088",
+    "simhash": 12328835428470515809
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "花80元打车只送2瓶水暗藏猫腻",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "花80元打车只送2瓶水暗藏猫腻",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "花80元打车只送2瓶水暗",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "花80元打车只送2瓶水暗藏猫腻",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4af5895707a1"
+  }
+}

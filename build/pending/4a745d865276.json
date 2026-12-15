@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "4a745d865276",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86",
+    "original_link": "",
+    "title": "从深圳到迈阿密",
+    "body": "中美之间哪对城市有相似性？中国网友提及两座：中国深圳、美国迈阿密。从APEC到G20，从黄金海岸到阳光之都，两场重大国际盛会形成历史性联动。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f60250ebae28b9b4a22036f763780119",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "7904161",
+    "simhash": 11559684867229769008
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "从深圳到迈阿密",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "从深圳到迈阿密",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "从深圳到迈阿密",
+      "keywords": [
+        "G20",
+        "APEC",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "从深圳到迈阿密",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4a745d865276"
+  }
+}

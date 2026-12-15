@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "e8299e628003",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__7710aac72718b250e0aba114fe1f5365126461d7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__7710aac72718b250e0aba114fe1f5365126461d7/",
+    "original_link": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+    "title": "133. 报告称，AI辅助的黑客攻击波及NASA、能源部及近80个其他政府机构 - Forbes",
+    "body": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says ( www.forbes.com ) 12-15 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T00:11:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 15398168491893927479
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "个其他政府"
+      ],
+      "what": "133. 报告称，AI辅助的黑客攻击波及NASA、能源部及近80个其他政府机构 - Forbes",
+      "when": "2026-12-15T00:11:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "133. 报告称，AI辅助的黑客攻击波及NASA、能源部及近80个其他政府机构 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "个其他政府",
+      "keywords": [
+        "Assisted",
+        "Forbes",
+        "forbes",
+        "Government",
+        "com",
+        "Report",
+        "NASA",
+        "Nearly",
+        "Department",
+        "Says",
+        "Hacks",
+        "Other",
+        "个其他政府",
+        "And",
+        "Hit",
+        "www",
+        "Agencies",
+        "Energy"
+      ],
+      "start_hint": "2026-12-15T00:11:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "133. 报告称，AI辅助的黑客攻击波及NASA、能源部及近80个其他政府机构 - Forbes",
+        "happened_at": "2026-12-15T00:11:15+08:00",
+        "reported_at": "2026-12-15T00:11:15+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__7710aac72718b250e0aba114fe1f5365126461d7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e8299e628003"
+  }
+}

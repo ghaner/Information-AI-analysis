@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e6e0023a66bc",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__a42d9186ac30b66695aa2b2dfd31c26c9d243e73",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__a42d9186ac30b66695aa2b2dfd31c26c9d243e73/",
+    "original_link": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+    "title": "6. 一名前特斯拉高管或将接替通用汽车的玛丽·巴拉 - The New York Times",
+    "body": "A Former Tesla Executive Could Succeed Mary Barra at G.M. ( www.nytimes.com ) 01:20 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T01:20:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 6270390289709626370
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 一名前特斯拉高管或将接替通用汽车的玛丽·巴拉 - The New York Times",
+      "when": "2026-12-16T01:20:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "6. 一名前特斯拉高管或将接替通用汽车的玛丽·巴拉 - The New York Times A Former Tesla Executive Could Succeed Mary Barra at G.M. ( www.nytimes.com ) 01:20 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 一名前特斯拉高管或将接替通用汽车的玛丽·巴拉 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 一名前特斯拉高管或",
+      "keywords": [
+        "Times",
+        "New",
+        "The",
+        "Could",
+        "Succeed",
+        "com",
+        "nytimes",
+        "Executive",
+        "特斯拉",
+        "www",
+        "Tesla",
+        "Mary",
+        "Barra",
+        "York",
+        "Former"
+      ],
+      "start_hint": "2026-12-16T01:20:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 一名前特斯拉高管或将接替通用汽车的玛丽·巴拉 - The New York Times",
+        "happened_at": "2026-12-16T01:20:36+08:00",
+        "reported_at": "2026-12-16T01:20:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__a42d9186ac30b66695aa2b2dfd31c26c9d243e73/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e6e0023a66bc"
+  }
+}

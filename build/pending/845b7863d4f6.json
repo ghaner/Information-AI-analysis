@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "845b7863d4f6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__51c80eec27b65d39450e2117887c6e4d32b4b48c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__51c80eec27b65d39450e2117887c6e4d32b4b48c/",
+    "original_link": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
+    "title": "104. Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+    "body": "Surge AI is winding down its sales to Chinese companies ( www.businessinsider.com ) 12-15 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T09:03:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 17367958330356814498
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "正在逐步停止向中国公司"
+      ],
+      "what": "104. Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+      "when": "2026-12-15T09:03:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "104. Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "正在逐步停止向中国公司",
+      "keywords": [
+        "Chinese",
+        "companies",
+        "winding",
+        "down",
+        "com",
+        "Insider",
+        "businessinsider",
+        "its",
+        "在逐步停止向中国公司",
+        "Surge",
+        "sales",
+        "www",
+        "Business",
+        "中国"
+      ],
+      "start_hint": "2026-12-15T09:03:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "104. Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+        "happened_at": "2026-12-15T09:03:00+08:00",
+        "reported_at": "2026-12-15T09:03:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__51c80eec27b65d39450e2117887c6e4d32b4b48c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "845b7863d4f6"
+  }
+}

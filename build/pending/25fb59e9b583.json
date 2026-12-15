@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "25fb59e9b583",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__6a91c515798bc1049503dd85d2050923b54d391b",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__6a91c515798bc1049503dd85d2050923b54d391b/",
+    "original_link": "https://www.cnn.com/2026/12/15/politics/jared-kushner-steve-witkoff-russia-ukraine",
+    "title": "3. 独家：库什纳和威特科夫拒绝表态俄罗斯是否非法入侵乌克兰 - CNN",
+    "body": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine ( www.cnn.com ) 01:53 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T01:53:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 4617041374527750866
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 独家：库什纳和威特科夫拒绝表态俄罗斯是否非法入侵乌克兰 - CNN",
+      "when": "2026-12-16T01:53:34+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 独家：库什纳和威特科夫拒绝表态俄罗斯是否非法入侵乌克兰 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/15/politics/jared-kushner-steve-witkoff-russia-ukraine"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 独家：库什纳和威特",
+      "keywords": [
+        "Russia",
+        "乌克兰",
+        "com",
+        "Exclusive",
+        "cnn",
+        "refuse",
+        "Witkoff",
+        "CNN",
+        "www",
+        "illegally",
+        "invaded",
+        "Ukraine",
+        "Kushner",
+        "俄罗斯",
+        "whether",
+        "say"
+      ],
+      "start_hint": "2026-12-16T01:53:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 独家：库什纳和威特科夫拒绝表态俄罗斯是否非法入侵乌克兰 - CNN",
+        "happened_at": "2026-12-16T01:53:34+08:00",
+        "reported_at": "2026-12-16T01:53:34+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__6a91c515798bc1049503dd85d2050923b54d391b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "25fb59e9b583"
+  }
+}

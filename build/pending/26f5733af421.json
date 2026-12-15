@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "26f5733af421",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__ccb5a9293aa0f3e35a8e321c34d43e346749969e",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__ccb5a9293aa0f3e35a8e321c34d43e346749969e/",
+    "original_link": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+    "title": "107. 特朗普在其佛罗里达俱乐部开启G20世界领导人峰会，贸易与战争成为焦点 - AP News",
+    "body": "Trump kicks off G20 summit of world leaders at his Florida club with trade and wars in focus ( apnews.com ) 12-15 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T01:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 17921297104452863236
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "107. 特朗普在其佛罗里达俱乐部开启G20世界领导人峰会，贸易与战争成为焦点 - AP News",
+      "when": "2026-12-15T01:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "107. 特朗普在其佛罗里达俱乐部开启G20世界领导人峰会，贸易与战争成为焦点 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "107. 特朗普在其佛罗",
+      "keywords": [
+        "and",
+        "G20",
+        "club",
+        "apnews",
+        "focus",
+        "with",
+        "leaders",
+        "特朗普",
+        "his",
+        "trade",
+        "wars",
+        "kicks",
+        "Florida",
+        "com",
+        "News",
+        "Trump",
+        "summit",
+        "world",
+        "off"
+      ],
+      "start_hint": "2026-12-15T01:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "107. 特朗普在其佛罗里达俱乐部开启G20世界领导人峰会，贸易与战争成为焦点 - AP News",
+        "happened_at": "2026-12-15T01:51:00+08:00",
+        "reported_at": "2026-12-15T01:51:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__ccb5a9293aa0f3e35a8e321c34d43e346749969e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "26f5733af421"
+  }
+}

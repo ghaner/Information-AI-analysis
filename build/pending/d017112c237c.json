@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "d017112c237c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__0457c23aad58bbda19ad875b06d4e195d469c191",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__0457c23aad58bbda19ad875b06d4e195d469c191/",
+    "original_link": "https://www.newser.com/story/401625/g20-summit-xi-is-in-saudi-prince-sits-out.html",
+    "title": "86. G20峰会：习近平出席，沙特王储缺席 - Newser",
+    "body": "G20 Summit: Xi Is In, Saudi Prince Sits Out ( www.newser.com ) 12-15 #Newser",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T00:35:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 9260925463287775730
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "86. G20峰会：习近平出席，沙特王储缺席 - Newser",
+      "when": "2026-12-15T00:35:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "86. G20峰会：习近平出席，沙特王储缺席 - Newser",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newser.com/story/401625/g20-summit-xi-is-in-saudi-prince-sits-out.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "86. G20峰会：习近",
+      "keywords": [
+        "G20",
+        "Summit",
+        "com",
+        "Prince",
+        "newser",
+        "Out",
+        "Newser",
+        "Sits",
+        "www",
+        "Saudi"
+      ],
+      "start_hint": "2026-12-15T00:35:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "86. G20峰会：习近平出席，沙特王储缺席 - Newser",
+        "happened_at": "2026-12-15T00:35:00+08:00",
+        "reported_at": "2026-12-15T00:35:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__0457c23aad58bbda19ad875b06d4e195d469c191/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d017112c237c"
+  }
+}

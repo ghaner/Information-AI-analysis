@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "8935fb7bf796",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%92%8C%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%88%86%E5%8F%91%E5%8F%A3%E6%B0%B4%E6%88%98",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%92%8C%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%88%86%E5%8F%91%E5%8F%A3%E6%B0%B4%E6%88%98",
+    "original_link": "",
+    "title": "马斯克和比尔盖茨爆发口水战",
+    "body": "日前，埃隆·马斯克和比尔·盖茨，围绕美国国际开发署解散及援助中断问题，爆发连续激烈“口水战”。盖茨炮轰马斯克“说谎”，马斯克称盖茨“是个邪恶的骗子”。有分析认为，这场富豪口水战暴露出的，是美国两种对外战略与国家治理路线的正面碰撞。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a4d054702cfe67191662c7c66926c850",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:08+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:08+08:00",
+    "hot_score": "4843296",
+    "simhash": 12083492673055884412
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马斯克和比尔盖茨爆发口水战",
+      "when": "2026-12-16T03:43:08+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "是个邪恶的骗子",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%92%8C%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%88%86%E5%8F%91%E5%8F%A3%E6%B0%B4%E6%88%98"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马斯克和比尔盖茨爆发口水战",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%92%8C%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%88%86%E5%8F%91%E5%8F%A3%E6%B0%B4%E6%88%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马斯克和比尔盖茨爆发口水",
+      "keywords": [
+        "马斯克",
+        "美国"
+      ],
+      "start_hint": "2026-12-16T03:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马斯克和比尔盖茨爆发口水战",
+        "happened_at": "2026-12-16T03:43:08+08:00",
+        "reported_at": "2026-12-16T03:43:08+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%92%8C%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%88%86%E5%8F%91%E5%8F%A3%E6%B0%B4%E6%88%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8935fb7bf796"
+  }
+}

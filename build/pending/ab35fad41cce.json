@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ab35fad41cce",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9D%92%E6%B5%B7%E7%8E%89%E6%A0%91%E6%9C%89%E6%BB%9E%E7%95%99%E5%8F%B8%E6%9C%BA%E5%9B%A0%E7%BC%BA%E6%B0%B4%E7%85%AE%E9%9B%AA",
+    "link": "https://www.baidu.com/s?wd=%E9%9D%92%E6%B5%B7%E7%8E%89%E6%A0%91%E6%9C%89%E6%BB%9E%E7%95%99%E5%8F%B8%E6%9C%BA%E5%9B%A0%E7%BC%BA%E6%B0%B4%E7%85%AE%E9%9B%AA",
+    "original_link": "",
+    "title": "青海玉树有滞留司机因缺水煮雪",
+    "body": "12月15日，受持续降雪影响，青海玉树部分高海拔路段积雪结冰、车辆受阻。有托运公司称，部分司机已滞留约10天至11天，个别司机补给紧张。交管部门称瓦里山仍有积雪暗冰，有司机已收到当地补给。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f7b5c437abc8ded09349f2d61a6d2752",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "4460880",
+    "simhash": 13572496643311789223
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "有托运公司"
+      ],
+      "what": "青海玉树有滞留司机因缺水煮雪",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "青海玉树有滞留司机因缺水煮雪 12月15日，受持续降雪影响，青海玉树部分高海拔路段积雪结冰、车辆受阻"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "青海玉树有滞留司机因缺水煮雪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9D%92%E6%B5%B7%E7%8E%89%E6%A0%91%E6%9C%89%E6%BB%9E%E7%95%99%E5%8F%B8%E6%9C%BA%E5%9B%A0%E7%BC%BA%E6%B0%B4%E7%85%AE%E9%9B%AA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "有托运公司",
+      "keywords": [
+        "有托运公司"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "青海玉树有滞留司机因缺水煮雪",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9D%92%E6%B5%B7%E7%8E%89%E6%A0%91%E6%9C%89%E6%BB%9E%E7%95%99%E5%8F%B8%E6%9C%BA%E5%9B%A0%E7%BC%BA%E6%B0%B4%E7%85%AE%E9%9B%AA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ab35fad41cce"
+  }
+}

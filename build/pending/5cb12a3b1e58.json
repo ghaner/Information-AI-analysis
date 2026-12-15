@@ -1,0 +1,128 @@
+{
+  "article": {
+    "id": "5cb12a3b1e58",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__0d8fd5e98ebcd83ec1d8f70e2cf9a727087e92ef",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__0d8fd5e98ebcd83ec1d8f70e2cf9a727087e92ef/",
+    "original_link": "https://www.ibtimes.com/israel-eisenkot-government-iran-war-criticism-3810860",
+    "title": "87. 以色列前部长反对新政府，称艾森科特正在破坏对伊朗战争。- International Business Times",
+    "body": "Former Israeli Ministers Stand Against the New Government. They Claim Eisenkot is Undermining the Iran War. - International Business Times ( www.ibtimes.com ) 12-15",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T00:00:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 4867390295311037731
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以色列前部长反对新政府"
+      ],
+      "what": "87. 以色列前部长反对新政府，称艾森科特正在破坏对伊朗战争。- International Business Times",
+      "when": "2026-12-15T00:00:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "87. 以色列前部长反对新政府，称艾森科特正在破坏对伊朗战争。- International Business Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ibtimes.com/israel-eisenkot-government-iran-war-criticism-3810860"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列前部长反对新政府",
+      "keywords": [
+        "War",
+        "Israeli",
+        "Eisenkot",
+        "ibtimes",
+        "www",
+        "Business",
+        "Former",
+        "Times",
+        "Iran",
+        "Stand",
+        "the",
+        "以色列",
+        "Claim",
+        "Ministers",
+        "Government",
+        "Undermining",
+        "com",
+        "They",
+        "New",
+        "International",
+        "Against",
+        "伊朗",
+        "色列前部长反对新政府"
+      ],
+      "start_hint": "2026-12-15T00:00:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "87. 以色列前部长反对新政府，称艾森科特正在破坏对伊朗战争。- International Business Times",
+        "happened_at": "2026-12-15T00:00:15+08:00",
+        "reported_at": "2026-12-15T00:00:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__0d8fd5e98ebcd83ec1d8f70e2cf9a727087e92ef/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5cb12a3b1e58"
+  }
+}

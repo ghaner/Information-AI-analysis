@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "5ca7d0cb94d8",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=A%E8%82%A1%E6%98%8E%E5%B9%B4%E8%A6%81%E5%9C%A8%E7%A8%B3%E5%B8%82%E6%89%A9%E9%9C%80%E4%B8%AD%E8%A7%85%E6%96%B0%E6%9C%BA",
+    "link": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%98%8E%E5%B9%B4%E8%A6%81%E5%9C%A8%E7%A8%B3%E5%B8%82%E6%89%A9%E9%9C%80%E4%B8%AD%E8%A7%85%E6%96%B0%E6%9C%BA",
+    "original_link": "",
+    "title": "A股明年要在稳市扩需中觅新机",
+    "body": "12月11日上证指数报3629.10点。展望2027年，业内预计结构性行情延续，稳市机制、扩内需与AI应用成核心变量，波动幅度有望收窄。",
+    "image": "http://t7.baidu.com/it/u=2616339315,564455579&fm=3035&app=3035&f=JPEG?w=1080&h=1270&s=67525C9E414A64EB4CF8D1DA030010B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:08+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:08+08:00",
+    "hot_score": "2791523",
+    "simhash": 3262522495102614165
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "A股明年要在稳市扩需中觅新机",
+      "when": "2026-12-16T03:43:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "A股明年要在稳市扩需中觅新机",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=A%E8%82%A1%E6%98%8E%E5%B9%B4%E8%A6%81%E5%9C%A8%E7%A8%B3%E5%B8%82%E6%89%A9%E9%9C%80%E4%B8%AD%E8%A7%85%E6%96%B0%E6%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "A股明年要在稳市扩需中觅",
+      "keywords": [],
+      "start_hint": "2026-12-16T03:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "A股明年要在稳市扩需中觅新机",
+        "happened_at": "2026-12-16T03:43:08+08:00",
+        "reported_at": "2026-12-16T03:43:08+08:00",
+        "source": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%98%8E%E5%B9%B4%E8%A6%81%E5%9C%A8%E7%A8%B3%E5%B8%82%E6%89%A9%E9%9C%80%E4%B8%AD%E8%A7%85%E6%96%B0%E6%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5ca7d0cb94d8"
+  }
+}

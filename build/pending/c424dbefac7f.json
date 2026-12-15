@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "c424dbefac7f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__bf1872a77b330e4c047616063ef9470fd21deae5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__bf1872a77b330e4c047616063ef9470fd21deae5/",
+    "original_link": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+    "title": "19. 银行股和能源股下跌抵消人工智能板块涨势，标普500指数大幅下挫；甲骨文上涨 - Reuters",
+    "body": "S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises ( www.reuters.com ) 12-15 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T23:46:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 9309839766649495406
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 银行股和能源股下跌抵消人工智能板块涨势，标普500指数大幅下挫；甲骨文上涨 - Reuters",
+      "when": "2026-12-15T23:46:29+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 银行股和能源股下跌抵消人工智能板块涨势，标普500指数大幅下挫；甲骨文上涨 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 银行股和能源股下",
+      "keywords": [
+        "gains",
+        "rises",
+        "blunt",
+        "com",
+        "Reuters",
+        "bank",
+        "losses",
+        "tumbles",
+        "energy",
+        "Oracle",
+        "reuters",
+        "www"
+      ],
+      "start_hint": "2026-12-15T23:46:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 银行股和能源股下跌抵消人工智能板块涨势，标普500指数大幅下挫；甲骨文上涨 - Reuters",
+        "happened_at": "2026-12-15T23:46:29+08:00",
+        "reported_at": "2026-12-15T23:46:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__bf1872a77b330e4c047616063ef9470fd21deae5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c424dbefac7f"
+  }
+}

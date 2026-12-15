@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "85d3cc418282",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__bd7b8f451e9ec4f20899bfcaae0ac7627cdc603c",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__bd7b8f451e9ec4f20899bfcaae0ac7627cdc603c/",
+    "original_link": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710",
+    "title": "20. 萨克森-安哈尔特州：德国选择党州长将设立“遣返移民办公室” - DW.com",
+    "body": "Saxony-Anhalt: AfD premier to establish 'remigration office' ( www.dw.com ) 12-15 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T22:48:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 17280415155568722656
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "20. 萨克森-安哈尔特州：德国选择党州长将设立“遣返移民办公室” - DW.com",
+      "when": "2026-12-15T22:48:45+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "20. 萨克森-安哈尔特州：德国选择党州长将设立“遣返移民办公室” - DW.com Saxony-Anhalt: AfD premier to establish 'remigration office' ( www.dw.com ) 12-15 #DW.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "遣返移民办公室",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__bd7b8f451e9ec4f20899bfcaae0ac7627cdc603c/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "20. 萨克森-安哈尔特州：德国选择党州长将设立“遣返移民办公室” - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "20. 萨克森-安哈尔特",
+      "keywords": [
+        "office",
+        "establish",
+        "com",
+        "AfD",
+        "premier",
+        "www",
+        "remigration",
+        "德国",
+        "Anhalt",
+        "Saxony"
+      ],
+      "start_hint": "2026-12-15T22:48:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "20. 萨克森-安哈尔特州：德国选择党州长将设立“遣返移民办公室” - DW.com",
+        "happened_at": "2026-12-15T22:48:45+08:00",
+        "reported_at": "2026-12-15T22:48:45+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__bd7b8f451e9ec4f20899bfcaae0ac7627cdc603c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "85d3cc418282"
+  }
+}

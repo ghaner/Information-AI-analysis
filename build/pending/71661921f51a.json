@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "71661921f51a",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%A0%E9%99%8D%E9%9B%AA%E6%BB%9E%E7%95%9940%E4%BD%99%E5%90%8D%E5%8F%B8%E6%9C%BA%E6%94%B6%E5%88%B0%E6%B3%A1%E9%9D%A2%E5%92%8C%E7%83%AD%E6%B0%B4",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%A0%E9%99%8D%E9%9B%AA%E6%BB%9E%E7%95%9940%E4%BD%99%E5%90%8D%E5%8F%B8%E6%9C%BA%E6%94%B6%E5%88%B0%E6%B3%A1%E9%9D%A2%E5%92%8C%E7%83%AD%E6%B0%B4",
+    "original_link": "",
+    "title": "因降雪滞留40余名司机收到泡面和热水",
+    "body": "12月15日上午，受降雪天气影响，武荆高速东西湖收费站路段部分货运车辆滞留。新沟镇街道荷包湖社区工作人员及时为40余名滞留的货车司机送上热水和方便面。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3b3ff7904f50dc99b6bf8fd6fab0c62e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "5507413",
+    "simhash": 13213316042987752391
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "因降雪滞留40余名司机收到泡面和热水",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因降雪滞留40余名司机收到泡面和热水 12月15日上午，受降雪天气影响，武荆高速东西湖收费站路段部分货运车辆滞留"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "因降雪滞留40余名司机收到泡面和热水",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%A0%E9%99%8D%E9%9B%AA%E6%BB%9E%E7%95%9940%E4%BD%99%E5%90%8D%E5%8F%B8%E6%9C%BA%E6%94%B6%E5%88%B0%E6%B3%A1%E9%9D%A2%E5%92%8C%E7%83%AD%E6%B0%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "因降雪滞留40余名司机收",
+      "keywords": [],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "因降雪滞留40余名司机收到泡面和热水",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%A0%E9%99%8D%E9%9B%AA%E6%BB%9E%E7%95%9940%E4%BD%99%E5%90%8D%E5%8F%B8%E6%9C%BA%E6%94%B6%E5%88%B0%E6%B3%A1%E9%9D%A2%E5%92%8C%E7%83%AD%E6%B0%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "71661921f51a"
+  }
+}

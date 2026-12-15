@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "2a29eaf77eab",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__30e02f9d50641044fb6f6da6747775f688bf0899",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__30e02f9d50641044fb6f6da6747775f688bf0899/",
+    "original_link": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+    "title": "73. 世界领导人警告，人工智能驱动的灾难可能在数月内、甚至数周内发生 - POLITICO.eu",
+    "body": "World leaders warn of AI-driven catastrophe within months, possibly weeks ( www.politico.eu ) 12-15 #POLITICO.eu",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T04:05:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 15576268416441271795
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "73. 世界领导人警告，人工智能驱动的灾难可能在数月内、甚至数周内发生 - POLITICO.eu",
+      "when": "2026-12-15T04:05:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 世界领导人警告，人工智能驱动的灾难可能在数月内、甚至数周内发生 - POLITICO.eu",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "73. 世界领导人警告，",
+      "keywords": [
+        "catastrophe",
+        "World",
+        "driven",
+        "within",
+        "politico",
+        "months",
+        "POLITICO",
+        "possibly",
+        "weeks",
+        "www",
+        "warn",
+        "leaders"
+      ],
+      "start_hint": "2026-12-15T04:05:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 世界领导人警告，人工智能驱动的灾难可能在数月内、甚至数周内发生 - POLITICO.eu",
+        "happened_at": "2026-12-15T04:05:00+08:00",
+        "reported_at": "2026-12-15T04:05:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__30e02f9d50641044fb6f6da6747775f688bf0899/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2a29eaf77eab"
+  }
+}

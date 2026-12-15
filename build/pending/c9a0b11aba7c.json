@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "c9a0b11aba7c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__a8de2bd8e09ed76273b452c23163787b3fa00e9c",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__a8de2bd8e09ed76273b452c23163787b3fa00e9c/",
+    "original_link": "https://www.reuters.com/business/aerospace-defense/japan-delay-replacing-aegis-destroyers-budget-pressures-bite-sources-say-2026-12-15/",
+    "title": "61. 独家：消息人士称，受预算压力影响，日本将推迟更换宙斯盾驱逐舰 - Reuters",
+    "body": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say ( www.reuters.com ) 12-15 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T09:50:07+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 11967453654094076914
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "61. 独家：消息人士称，受预算压力影响，日本将推迟更换宙斯盾驱逐舰 - Reuters",
+      "when": "2026-12-15T09:50:07+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "61. 独家：消息人士称，受预算压力影响，日本将推迟更换宙斯盾驱逐舰 - Reuters EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say ( www.reuters.com ) 12-15 #Reuters"
+      ],
+      "how": [
+        "61. 独家：消息人士称，受预算压力影响，日本将推迟更换宙斯盾驱逐舰 - Reuters EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say ( www.reuters.com ) 12-15 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "61. 独家：消息人士称，受预算压力影响，日本将推迟更换宙斯盾驱逐舰 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/aerospace-defense/japan-delay-replacing-aegis-destroyers-budget-pressures-bite-sources-say-2026-12-15/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "61. 独家：消息人士称",
+      "keywords": [
+        "sources",
+        "Aegis",
+        "bite",
+        "EXCLUSIVE",
+        "com",
+        "replacing",
+        "日本",
+        "Reuters",
+        "destroyers",
+        "delay",
+        "budget",
+        "www",
+        "say",
+        "reuters",
+        "Japan",
+        "pressures"
+      ],
+      "start_hint": "2026-12-15T09:50:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "61. 独家：消息人士称，受预算压力影响，日本将推迟更换宙斯盾驱逐舰 - Reuters",
+        "happened_at": "2026-12-15T09:50:07+08:00",
+        "reported_at": "2026-12-15T09:50:07+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__a8de2bd8e09ed76273b452c23163787b3fa00e9c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c9a0b11aba7c"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "3b6fdaf79a08",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2dc551ce5d0e6e1dbce69a597b81641f72653cca",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2dc551ce5d0e6e1dbce69a597b81641f72653cca/",
+    "original_link": "https://www.msn.com/en-us/news/other/ar-AA2juiqO",
+    "title": "74. 一份新报告称，廉价量产无人机激增，导致全球冲突加剧 - MSN",
+    "body": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says ( www.msn.com ) 12-15 #MSN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T02:46:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 15034546845763253218
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "74. 一份新报告称，廉价量产无人机激增，导致全球冲突加剧 - MSN",
+      "when": "2026-12-15T02:46:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "74. 一份新报告称，廉价量产无人机激增，导致全球冲突加剧 - MSN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.msn.com/en-us/news/other/ar-AA2juiqO"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "74. 一份新报告称，廉",
+      "keywords": [
+        "and",
+        "surge",
+        "MSN",
+        "com",
+        "mass",
+        "conflict",
+        "driven",
+        "produced",
+        "msn",
+        "new",
+        "drones",
+        "Global",
+        "report",
+        "says",
+        "cheap",
+        "www",
+        "increasing"
+      ],
+      "start_hint": "2026-12-15T02:46:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "74. 一份新报告称，廉价量产无人机激增，导致全球冲突加剧 - MSN",
+        "happened_at": "2026-12-15T02:46:15+08:00",
+        "reported_at": "2026-12-15T02:46:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2dc551ce5d0e6e1dbce69a597b81641f72653cca/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b6fdaf79a08"
+  }
+}

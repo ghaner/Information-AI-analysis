@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ccdf23bf4e17",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E8%80%81%E5%A4%96%E2%80%9D%E5%9C%A8%E5%8D%8E%E5%BC%BA%E5%8C%97%E6%8E%92%E9%98%9F%E4%B9%B0%E7%9B%B8%E6%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E5%A4%96%E2%80%9D%E5%9C%A8%E5%8D%8E%E5%BC%BA%E5%8C%97%E6%8E%92%E9%98%9F%E4%B9%B0%E7%9B%B8%E6%9C%BA",
+    "original_link": "",
+    "title": "“老外”在华强北排队买相机",
+    "body": "今年以来，运动相机等国产手持智能影像设备在海外市场持续走俏。深圳华强北凭借丰富的产品供给和快速的新品迭代，成为不少海外消费者来华采购的重要目的地。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/54ef75e5959e9a9bac324898db8e3c6e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "4928314",
+    "simhash": 7387170596441831474
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“老外”在华强北排队买相机",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“老外”在华强北排队买相机",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E5%A4%96%E2%80%9D%E5%9C%A8%E5%8D%8E%E5%BC%BA%E5%8C%97%E6%8E%92%E9%98%9F%E4%B9%B0%E7%9B%B8%E6%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“老外”在华强北排队买相",
+      "keywords": [
+        "深圳"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“老外”在华强北排队买相机",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E5%A4%96%E2%80%9D%E5%9C%A8%E5%8D%8E%E5%BC%BA%E5%8C%97%E6%8E%92%E9%98%9F%E4%B9%B0%E7%9B%B8%E6%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ccdf23bf4e17"
+  }
+}

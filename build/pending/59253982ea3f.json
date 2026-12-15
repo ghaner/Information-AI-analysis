@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "59253982ea3f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B9%BF%E5%B7%9E12%E6%9C%88%E9%A6%96%E5%AE%97%E5%AE%85%E5%9C%B0%E5%AE%8C%E6%88%90%E5%87%BA%E8%AE%A9",
+    "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E12%E6%9C%88%E9%A6%96%E5%AE%97%E5%AE%85%E5%9C%B0%E5%AE%8C%E6%88%90%E5%87%BA%E8%AE%A9",
+    "original_link": "",
+    "title": "广州12月首宗宅地完成出让",
+    "body": "12月15日，广州荔湾东沙国际商贸港地块成功出让，珠实地产与广州城投联合体以底价37.36亿元竞得，成交楼面价约23750元/平方米，系广州12月首宗涉宅用地。",
+    "image": "http://t14.baidu.com/it/u=1897789805,408573532&fm=225&app=113&f=JPEG?w=381&h=509&s=5FB636C55836F6CE1201CC15030080C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:08+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:08+08:00",
+    "hot_score": "1221029",
+    "simhash": 284309708421552274
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "广州12月首宗宅地完成出让",
+      "when": "2026-12-16T03:43:08+08:00",
+      "where": [
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "广州12月首宗宅地完成出让",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E12%E6%9C%88%E9%A6%96%E5%AE%97%E5%AE%85%E5%9C%B0%E5%AE%8C%E6%88%90%E5%87%BA%E8%AE%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "广州12月首宗宅地完成出",
+      "keywords": [
+        "广州"
+      ],
+      "start_hint": "2026-12-16T03:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "广州12月首宗宅地完成出让",
+        "happened_at": "2026-12-16T03:43:08+08:00",
+        "reported_at": "2026-12-16T03:43:08+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E12%E6%9C%88%E9%A6%96%E5%AE%97%E5%AE%85%E5%9C%B0%E5%AE%8C%E6%88%90%E5%87%BA%E8%AE%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "59253982ea3f"
+  }
+}

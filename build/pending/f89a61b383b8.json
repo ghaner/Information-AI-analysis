@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "f89a61b383b8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__e1d0b006f0a93c6fe11d031662c5178b2752ac8b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__e1d0b006f0a93c6fe11d031662c5178b2752ac8b/",
+    "original_link": "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/",
+    "title": "13. 两架客机在纽约肯尼迪国际机场地面相撞 - The Washington Post",
+    "body": "Two passenger planes collide on ground at New York’s JFK airport ( www.washingtonpost.com ) 02:06 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T02:06:51+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 14800630197684761195
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "13. 两架客机在纽约肯尼迪国际机场地面相撞 - The Washington Post",
+      "when": "2026-12-16T02:06:51+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 两架客机在纽约肯尼迪国际机场地面相撞 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "13. 两架客机在纽约肯",
+      "keywords": [
+        "ground",
+        "New",
+        "Post",
+        "The",
+        "collide",
+        "passenger",
+        "JFK",
+        "com",
+        "airport",
+        "Two",
+        "planes",
+        "www",
+        "Washington",
+        "washingtonpost",
+        "York"
+      ],
+      "start_hint": "2026-12-16T02:06:51+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 两架客机在纽约肯尼迪国际机场地面相撞 - The Washington Post",
+        "happened_at": "2026-12-16T02:06:51+08:00",
+        "reported_at": "2026-12-16T02:06:51+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__e1d0b006f0a93c6fe11d031662c5178b2752ac8b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f89a61b383b8"
+  }
+}

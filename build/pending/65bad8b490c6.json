@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "65bad8b490c6",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__5541fcd6e11c18d4450e259a7f3fa0bb503b0b26",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__5541fcd6e11c18d4450e259a7f3fa0bb503b0b26/",
+    "original_link": "https://ca.news.yahoo.com/lisnard-blows-open-french-presidential-113846579.html",
+    "title": "13. Lisnard以反官僚主义之战搅动法国总统选战 - Yahoo News Canada",
+    "body": "Lisnard blows open French presidential race with war on bureaucracy ( ca.news.yahoo.com ) 12-15 #Yahoo News Canada",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T19:38:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 4498485445621202095
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "13. Lisnard以反官僚主义之战搅动法国总统选战 - Yahoo News Canada",
+      "when": "2026-12-15T19:38:46+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. Lisnard以反官僚主义之战搅动法国总统选战 - Yahoo News Canada",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://ca.news.yahoo.com/lisnard-blows-open-french-presidential-113846579.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "13. Lisnard以",
+      "keywords": [
+        "Canada",
+        "war",
+        "race",
+        "法国",
+        "News",
+        "com",
+        "news",
+        "blows",
+        "bureaucracy",
+        "Yahoo",
+        "yahoo",
+        "presidential",
+        "French",
+        "with",
+        "Lisnard",
+        "open"
+      ],
+      "start_hint": "2026-12-15T19:38:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. Lisnard以反官僚主义之战搅动法国总统选战 - Yahoo News Canada",
+        "happened_at": "2026-12-15T19:38:46+08:00",
+        "reported_at": "2026-12-15T19:38:46+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__5541fcd6e11c18d4450e259a7f3fa0bb503b0b26/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "65bad8b490c6"
+  }
+}

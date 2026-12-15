@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "faad434b2a29",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__43edeb9c4f3b24c411ae5d0bb17ce312c5d1840f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__43edeb9c4f3b24c411ae5d0bb17ce312c5d1840f/",
+    "original_link": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/15/breads-recalled-over-aluminum-contamination-see-products/93242818007/",
+    "title": "4. 发现铝碎片后召回面包。查看受影响产品 - USA Today",
+    "body": "Bread recalled after aluminum fragments found. See affected products ( www.usatoday.com ) 00:43 #USA Today",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T00:43:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 7336636235734276690
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 发现铝碎片后召回面包。查看受影响产品 - USA Today",
+      "when": "2026-12-16T00:43:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "查看受影响产品 - USA Today Bread recalled after aluminum fragments found. See affected products ( www.usatoday.com ) 00:43 #USA Today"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 发现铝碎片后召回面包。查看受影响产品 - USA Today",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/15/breads-recalled-over-aluminum-contamination-see-products/93242818007/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 发现铝碎片后召回面",
+      "keywords": [
+        "fragments",
+        "aluminum",
+        "com",
+        "USA",
+        "Today",
+        "found",
+        "after",
+        "See",
+        "usatoday",
+        "recalled",
+        "products",
+        "Bread",
+        "www",
+        "affected"
+      ],
+      "start_hint": "2026-12-16T00:43:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 发现铝碎片后召回面包。查看受影响产品 - USA Today",
+        "happened_at": "2026-12-16T00:43:00+08:00",
+        "reported_at": "2026-12-16T00:43:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__43edeb9c4f3b24c411ae5d0bb17ce312c5d1840f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "faad434b2a29"
+  }
+}

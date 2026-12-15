@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "96a393f89c16",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__e8af214b6519ee846a40b3778de027c13dd9596d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__e8af214b6519ee846a40b3778de027c13dd9596d/",
+    "original_link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+    "title": "156. Oracle 将于收盘后公布财报。投资者对资本成本感到担忧 - CNBC",
+    "body": "Oracle set to report earnings after the bell. Investors are nervous about capital costs ( www.cnbc.com ) 12-15 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T01:00:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 6017757664195111724
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "156. Oracle 将于收盘后公布财报。投资者对资本成本感到担忧 - CNBC",
+      "when": "2026-12-15T01:00:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "156. Oracle 将于收盘后公布财报"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "156. Oracle 将于收盘后公布财报。投资者对资本成本感到担忧 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "156. Oracle ",
+      "keywords": [
+        "earnings",
+        "Investors",
+        "are",
+        "CNBC",
+        "com",
+        "bell",
+        "cnbc",
+        "report",
+        "after",
+        "the",
+        "costs",
+        "nervous",
+        "www",
+        "Oracle",
+        "about",
+        "capital",
+        "set"
+      ],
+      "start_hint": "2026-12-15T01:00:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "156. Oracle 将于收盘后公布财报。投资者对资本成本感到担忧 - CNBC",
+        "happened_at": "2026-12-15T01:00:01+08:00",
+        "reported_at": "2026-12-15T01:00:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__e8af214b6519ee846a40b3778de027c13dd9596d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "96a393f89c16"
+  }
+}

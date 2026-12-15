@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "69a65dc25352",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__663c282c9af12730948a21f2c7b0ea6b3c621079",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__663c282c9af12730948a21f2c7b0ea6b3c621079/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion",
+    "title": "46. 完整讲话：普京称，G20乌克兰战争并非“入侵” - Al Jazeera",
+    "body": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ ( www.aljazeera.com ) 12-15 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T15:06:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 1579711953848309922
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 完整讲话：普京称，G20乌克兰战争并非“入侵” - Al Jazeera",
+      "when": "2026-12-15T15:06:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 完整讲话：普京称，G20乌克兰战争并非“入侵” - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 完整讲话：普京称",
+      "keywords": [
+        "war",
+        "G20",
+        "乌克兰",
+        "speech",
+        "was",
+        "invasion",
+        "com",
+        "tells",
+        "Putin",
+        "not",
+        "Full",
+        "Ukraine",
+        "www",
+        "普京",
+        "Jazeera",
+        "aljazeera"
+      ],
+      "start_hint": "2026-12-15T15:06:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 完整讲话：普京称，G20乌克兰战争并非“入侵” - Al Jazeera",
+        "happened_at": "2026-12-15T15:06:33+08:00",
+        "reported_at": "2026-12-15T15:06:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__663c282c9af12730948a21f2c7b0ea6b3c621079/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "69a65dc25352"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "dccf36b6c0ad",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E5%B7%B2%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E5%85%A8%E7%90%83%E7%94%9F%E4%BA%A7%E7%BD%91%E7%BB%9C",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E5%B7%B2%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E5%85%A8%E7%90%83%E7%94%9F%E4%BA%A7%E7%BD%91%E7%BB%9C",
+    "original_link": "",
+    "title": "中国出口已深度嵌入全球生产网络",
+    "body": "前三季度中国中间品出口占总值比重超一半，截至2025年已连续14年居全球第一大中间品出口国，出口深度嵌入全球生产网络。",
+    "image": "http://t14.baidu.com/it/u=3097402097,3150933635&fm=225&app=113&f=JPEG?w=1080&h=1920&s=2F1C6A8603CA0FED4BA9A5030300F0C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:08+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:08+08:00",
+    "hot_score": "1373697",
+    "simhash": 4923482902018138604
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国出口已深度嵌入全球生产网络",
+      "when": "2026-12-16T03:43:08+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国出口已深度嵌入全球生产网络",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E5%B7%B2%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E5%85%A8%E7%90%83%E7%94%9F%E4%BA%A7%E7%BD%91%E7%BB%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国出口已深度嵌入全球生",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-16T03:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国出口已深度嵌入全球生产网络",
+        "happened_at": "2026-12-16T03:43:08+08:00",
+        "reported_at": "2026-12-16T03:43:08+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E5%B7%B2%E6%B7%B1%E5%BA%A6%E5%B5%8C%E5%85%A5%E5%85%A8%E7%90%83%E7%94%9F%E4%BA%A7%E7%BD%91%E7%BB%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dccf36b6c0ad"
+  }
+}

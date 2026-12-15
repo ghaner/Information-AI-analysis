@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "54dfa99d7678",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=AI%E5%BA%94%E7%94%A8%E8%A6%86%E7%9B%96%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A%E8%81%8C%E4%B8%9A",
+    "link": "https://www.baidu.com/s?wd=AI%E5%BA%94%E7%94%A8%E8%A6%86%E7%9B%96%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A%E8%81%8C%E4%B8%9A",
+    "original_link": "",
+    "title": "AI应用覆盖全球九成以上职业",
+    "body": "12月15日，谷歌发布《AI与经济图谱2.0》报告，分析来自Gemini应用、谷歌搜索AI模式及Gemini API的6000万次匿名化交互数据，覆盖151个国家和地区。报告发现，AI已应用于全球就业人口所从事职业的90%以上，但各国普及程度仍存在明显差距。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/639b6f18ca7c59ff560569574d1cdf39",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:08+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:08+08:00",
+    "hot_score": "4052952",
+    "simhash": 14080439332289482884
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "AI应用覆盖全球九成以上职业",
+      "when": "2026-12-16T03:43:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "AI应用覆盖全球九成以上职业",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=AI%E5%BA%94%E7%94%A8%E8%A6%86%E7%9B%96%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A%E8%81%8C%E4%B8%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "AI应用覆盖全球九成以上",
+      "keywords": [
+        "API",
+        "谷歌",
+        "Gemini"
+      ],
+      "start_hint": "2026-12-16T03:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "AI应用覆盖全球九成以上职业",
+        "happened_at": "2026-12-16T03:43:08+08:00",
+        "reported_at": "2026-12-16T03:43:08+08:00",
+        "source": "https://www.baidu.com/s?wd=AI%E5%BA%94%E7%94%A8%E8%A6%86%E7%9B%96%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A%E8%81%8C%E4%B8%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "54dfa99d7678"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "2c6bd466d082",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__4d5229c77d87d1e87d736d66a6079c5c18aa7db7",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__4d5229c77d87d1e87d736d66a6079c5c18aa7db7/",
+    "original_link": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+    "title": "115. 英国领导人伯纳姆称，他将在G20峰会上就乌克兰问题当面质问普京 - The New York Times",
+    "body": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20 ( www.nytimes.com ) 12-14 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T22:04:20+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 17907672922981594794
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "115. 英国领导人伯纳姆称，他将在G20峰会上就乌克兰问题当面质问普京 - The New York Times",
+      "when": "2026-12-14T22:04:20+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "115. 英国领导人伯纳姆称，他将在G20峰会上就乌克兰问题当面质问普京 - The New York Times UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20 ( www.nytimes.com ) 12-14 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "115. 英国领导人伯纳姆称，他将在G20峰会上就乌克兰问题当面质问普京 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "115. 英国领导人伯纳",
+      "keywords": [
+        "G20",
+        "Would",
+        "nytimes",
+        "Call",
+        "www",
+        "普京",
+        "York",
+        "Times",
+        "The",
+        "Leader",
+        "Out",
+        "Ukraine",
+        "Over",
+        "com",
+        "Putin",
+        "New",
+        "乌克兰",
+        "英国",
+        "Says",
+        "Burnham"
+      ],
+      "start_hint": "2026-12-14T22:04:20+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "115. 英国领导人伯纳姆称，他将在G20峰会上就乌克兰问题当面质问普京 - The New York Times",
+        "happened_at": "2026-12-14T22:04:20+08:00",
+        "reported_at": "2026-12-14T22:04:20+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__4d5229c77d87d1e87d736d66a6079c5c18aa7db7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2c6bd466d082"
+  }
+}

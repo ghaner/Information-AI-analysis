@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "4194149e263e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__c1a315d0b079cffd21be2701abc73b738dd9b5de",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__c1a315d0b079cffd21be2701abc73b738dd9b5de/",
+    "original_link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
+    "title": "59. 今日股市：道指、纳指期货上涨；甲骨文财报受关注——实时更新 - WSJ",
+    "body": "Stock Market Today: Dow, Nasdaq Futures Rise; Oracle Earnings in Focus— Live Updates ( www.wsj.com ) 12-15 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T20:52:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 14542676449882001348
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "59. 今日股市：道指、纳指期货上涨；甲骨文财报受关注——实时更新 - WSJ",
+      "when": "2026-12-15T20:52:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "59. 今日股市：道指、纳指期货上涨；甲骨文财报受关注——实时更新 - WSJ Stock Market Today: Dow, Nasdaq Futures Rise; Oracle Earnings in Focus— Live Updates ( www.wsj.com ) 12-15 #WSJ"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "59. 今日股市：道指、纳指期货上涨；甲骨文财报受关注——实时更新 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "59. 今日股市：道指、",
+      "keywords": [
+        "Futures",
+        "Rise",
+        "com",
+        "Stock",
+        "Live",
+        "Dow",
+        "Today",
+        "Earnings",
+        "Focus",
+        "WSJ",
+        "Nasdaq",
+        "Market",
+        "Updates",
+        "Oracle",
+        "wsj",
+        "www"
+      ],
+      "start_hint": "2026-12-15T20:52:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "59. 今日股市：道指、纳指期货上涨；甲骨文财报受关注——实时更新 - WSJ",
+        "happened_at": "2026-12-15T20:52:00+08:00",
+        "reported_at": "2026-12-15T20:52:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__c1a315d0b079cffd21be2701abc73b738dd9b5de/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4194149e263e"
+  }
+}

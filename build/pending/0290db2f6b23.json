@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "0290db2f6b23",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__ed4a6c389714957a2c40ad04b4cfa26f28e5f91c",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__ed4a6c389714957a2c40ad04b4cfa26f28e5f91c/",
+    "original_link": "https://meduza.io/en/feature/2026/12/14/four-russians-working-on-bangladesh-s-first-nuclear-power-plant-have-died-in-just-20-days-more-than-50-have-died-since-construction-began-in-2018",
+    "title": "17. 在短短20天内，4名参与孟加拉国首座核电站建设的俄罗斯人死亡。自2018年开工以来，已有50多人死亡。 - Meduza",
+    "body": "Four Russians working on Bangladesh’s first nuclear power plant have died in just 20 days. More than 50 have died since construction began in 2018. ( meduza.io ) 12-14 #Meduza",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T19:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 18089545752396764973
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 在短短20天内，4名参与孟加拉国首座核电站建设的俄罗斯人死亡。自2018年开工以来，已有50多人死亡。 - Meduza",
+      "when": "2026-12-14T19:07:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 在短短20天内，4名参与孟加拉国首座核电站建设的俄罗斯人死亡。自2018年开工以来，已有50多人死亡。 - Meduza",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://meduza.io/en/feature/2026/12/14/four-russians-working-on-bangladesh-s-first-nuclear-power-plant-have-died-in-just-20-days-more-than-50-have-died-since-construction-began-in-2018"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 在短短20天内，",
+      "keywords": [
+        "days",
+        "since",
+        "Bangladesh",
+        "Meduza",
+        "have",
+        "than",
+        "Four",
+        "nuclear",
+        "俄罗斯",
+        "meduza",
+        "began",
+        "More",
+        "just",
+        "plant",
+        "working",
+        "construction",
+        "Russians",
+        "first",
+        "power",
+        "died"
+      ],
+      "start_hint": "2026-12-14T19:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 在短短20天内，4名参与孟加拉国首座核电站建设的俄罗斯人死亡。自2018年开工以来，已有50多人死亡。 - Meduza",
+        "happened_at": "2026-12-14T19:07:00+08:00",
+        "reported_at": "2026-12-14T19:07:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__ed4a6c389714957a2c40ad04b4cfa26f28e5f91c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0290db2f6b23"
+  }
+}

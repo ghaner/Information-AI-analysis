@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "65cccf9a98c4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__b35df9c730ca9a3b9e50242274500d4f9fb37f74",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__b35df9c730ca9a3b9e50242274500d4f9fb37f74/",
+    "original_link": "https://www.ajc.com/business/2026/12/georgia-agriculture-dept-not-enforcing-federal-hemp-ban/",
+    "title": "113. 佐治亚州农业部称不会执行联邦大麻禁令 - The Atlanta Journal-Constitution",
+    "body": "Georgia agriculture department says it will not enforce federal hemp ban - The Atlanta Journal-Constitution ( www.ajc.com ) 12-15",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T08:31:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 14266373022907826870
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "113. 佐治亚州农业部称不会执行联邦大麻禁令 - The Atlanta Journal-Constitution",
+      "when": "2026-12-15T08:31:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "113. 佐治亚州农业部称不会执行联邦大麻禁令 - The Atlanta Journal-Constitution",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ajc.com/business/2026/12/georgia-agriculture-dept-not-enforcing-federal-hemp-ban/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "113. 佐治亚州农业部",
+      "keywords": [
+        "ajc",
+        "Georgia",
+        "The",
+        "Atlanta",
+        "enforce",
+        "com",
+        "Journal",
+        "agriculture",
+        "not",
+        "Constitution",
+        "department",
+        "ban",
+        "says",
+        "hemp",
+        "www",
+        "federal",
+        "will"
+      ],
+      "start_hint": "2026-12-15T08:31:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "113. 佐治亚州农业部称不会执行联邦大麻禁令 - The Atlanta Journal-Constitution",
+        "happened_at": "2026-12-15T08:31:23+08:00",
+        "reported_at": "2026-12-15T08:31:23+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__b35df9c730ca9a3b9e50242274500d4f9fb37f74/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "65cccf9a98c4"
+  }
+}

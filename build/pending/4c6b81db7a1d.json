@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "4c6b81db7a1d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__7216b2f0b1f71c370290b5029c8b1f5f6d69cb84",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__7216b2f0b1f71c370290b5029c8b1f5f6d69cb84/",
+    "original_link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates?page=with%3Ablock-6b20158a8f0824a02550bbe5",
+    "title": "69. G20实时更新：特朗普在佛罗里达州接待世界领导人之际，普京在远程讲话中否认入侵乌克兰 - The Guardian",
+    "body": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida ( www.theguardian.com ) 12-14 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T18:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 10425261114026286448
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "69. G20实时更新：特朗普在佛罗里达州接待世界领导人之际，普京在远程讲话中否认入侵乌克兰 - The Guardian",
+      "when": "2026-12-14T18:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "69. G20实时更新：特朗普在佛罗里达州接待世界领导人之际，普京在远程讲话中否认入侵乌克兰 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates?page=with%3Ablock-6b20158a8f0824a02550bbe5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "69. G20实时更新：",
+      "keywords": [
+        "G20",
+        "Guardian",
+        "invasion",
+        "www",
+        "普京",
+        "denies",
+        "leaders",
+        "The",
+        "特朗普",
+        "live",
+        "Ukraine",
+        "updates",
+        "Florida",
+        "com",
+        "Putin",
+        "Trump",
+        "乌克兰",
+        "remote",
+        "hosts",
+        "world",
+        "remarks",
+        "theguardian"
+      ],
+      "start_hint": "2026-12-14T18:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "69. G20实时更新：特朗普在佛罗里达州接待世界领导人之际，普京在远程讲话中否认入侵乌克兰 - The Guardian",
+        "happened_at": "2026-12-14T18:51:00+08:00",
+        "reported_at": "2026-12-14T18:51:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__7216b2f0b1f71c370290b5029c8b1f5f6d69cb84/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4c6b81db7a1d"
+  }
+}

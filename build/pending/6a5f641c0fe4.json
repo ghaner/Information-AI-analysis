@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "6a5f641c0fe4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__ea46d5a13e94c8c73c5ed69d5469acd8283ef6c3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__ea46d5a13e94c8c73c5ed69d5469acd8283ef6c3/",
+    "original_link": "https://apnews.com/article/trump-lisa-cook-federal-reserve-fraud-413246012a94b7d5f376428007e14562",
+    "title": "109. 白宫称，在听证会当天，联邦储备委员会的丽莎·库克并未受到正在进行的刑事调查 - AP News",
+    "body": "White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing ( apnews.com ) 12-15 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T02:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 15757282165721136398
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "联邦储备委员会"
+      ],
+      "what": "109. 白宫称，在听证会当天，联邦储备委员会的丽莎·库克并未受到正在进行的刑事调查 - AP News",
+      "when": "2026-12-15T02:44:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "109. 白宫称，在听证会当天，联邦储备委员会的丽莎·库克并未受到正在进行的刑事调查 - AP News White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing ( apnews.com ) 12-15 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "109. 白宫称，在听证会当天，联邦储备委员会的丽莎·库克并未受到正在进行的刑事调查 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-lisa-cook-federal-reserve-fraud-413246012a94b7d5f376428007e14562"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "联邦储备委员会",
+      "keywords": [
+        "Lisa",
+        "com",
+        "News",
+        "White",
+        "investigation",
+        "Fed",
+        "Cook",
+        "House",
+        "day",
+        "there",
+        "hearing",
+        "criminal",
+        "the",
+        "says",
+        "active",
+        "apnews",
+        "联邦储备委员会"
+      ],
+      "start_hint": "2026-12-15T02:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "109. 白宫称，在听证会当天，联邦储备委员会的丽莎·库克并未受到正在进行的刑事调查 - AP News",
+        "happened_at": "2026-12-15T02:44:00+08:00",
+        "reported_at": "2026-12-15T02:44:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__ea46d5a13e94c8c73c5ed69d5469acd8283ef6c3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6a5f641c0fe4"
+  }
+}

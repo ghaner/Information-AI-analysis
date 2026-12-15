@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "542360924db5",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E5%B0%86%E8%BF%8E%E5%8E%86%E5%B9%B4%E8%A7%84%E6%A8%A1%E6%9C%80%E5%A4%A7%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E6%B1%87%E6%BC%94",
+    "link": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E5%B0%86%E8%BF%8E%E5%8E%86%E5%B9%B4%E8%A7%84%E6%A8%A1%E6%9C%80%E5%A4%A7%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E6%B1%87%E6%BC%94",
+    "original_link": "",
+    "title": "香港将迎历年规模最大跨年烟花汇演",
+    "body": "12月15日，香港旅发局公布，12月31日将举办历时最长、规模最大的跨年烟花汇演。此次汇演首次延长至15分钟，横跨1.3公里维港海面，以“前后双层”布局发放逾5万枚烟花。汇演前还将首次加入机器人跳舞表演，并呈现“孔雀开屏”等独特效果，展现香港中西荟萃的魅力。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6f3c3f22124d0439bcc9e385e1da3393",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "5794796",
+    "simhash": 3795375160834348018
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "香港将迎历年规模最大跨年烟花汇演",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "香港将迎历年规模最大跨年烟花汇演 12月15日，香港旅发局公布，12月31日将举办历时最长、规模最大的跨年烟花汇演",
+        "汇演前还将首次加入机器人跳舞表演，并呈现“孔雀开屏”等独特效果，展现香港中西荟萃的魅力"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "香港将迎历年规模最大跨年烟花汇演",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E5%B0%86%E8%BF%8E%E5%8E%86%E5%B9%B4%E8%A7%84%E6%A8%A1%E6%9C%80%E5%A4%A7%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E6%B1%87%E6%BC%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "香港将迎历年规模最大跨年",
+      "keywords": [
+        "香港"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "香港将迎历年规模最大跨年烟花汇演",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E5%B0%86%E8%BF%8E%E5%8E%86%E5%B9%B4%E8%A7%84%E6%A8%A1%E6%9C%80%E5%A4%A7%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E6%B1%87%E6%BC%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "542360924db5"
+  }
+}

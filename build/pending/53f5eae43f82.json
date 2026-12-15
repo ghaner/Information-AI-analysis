@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "53f5eae43f82",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__55ae40f72334fd7aa35aeda5f01729142ee391f3",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__55ae40f72334fd7aa35aeda5f01729142ee391f3/",
+    "original_link": "https://www.bbc.com/news/articles/c615e85zzq7lo",
+    "title": "56. 安东尼奥·古特雷斯在联合国告别演说中对全球冲突表示惋惜 - BBC",
+    "body": "Antonio Guterres laments global conflict in United Nations farewell speech ( www.bbc.com ) 12-15 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T10:18:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 553743309954302930
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 安东尼奥·古特雷斯在联合国告别演说中对全球冲突表示惋惜 - BBC",
+      "when": "2026-12-15T10:18:29+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "56. 安东尼奥·古特雷斯在联合国告别演说中对全球冲突表示惋惜 - BBC Antonio Guterres laments global conflict in United Nations farewell speech ( www.bbc.com ) 12-15 #BBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 安东尼奥·古特雷斯在联合国告别演说中对全球冲突表示惋惜 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/c615e85zzq7lo"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 安东尼奥·古特雷",
+      "keywords": [
+        "farewell",
+        "speech",
+        "global",
+        "com",
+        "联合国",
+        "Antonio",
+        "conflict",
+        "Nations",
+        "laments",
+        "bbc",
+        "United",
+        "www",
+        "BBC",
+        "Guterres"
+      ],
+      "start_hint": "2026-12-15T10:18:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 安东尼奥·古特雷斯在联合国告别演说中对全球冲突表示惋惜 - BBC",
+        "happened_at": "2026-12-15T10:18:29+08:00",
+        "reported_at": "2026-12-15T10:18:29+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__55ae40f72334fd7aa35aeda5f01729142ee391f3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "53f5eae43f82"
+  }
+}

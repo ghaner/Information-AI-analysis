@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "2709e2ce056d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__664ce4a47aad0ad24f3dcabb6cfa410a87891ae5",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__664ce4a47aad0ad24f3dcabb6cfa410a87891ae5/",
+    "original_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUxPVzBoSEYzY3N2Sl9zdkotMjdYRkF3U3NLMlNENVRxYkRKeF92QVlFX3gtbk1Ncmg1R2tnTEFRYWRvQTlrZVA5Z3FDa1lXN0FiYmJNaDQxTmloV2JPcXlwRVJRcWZZNHRINHhCdDdXdVdBTi0tc24teEhZRWdrdA?oc=5",
+    "title": "119. 与内塔尼亚胡决裂，以色列新政府启动“10月7日”事件调查 - NPR",
+    "body": "Breaking with Netanyahu, Israel’s new government launches Oct. 7 inquiry ( news.google.com ) 12-14 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T20:42:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 2282520417032730554
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以色列新政府"
+      ],
+      "what": "119. 与内塔尼亚胡决裂，以色列新政府启动“10月7日”事件调查 - NPR",
+      "when": "2026-12-14T20:42:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "119. 与内塔尼亚胡决裂，以色列新政府启动“10月7日”事件调查 - NPR Breaking with Netanyahu, Israel’s new government launches Oct. 7 inquiry ( news.google.com ) 12-14 #NPR"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "119. 与内塔尼亚胡决裂，以色列新政府启动“10月7日”事件调查 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUxPVzBoSEYzY3N2Sl9zdkotMjdYRkF3U3NLMlNENVRxYkRKeF92QVlFX3gtbk1Ncmg1R2tnTEFRYWRvQTlrZVA5Z3FDa1lXN0FiYmJNaDQxTmloV2JPcXlwRVJRcWZZNHRINHhCdDdXdVdBTi0tc24teEhZRWdrdA?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列新政府",
+      "keywords": [
+        "com",
+        "NPR",
+        "news",
+        "Netanyahu",
+        "Breaking",
+        "Israel",
+        "new",
+        "google",
+        "Oct",
+        "以色列新政府",
+        "以色列",
+        "government",
+        "with",
+        "launches",
+        "inquiry"
+      ],
+      "start_hint": "2026-12-14T20:42:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "119. 与内塔尼亚胡决裂，以色列新政府启动“10月7日”事件调查 - NPR",
+        "happened_at": "2026-12-14T20:42:40+08:00",
+        "reported_at": "2026-12-14T20:42:40+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__664ce4a47aad0ad24f3dcabb6cfa410a87891ae5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2709e2ce056d"
+  }
+}

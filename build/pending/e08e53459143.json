@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "e08e53459143",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__503c62080c1b821ddab75d9ee88d0a5eea0b5b26",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__503c62080c1b821ddab75d9ee88d0a5eea0b5b26/",
+    "original_link": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent",
+    "title": "174. 特朗普在海湖庄园举办的权力晚宴汇聚科技界巨头，但一位行业巨擘明显缺席 - Fox News",
+    "body": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent ( www.foxnews.com ) 12-15 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T01:34:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 6731410965800092198
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "园举办的权力晚宴汇聚科技"
+      ],
+      "what": "174. 特朗普在海湖庄园举办的权力晚宴汇聚科技界巨头，但一位行业巨擘明显缺席 - Fox News",
+      "when": "2026-12-15T01:34:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "174. 特朗普在海湖庄园举办的权力晚宴汇聚科技界巨头，但一位行业巨擘明显缺席 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "园举办的权力晚宴汇聚科技",
+      "keywords": [
+        "one",
+        "notably",
+        "www",
+        "Lago",
+        "特朗普",
+        "titan",
+        "foxnews",
+        "names",
+        "com",
+        "News",
+        "absent",
+        "Trump",
+        "draws",
+        "dinner",
+        "Fox",
+        "biggest",
+        "but",
+        "办的权力晚宴汇聚科技",
+        "power",
+        "tech",
+        "Mar"
+      ],
+      "start_hint": "2026-12-15T01:34:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "174. 特朗普在海湖庄园举办的权力晚宴汇聚科技界巨头，但一位行业巨擘明显缺席 - Fox News",
+        "happened_at": "2026-12-15T01:34:03+08:00",
+        "reported_at": "2026-12-15T01:34:03+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__503c62080c1b821ddab75d9ee88d0a5eea0b5b26/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e08e53459143"
+  }
+}

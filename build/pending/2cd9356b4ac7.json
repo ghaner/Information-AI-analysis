@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "2cd9356b4ac7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__1b6b0b2b8ddf81a50135ad15d091fbf859f53cf4",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__1b6b0b2b8ddf81a50135ad15d091fbf859f53cf4/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-15/spies-across-europe-see-russia-wanting-chaos-without-wider-war",
+    "title": "8. 欧洲各地间谍认为，俄罗斯想要的是混乱，而非更大范围的战争 - Bloomberg.com",
+    "body": "Spies Across Europe See Russia Wanting Chaos Without Wider War ( www.bloomberg.com ) 12-15 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T15:15:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 16114573864697257898
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 欧洲各地间谍认为，俄罗斯想要的是混乱，而非更大范围的战争 - Bloomberg.com",
+      "when": "2026-12-15T15:15:00+08:00",
+      "where": [
+        "欧洲",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 欧洲各地间谍认为，俄罗斯想要的是混乱，而非更大范围的战争 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-15/spies-across-europe-see-russia-wanting-chaos-without-wider-war"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 欧洲各地间谍认为，",
+      "keywords": [
+        "Bloomberg",
+        "com",
+        "War",
+        "Without",
+        "Wanting",
+        "Spies",
+        "Europe",
+        "See",
+        "Across",
+        "Wider",
+        "www",
+        "俄罗斯",
+        "bloomberg",
+        "Russia",
+        "Chaos",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-15T15:15:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 欧洲各地间谍认为，俄罗斯想要的是混乱，而非更大范围的战争 - Bloomberg.com",
+        "happened_at": "2026-12-15T15:15:00+08:00",
+        "reported_at": "2026-12-15T15:15:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__1b6b0b2b8ddf81a50135ad15d091fbf859f53cf4/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2cd9356b4ac7"
+  }
+}

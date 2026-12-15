@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "12c60b2325d7",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E9%9D%A2%E5%AF%B9%E8%B4%A8%E8%AF%A2%E4%B8%80%E9%97%AE%E4%B8%89%E4%B8%8D%E7%9F%A5",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E9%9D%A2%E5%AF%B9%E8%B4%A8%E8%AF%A2%E4%B8%80%E9%97%AE%E4%B8%89%E4%B8%8D%E7%9F%A5",
+    "original_link": "",
+    "title": "日本防卫省面对质询一问三不知",
+    "body": "12月14日，日本民间团体在东京就修订“安保三文件”向防卫省质询。面对预算泄露等问题，防卫省以未准备资料为由未作明确回应。",
+    "image": "http://t14.baidu.com/it/u=3546466069,895708554&fm=225&app=113&f=JPEG?w=800&h=450&s=B2B35B8748D057D0183045FC0300F010",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "2946752",
+    "simhash": 11837734339635472313
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本防卫省面对质询一问三不知",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本防卫省面对质询一问三不知",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E9%9D%A2%E5%AF%B9%E8%B4%A8%E8%AF%A2%E4%B8%80%E9%97%AE%E4%B8%89%E4%B8%8D%E7%9F%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本防卫省面对质询一问三",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本防卫省面对质询一问三不知",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E9%9D%A2%E5%AF%B9%E8%B4%A8%E8%AF%A2%E4%B8%80%E9%97%AE%E4%B8%89%E4%B8%8D%E7%9F%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "12c60b2325d7"
+  }
+}

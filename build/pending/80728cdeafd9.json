@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "80728cdeafd9",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%80%E7%A5%9E%E7%A7%98%E7%9A%84%E9%AB%98%E9%93%81%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%80%E7%A5%9E%E7%A7%98%E7%9A%84%E9%AB%98%E9%93%81%E2%80%9D",
+    "original_link": "",
+    "title": "“中国最神秘的高铁”",
+    "body": "12月12日，有市民在杭州西站偶遇一列罕见的黄色高铁引发热议。专业人士透露，该车是高铁线路检测车，俗称“黄医生”，数量稀少。它由国铁集团直接管理，配备高科技检测设备，虽天天发车但从不载客，主要负责在夜间空当检测线路以保障运行安全。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/868ac6babb70bf715a80ea3844af0011",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "6375783",
+    "simhash": 10104422830297628165
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "它由国铁集团",
+        "配备高科技"
+      ],
+      "what": "“中国最神秘的高铁”",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "中国最神秘的高铁",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%80%E7%A5%9E%E7%A7%98%E7%9A%84%E9%AB%98%E9%93%81%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“中国最神秘的高铁”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%80%E7%A5%9E%E7%A7%98%E7%9A%84%E9%AB%98%E9%93%81%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "它由国铁集团",
+      "keywords": [
+        "它由国铁集团",
+        "配备高科技",
+        "中国"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“中国最神秘的高铁”",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%80%E7%A5%9E%E7%A7%98%E7%9A%84%E9%AB%98%E9%93%81%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "80728cdeafd9"
+  }
+}

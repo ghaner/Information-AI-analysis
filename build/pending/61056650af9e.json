@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "61056650af9e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%89%AF%E5%B8%82%E9%95%BF%E5%8D%A2%E5%B1%B1%E7%8E%87%E5%9B%A2%E6%8A%B5%E5%8F%B0",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%89%AF%E5%B8%82%E9%95%BF%E5%8D%A2%E5%B1%B1%E7%8E%87%E5%9B%A2%E6%8A%B5%E5%8F%B0",
+    "original_link": "",
+    "title": "上海市副市长卢山率团抵台",
+    "body": "12月15日下午，上海市副市长卢山率团飞抵台北松山机场，台北市副市长林奕华接机并陪同参访，对其表示热烈欢迎。此前，2026上海台北城市论坛定于12月16日在台北举行。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6980b35da1b778b5d9fd346c8be1ec40",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "6088944",
+    "simhash": 16835110303934007602
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "上海市副市长卢山率团抵台",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "上海市副市长卢山率团抵台 12月15日下午，上海市副市长卢山率团飞抵台北松山机场，台北市副市长林奕华接机并陪同参访，对其表示热烈欢迎"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "上海市副市长卢山率团抵台",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%89%AF%E5%B8%82%E9%95%BF%E5%8D%A2%E5%B1%B1%E7%8E%87%E5%9B%A2%E6%8A%B5%E5%8F%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上海市副市长卢山率团抵台",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "上海市副市长卢山率团抵台",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%89%AF%E5%B8%82%E9%95%BF%E5%8D%A2%E5%B1%B1%E7%8E%87%E5%9B%A2%E6%8A%B5%E5%8F%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "61056650af9e"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "9798c2f86f23",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__35c0035b002769f5a7d6ef32bfdc0a30a4598afe",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__35c0035b002769f5a7d6ef32bfdc0a30a4598afe/",
+    "original_link": "https://www.forbes.com/sites/annatong/2026/12/14/mercor-surge-ai-face-congressional-scrutiny-over-training-data-sales-to-china/",
+    "title": "111. Mercor、Surge AI 因向中国出售训练数据面临国会审查 - Forbes",
+    "body": "Mercor, Surge AI Face Congressional Scrutiny Over Training Data Sales To China ( www.forbes.com ) 12-15 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T05:36:16+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 4726537154877064978
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "111. Mercor、Surge AI 因向中国出售训练数据面临国会审查 - Forbes",
+      "when": "2026-12-15T05:36:16+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "111. Mercor、Surge AI 因向中国出售训练数据面临国会审查 - Forbes Mercor, Surge AI Face Congressional Scrutiny Over Training Data Sales To China ( www.forbes.com ) 12-15 #Forbes"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "111. Mercor、Surge AI 因向中国出售训练数据面临国会审查 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/annatong/2026/12/14/mercor-surge-ai-face-congressional-scrutiny-over-training-data-sales-to-china/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "111. Mercor、",
+      "keywords": [
+        "Scrutiny",
+        "forbes",
+        "Face",
+        "Congressional",
+        "Data",
+        "com",
+        "China",
+        "Sales",
+        "Surge",
+        "Training",
+        "Mercor",
+        "Forbes",
+        "www",
+        "Over",
+        "中国"
+      ],
+      "start_hint": "2026-12-15T05:36:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "111. Mercor、Surge AI 因向中国出售训练数据面临国会审查 - Forbes",
+        "happened_at": "2026-12-15T05:36:16+08:00",
+        "reported_at": "2026-12-15T05:36:16+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__35c0035b002769f5a7d6ef32bfdc0a30a4598afe/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9798c2f86f23"
+  }
+}

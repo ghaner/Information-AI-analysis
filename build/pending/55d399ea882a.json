@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "55d399ea882a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__d8576fe44ca9036844bb7cf0ee054d69b7998fe7",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__d8576fe44ca9036844bb7cf0ee054d69b7998fe7/",
+    "original_link": "https://www.yahoo.com/news/world/articles/former-israeli-ministers-stand-against-160015978.html",
+    "title": "112. 以色列前部长反对新政府。他们称艾森科特正在破坏对伊朗战争。 - Yahoo",
+    "body": "Former Israeli Ministers Stand Against the New Government. They Claim Eisenkot is Undermining the Iran War. ( www.yahoo.com ) 12-15 #Yahoo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T00:00:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 8623392368161363251
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "以色列前部长反对新政府"
+      ],
+      "what": "112. 以色列前部长反对新政府。他们称艾森科特正在破坏对伊朗战争。 - Yahoo",
+      "when": "2026-12-15T00:00:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "112. 以色列前部长反对新政府。他们称艾森科特正在破坏对伊朗战争。 - Yahoo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.yahoo.com/news/world/articles/former-israeli-ministers-stand-against-160015978.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列前部长反对新政府",
+      "keywords": [
+        "War",
+        "Israeli",
+        "Eisenkot",
+        "www",
+        "Former",
+        "Iran",
+        "Stand",
+        "the",
+        "yahoo",
+        "以色列",
+        "Claim",
+        "Ministers",
+        "Government",
+        "Undermining",
+        "com",
+        "They",
+        "New",
+        "Against",
+        "Yahoo",
+        "伊朗",
+        "色列前部长反对新政府"
+      ],
+      "start_hint": "2026-12-15T00:00:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "112. 以色列前部长反对新政府。他们称艾森科特正在破坏对伊朗战争。 - Yahoo",
+        "happened_at": "2026-12-15T00:00:15+08:00",
+        "reported_at": "2026-12-15T00:00:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__d8576fe44ca9036844bb7cf0ee054d69b7998fe7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "55d399ea882a"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "978a72692e42",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2217357891b7e428a5c08a87891a63b2cb3ff32d",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2217357891b7e428a5c08a87891a63b2cb3ff32d/",
+    "original_link": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1",
+    "title": "66. 日本高市早苗力推争议性食品减税 - Financial Times",
+    "body": "Japan’s Sanae Takaichi pushes through controversial food tax cut ( www.ft.com ) 12-14 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T16:59:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 14120041837057941182
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "66. 日本高市早苗力推争议性食品减税 - Financial Times",
+      "when": "2026-12-14T16:59:00+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "66. 日本高市早苗力推争议性食品减税 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "66. 日本高市早苗力推",
+      "keywords": [
+        "Times",
+        "food",
+        "Takaichi",
+        "tax",
+        "cut",
+        "com",
+        "through",
+        "日本",
+        "Financial",
+        "controversial",
+        "Sanae",
+        "www",
+        "pushes",
+        "Japan"
+      ],
+      "start_hint": "2026-12-14T16:59:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "66. 日本高市早苗力推争议性食品减税 - Financial Times",
+        "happened_at": "2026-12-14T16:59:00+08:00",
+        "reported_at": "2026-12-14T16:59:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2217357891b7e428a5c08a87891a63b2cb3ff32d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "978a72692e42"
+  }
+}

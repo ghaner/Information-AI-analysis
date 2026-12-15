@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "726cd3b9b521",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%8E%A8%E5%87%BA%E2%80%9C%E5%85%A8%E6%B0%91AI%E2%80%9D%E5%85%8D%E8%B4%B9%E6%9C%8D%E5%8A%A1",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%8E%A8%E5%87%BA%E2%80%9C%E5%85%A8%E6%B0%91AI%E2%80%9D%E5%85%8D%E8%B4%B9%E6%9C%8D%E5%8A%A1",
+    "original_link": "",
+    "title": "韩国推出“全民AI”免费服务",
+    "body": "当地时间12月15日，韩国政企联合推出全民AI免费服务。该服务基于本土自研模型，为国民提供智能助手，性能达海外付费AI的90%，助力韩国迈向AI强国。",
+    "image": "http://t8.baidu.com/it/u=2387969144,1962126924&fm=3035&app=3035&f=JPEG?w=600&h=338&s=F04BB044AE263E151DC7A4110300A0D8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "458940",
+    "simhash": 6022814326262400400
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "韩国推出“全民AI”免费服务",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩国推出“全民AI”免费服务",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%8E%A8%E5%87%BA%E2%80%9C%E5%85%A8%E6%B0%91AI%E2%80%9D%E5%85%8D%E8%B4%B9%E6%9C%8D%E5%8A%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩国推出“全民AI”免费",
+      "keywords": [
+        "韩国"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩国推出“全民AI”免费服务",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%8E%A8%E5%87%BA%E2%80%9C%E5%85%A8%E6%B0%91AI%E2%80%9D%E5%85%8D%E8%B4%B9%E6%9C%8D%E5%8A%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "726cd3b9b521"
+  }
+}

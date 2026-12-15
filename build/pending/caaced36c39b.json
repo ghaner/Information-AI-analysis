@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "caaced36c39b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__12cdf2e1cf89c9c189f3b856a1a3505613d88692",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__12cdf2e1cf89c9c189f3b856a1a3505613d88692/",
+    "original_link": "https://www.nbcnews.com/news/us-news/trump-urges-respect-putin-g20-powerful-earthquake-kills-60-rural-china-rcna614290",
+    "title": "93. 特朗普在G20峰会上敦促尊重普京，强震致中国农村地区60多人遇难：晨间速览 - NBC News",
+    "body": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown ( www.nbcnews.com ) 12-14 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T20:07:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 5307631443071204586
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "93. 特朗普在G20峰会上敦促尊重普京，强震致中国农村地区60多人遇难：晨间速览 - NBC News",
+      "when": "2026-12-14T20:07:59+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "93. 特朗普在G20峰会上敦促尊重普京，强震致中国农村地区60多人遇难：晨间速览 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/news/us-news/trump-urges-respect-putin-g20-powerful-earthquake-kills-60-rural-china-rcna614290"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "93. 特朗普在G20峰",
+      "keywords": [
+        "and",
+        "rural",
+        "Morning",
+        "G20",
+        "powerful",
+        "than",
+        "www",
+        "普京",
+        "kills",
+        "nbcnews",
+        "特朗普",
+        "NBC",
+        "for",
+        "com",
+        "News",
+        "Putin",
+        "Trump",
+        "Rundown",
+        "earthquake",
+        "urges",
+        "more",
+        "China",
+        "respect",
+        "中国"
+      ],
+      "start_hint": "2026-12-14T20:07:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "93. 特朗普在G20峰会上敦促尊重普京，强震致中国农村地区60多人遇难：晨间速览 - NBC News",
+        "happened_at": "2026-12-14T20:07:59+08:00",
+        "reported_at": "2026-12-14T20:07:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_14__12cdf2e1cf89c9c189f3b856a1a3505613d88692/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "caaced36c39b"
+  }
+}

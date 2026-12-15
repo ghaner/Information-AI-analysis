@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "1684b0e534a3",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__3135be653455cde75e27bb41db22ec3c576da44b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__3135be653455cde75e27bb41db22ec3c576da44b/",
+    "original_link": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+    "title": "43. 英伟达首席执行官黄仁勋未出席特朗普主办的G20晚宴，亿万富豪云集 - The New York Times",
+    "body": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump ( www.nytimes.com ) 12-15 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T19:00:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 13530158255505134890
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "43. 英伟达首席执行官黄仁勋未出席特朗普主办的G20晚宴，亿万富豪云集 - The New York Times",
+      "when": "2026-12-15T19:00:29+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "43. 英伟达首席执行官黄仁勋未出席特朗普主办的G20晚宴，亿万富豪云集 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "43. 英伟达首席执行官",
+      "keywords": [
+        "G20",
+        "nytimes",
+        "www",
+        "York",
+        "Times",
+        "The",
+        "特朗普",
+        "Jensen",
+        "Hosted",
+        "英伟达",
+        "the",
+        "com",
+        "Trump",
+        "Dinner",
+        "New",
+        "Billionaires",
+        "Nvidia",
+        "Among",
+        "Huang",
+        "Wasn"
+      ],
+      "start_hint": "2026-12-15T19:00:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "43. 英伟达首席执行官黄仁勋未出席特朗普主办的G20晚宴，亿万富豪云集 - The New York Times",
+        "happened_at": "2026-12-15T19:00:29+08:00",
+        "reported_at": "2026-12-15T19:00:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__3135be653455cde75e27bb41db22ec3c576da44b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1684b0e534a3"
+  }
+}

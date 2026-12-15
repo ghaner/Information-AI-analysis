@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "d3a06d11a757",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__93aca5dee583a838588f5df9595396ea1d880cef",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__93aca5dee583a838588f5df9595396ea1d880cef/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html",
+    "title": "9. Oracle业绩和营收超预期后股价大涨 - Yahoo Finance",
+    "body": "Oracle stock jumps after beat on earnings and revenue ( finance.yahoo.com ) 00:08 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T00:08:42+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 16531384575794244646
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "9. Oracle业绩和营收超预期后股价大涨 - Yahoo Finance",
+      "when": "2026-12-16T00:08:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "9. Oracle业绩和营收超预期后股价大涨 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "9. Oracle业绩和",
+      "keywords": [
+        "Finance",
+        "and",
+        "earnings",
+        "finance",
+        "com",
+        "stock",
+        "beat",
+        "Yahoo",
+        "after",
+        "yahoo",
+        "revenue",
+        "Oracle",
+        "jumps"
+      ],
+      "start_hint": "2026-12-16T00:08:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. Oracle业绩和营收超预期后股价大涨 - Yahoo Finance",
+        "happened_at": "2026-12-16T00:08:42+08:00",
+        "reported_at": "2026-12-16T00:08:42+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__93aca5dee583a838588f5df9595396ea1d880cef/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d3a06d11a757"
+  }
+}

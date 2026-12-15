@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "ab4be643ca55",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__3e8591e0ed75618bac34ead3e1b6cad5f8417ef3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__3e8591e0ed75618bac34ead3e1b6cad5f8417ef3/",
+    "original_link": "https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a",
+    "title": "110. Stellantis将关闭九家工厂，以调整北美库存 - WSJ",
+    "body": "Stellantis to Idle Nine Plants to Realign North American Inventory ( www.wsj.com ) 12-15 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T05:46:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 15569456504603164779
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "110. Stellantis将关闭九家工厂，以调整北美库存 - WSJ",
+      "when": "2026-12-15T05:46:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "110. Stellantis将关闭九家工厂，以调整北美库存 - WSJ Stellantis to Idle Nine Plants to Realign North American Inventory ( www.wsj.com ) 12-15 #WSJ"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "110. Stellantis将关闭九家工厂，以调整北美库存 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "110. Stellan",
+      "keywords": [
+        "Plants",
+        "Idle",
+        "Realign",
+        "American",
+        "com",
+        "Nine",
+        "North",
+        "Inventory",
+        "Stellantis",
+        "WSJ",
+        "www",
+        "wsj"
+      ],
+      "start_hint": "2026-12-15T05:46:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "110. Stellantis将关闭九家工厂，以调整北美库存 - WSJ",
+        "happened_at": "2026-12-15T05:46:00+08:00",
+        "reported_at": "2026-12-15T05:46:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__3e8591e0ed75618bac34ead3e1b6cad5f8417ef3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ab4be643ca55"
+  }
+}

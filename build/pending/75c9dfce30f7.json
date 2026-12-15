@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "75c9dfce30f7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__252c9a0892faf08977351936979a1adfad749017",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__252c9a0892faf08977351936979a1adfad749017/",
+    "original_link": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+    "title": "25. 德国自纳粹时代以来首位极右翼州长将设立“遣返移民”办公室 - France 24",
+    "body": "Germany's first far-right premier since Nazi era to set up 'remigration' office ( www.france24.com ) 12-15 #France 24",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T20:26:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 7111498080001183958
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 德国自纳粹时代以来首位极右翼州长将设立“遣返移民”办公室 - France 24",
+      "when": "2026-12-15T20:26:31+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "25. 德国自纳粹时代以来首位极右翼州长将设立“遣返移民”办公室 - France 24 Germany's first far-right premier since Nazi era to set up 'remigration' office ( www.france24.com ) 12-15 #France 24"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 德国自纳粹时代以来首位极右翼州长将设立“遣返移民”办公室 - France 24",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 德国自纳粹时代以",
+      "keywords": [
+        "since",
+        "Germany",
+        "era",
+        "office",
+        "france24",
+        "com",
+        "premier",
+        "right",
+        "first",
+        "remigration",
+        "far",
+        "Nazi",
+        "德国",
+        "France",
+        "www",
+        "set"
+      ],
+      "start_hint": "2026-12-15T20:26:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 德国自纳粹时代以来首位极右翼州长将设立“遣返移民”办公室 - France 24",
+        "happened_at": "2026-12-15T20:26:31+08:00",
+        "reported_at": "2026-12-15T20:26:31+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__252c9a0892faf08977351936979a1adfad749017/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "75c9dfce30f7"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "5daaea753df7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__721fe4281a3377eceb12354f05c61d12a01ae7d8",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__721fe4281a3377eceb12354f05c61d12a01ae7d8/",
+    "original_link": "https://www.politico.eu/article/afd-ulrich-siegmund-saxony-anhalt-migrants-germany/",
+    "title": "14. 极右翼州长计划将移民驱逐出德国该州 - POLITICO.eu",
+    "body": "Far-right premier plans to deport migrants out of German state ( www.politico.eu ) 00:22 #POLITICO.eu",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T00:22:11+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 10988798042284884692
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 极右翼州长计划将移民驱逐出德国该州 - POLITICO.eu",
+      "when": "2026-12-16T00:22:11+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "14. 极右翼州长计划将移民驱逐出德国该州 - POLITICO.eu Far-right premier plans to deport migrants out of German state ( www.politico.eu ) 00:22 #POLITICO.eu"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 极右翼州长计划将移民驱逐出德国该州 - POLITICO.eu",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.eu/article/afd-ulrich-siegmund-saxony-anhalt-migrants-germany/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 极右翼州长计划将",
+      "keywords": [
+        "plans",
+        "state",
+        "premier",
+        "Far",
+        "right",
+        "deport",
+        "migrants",
+        "German",
+        "POLITICO",
+        "out",
+        "德国",
+        "politico",
+        "www"
+      ],
+      "start_hint": "2026-12-16T00:22:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 极右翼州长计划将移民驱逐出德国该州 - POLITICO.eu",
+        "happened_at": "2026-12-16T00:22:11+08:00",
+        "reported_at": "2026-12-16T00:22:11+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__721fe4281a3377eceb12354f05c61d12a01ae7d8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5daaea753df7"
+  }
+}

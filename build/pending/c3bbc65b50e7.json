@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "c3bbc65b50e7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__4fea7eb806abaacf109778f8ded4c620d7c3dc9e",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__4fea7eb806abaacf109778f8ded4c620d7c3dc9e/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+    "title": "24. 印度煤矿爆炸后，各救援队争分夺秒营救至少50名被困矿工 - The Guardian",
+    "body": "Teams race to rescue at least 50 trapped miners after India coalmine blast ( www.theguardian.com ) 12-15 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T21:22:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 4711434326803644270
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "24. 印度煤矿爆炸后，各救援队争分夺秒营救至少50名被困矿工 - The Guardian",
+      "when": "2026-12-15T21:22:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 印度煤矿爆炸后，各救援队争分夺秒营救至少50名被困矿工 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "24. 印度煤矿爆炸后，",
+      "keywords": [
+        "The",
+        "Teams",
+        "Guardian",
+        "race",
+        "India",
+        "trapped",
+        "theguardian",
+        "least",
+        "com",
+        "印度",
+        "after",
+        "rescue",
+        "www",
+        "coalmine",
+        "miners",
+        "blast"
+      ],
+      "start_hint": "2026-12-15T21:22:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 印度煤矿爆炸后，各救援队争分夺秒营救至少50名被困矿工 - The Guardian",
+        "happened_at": "2026-12-15T21:22:00+08:00",
+        "reported_at": "2026-12-15T21:22:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__4fea7eb806abaacf109778f8ded4c620d7c3dc9e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3bbc65b50e7"
+  }
+}

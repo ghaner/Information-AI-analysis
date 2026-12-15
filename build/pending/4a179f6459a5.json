@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "4a179f6459a5",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A4%AE%E8%A1%8C%E5%85%B3%E9%94%AE%E5%95%86%E4%B8%9A%E6%99%AF%E6%B0%94%E6%8C%87%E6%95%B0%E4%B8%8A%E5%8D%87",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A4%AE%E8%A1%8C%E5%85%B3%E9%94%AE%E5%95%86%E4%B8%9A%E6%99%AF%E6%B0%94%E6%8C%87%E6%95%B0%E4%B8%8A%E5%8D%87",
+    "original_link": "",
+    "title": "日本央行关键商业景气指数上升",
+    "body": "12月14日日本央行短观调查显示，大型制造业景气指数升至+27创35年新高，连续七季改善，叠加非制造业指数升至+36，巩固了央行本周加息预期。",
+    "image": "http://t15.baidu.com/it/u=1875522223,1225369829&fm=225&app=113&f=JPEG?w=1080&h=1920&s=C5743FC20966BCCC185C5433030010D0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:08+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:08+08:00",
+    "hot_score": "764027",
+    "simhash": 5791664420648898592
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本央行关键商业景气指数上升",
+      "when": "2026-12-16T03:43:08+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本央行关键商业景气指数上升",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A4%AE%E8%A1%8C%E5%85%B3%E9%94%AE%E5%95%86%E4%B8%9A%E6%99%AF%E6%B0%94%E6%8C%87%E6%95%B0%E4%B8%8A%E5%8D%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本央行关键商业景气指数",
+      "keywords": [
+        "日本",
+        "央行"
+      ],
+      "start_hint": "2026-12-16T03:43:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本央行关键商业景气指数上升",
+        "happened_at": "2026-12-16T03:43:08+08:00",
+        "reported_at": "2026-12-16T03:43:08+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%A4%AE%E8%A1%8C%E5%85%B3%E9%94%AE%E5%95%86%E4%B8%9A%E6%99%AF%E6%B0%94%E6%8C%87%E6%95%B0%E4%B8%8A%E5%8D%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4a179f6459a5"
+  }
+}

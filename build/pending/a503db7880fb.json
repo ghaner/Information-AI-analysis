@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "a503db7880fb",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__ea755cd62e73c4a0c685306cfe2b1ccf40e0fd7a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__ea755cd62e73c4a0c685306cfe2b1ccf40e0fd7a/",
+    "original_link": "https://www.businessinsider.com/warren-buffett-will-employee-payments-2026-12",
+    "title": "29. 沃伦·巴菲特的遗嘱将向伯克希尔·哈撒韦总部每位员工留下10万美元 - Business Insider",
+    "body": "Warren Buffett's will leaves 100,000 to each Berkshire Hathaway HQ employee ( www.businessinsider.com ) 12-15 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T06:53:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 1375575707084539822
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "29. 沃伦·巴菲特的遗嘱将向伯克希尔·哈撒韦总部每位员工留下10万美元 - Business Insider",
+      "when": "2026-12-15T06:53:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "29. 沃伦·巴菲特的遗嘱将向伯克希尔·哈撒韦总部每位员工留下10万美元 - Business Insider Warren Buffett's will leaves 100,000 to each Berkshire Hathaway HQ employee ( www.businessinsider.com ) 12-15 #Business Insider"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "29. 沃伦·巴菲特的遗嘱将向伯克希尔·哈撒韦总部每位员工留下10万美元 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/warren-buffett-will-employee-payments-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "29. 沃伦·巴菲特的遗",
+      "keywords": [
+        "employee",
+        "com",
+        "Insider",
+        "businessinsider",
+        "Berkshire",
+        "leaves",
+        "each",
+        "Hathaway",
+        "www",
+        "Business",
+        "Buffett",
+        "Warren",
+        "巴菲特",
+        "will"
+      ],
+      "start_hint": "2026-12-15T06:53:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "29. 沃伦·巴菲特的遗嘱将向伯克希尔·哈撒韦总部每位员工留下10万美元 - Business Insider",
+        "happened_at": "2026-12-15T06:53:00+08:00",
+        "reported_at": "2026-12-15T06:53:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__ea755cd62e73c4a0c685306cfe2b1ccf40e0fd7a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a503db7880fb"
+  }
+}

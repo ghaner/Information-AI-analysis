@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "5aabe1d22edb",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8E%E5%8D%B0%E5%BA%A6%E8%A3%94%E9%AB%98%E7%AE%A1%E5%A5%B3%E4%BC%B4%E7%8E%B0%E8%BA%ABG20%E6%99%9A%E5%AE%B4",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8E%E5%8D%B0%E5%BA%A6%E8%A3%94%E9%AB%98%E7%AE%A1%E5%A5%B3%E4%BC%B4%E7%8E%B0%E8%BA%ABG20%E6%99%9A%E5%AE%B4",
+    "original_link": "",
+    "title": "马斯克与印度裔高管女伴现身G20晚宴",
+    "body": "当地时间12月14日晚，马斯克带印度裔伴侣、四孩母亲齐利斯高调亮相美国佛州海湖庄园G20晚宴，引发复合猜测。此前10月2日，马斯克无预警结束两人5年恋情，齐利斯曾发文证实分手。两人共育有4个孩子。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e5344f0656f09b0aa7028f1365a866e3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "2164329",
+    "simhash": 12175609239904017969
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马斯克与印度裔高管女伴现身G20晚宴",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "美国",
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马斯克与印度裔高管女伴现身G20晚宴",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8E%E5%8D%B0%E5%BA%A6%E8%A3%94%E9%AB%98%E7%AE%A1%E5%A5%B3%E4%BC%B4%E7%8E%B0%E8%BA%ABG20%E6%99%9A%E5%AE%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马斯克与印度裔高管女伴现",
+      "keywords": [
+        "G20",
+        "印度",
+        "马斯克",
+        "美国"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马斯克与印度裔高管女伴现身G20晚宴",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8E%E5%8D%B0%E5%BA%A6%E8%A3%94%E9%AB%98%E7%AE%A1%E5%A5%B3%E4%BC%B4%E7%8E%B0%E8%BA%ABG20%E6%99%9A%E5%AE%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5aabe1d22edb"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "a9d5c1199dea",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E4%B8%8E%E4%B8%87%E6%96%AF%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E6%99%9A%E5%AE%B4%E7%9B%B8%E8%B0%88%E7%94%9A%E6%AC%A2",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E4%B8%8E%E4%B8%87%E6%96%AF%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E6%99%9A%E5%AE%B4%E7%9B%B8%E8%B0%88%E7%94%9A%E6%AC%A2",
+    "original_link": "",
+    "title": "俄外长与万斯鲁比奥在晚宴相谈甚欢",
+    "body": "当地时间12月14日晚，俄罗斯外长拉夫罗夫作为普京代表赴美参加G20峰会，在海湖庄园出席晚宴，并与美国副总统万斯、国务卿鲁比奥、特斯拉CEO马斯克及美特使威特科夫等交谈。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/86dc067705315e8162094a52f6421dce",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "1371096",
+    "simhash": 12847750505554317720
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄外长与万斯鲁比奥在晚宴相谈甚欢",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄外长与万斯鲁比奥在晚宴相谈甚欢",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E4%B8%8E%E4%B8%87%E6%96%AF%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E6%99%9A%E5%AE%B4%E7%9B%B8%E8%B0%88%E7%94%9A%E6%AC%A2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄外长与万斯鲁比奥在晚宴",
+      "keywords": [
+        "G20",
+        "特斯拉",
+        "普京",
+        "俄罗斯",
+        "CEO",
+        "马斯克",
+        "美国"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄外长与万斯鲁比奥在晚宴相谈甚欢",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E4%B8%8E%E4%B8%87%E6%96%AF%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E6%99%9A%E5%AE%B4%E7%9B%B8%E8%B0%88%E7%94%9A%E6%AC%A2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a9d5c1199dea"
+  }
+}

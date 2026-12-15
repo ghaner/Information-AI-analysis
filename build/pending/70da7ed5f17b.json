@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "70da7ed5f17b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__5a909ef1515d832cffbf84d6d1955103b60cfdff",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__5a909ef1515d832cffbf84d6d1955103b60cfdff/",
+    "original_link": "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45",
+    "title": "21. 致命地震重创中国西北部村庄，数千人面临严寒 - AP News",
+    "body": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China ( apnews.com ) 12-15 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T20:18:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 4654501851159463589
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 致命地震重创中国西北部村庄，数千人面临严寒 - AP News",
+      "when": "2026-12-15T20:18:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 致命地震重创中国西北部村庄，数千人面临严寒 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 致命地震重创中国",
+      "keywords": [
+        "Thousands",
+        "deadly",
+        "com",
+        "devastates",
+        "News",
+        "freezing",
+        "temperatures",
+        "northwest",
+        "China",
+        "villages",
+        "after",
+        "face",
+        "apnews",
+        "earthquake",
+        "中国"
+      ],
+      "start_hint": "2026-12-15T20:18:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 致命地震重创中国西北部村庄，数千人面临严寒 - AP News",
+        "happened_at": "2026-12-15T20:18:00+08:00",
+        "reported_at": "2026-12-15T20:18:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__5a909ef1515d832cffbf84d6d1955103b60cfdff/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "70da7ed5f17b"
+  }
+}

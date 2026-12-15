@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d03da9ddd67b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__ff18b0c036bf8e7549fa557682498da409d05631",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__ff18b0c036bf8e7549fa557682498da409d05631/",
+    "original_link": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+    "title": "177. Trump Media股东批准与核聚变公司的合并 - The New York Times",
+    "body": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company ( www.nytimes.com ) 12-15 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-15T01:35:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 17834262940369450760
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "股东批准与核聚变公司"
+      ],
+      "what": "177. Trump Media股东批准与核聚变公司的合并 - The New York Times",
+      "when": "2026-12-15T01:35:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "177. Trump Media股东批准与核聚变公司的合并 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "股东批准与核聚变公司",
+      "keywords": [
+        "Times",
+        "New",
+        "The",
+        "股东批准与核聚变公司",
+        "Media",
+        "com",
+        "nytimes",
+        "With",
+        "Approve",
+        "Trump",
+        "Company",
+        "Fusion",
+        "www",
+        "Shareholders",
+        "Nuclear",
+        "Merger",
+        "York"
+      ],
+      "start_hint": "2026-12-15T01:35:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "177. Trump Media股东批准与核聚变公司的合并 - The New York Times",
+        "happened_at": "2026-12-15T01:35:33+08:00",
+        "reported_at": "2026-12-15T01:35:33+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_14__ff18b0c036bf8e7549fa557682498da409d05631/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d03da9ddd67b"
+  }
+}

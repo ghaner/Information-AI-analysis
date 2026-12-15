@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "267d887ddc14",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E6%94%B6%E8%B4%B9+%E7%AD%89%E4%BA%8E%E4%B8%80%E8%BE%86%E8%BD%A6%E5%8D%96%E4%B8%A4%E9%81%8D%E5%90%97",
+    "link": "https://www.baidu.com/s?wd=%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E6%94%B6%E8%B4%B9+%E7%AD%89%E4%BA%8E%E4%B8%80%E8%BE%86%E8%BD%A6%E5%8D%96%E4%B8%A4%E9%81%8D%E5%90%97",
+    "original_link": "",
+    "title": "车企智驾收费 等于一辆车卖两遍吗",
+    "body": "近期，话题“多家车企智驾要收费了”引发热议。过去智能辅助驾驶是“购车标配”，如今它逐渐演化出了买断、订阅、权益随车打包等多种收费模式。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3c7aedcbda6b9d87672cd137dd74a4c2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "4082312",
+    "simhash": 5966019222732192150
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "车企智驾收费 等于一辆车卖两遍吗",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "多家车企智驾要收费了",
+        "source": "https://www.baidu.com/s?wd=%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E6%94%B6%E8%B4%B9+%E7%AD%89%E4%BA%8E%E4%B8%80%E8%BE%86%E8%BD%A6%E5%8D%96%E4%B8%A4%E9%81%8D%E5%90%97"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "车企智驾收费 等于一辆车卖两遍吗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E6%94%B6%E8%B4%B9+%E7%AD%89%E4%BA%8E%E4%B8%80%E8%BE%86%E8%BD%A6%E5%8D%96%E4%B8%A4%E9%81%8D%E5%90%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "车企智驾收费 等于一辆车",
+      "keywords": [],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "车企智驾收费 等于一辆车卖两遍吗",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E6%94%B6%E8%B4%B9+%E7%AD%89%E4%BA%8E%E4%B8%80%E8%BE%86%E8%BD%A6%E5%8D%96%E4%B8%A4%E9%81%8D%E5%90%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "267d887ddc14"
+  }
+}

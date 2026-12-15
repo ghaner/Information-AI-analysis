@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "389bec95f32c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%97%85%E9%9F%A9%E5%8F%8C%E8%83%9E%E8%83%8E%E5%A4%A7%E7%86%8A%E7%8C%AB%E5%90%AF%E7%A8%8B%E5%9B%9E%E5%9B%BD",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%97%85%E9%9F%A9%E5%8F%8C%E8%83%9E%E8%83%8E%E5%A4%A7%E7%86%8A%E7%8C%AB%E5%90%AF%E7%A8%8B%E5%9B%9E%E5%9B%BD",
+    "original_link": "",
+    "title": "中方回应旅韩双胞胎大熊猫启程回国",
+    "body": "12月15日，外交部发言人郭嘉昆回应韩国双胞胎大熊猫“睿宝”和“辉宝”启程回国一事，表示幼崽按时回国是中韩依据合作协议作出的正常安排。当日，韩国爱宝乐园为双胞胎大熊猫举行欢送仪式，众多民众到场祈福。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/86cec277cafa2b25d6dadbcf98568e30",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T03:43:09+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T03:43:09+08:00",
+    "hot_score": "2326956",
+    "simhash": 16613279400839950668
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方回应旅韩双胞胎大熊猫启程回国",
+      "when": "2026-12-16T03:43:09+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中方回应旅韩双胞胎大熊猫启程回国 12月15日，外交部发言人郭嘉昆回应韩国双胞胎大熊猫“睿宝”和“辉宝”启程回国一事，表示幼崽按时回国是中韩依据合作协议作出的正常安排"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方回应旅韩双胞胎大熊猫启程回国",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%97%85%E9%9F%A9%E5%8F%8C%E8%83%9E%E8%83%8E%E5%A4%A7%E7%86%8A%E7%8C%AB%E5%90%AF%E7%A8%8B%E5%9B%9E%E5%9B%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方回应旅韩双胞胎大熊猫",
+      "keywords": [
+        "韩国"
+      ],
+      "start_hint": "2026-12-16T03:43:09+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方回应旅韩双胞胎大熊猫启程回国",
+        "happened_at": "2026-12-16T03:43:09+08:00",
+        "reported_at": "2026-12-16T03:43:09+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%97%85%E9%9F%A9%E5%8F%8C%E8%83%9E%E8%83%8E%E5%A4%A7%E7%86%8A%E7%8C%AB%E5%90%AF%E7%A8%8B%E5%9B%9E%E5%9B%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "389bec95f32c"
+  }
+}

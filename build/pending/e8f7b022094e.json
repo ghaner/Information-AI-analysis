@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "e8f7b022094e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__c1d271609030786fccbcd43fcec48131ebafe992",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__c1d271609030786fccbcd43fcec48131ebafe992/",
+    "original_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRG1Qdi1Hd1NUMzRZMHJnWWhjSEhfNTVUWm84TGt2b09yUzZjMThmZUxSZDNpUFotZUFPeG5zNEZnUGU0RXkwT1ZEMl9oNm00VEJpN2llLUtHZUxiQjRqM0xjWDBadm9Tblc0TUh0Z2RLbzNDSEY3dG1BS012N1dOTDdPdWpyTkUyamVGUjZVOFAxWHlWM1FUcHVZTVZ5OTJMaEZQcFNBa1M5ZDl2U1ZrYy1GcnY1Nk0?oc=5",
+    "title": "81. 普京在G20演讲中将入侵乌克兰辩称为“自决” - The Moscow Times",
+    "body": "Putin Defends Ukraine Invasion as ‘Self-Determination’ in G20 Speech ( news.google.com ) 12-14 #The Moscow Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-14T16:56:55+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T03:43:07+08:00",
+    "hot_score": "",
+    "simhash": 3511844148339737778
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "81. 普京在G20演讲中将入侵乌克兰辩称为“自决” - The Moscow Times",
+      "when": "2026-12-14T16:56:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "81. 普京在G20演讲中将入侵乌克兰辩称为“自决” - The Moscow Times Putin Defends Ukraine Invasion as ‘Self-Determination’ in G20 Speech ( news.google.com ) 12-14 #The Moscow Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "81. 普京在G20演讲中将入侵乌克兰辩称为“自决” - The Moscow Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRG1Qdi1Hd1NUMzRZMHJnWWhjSEhfNTVUWm84TGt2b09yUzZjMThmZUxSZDNpUFotZUFPeG5zNEZnUGU0RXkwT1ZEMl9oNm00VEJpN2llLUtHZUxiQjRqM0xjWDBadm9Tblc0TUh0Z2RLbzNDSEY3dG1BS012N1dOTDdPdWpyTkUyamVGUjZVOFAxWHlWM1FUcHVZTVZ5OTJMaEZQcFNBa1M5ZDl2U1ZrYy1GcnY1Nk0?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "81. 普京在G20演讲",
+      "keywords": [
+        "Times",
+        "The",
+        "G20",
+        "乌克兰",
+        "com",
+        "Defends",
+        "news",
+        "Determination",
+        "Self",
+        "Moscow",
+        "Putin",
+        "Invasion",
+        "google",
+        "Ukraine",
+        "普京",
+        "Speech"
+      ],
+      "start_hint": "2026-12-14T16:56:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "81. 普京在G20演讲中将入侵乌克兰辩称为“自决” - The Moscow Times",
+        "happened_at": "2026-12-14T16:56:55+08:00",
+        "reported_at": "2026-12-14T16:56:55+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__c1d271609030786fccbcd43fcec48131ebafe992/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e8f7b022094e"
+  }
+}
