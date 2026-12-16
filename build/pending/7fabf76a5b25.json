@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7fabf76a5b25",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82",
+    "link": "https://www.baidu.com/s?wd=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82",
+    "original_link": "",
+    "title": "圆明园内出现罕见“冰蝴蝶”景观",
+    "body": "近日，圆明园内出现罕见的“冰蝴蝶”自然景观，一簇簇薄如蝉翼的白色冰晶附着在枯枝之上，仿佛一群蝴蝶悄然栖落枝头。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1496567ab0d14aaa1fa85bc2acf133b6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "5524688",
+    "simhash": 1158727279564743299
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "圆明园内出现罕见“冰蝴蝶”景观",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "圆明园内出现罕见“冰蝴蝶”景观",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "圆明园内出现罕见“冰蝴蝶",
+      "keywords": [],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "圆明园内出现罕见“冰蝴蝶”景观",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7fabf76a5b25"
+  }
+}

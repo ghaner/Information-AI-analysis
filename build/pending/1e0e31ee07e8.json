@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1e0e31ee07e8",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E7%A1%AE%E8%AE%A4%E5%B0%86%E6%8C%89%E6%97%B6%E5%8D%B8%E4%BB%BB",
+    "link": "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E7%A1%AE%E8%AE%A4%E5%B0%86%E6%8C%89%E6%97%B6%E5%8D%B8%E4%BB%BB",
+    "original_link": "",
+    "title": "古特雷斯确认将按时卸任",
+    "body": "当地时间12月14日，联合国秘书长古特雷斯发表告别演说，确认12月31日卸任。因下任秘书长遴选陷入僵局，联合国面临80余年来首次无人接班局面。",
+    "image": "http://t14.baidu.com/it/u=2040421671,3459285129&fm=225&app=113&f=JPEG?w=381&h=508&s=381244DBCAF6C0DE182261B20300501B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "901009",
+    "simhash": 6263861061535684058
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "古特雷斯确认将按时卸任",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因下任秘书长遴选陷入僵局，联合国面临80余年来首次无人接班局面"
+      ],
+      "how": [
+        "古特雷斯确认将按时卸任 当地时间12月14日，联合国秘书长古特雷斯发表告别演说，确认12月31日卸任"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "古特雷斯确认将按时卸任",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E7%A1%AE%E8%AE%A4%E5%B0%86%E6%8C%89%E6%97%B6%E5%8D%B8%E4%BB%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "古特雷斯确认将按时卸任",
+      "keywords": [
+        "联合国"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "古特雷斯确认将按时卸任",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E7%A1%AE%E8%AE%A4%E5%B0%86%E6%8C%89%E6%97%B6%E5%8D%B8%E4%BB%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1e0e31ee07e8"
+  }
+}

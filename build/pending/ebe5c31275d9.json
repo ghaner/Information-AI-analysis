@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ebe5c31275d9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%B7%B2%E6%8A%A4%E9%80%81%E8%B6%854500%E8%89%98%E5%95%86%E8%88%B9%E9%80%9A%E8%BF%87%E6%B5%B7%E5%B3%A1",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%B7%B2%E6%8A%A4%E9%80%81%E8%B6%854500%E8%89%98%E5%95%86%E8%88%B9%E9%80%9A%E8%BF%87%E6%B5%B7%E5%B3%A1",
+    "original_link": "",
+    "title": "美称已护送超4500艘商船通过海峡",
+    "body": "当地时间12月14日，美中央司令部称近几个月有超4500艘商船在美军保护下通过霍尔木兹海峡。同期伊朗宣称油轮触雷，并下令打击靠近的美舰。",
+    "image": "http://t8.baidu.com/it/u=780762807,163097434&fm=217&app=125&f=JPEG?w=799&h=450&s=54249755D2383E2F7217C8C1030070AB",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "448112",
+    "simhash": 1603590541884909715
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美称已护送超4500艘商船通过海峡",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美称已护送超4500艘商船通过海峡 当地时间12月14日，美中央司令部称近几个月有超4500艘商船在美军保护下通过霍尔木兹海峡"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美称已护送超4500艘商船通过海峡",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%B7%B2%E6%8A%A4%E9%80%81%E8%B6%854500%E8%89%98%E5%95%86%E8%88%B9%E9%80%9A%E8%BF%87%E6%B5%B7%E5%B3%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美称已护送超4500艘商",
+      "keywords": [
+        "伊朗"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美称已护送超4500艘商船通过海峡",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%B7%B2%E6%8A%A4%E9%80%81%E8%B6%854500%E8%89%98%E5%95%86%E8%88%B9%E9%80%9A%E8%BF%87%E6%B5%B7%E5%B3%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ebe5c31275d9"
+  }
+}

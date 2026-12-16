@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "cd064115f511",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=OpenAI%E6%96%B0%E5%93%81%E8%AE%A9%E7%BD%97%E6%8A%80%E8%82%A1%E4%BB%B7%E4%B8%8B%E8%B7%8C",
+    "link": "https://www.baidu.com/s?wd=OpenAI%E6%96%B0%E5%93%81%E8%AE%A9%E7%BD%97%E6%8A%80%E8%82%A1%E4%BB%B7%E4%B8%8B%E8%B7%8C",
+    "original_link": "",
+    "title": "OpenAI新品让罗技股价下跌",
+    "body": "12月15日，OpenAI推出交互产品Skydive，支持语音让AI代操电脑。受此影响，罗技股价下跌3.75%，市场担忧AI将减少实体设备需求。",
+    "image": "http://t14.baidu.com/it/u=2753632912,382098079&fm=225&app=113&f=JPEG?w=1080&h=1920&s=4340DB0A96FA0FAD49A52D8B0300F082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "2633697",
+    "simhash": 3554338274779306147
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "OpenAI新品让罗技股价下跌",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "受此影响，罗技股价下跌3.75%，市场担忧AI将减少实体设备需求"
+      ],
+      "how": [
+        "受此影响，罗技股价下跌3.75%，市场担忧AI将减少实体设备需求"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "OpenAI新品让罗技股价下跌",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=OpenAI%E6%96%B0%E5%93%81%E8%AE%A9%E7%BD%97%E6%8A%80%E8%82%A1%E4%BB%B7%E4%B8%8B%E8%B7%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "OpenAI新品让罗技股",
+      "keywords": [
+        "OpenAI",
+        "Skydive"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "OpenAI新品让罗技股价下跌",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=OpenAI%E6%96%B0%E5%93%81%E8%AE%A9%E7%BD%97%E6%8A%80%E8%82%A1%E4%BB%B7%E4%B8%8B%E8%B7%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cd064115f511"
+  }
+}

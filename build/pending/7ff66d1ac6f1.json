@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "7ff66d1ac6f1",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF",
+    "link": "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF",
+    "original_link": "",
+    "title": "经济全球化仍是时代大势",
+    "body": "近期，德国波恩大学学者发文指出，尽管单边主义抬头、地缘博弈加剧致经济全球化遇阻，但这并非全球化终结。分析称，个别国家将相互依存武器化为主因，但优化资源配置的内在动力仍在呼唤全球化。部分国家贫富差距扩大系内部分配机制失灵，不应归咎于全球化。作者呼吁G20发挥协调作用，欧中相向而行实现互利共赢。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "7618009",
+    "simhash": 2516879158411499008
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "德国波恩大学"
+      ],
+      "what": "经济全球化仍是时代大势",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "分析称，个别国家将相互依存武器化为主因，但优化资源配置的内在动力仍在呼唤全球化"
+      ],
+      "how": [
+        "分析称，个别国家将相互依存武器化为主因，但优化资源配置的内在动力仍在呼唤全球化"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "经济全球化仍是时代大势",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "德国波恩大学",
+      "keywords": [
+        "德国波恩大学",
+        "G20",
+        "德国"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "经济全球化仍是时代大势",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7ff66d1ac6f1"
+  }
+}

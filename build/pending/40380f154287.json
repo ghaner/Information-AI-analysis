@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "40380f154287",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95",
+    "link": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95",
+    "original_link": "",
+    "title": "习近平主席为全球增长提供重要指引",
+    "body": "连日来，在G20迈阿密峰会会场，习近平主席用“向上”“向优”阐述中方谋划共同增长的一贯立场。“向上平衡”，破除单边主义、保护主义的症结。“向优发展”，瞄准新兴技术加速突破的机遇。中国将不断以自身发展为世界提供更多投资机遇、市场机遇、合作机遇。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/aa93e68cda4e4e17a49248ee8dc698d0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "7904217",
+    "simhash": 12120280017046467808
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "习近平主席为全球增长提供重要指引",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中国将不断以自身发展为世界提供更多投资机遇、市场机遇、合作机遇"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "习近平主席为全球增长提供重要指引",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "习近平主席为全球增长提供",
+      "keywords": [
+        "G20",
+        "中国"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "习近平主席为全球增长提供重要指引",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "40380f154287"
+  }
+}

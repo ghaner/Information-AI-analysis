@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "3eeaefccd912",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__53bd64df2f5644717aa84218938eac8aa6a2816d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__53bd64df2f5644717aa84218938eac8aa6a2816d/",
+    "original_link": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+    "title": "31. FDA批准了一项可在健康人群中筛查癌症的血液检测。以下是你需要了解的信息。 - CBS News",
+    "body": "FDA approves blood test that can look for cancer in healthy people. Here's what to know. ( www.cbsnews.com ) 10:01 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T10:01:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 11602056287132796887
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "31. FDA批准了一项可在健康人群中筛查癌症的血液检测。以下是你需要了解的信息。 - CBS News",
+      "when": "2026-12-16T10:01:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. FDA批准了一项可在健康人群中筛查癌症的血液检测。以下是你需要了解的信息。 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "31. FDA批准了一项",
+      "keywords": [
+        "that",
+        "cancer",
+        "can",
+        "people",
+        "blood",
+        "healthy",
+        "CBS",
+        "News",
+        "FDA",
+        "test",
+        "for",
+        "com",
+        "Here",
+        "approves",
+        "what",
+        "www",
+        "know",
+        "cbsnews",
+        "look"
+      ],
+      "start_hint": "2026-12-16T10:01:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. FDA批准了一项可在健康人群中筛查癌症的血液检测。以下是你需要了解的信息。 - CBS News",
+        "happened_at": "2026-12-16T10:01:02+08:00",
+        "reported_at": "2026-12-16T10:01:02+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__53bd64df2f5644717aa84218938eac8aa6a2816d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3eeaefccd912"
+  }
+}

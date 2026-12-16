@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "fa13484c1545",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E6%98%8E%E7%A1%AE%E5%AD%A6%E7%94%9F%E5%86%9B%E8%AE%AD%E6%97%B6%E9%95%BF",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E6%98%8E%E7%A1%AE%E5%AD%A6%E7%94%9F%E5%86%9B%E8%AE%AD%E6%97%B6%E9%95%BF",
+    "original_link": "",
+    "title": "国家明确学生军训时长",
+    "body": "近日，中共中央宣传部、中央军委国防动员部联合印发《新时代全民国防教育大纲》。大纲明确，高中阶段学生军事训练时间为14天，普通高等教育阶段为21天，教学时间不少于36学时。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c79361ca0ec94083cc6764fe64f251a0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "6088079",
+    "simhash": 10888766881052326550
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "国家明确学生军训时长",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国家明确学生军训时长",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E6%98%8E%E7%A1%AE%E5%AD%A6%E7%94%9F%E5%86%9B%E8%AE%AD%E6%97%B6%E9%95%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国家明确学生军训时长",
+      "keywords": [],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国家明确学生军训时长",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E6%98%8E%E7%A1%AE%E5%AD%A6%E7%94%9F%E5%86%9B%E8%AE%AD%E6%97%B6%E9%95%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa13484c1545"
+  }
+}

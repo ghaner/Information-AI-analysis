@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "652bf4bd5de6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD12.5%E4%B8%87%E7%BE%8E%E5%85%83%E5%A2%9E%E6%8C%81%E8%82%A1%E4%BB%BD",
+    "link": "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD12.5%E4%B8%87%E7%BE%8E%E5%85%83%E5%A2%9E%E6%8C%81%E8%82%A1%E4%BB%BD",
+    "original_link": "",
+    "title": "贾跃亭12.5万美元增持股份",
+    "body": "12月16日，法拉第未来宣布贾跃亭增持12.5万美元普通股。此前公司已签约美国投行，面向全球公开出售整车业务及资产。",
+    "image": "http://t15.baidu.com/it/u=677623351,2904269894&fm=225&app=113&f=JPEG?w=381&h=678&s=F225B144EC5084DC846034840300D08A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "1217847",
+    "simhash": 5993882774586163522
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "此前公司"
+      ],
+      "what": "贾跃亭12.5万美元增持股份",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "贾跃亭12.5万美元增持股份 12月16日，法拉第未来宣布贾跃亭增持12.5万美元普通股"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "贾跃亭12.5万美元增持股份",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD12.5%E4%B8%87%E7%BE%8E%E5%85%83%E5%A2%9E%E6%8C%81%E8%82%A1%E4%BB%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "此前公司",
+      "keywords": [
+        "此前公司",
+        "美国"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "贾跃亭12.5万美元增持股份",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD12.5%E4%B8%87%E7%BE%8E%E5%85%83%E5%A2%9E%E6%8C%81%E8%82%A1%E4%BB%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "652bf4bd5de6"
+  }
+}

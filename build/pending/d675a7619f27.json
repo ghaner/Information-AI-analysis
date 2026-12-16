@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "d675a7619f27",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__4056ae85f073600e3094be0f204d8a6049372e0d",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__4056ae85f073600e3094be0f204d8a6049372e0d/",
+    "original_link": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15",
+    "title": "49. 特朗普总统签署印度协议后谈及他与世界各国领导人的关系 - Fox News",
+    "body": "President Trump discussed his relationship with world leaders after signing India deal ( www.foxnews.com ) 01:23 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T01:23:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 9002985424833892161
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "49. 特朗普总统签署印度协议后谈及他与世界各国领导人的关系 - Fox News",
+      "when": "2026-12-16T01:23:46+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "49. 特朗普总统签署印度协议后谈及他与世界各国领导人的关系 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "49. 特朗普总统签署印",
+      "keywords": [
+        "discussed",
+        "relationship",
+        "India",
+        "after",
+        "his",
+        "world",
+        "foxnews",
+        "leaders",
+        "特朗普",
+        "News",
+        "deal",
+        "with",
+        "signing",
+        "com",
+        "President",
+        "www",
+        "Fox",
+        "Trump",
+        "印度"
+      ],
+      "start_hint": "2026-12-16T01:23:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "49. 特朗普总统签署印度协议后谈及他与世界各国领导人的关系 - Fox News",
+        "happened_at": "2026-12-16T01:23:46+08:00",
+        "reported_at": "2026-12-16T01:23:46+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__4056ae85f073600e3094be0f204d8a6049372e0d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d675a7619f27"
+  }
+}

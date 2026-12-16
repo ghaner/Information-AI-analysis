@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e42b31a83786",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8A%E6%AF%9B%E7%BE%8A%E7%BB%92%E2%80%9C%E6%89%8E%E4%BA%BA%E2%80%9D%E4%B8%8D%E6%98%AF%E8%B4%A8%E9%87%8F%E5%B7%AE",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8A%E6%AF%9B%E7%BE%8A%E7%BB%92%E2%80%9C%E6%89%8E%E4%BA%BA%E2%80%9D%E4%B8%8D%E6%98%AF%E8%B4%A8%E9%87%8F%E5%B7%AE",
+    "original_link": "",
+    "title": "羊毛羊绒“扎人”不是质量差",
+    "body": "近日，人民网科普发文解读羊毛羊绒衣物“扎人”原因。实际上，这多属物理刺激，由纤维粗细、加工工艺差异或仿冒品导致。文章提醒，绵羊不出羊绒，百元难买纯羊绒，消费者可通过看标签、测静电等技巧分辨优劣，避免消费误区。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/bd06f1356a27fd17e25c9f0929a1fc7e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "5026746",
+    "simhash": 14346500263433990080
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "羊毛羊绒“扎人”不是质量差",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "羊毛羊绒“扎人”不是质量差 近日，人民网科普发文解读羊毛羊绒衣物“扎人”原因"
+      ],
+      "how": [
+        "文章提醒，绵羊不出羊绒，百元难买纯羊绒，消费者可通过看标签、测静电等技巧分辨优劣，避免消费误区"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "羊毛羊绒“扎人”不是质量差",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8A%E6%AF%9B%E7%BE%8A%E7%BB%92%E2%80%9C%E6%89%8E%E4%BA%BA%E2%80%9D%E4%B8%8D%E6%98%AF%E8%B4%A8%E9%87%8F%E5%B7%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "羊毛羊绒“扎人”不是质量",
+      "keywords": [],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "羊毛羊绒“扎人”不是质量差",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8A%E6%AF%9B%E7%BE%8A%E7%BB%92%E2%80%9C%E6%89%8E%E4%BA%BA%E2%80%9D%E4%B8%8D%E6%98%AF%E8%B4%A8%E9%87%8F%E5%B7%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e42b31a83786"
+  }
+}

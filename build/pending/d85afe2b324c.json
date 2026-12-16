@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "d85afe2b324c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__c0f88e03b9d35ee5874530f3d92f811074f82c06",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__c0f88e03b9d35ee5874530f3d92f811074f82c06/",
+    "original_link": "https://abcnews.com/GMA/Food/chipotle-remove-nonstick-grill-surfaces-after-customer-feedback/story?id=138937861",
+    "title": "49. Chipotle 为何将在顾客反馈后移除不粘烤架表面 - ABC News - 突发新闻、最新新闻和视频",
+    "body": "Here's why Chipotle will remove nonstick grill surfaces after customer feedback - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 02:06",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T02:06:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 13572112717696691647
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "49. Chipotle 为何将在顾客反馈后移除不粘烤架表面 - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2026-12-16T02:06:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "49. Chipotle 为何将在顾客反馈后移除不粘烤架表面 - ABC News - 突发新闻、最新新闻和视频 Here's why Chipotle will remove nonstick grill surfaces after customer feedback - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 02:06"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "49. Chipotle 为何将在顾客反馈后移除不粘烤架表面 - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/GMA/Food/chipotle-remove-nonstick-grill-surfaces-after-customer-feedback/story?id=138937861"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "49. Chipotle",
+      "keywords": [
+        "why",
+        "ABC",
+        "nonstick",
+        "Videos",
+        "Breaking",
+        "feedback",
+        "after",
+        "customer",
+        "abcnews",
+        "News",
+        "com",
+        "Here",
+        "Latest",
+        "remove",
+        "Chipotle",
+        "grill",
+        "surfaces",
+        "will",
+        "and"
+      ],
+      "start_hint": "2026-12-16T02:06:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "49. Chipotle 为何将在顾客反馈后移除不粘烤架表面 - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2026-12-16T02:06:32+08:00",
+        "reported_at": "2026-12-16T02:06:32+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_15__c0f88e03b9d35ee5874530f3d92f811074f82c06/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d85afe2b324c"
+  }
+}

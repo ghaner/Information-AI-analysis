@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "18b31fc95041",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__ae606a3d2d259b7e2da6e7234c4f6ade02b56ddd",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__ae606a3d2d259b7e2da6e7234c4f6ade02b56ddd/",
+    "original_link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+    "title": "4. 道指和纳斯达克已抹去2026年以来的涨幅。这些市场仍处于领先地位 - CNBC",
+    "body": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead ( www.cnbc.com ) 18:12 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T18:12:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 14970551627229155120
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 道指和纳斯达克已抹去2026年以来的涨幅。这些市场仍处于领先地位 - CNBC",
+      "when": "2026-12-16T18:12:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 道指和纳斯达克已抹去2026年以来的涨幅。这些市场仍处于领先地位 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 道指和纳斯达克已抹",
+      "keywords": [
+        "Nasdaq",
+        "These",
+        "still",
+        "ahead",
+        "The",
+        "have",
+        "Dow",
+        "markets",
+        "cnbc",
+        "their",
+        "com",
+        "gains",
+        "CNBC",
+        "and",
+        "erased",
+        "are",
+        "www"
+      ],
+      "start_hint": "2026-12-16T18:12:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 道指和纳斯达克已抹去2026年以来的涨幅。这些市场仍处于领先地位 - CNBC",
+        "happened_at": "2026-12-16T18:12:03+08:00",
+        "reported_at": "2026-12-16T18:12:03+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__ae606a3d2d259b7e2da6e7234c4f6ade02b56ddd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "18b31fc95041"
+  }
+}

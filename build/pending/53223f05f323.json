@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "53223f05f323",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__30a1ed52a7b52e6a9c9f7ffe1af1d5725dbba23a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__30a1ed52a7b52e6a9c9f7ffe1af1d5725dbba23a/",
+    "original_link": "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/",
+    "title": "9. 参议院民主党人提出对 AI 数据中心征税的法案 - The Hill",
+    "body": "Senate Democrats unveil bill to tax AI data centers ( thehill.com ) 06:00 #The Hill",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T06:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 17571170697125544812
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "9. 参议院民主党人提出对 AI 数据中心征税的法案 - The Hill",
+      "when": "2026-12-16T06:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "9. 参议院民主党人提出对 AI 数据中心征税的法案 - The Hill",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "9. 参议院民主党人提出",
+      "keywords": [
+        "tax",
+        "The",
+        "data",
+        "bill",
+        "com",
+        "Hill",
+        "unveil",
+        "Senate",
+        "centers",
+        "Democrats",
+        "thehill"
+      ],
+      "start_hint": "2026-12-16T06:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. 参议院民主党人提出对 AI 数据中心征税的法案 - The Hill",
+        "happened_at": "2026-12-16T06:00:00+08:00",
+        "reported_at": "2026-12-16T06:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__30a1ed52a7b52e6a9c9f7ffe1af1d5725dbba23a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "53223f05f323"
+  }
+}

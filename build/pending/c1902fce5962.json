@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "c1902fce5962",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%AF%AF%E5%B0%861200%E5%85%83%E4%BB%98%E6%88%9012000%E5%85%83%E8%A2%AB%E5%BA%97%E4%B8%BB%E6%8B%89%E9%BB%91",
+    "link": "https://www.baidu.com/s?wd=%E8%AF%AF%E5%B0%861200%E5%85%83%E4%BB%98%E6%88%9012000%E5%85%83%E8%A2%AB%E5%BA%97%E4%B8%BB%E6%8B%89%E9%BB%91",
+    "original_link": "",
+    "title": "误将1200元付成12000元被店主拉黑",
+    "body": "近日，广西南宁李先生买冰柜误付12000元遭拉黑，李先生报警。截至12月15日，李先生仍未收到退款，已向法院起诉，法院告知需查到卖家身份证号后才受理此案。12月16日，律师表示，卖家行为或构成不当得利。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/27b8d4af9ad4ac0830b3dc3e7deaef1b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "6565420",
+    "simhash": 18310703638103165108
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "误将1200元付成12000元被店主拉黑",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "截至12月15日，李先生仍未收到退款，已向法院起诉，法院告知需查到卖家身份证号后才受理此案"
+      ],
+      "how": [
+        "误将1200元付成12000元被店主拉黑 近日，广西南宁李先生买冰柜误付12000元遭拉黑，李先生报警",
+        "12月16日，律师表示，卖家行为或构成不当得利"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "误将1200元付成12000元被店主拉黑",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%AF%AF%E5%B0%861200%E5%85%83%E4%BB%98%E6%88%9012000%E5%85%83%E8%A2%AB%E5%BA%97%E4%B8%BB%E6%8B%89%E9%BB%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "误将1200元付成120",
+      "keywords": [],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "误将1200元付成12000元被店主拉黑",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%AF%AF%E5%B0%861200%E5%85%83%E4%BB%98%E6%88%9012000%E5%85%83%E8%A2%AB%E5%BA%97%E4%B8%BB%E6%8B%89%E9%BB%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c1902fce5962"
+  }
+}

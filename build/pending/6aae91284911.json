@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "6aae91284911",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%81%AB%E5%B1%B1%E5%BC%95%E6%93%8E%E6%80%BB%E8%A3%81%E5%9B%9E%E5%BA%94%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E7%AB%9E%E4%BA%89",
+    "link": "https://www.baidu.com/s?wd=%E7%81%AB%E5%B1%B1%E5%BC%95%E6%93%8E%E6%80%BB%E8%A3%81%E5%9B%9E%E5%BA%94%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E7%AB%9E%E4%BA%89",
+    "original_link": "",
+    "title": "火山引擎总裁回应视频模型竞争",
+    "body": "12月16日，火山引擎总裁谭待回应视频模型竞争，称行业不存在价格战，核心在于内容质量决定付费意愿，并强调视频模型版权保护已成发展核心问题。",
+    "image": "http://gips2.baidu.com/it/u=394210809,1049849995&fm=3041&app=3041&f=JPEG?w=800&h=438&s=14B54732C5B07982466810C60000D0B2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "1547884",
+    "simhash": 373964280199973963
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "火山引擎总裁回应视频模型竞争",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "火山引擎总裁回应视频模型竞争",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%81%AB%E5%B1%B1%E5%BC%95%E6%93%8E%E6%80%BB%E8%A3%81%E5%9B%9E%E5%BA%94%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E7%AB%9E%E4%BA%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "火山引擎总裁回应视频模型",
+      "keywords": [],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "火山引擎总裁回应视频模型竞争",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%81%AB%E5%B1%B1%E5%BC%95%E6%93%8E%E6%80%BB%E8%A3%81%E5%9B%9E%E5%BA%94%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E7%AB%9E%E4%BA%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6aae91284911"
+  }
+}

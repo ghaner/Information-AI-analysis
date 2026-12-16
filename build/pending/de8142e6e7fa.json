@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "de8142e6e7fa",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%9B%9E%E5%BA%9435%E4%BA%BF%E5%85%83%E9%A2%9D%E5%BA%A6%E7%90%86%E8%B4%A2%E6%96%B9%E6%A1%88",
+    "link": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%9B%9E%E5%BA%9435%E4%BA%BF%E5%85%83%E9%A2%9D%E5%BA%A6%E7%90%86%E8%B4%A2%E6%96%B9%E6%A1%88",
+    "original_link": "",
+    "title": "宇树科技回应35亿元额度理财方案",
+    "body": "15日晚，宇树科技披露拟用不超35亿元闲置募集资金理财引发争议。随后，公司证券部回应称，35亿元为最大额度，后续将根据募投项目进度调整。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/28d5ee14c477fcf497215590860c2614",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "4053227",
+    "simhash": 9782652950961277808
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "宇树科技",
+        "宇树科技"
+      ],
+      "what": "宇树科技回应35亿元额度理财方案",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "随后，公司证券部回应称，35亿元为最大额度，后续将根据募投项目进度调整"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "宇树科技回应35亿元额度理财方案",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%9B%9E%E5%BA%9435%E4%BA%BF%E5%85%83%E9%A2%9D%E5%BA%A6%E7%90%86%E8%B4%A2%E6%96%B9%E6%A1%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "宇树科技",
+      "keywords": [
+        "宇树科技"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "宇树科技回应35亿元额度理财方案",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%E5%9B%9E%E5%BA%9435%E4%BA%BF%E5%85%83%E9%A2%9D%E5%BA%A6%E7%90%86%E8%B4%A2%E6%96%B9%E6%A1%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "de8142e6e7fa"
+  }
+}

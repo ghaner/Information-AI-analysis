@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "e9d24cc08a76",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__03b581da4c4ac0fd7d248c7568573155b9581ae9",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__03b581da4c4ac0fd7d248c7568573155b9581ae9/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+    "title": "36. 卡拉斯称新政府“希望改变”，欧盟与以色列将重启关系 - Al Jazeera",
+    "body": "EU and Israel to reset ties as Kallas says new government ‘wants change’ ( www.aljazeera.com ) 00:16 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T00:16:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 15394214072449930166
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "卡拉斯称新政府"
+      ],
+      "what": "36. 卡拉斯称新政府“希望改变”，欧盟与以色列将重启关系 - Al Jazeera",
+      "when": "2026-12-16T00:16:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "36. 卡拉斯称新政府“希望改变”，欧盟与以色列将重启关系 - Al Jazeera EU and Israel to reset ties as Kallas says new government ‘wants change’ ( www.aljazeera.com ) 00:16 #Al Jazeera"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "36. 卡拉斯称新政府“希望改变”，欧盟与以色列将重启关系 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "卡拉斯称新政府",
+      "keywords": [
+        "wants",
+        "change",
+        "www",
+        "欧盟",
+        "says",
+        "reset",
+        "aljazeera",
+        "ties",
+        "government",
+        "new",
+        "Jazeera",
+        "com",
+        "Kallas",
+        "卡拉斯称新政府",
+        "Israel",
+        "and",
+        "以色列"
+      ],
+      "start_hint": "2026-12-16T00:16:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "36. 卡拉斯称新政府“希望改变”，欧盟与以色列将重启关系 - Al Jazeera",
+        "happened_at": "2026-12-16T00:16:45+08:00",
+        "reported_at": "2026-12-16T00:16:45+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__03b581da4c4ac0fd7d248c7568573155b9581ae9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e9d24cc08a76"
+  }
+}

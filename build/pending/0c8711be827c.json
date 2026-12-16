@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "0c8711be827c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%96%E5%AA%92%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%8B%9F%E6%8E%A8%E8%BF%9F%E6%9B%B4%E6%8D%A2%E2%80%9C%E5%AE%99%E6%96%AF%E7%9B%BE%E2%80%9D%E8%88%B0",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%96%E5%AA%92%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%8B%9F%E6%8E%A8%E8%BF%9F%E6%9B%B4%E6%8D%A2%E2%80%9C%E5%AE%99%E6%96%AF%E7%9B%BE%E2%80%9D%E8%88%B0",
+    "original_link": "",
+    "title": "外媒：日本拟推迟更换“宙斯盾”舰",
+    "body": "受预算压力影响，日本政府拟将4艘老旧“金刚”级“宙斯盾”驱逐舰的替换时间从2032年推迟至2037年前后。该计划尚未最终敲定，相关舰艇或需进行延寿处理。",
+    "image": "http://t9.baidu.com/it/u=255169040,2696563722&fm=3035&app=3035&f=JPEG?w=1200&h=531&s=B8964D951200054370B9C195030080C9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "1545313",
+    "simhash": 11613738450251243977
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "日本政府"
+      ],
+      "what": "外媒：日本拟推迟更换“宙斯盾”舰",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "外媒：日本拟推迟更换“宙斯盾”舰 受预算压力影响，日本政府拟将4艘老旧“金刚”级“宙斯盾”驱逐舰的替换时间从2032年推迟至2037年前后"
+      ],
+      "how": [
+        "外媒：日本拟推迟更换“宙斯盾”舰 受预算压力影响，日本政府拟将4艘老旧“金刚”级“宙斯盾”驱逐舰的替换时间从2032年推迟至2037年前后",
+        "该计划尚未最终敲定，相关舰艇或需进行延寿处理"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "外媒：日本拟推迟更换“宙斯盾”舰",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%96%E5%AA%92%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%8B%9F%E6%8E%A8%E8%BF%9F%E6%9B%B4%E6%8D%A2%E2%80%9C%E5%AE%99%E6%96%AF%E7%9B%BE%E2%80%9D%E8%88%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本政府",
+      "keywords": [
+        "日本",
+        "日本政府"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "外媒：日本拟推迟更换“宙斯盾”舰",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%96%E5%AA%92%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%8B%9F%E6%8E%A8%E8%BF%9F%E6%9B%B4%E6%8D%A2%E2%80%9C%E5%AE%99%E6%96%AF%E7%9B%BE%E2%80%9D%E8%88%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0c8711be827c"
+  }
+}

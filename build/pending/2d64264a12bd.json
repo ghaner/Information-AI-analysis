@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "2d64264a12bd",
+    "source_id": "buzzing_livescience",
+    "source_name": "Live Science 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/livescience/posts/2026/51/en_rss_2026_12_16__nZNRfCCXvNXje5kJoJoKsC",
+    "link": "https://i.buzzing.cc/livescience/posts/2026/51/en_rss_2026_12_16__nZNRfCCXvNXje5kJoJoKsC/",
+    "original_link": "https://www.livescience.com/animals/land-mammals/if-any-mammal-were-to-do-it-its-going-to-be-this-one-naked-mole-rats-can-breathe-through-their-skin-just-like-a-frog-study-finds",
+    "title": "3. “如果有哪种哺乳动物能做到，那一定是这种”：研究发现，裸鼹鼠可以像青蛙一样通过皮肤呼吸",
+    "body": "'If any mammal were to do it, it's going to be this one': Naked mole rats can breathe through their skin, just like a frog, study finds ( www.livescience.com ) 08:01",
+    "image": "https://cdn.mos.cms.futurecdn.net/sd8CVcXmXfgKww599E52bT-1920-80.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T08:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 15133632597630461441
+  },
+  "analysis": {
+    "background": "3. “如果有哪种哺乳动物能做到，那一定是这种”：研究发现，裸鼹鼠可以像青蛙一样通过皮肤呼吸 'If any mammal were to do it, it's going to be this one': Naked mole rats can breathe through their skin, just like a frog, study finds ( www.livescience",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "3. “如果有哪种哺乳动物能做到，那一定是这种”：研究发现，裸鼹鼠可以像青蛙一样通过皮肤呼吸",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-16T08:01:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "3. “如果有哪种哺乳动",
+      "keywords": [
+        "breathe",
+        "finds",
+        "one",
+        "can",
+        "were",
+        "rats",
+        "this",
+        "through"
+      ],
+      "start_hint": "2026-12-16T08:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. “如果有哪种哺乳动物能做到，那一定是这种”：研究发现，裸鼹鼠可以像青蛙一样通过皮肤呼吸",
+        "happened_at": "2026-12-16T08:01:00+08:00",
+        "reported_at": "2026-12-16T08:01:00+08:00",
+        "source": "https://i.buzzing.cc/livescience/posts/2026/51/en_rss_2026_12_16__nZNRfCCXvNXje5kJoJoKsC/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "2d64264a12bd"
+  }
+}

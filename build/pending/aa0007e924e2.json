@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "aa0007e924e2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__243cd9de1c1a06e7c5b4daf3a7a654b3da9f8bcc",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__243cd9de1c1a06e7c5b4daf3a7a654b3da9f8bcc/",
+    "original_link": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142",
+    "title": "12. 俄罗斯和乌克兰称，双方在交换行动第一阶段各自交换了500名战俘 - AP News",
+    "body": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap ( apnews.com ) 14:33 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T14:33:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 13275790021785420162
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12. 俄罗斯和乌克兰称，双方在交换行动第一阶段各自交换了500名战俘 - AP News",
+      "when": "2026-12-16T14:33:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. 俄罗斯和乌克兰称，双方在交换行动第一阶段各自交换了500名战俘 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12. 俄罗斯和乌克兰称",
+      "keywords": [
+        "exchanged",
+        "乌克兰",
+        "stage",
+        "they",
+        "first",
+        "from",
+        "prisoners",
+        "Russia",
+        "News",
+        "side",
+        "apnews",
+        "the",
+        "俄罗斯",
+        "say",
+        "com",
+        "each",
+        "Ukraine",
+        "swap",
+        "and"
+      ],
+      "start_hint": "2026-12-16T14:33:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. 俄罗斯和乌克兰称，双方在交换行动第一阶段各自交换了500名战俘 - AP News",
+        "happened_at": "2026-12-16T14:33:00+08:00",
+        "reported_at": "2026-12-16T14:33:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__243cd9de1c1a06e7c5b4daf3a7a654b3da9f8bcc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aa0007e924e2"
+  }
+}

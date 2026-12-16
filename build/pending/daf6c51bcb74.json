@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "daf6c51bcb74",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%82%85%E8%81%AA%EF%BC%9AAI%E5%BA%94%E6%9C%8D%E5%8A%A1%E4%BA%8E%E4%BA%BA%E7%B1%BB%E7%A6%8F%E7%A5%89",
+    "link": "https://www.baidu.com/s?wd=%E5%82%85%E8%81%AA%EF%BC%9AAI%E5%BA%94%E6%9C%8D%E5%8A%A1%E4%BA%8E%E4%BA%BA%E7%B1%BB%E7%A6%8F%E7%A5%89",
+    "original_link": "",
+    "title": "傅聪：AI应服务于人类福祉",
+    "body": "12月15日，中国常驻联合国代表傅聪在联大人工智能会议上强调，AI应始终服务人类福祉，并代表“全球治理之友小组”提出建议。",
+    "image": "http://gips0.baidu.com/it/u=734193663,3297195279&fm=3066&app=3066&f=JPEG?w=3200&h=1800",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "2809548",
+    "simhash": 16248415447228022577
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "傅聪：AI应服务于人类福祉",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "全球治理之友小组",
+        "source": "https://www.baidu.com/s?wd=%E5%82%85%E8%81%AA%EF%BC%9AAI%E5%BA%94%E6%9C%8D%E5%8A%A1%E4%BA%8E%E4%BA%BA%E7%B1%BB%E7%A6%8F%E7%A5%89"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "傅聪：AI应服务于人类福祉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%82%85%E8%81%AA%EF%BC%9AAI%E5%BA%94%E6%9C%8D%E5%8A%A1%E4%BA%8E%E4%BA%BA%E7%B1%BB%E7%A6%8F%E7%A5%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "傅聪：AI应服务于人类福",
+      "keywords": [
+        "联合国",
+        "中国"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "傅聪：AI应服务于人类福祉",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%82%85%E8%81%AA%EF%BC%9AAI%E5%BA%94%E6%9C%8D%E5%8A%A1%E4%BA%8E%E4%BA%BA%E7%B1%BB%E7%A6%8F%E7%A5%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "daf6c51bcb74"
+  }
+}

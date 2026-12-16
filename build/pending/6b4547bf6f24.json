@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "6b4547bf6f24",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__04ce1d15bb027c9160d6e4ee0af659aa73d2b2bf",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__04ce1d15bb027c9160d6e4ee0af659aa73d2b2bf/",
+    "original_link": "https://uk.news.yahoo.com/tv-hosts-stunned-supercut-trump-172027349.html",
+    "title": "7. 电视主持人被特朗普峰会受辱集锦震惊 - Yahoo News UK",
+    "body": "TV Hosts Stunned by Supercut of Trump’s Summit Humiliation ( uk.news.yahoo.com ) 01:20 #Yahoo News UK",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T01:20:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 13610818078728475710
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. 电视主持人被特朗普峰会受辱集锦震惊 - Yahoo News UK",
+      "when": "2026-12-16T01:20:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "7. 电视主持人被特朗普峰会受辱集锦震惊 - Yahoo News UK TV Hosts Stunned by Supercut of Trump’s Summit Humiliation ( uk.news.yahoo.com ) 01:20 #Yahoo News UK"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. 电视主持人被特朗普峰会受辱集锦震惊 - Yahoo News UK",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://uk.news.yahoo.com/tv-hosts-stunned-supercut-trump-172027349.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. 电视主持人被特朗普",
+      "keywords": [
+        "Humiliation",
+        "Stunned",
+        "news",
+        "yahoo",
+        "com",
+        "Yahoo",
+        "Hosts",
+        "特朗普",
+        "Supercut",
+        "News",
+        "Trump",
+        "Summit"
+      ],
+      "start_hint": "2026-12-16T01:20:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 电视主持人被特朗普峰会受辱集锦震惊 - Yahoo News UK",
+        "happened_at": "2026-12-16T01:20:27+08:00",
+        "reported_at": "2026-12-16T01:20:27+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__04ce1d15bb027c9160d6e4ee0af659aa73d2b2bf/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6b4547bf6f24"
+  }
+}

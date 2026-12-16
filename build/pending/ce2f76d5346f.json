@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ce2f76d5346f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A4%AB%E5%A6%87%E6%9E%81%E9%99%90%E6%92%A4%E7%A6%BB%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A4%AB%E5%A6%87%E6%9E%81%E9%99%90%E6%92%A4%E7%A6%BB%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB",
+    "original_link": "",
+    "title": "中国夫妇极限撤离马尔代夫",
+    "body": "近日，马尔代夫遭遇近150年来首个气旋风暴“卡尼”登陆，约5000人紧急撤离。中国游客田雪冶夫妇等人在经历惊险海上快艇转移后顺利抵达马累并回国。专家指出，此事件凸显全球气候变暖下海岛生态的脆弱性与旅游风险。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/99c70750448da4380af3b94e08da6d36",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "6661380",
+    "simhash": 1177738359098063360
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国夫妇极限撤离马尔代夫",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国夫妇极限撤离马尔代夫",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A4%AB%E5%A6%87%E6%9E%81%E9%99%90%E6%92%A4%E7%A6%BB%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国夫妇极限撤离马尔代夫",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国夫妇极限撤离马尔代夫",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A4%AB%E5%A6%87%E6%9E%81%E9%99%90%E6%92%A4%E7%A6%BB%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ce2f76d5346f"
+  }
+}

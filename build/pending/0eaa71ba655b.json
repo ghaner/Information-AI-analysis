@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0eaa71ba655b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7CEO%E7%A7%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E6%8E%A8%E5%87%BA%E7%BA%AF%E7%94%B5%E5%8A%A8911",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7CEO%E7%A7%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E6%8E%A8%E5%87%BA%E7%BA%AF%E7%94%B5%E5%8A%A8911",
+    "original_link": "",
+    "title": "保时捷CEO称永远不会推出纯电动911",
+    "body": "当地时间12月11日，保时捷CEO骆明楷重申911永不推纯电版。他指出911是品牌基石，跑车基因需靠燃油与混动技术延续，第九代车型将保留日常实用性。",
+    "image": "http://t14.baidu.com/it/u=3160643677,1277834944&fm=225&app=113&f=JPEG?w=658&h=370&s=5035077407184DCC0CF411DA030010BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "3117254",
+    "simhash": 17689313821571231799
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "保时捷CEO称永远不会推出纯电动911",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "他指出911是品牌基石，跑车基因需靠燃油与混动技术延续，第九代车型将保留日常实用性"
+      ],
+      "how": [
+        "他指出911是品牌基石，跑车基因需靠燃油与混动技术延续，第九代车型将保留日常实用性"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "保时捷CEO称永远不会推出纯电动911",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7CEO%E7%A7%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E6%8E%A8%E5%87%BA%E7%BA%AF%E7%94%B5%E5%8A%A8911"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "保时捷CEO称永远不会推",
+      "keywords": [
+        "CEO"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "保时捷CEO称永远不会推出纯电动911",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7CEO%E7%A7%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E6%8E%A8%E5%87%BA%E7%BA%AF%E7%94%B5%E5%8A%A8911"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0eaa71ba655b"
+  }
+}

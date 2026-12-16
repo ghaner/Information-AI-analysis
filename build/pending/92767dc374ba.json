@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "92767dc374ba",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__f97f6691f51d7a3a8a9e191ed568ba89ce568581",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__f97f6691f51d7a3a8a9e191ed568ba89ce568581/",
+    "original_link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447",
+    "title": "8. 备忘录显示，夜间飞机撞上卡车时，两名拉瓜迪亚机场空管员因提前离岗被解雇 - ABC News - 突发新闻、最新新闻和视频",
+    "body": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 11:20",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T11:20:51+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 14793155676946822334
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 备忘录显示，夜间飞机撞上卡车时，两名拉瓜迪亚机场空管员因提前离岗被解雇 - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2026-12-16T11:20:51+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "8. 备忘录显示，夜间飞机撞上卡车时，两名拉瓜迪亚机场空管员因提前离岗被解雇 - ABC News - 突发新闻、最新新闻和视频 2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 11:20"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 备忘录显示，夜间飞机撞上卡车时，两名拉瓜迪亚机场空管员因提前离岗被解雇 - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 备忘录显示，夜间飞",
+      "keywords": [
+        "jet",
+        "ABC",
+        "LaGuardia",
+        "early",
+        "leaving",
+        "Videos",
+        "night",
+        "Breaking",
+        "were",
+        "fired",
+        "memo",
+        "struck",
+        "abcnews",
+        "News",
+        "shows",
+        "for",
+        "com",
+        "Latest",
+        "controllers",
+        "truck",
+        "and"
+      ],
+      "start_hint": "2026-12-16T11:20:51+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 备忘录显示，夜间飞机撞上卡车时，两名拉瓜迪亚机场空管员因提前离岗被解雇 - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2026-12-16T11:20:51+08:00",
+        "reported_at": "2026-12-16T11:20:51+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__f97f6691f51d7a3a8a9e191ed568ba89ce568581/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "92767dc374ba"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "41b139f2105e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A7%E8%8C%83%E5%9B%B4%E8%A2%AD%E5%8D%97%E6%96%B9+%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%BC%BA",
+    "link": "https://www.baidu.com/s?wd=%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A7%E8%8C%83%E5%9B%B4%E8%A2%AD%E5%8D%97%E6%96%B9+%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%BC%BA",
+    "original_link": "",
+    "title": "雨雪冰冻大范围袭南方 为何这么强",
+    "body": "12月16日，气象专家解读近期大范围雨雪冰冻天气成因。专家指出，冷暖空气交汇叠加超强厄尔尼诺的“放大”作用，导致降雪强度大、持续时间长。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f9307afece4a0ba732ba5cbb0d36dc7f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "4268424",
+    "simhash": 11030961481379375785
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "雨雪冰冻大范围袭南方 为何这么强",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "雨雪冰冻大范围袭南方 为何这么强 12月16日，气象专家解读近期大范围雨雪冰冻天气成因"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "雨雪冰冻大范围袭南方 为何这么强",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A7%E8%8C%83%E5%9B%B4%E8%A2%AD%E5%8D%97%E6%96%B9+%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%BC%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "雨雪冰冻大范围袭南方 为",
+      "keywords": [],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "雨雪冰冻大范围袭南方 为何这么强",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A7%E8%8C%83%E5%9B%B4%E8%A2%AD%E5%8D%97%E6%96%B9+%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%BC%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "41b139f2105e"
+  }
+}

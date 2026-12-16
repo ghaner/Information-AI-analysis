@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "fa023e733d01",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%8A%95%E8%B5%84%E8%80%85%E5%9B%9E%E5%BF%86%E4%BC%AF%E5%85%8B%E5%B8%8C%E5%B0%94%E8%82%A1%E4%B8%9C%E4%BC%9A%E7%8E%B0%E5%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E6%8A%95%E8%B5%84%E8%80%85%E5%9B%9E%E5%BF%86%E4%BC%AF%E5%85%8B%E5%B8%8C%E5%B0%94%E8%82%A1%E4%B8%9C%E4%BC%9A%E7%8E%B0%E5%9C%BA",
+    "original_link": "",
+    "title": "投资者回忆伯克希尔股东会现场",
+    "body": "巴菲特逝世后，多位投资者回忆历年伯克希尔股东大会现场。数万投资者齐聚奥马哈，比尔·盖茨等名人如普通股东般参会，现场简朴且传递出价值投资的精神力量。",
+    "image": "http://t14.baidu.com/it/u=2739959893,1147023757&fm=225&app=113&f=JPEG?w=381&h=508&s=9233D8A6CC5426DC1554FCB503007089",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "1859166",
+    "simhash": 10956462134812246049
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "投资者回忆伯克希尔股东会现场",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "投资者回忆伯克希尔股东会现场",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%8A%95%E8%B5%84%E8%80%85%E5%9B%9E%E5%BF%86%E4%BC%AF%E5%85%8B%E5%B8%8C%E5%B0%94%E8%82%A1%E4%B8%9C%E4%BC%9A%E7%8E%B0%E5%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "投资者回忆伯克希尔股东会",
+      "keywords": [
+        "巴菲特"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "投资者回忆伯克希尔股东会现场",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%8A%95%E8%B5%84%E8%80%85%E5%9B%9E%E5%BF%86%E4%BC%AF%E5%85%8B%E5%B8%8C%E5%B0%94%E8%82%A1%E4%B8%9C%E4%BC%9A%E7%8E%B0%E5%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa023e733d01"
+  }
+}

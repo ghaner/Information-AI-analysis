@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "e52147cb4817",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=Inditex%E8%87%AA2017%E5%B9%B4%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%B8%82%E5%80%BC%E8%B6%85LVMH",
+    "link": "https://www.baidu.com/s?wd=Inditex%E8%87%AA2017%E5%B9%B4%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%B8%82%E5%80%BC%E8%B6%85LVMH",
+    "original_link": "",
+    "title": "Inditex自2017年以来首次市值超LVMH",
+    "body": "12月16日，Inditex市值达1801亿欧元超越LVMH，成欧洲市值最高时尚公司。其创始人奥尔特加财富达1350亿美元，反超阿尔诺成欧洲首富。",
+    "image": "http://t13.baidu.com/it/u=165232583,70160311&fm=225&app=113&f=JPEG?w=1080&h=1920&s=41449B0A9AFA0FAD49A5292B03003082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:50:43+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-16T19:50:43+08:00",
+    "hot_score": "2164995",
+    "simhash": 3532903102192814225
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "成欧洲市值最高时尚公司"
+      ],
+      "what": "Inditex自2017年以来首次市值超LVMH",
+      "when": "2026-12-16T19:50:43+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "Inditex自2017年以来首次市值超LVMH",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=Inditex%E8%87%AA2017%E5%B9%B4%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%B8%82%E5%80%BC%E8%B6%85LVMH"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "成欧洲市值最高时尚公司",
+      "keywords": [
+        "LVMH",
+        "欧洲市值最高时尚公司",
+        "Inditex",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-16T19:50:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "Inditex自2017年以来首次市值超LVMH",
+        "happened_at": "2026-12-16T19:50:43+08:00",
+        "reported_at": "2026-12-16T19:50:43+08:00",
+        "source": "https://www.baidu.com/s?wd=Inditex%E8%87%AA2017%E5%B9%B4%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%B8%82%E5%80%BC%E8%B6%85LVMH"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e52147cb4817"
+  }
+}

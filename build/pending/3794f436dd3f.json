@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "3794f436dd3f",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2cc9fd62d8129c2f2833ce860308c432a78eae56",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2cc9fd62d8129c2f2833ce860308c432a78eae56/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-15/putin-tells-aides-he-ll-take-all-of-ukraine-s-donbas-by-june",
+    "title": "48. 普京告知助手，他将在6月前拿下乌克兰整个顿巴斯地区 - Bloomberg.com",
+    "body": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June ( www.bloomberg.com ) 01:57 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T01:57:16+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 6662310032200358655
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "48. 普京告知助手，他将在6月前拿下乌克兰整个顿巴斯地区 - Bloomberg.com",
+      "when": "2026-12-16T01:57:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "48. 普京告知助手，他将在6月前拿下乌克兰整个顿巴斯地区 - Bloomberg.com Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June ( www.bloomberg.com ) 01:57 #Bloomberg.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "48. 普京告知助手，他将在6月前拿下乌克兰整个顿巴斯地区 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-15/putin-tells-aides-he-ll-take-all-of-ukraine-s-donbas-by-june"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "48. 普京告知助手，他",
+      "keywords": [
+        "Aides",
+        "Putin",
+        "乌克兰",
+        "普京",
+        "com",
+        "June",
+        "All",
+        "Bloomberg",
+        "Donbas",
+        "Tells",
+        "Ukraine",
+        "bloomberg",
+        "Take",
+        "www"
+      ],
+      "start_hint": "2026-12-16T01:57:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "48. 普京告知助手，他将在6月前拿下乌克兰整个顿巴斯地区 - Bloomberg.com",
+        "happened_at": "2026-12-16T01:57:16+08:00",
+        "reported_at": "2026-12-16T01:57:16+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_15__2cc9fd62d8129c2f2833ce860308c432a78eae56/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3794f436dd3f"
+  }
+}

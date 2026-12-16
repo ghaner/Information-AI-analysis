@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "29693a17eed3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__f7fabd91ab27534589808a7d4f41df3a28ea5555",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__f7fabd91ab27534589808a7d4f41df3a28ea5555/",
+    "original_link": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/",
+    "title": "13. 泽连斯基称，俄罗斯导弹袭击造成基辅7人死亡，莫斯科正在破坏和平努力 - Reuters",
+    "body": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts ( www.reuters.com ) 12:30 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T12:30:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-16T19:50:41+08:00",
+    "hot_score": "",
+    "simhash": 16290952108074796402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "13. 泽连斯基称，俄罗斯导弹袭击造成基辅7人死亡，莫斯科正在破坏和平努力 - Reuters",
+      "when": "2026-12-16T12:30:58+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 泽连斯基称，俄罗斯导弹袭击造成基辅7人死亡，莫斯科正在破坏和平努力 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "13. 泽连斯基称，俄罗",
+      "keywords": [
+        "missile",
+        "says",
+        "Russian",
+        "kills",
+        "Zelenskiy",
+        "Reuters",
+        "Kyiv",
+        "seven",
+        "peace",
+        "Moscow",
+        "俄罗斯",
+        "com",
+        "hurting",
+        "efforts",
+        "reuters",
+        "attack",
+        "www"
+      ],
+      "start_hint": "2026-12-16T12:30:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 泽连斯基称，俄罗斯导弹袭击造成基辅7人死亡，莫斯科正在破坏和平努力 - Reuters",
+        "happened_at": "2026-12-16T12:30:58+08:00",
+        "reported_at": "2026-12-16T12:30:58+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__f7fabd91ab27534589808a7d4f41df3a28ea5555/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "29693a17eed3"
+  }
+}
