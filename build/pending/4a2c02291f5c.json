@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "4a2c02291f5c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E9%87%8D%E5%BA%86%E7%81%AB%E9%94%85%E8%BE%A3%E7%A0%B4%E9%98%B2",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E9%87%8D%E5%BA%86%E7%81%AB%E9%94%85%E8%BE%A3%E7%A0%B4%E9%98%B2",
+    "original_link": "",
+    "title": "甲亢哥被重庆火锅辣破防",
+    "body": "12月16日，美国网红“甲亢哥”开启他的第二次中国行，抵达重庆。当日晚，甲亢哥被当地火锅辣破防，直接啃生冬瓜解辣。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cd4a83368311799881db90b02ce50a29",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "4096339",
+    "simhash": 11419371064340619709
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "甲亢哥被重庆火锅辣破防",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "甲亢哥被重庆火锅辣破防",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E9%87%8D%E5%BA%86%E7%81%AB%E9%94%85%E8%BE%A3%E7%A0%B4%E9%98%B2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "甲亢哥被重庆火锅辣破防",
+      "keywords": [
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "甲亢哥被重庆火锅辣破防",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E9%87%8D%E5%BA%86%E7%81%AB%E9%94%85%E8%BE%A3%E7%A0%B4%E9%98%B2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4a2c02291f5c"
+  }
+}

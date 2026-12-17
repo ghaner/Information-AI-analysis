@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "dafc2f17f26b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B9%99%E4%BA%8C%E9%86%87%E3%80%81%E7%94%B2%E9%86%87%E6%9C%9F%E8%B4%A7%E4%B8%BB%E5%8A%9B%E5%90%88%E7%BA%A6%E8%A7%A6%E5%8F%8A%E6%B6%A8%E5%81%9C",
+    "link": "https://www.baidu.com/s?wd=%E4%B9%99%E4%BA%8C%E9%86%87%E3%80%81%E7%94%B2%E9%86%87%E6%9C%9F%E8%B4%A7%E4%B8%BB%E5%8A%9B%E5%90%88%E7%BA%A6%E8%A7%A6%E5%8F%8A%E6%B6%A8%E5%81%9C",
+    "original_link": "",
+    "title": "乙二醇、甲醇期货主力合约触及涨停",
+    "body": "12月17日，国内能化期货集体大涨，乙二醇、甲醇、纯苯与PTA主力合约均触及涨停，其中乙二醇报5191元/吨，甲醇报3197元/吨。",
+    "image": "http://t14.baidu.com/it/u=2352194042,1163577021&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1770F742F4B6C4D005EB4C90300A0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "457112",
+    "simhash": 14677322755831909445
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "乙二醇、甲醇期货主力合约触及涨停",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "乙二醇、甲醇期货主力合约触及涨停",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B9%99%E4%BA%8C%E9%86%87%E3%80%81%E7%94%B2%E9%86%87%E6%9C%9F%E8%B4%A7%E4%B8%BB%E5%8A%9B%E5%90%88%E7%BA%A6%E8%A7%A6%E5%8F%8A%E6%B6%A8%E5%81%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "乙二醇、甲醇期货主力合约",
+      "keywords": [
+        "PTA"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "乙二醇、甲醇期货主力合约触及涨停",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B9%99%E4%BA%8C%E9%86%87%E3%80%81%E7%94%B2%E9%86%87%E6%9C%9F%E8%B4%A7%E4%B8%BB%E5%8A%9B%E5%90%88%E7%BA%A6%E8%A7%A6%E5%8F%8A%E6%B6%A8%E5%81%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dafc2f17f26b"
+  }
+}

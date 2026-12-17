@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e2910f4ba996",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__a23747910c9b3f8d41b1079f104d7867ab00afe3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__a23747910c9b3f8d41b1079f104d7867ab00afe3/",
+    "original_link": "https://www.thestreet.com/investing/stocks/bank-of-america-dramatically-cuts-micron-stock-target-2027",
+    "title": "4. 美国银行大幅调整美光科技2027年目标股价 - TheStreet",
+    "body": "Bank of America dramatically resets Micron stock target for 2027 ( www.thestreet.com ) 05:28 #TheStreet",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T05:28:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 17140782207842326238
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国银行大幅调整美光科技"
+      ],
+      "what": "4. 美国银行大幅调整美光科技2027年目标股价 - TheStreet",
+      "when": "2026-12-17T05:28:18+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 美国银行大幅调整美光科技2027年目标股价 - TheStreet",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.thestreet.com/investing/stocks/bank-of-america-dramatically-cuts-micron-stock-target-2027"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国银行大幅调整美光科技",
+      "keywords": [
+        "Micron",
+        "for",
+        "www",
+        "com",
+        "thestreet",
+        "TheStreet",
+        "target",
+        "dramatically",
+        "resets",
+        "stock",
+        "大幅调整美光科技",
+        "America",
+        "美国银行",
+        "Bank",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T05:28:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 美国银行大幅调整美光科技2027年目标股价 - TheStreet",
+        "happened_at": "2026-12-17T05:28:18+08:00",
+        "reported_at": "2026-12-17T05:28:18+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__a23747910c9b3f8d41b1079f104d7867ab00afe3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e2910f4ba996"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d552415548f6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%94%AF%E4%BB%98%E5%AE%9D+%E4%B8%8A%E7%BA%BF%E6%96%B0%E7%9F%AD%E5%89%A7%E5%85%A5%E5%8F%A3",
+    "link": "https://www.baidu.com/s?wd=%E6%94%AF%E4%BB%98%E5%AE%9D+%E4%B8%8A%E7%BA%BF%E6%96%B0%E7%9F%AD%E5%89%A7%E5%85%A5%E5%8F%A3",
+    "original_link": "",
+    "title": "支付宝 上线新短剧入口",
+    "body": "近日，支付宝App上线“乐布丁”短剧入口，主打免费看剧。该入口被置于首页常用功能栏，点击即可直达，无需跳转外部应用。用户可通过看剧积攒“布丁币”兑换各类权益。此前，支付宝也曾上线短剧相关功能。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/be7564186420ae990957fea7af6a65a3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "3420905",
+    "simhash": 14673665998266973754
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "支付宝 上线新短剧入口",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "用户可通过看剧积攒“布丁币”兑换各类权益"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "支付宝 上线新短剧入口",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%94%AF%E4%BB%98%E5%AE%9D+%E4%B8%8A%E7%BA%BF%E6%96%B0%E7%9F%AD%E5%89%A7%E5%85%A5%E5%8F%A3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "支付宝 上线新短剧入口",
+      "keywords": [
+        "App"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "支付宝 上线新短剧入口",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%94%AF%E4%BB%98%E5%AE%9D+%E4%B8%8A%E7%BA%BF%E6%96%B0%E7%9F%AD%E5%89%A7%E5%85%A5%E5%8F%A3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d552415548f6"
+  }
+}

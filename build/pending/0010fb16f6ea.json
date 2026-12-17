@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0010fb16f6ea",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%94%BE%E8%AF%9D%E6%98%8E%E5%A4%8F%E5%89%8D%E6%8B%BF%E4%B8%8B%E9%A1%BF%E5%B7%B4%E6%96%AF%E5%89%A9%E4%BD%99%E9%A2%86%E5%9C%9F",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%94%BE%E8%AF%9D%E6%98%8E%E5%A4%8F%E5%89%8D%E6%8B%BF%E4%B8%8B%E9%A1%BF%E5%B7%B4%E6%96%AF%E5%89%A9%E4%BD%99%E9%A2%86%E5%9C%9F",
+    "original_link": "",
+    "title": "普京放话明夏前拿下顿巴斯剩余领土",
+    "body": "普京近日向顾问表示，有信心在2027年6月前控制顿巴斯剩余领土并展开和谈。俄方承认未实现年底前控制整个顿巴斯目标，且可能放宽停火条件。",
+    "image": "http://t13.baidu.com/it/u=1742869568,3990132224&fm=225&app=113&f=JPEG?w=381&h=508&s=CE10638DC4470AED3A3065B10300F017",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "733554",
+    "simhash": 1484078567716624404
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京放话明夏前拿下顿巴斯剩余领土",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "普京放话明夏前拿下顿巴斯剩余领土 普京近日向顾问表示，有信心在2027年6月前控制顿巴斯剩余领土并展开和谈"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京放话明夏前拿下顿巴斯剩余领土",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%94%BE%E8%AF%9D%E6%98%8E%E5%A4%8F%E5%89%8D%E6%8B%BF%E4%B8%8B%E9%A1%BF%E5%B7%B4%E6%96%AF%E5%89%A9%E4%BD%99%E9%A2%86%E5%9C%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京放话明夏前拿下顿巴斯",
+      "keywords": [
+        "普京"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京放话明夏前拿下顿巴斯剩余领土",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%94%BE%E8%AF%9D%E6%98%8E%E5%A4%8F%E5%89%8D%E6%8B%BF%E4%B8%8B%E9%A1%BF%E5%B7%B4%E6%96%AF%E5%89%A9%E4%BD%99%E9%A2%86%E5%9C%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0010fb16f6ea"
+  }
+}

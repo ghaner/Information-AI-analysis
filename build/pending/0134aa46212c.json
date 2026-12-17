@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0134aa46212c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6",
+    "original_link": "",
+    "title": "个人养老金1.2万元额度将清零",
+    "body": "2026年进入最后两周，个人养老金1.2万元存入额度即将清零，工行等十余家银行推出缴存激励。按照规则，该额度按自然年度计算，当年未用不能补缴。储户需算清节税、流动性和产品三笔账。‌‌",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/77914694ee28fe1b11448523d564420e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "3793796",
+    "simhash": 3432467546253696001
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "工行等十余家银行"
+      ],
+      "what": "个人养老金1.2万元额度将清零",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "个人养老金1.2万元额度将清零 2026年进入最后两周，个人养老金1.2万元存入额度即将清零，工行等十余家银行推出缴存激励"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "个人养老金1.2万元额度将清零",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "工行等十余家银行",
+      "keywords": [
+        "工行等十余家银行"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "个人养老金1.2万元额度将清零",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0134aa46212c"
+  }
+}

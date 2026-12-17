@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "86ebad511ad3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__f3085a69d3ab200c7f3b1599b49583ca161dd4ff",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__f3085a69d3ab200c7f3b1599b49583ca161dd4ff/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/",
+    "title": "31. 巴西拒绝二十国集团宣言，卢拉就气候政策与特朗普交锋 - The Washington Post",
+    "body": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy ( www.washingtonpost.com ) 02:26 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T02:26:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 10971993686923744742
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "巴西拒绝二十国集团"
+      ],
+      "what": "31. 巴西拒绝二十国集团宣言，卢拉就气候政策与特朗普交锋 - The Washington Post",
+      "when": "2026-12-17T02:26:34+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. 巴西拒绝二十国集团宣言，卢拉就气候政策与特朗普交锋 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴西拒绝二十国集团",
+      "keywords": [
+        "Lula",
+        "Post",
+        "com",
+        "www",
+        "washingtonpost",
+        "Brazil",
+        "特朗普",
+        "confronts",
+        "Trump",
+        "The",
+        "declaration",
+        "Washington",
+        "climate",
+        "rejects",
+        "policy",
+        "巴西拒绝二十国集团"
+      ],
+      "start_hint": "2026-12-17T02:26:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. 巴西拒绝二十国集团宣言，卢拉就气候政策与特朗普交锋 - The Washington Post",
+        "happened_at": "2026-12-17T02:26:34+08:00",
+        "reported_at": "2026-12-17T02:26:34+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__f3085a69d3ab200c7f3b1599b49583ca161dd4ff/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "86ebad511ad3"
+  }
+}

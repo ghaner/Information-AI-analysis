@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "91cdc42889fd",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%A5%B3%E7%94%9F%E8%80%83%E7%BC%96%E8%BF%9B%E9%B9%A4%E5%B2%97%E6%B0%94%E8%B1%A1%E5%8F%B0%EF%BC%9A%E5%BE%88%E5%B9%B8%E7%A6%8F",
+    "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%A5%B3%E7%94%9F%E8%80%83%E7%BC%96%E8%BF%9B%E9%B9%A4%E5%B2%97%E6%B0%94%E8%B1%A1%E5%8F%B0%EF%BC%9A%E5%BE%88%E5%B9%B8%E7%A6%8F",
+    "original_link": "",
+    "title": "广东女生考编进鹤岗气象台：很幸福",
+    "body": "一名广东女生考编进入黑龙江鹤岗气象台。她表示，此前刚来时受不了10月份的寒冷，但后来发现室内比南方暖和。她认为鹤岗交通、购物方便，生活舒适无压力，幸福指数较高，感叹“哪有宁古塔”，并欢迎南方朋友来东北。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3d666c7b022ce899aa50665f54451905",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "7233555",
+    "simhash": 1152955896119871941
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "广东女生考编进鹤岗气象台：很幸福",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "她表示，此前刚来时受不了10月份的寒冷，但后来发现室内比南方暖和"
+      ],
+      "how": [
+        "她表示，此前刚来时受不了10月份的寒冷，但后来发现室内比南方暖和"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "广东女生考编进鹤岗气象台：很幸福",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%A5%B3%E7%94%9F%E8%80%83%E7%BC%96%E8%BF%9B%E9%B9%A4%E5%B2%97%E6%B0%94%E8%B1%A1%E5%8F%B0%EF%BC%9A%E5%BE%88%E5%B9%B8%E7%A6%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "广东女生考编进鹤岗气象台",
+      "keywords": [],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "广东女生考编进鹤岗气象台：很幸福",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%A5%B3%E7%94%9F%E8%80%83%E7%BC%96%E8%BF%9B%E9%B9%A4%E5%B2%97%E6%B0%94%E8%B1%A1%E5%8F%B0%EF%BC%9A%E5%BE%88%E5%B9%B8%E7%A6%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "91cdc42889fd"
+  }
+}

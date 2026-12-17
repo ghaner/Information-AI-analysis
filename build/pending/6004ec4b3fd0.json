@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "6004ec4b3fd0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__1b5d4f9f87577ee4f2699b8d3058c512eeb45500",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__1b5d4f9f87577ee4f2699b8d3058c512eeb45500/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+    "title": "25. 加拿大情报部门负责人称，袭击犹太教堂和美国领事馆的事件可能是伊朗所为 - The Guardian",
+    "body": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate ( www.theguardian.com ) 04:58 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T04:58:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 14692699841048626364
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 加拿大情报部门负责人称，袭击犹太教堂和美国领事馆的事件可能是伊朗所为 - The Guardian",
+      "when": "2026-12-17T04:58:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 加拿大情报部门负责人称，袭击犹太教堂和美国领事馆的事件可能是伊朗所为 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 加拿大情报部门负",
+      "keywords": [
+        "spy",
+        "probably",
+        "and",
+        "theguardian",
+        "伊朗",
+        "synagogues",
+        "www",
+        "com",
+        "attacks",
+        "Canada",
+        "The",
+        "Iran",
+        "behind",
+        "consulate",
+        "Guardian",
+        "chief",
+        "says",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T04:58:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 加拿大情报部门负责人称，袭击犹太教堂和美国领事馆的事件可能是伊朗所为 - The Guardian",
+        "happened_at": "2026-12-17T04:58:00+08:00",
+        "reported_at": "2026-12-17T04:58:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__1b5d4f9f87577ee4f2699b8d3058c512eeb45500/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6004ec4b3fd0"
+  }
+}

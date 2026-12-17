@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "9195843ee014",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%BB%86%E8%8A%82%EF%BC%9A%E6%8C%81%E7%BB%AD3%E4%B8%AA%E5%A4%9A%E5%B0%8F%E6%97%B6",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%BB%86%E8%8A%82%EF%BC%9A%E6%8C%81%E7%BB%AD3%E4%B8%AA%E5%A4%9A%E5%B0%8F%E6%97%B6",
+    "original_link": "",
+    "title": "中美元首晚宴细节：持续3个多小时",
+    "body": "12月17日，美国财长贝森特透露中美元首晚宴细节。贝森特表示，美方9人及特朗普总统参与了晚宴，晚宴持续了大约3小时至3.5小时，就广泛议题进行了交流。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7e2f310cb2e857394c2818aebbe13371",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "4684662",
+    "simhash": 11073936174119900102
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中美元首晚宴细节：持续3个多小时",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "贝森特表示，美方9人及特朗普总统参与了晚宴，晚宴持续了大约3小时至3.5小时，就广泛议题进行了交流"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中美元首晚宴细节：持续3个多小时",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%BB%86%E8%8A%82%EF%BC%9A%E6%8C%81%E7%BB%AD3%E4%B8%AA%E5%A4%9A%E5%B0%8F%E6%97%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中美元首晚宴细节：持续3",
+      "keywords": [
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中美元首晚宴细节：持续3个多小时",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%BB%86%E8%8A%82%EF%BC%9A%E6%8C%81%E7%BB%AD3%E4%B8%AA%E5%A4%9A%E5%B0%8F%E6%97%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9195843ee014"
+  }
+}

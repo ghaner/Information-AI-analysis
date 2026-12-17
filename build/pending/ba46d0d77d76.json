@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "ba46d0d77d76",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%83%AD%E7%9B%BC%E7%9A%8435%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E9%81%AD%E6%B3%BC%E5%86%B7%E6%B0%B4",
+    "link": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%83%AD%E7%9B%BC%E7%9A%8435%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E9%81%AD%E6%B3%BC%E5%86%B7%E6%B0%B4",
+    "original_link": "",
+    "title": "高市热盼的35分钟日美会谈遭泼冷水",
+    "body": "当地时间12月15日，日本首相高市早苗在美国迈阿密与特朗普举行约35分钟会谈。特朗普在公开场合未提其姓名，仅称“日本的领导人”。此前，特朗普要求日防卫费达GDP的3.5%，但高市公布规模未达标。会后高市回避了防卫费相关提问。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8d5613aaf023dcf5d4cf90d873d715c1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "2954117",
+    "simhash": 7734862885263203736
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "高市热盼的35分钟日美会谈遭泼冷水",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "美国",
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "日本的领导人",
+        "source": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%83%AD%E7%9B%BC%E7%9A%8435%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E9%81%AD%E6%B3%BC%E5%86%B7%E6%B0%B4"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "高市热盼的35分钟日美会谈遭泼冷水",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%83%AD%E7%9B%BC%E7%9A%8435%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E9%81%AD%E6%B3%BC%E5%86%B7%E6%B0%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "高市热盼的35分钟日美会",
+      "keywords": [
+        "日本",
+        "GDP",
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "高市热盼的35分钟日美会谈遭泼冷水",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%83%AD%E7%9B%BC%E7%9A%8435%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E9%81%AD%E6%B3%BC%E5%86%B7%E6%B0%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ba46d0d77d76"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "8b25e59f20e9",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9B%9DGPT-6.3%E8%83%BD%E8%BF%98%E5%8E%9F%E5%BE%AE%E4%BF%A1%E6%89%93%E7%A0%81%E8%81%8A%E5%A4%A9",
+    "link": "https://www.baidu.com/s?wd=%E6%9B%9DGPT-6.3%E8%83%BD%E8%BF%98%E5%8E%9F%E5%BE%AE%E4%BF%A1%E6%89%93%E7%A0%81%E8%81%8A%E5%A4%A9",
+    "original_link": "",
+    "title": "曝GPT-6.3能还原微信打码聊天",
+    "body": "近日，GPT-6.3 Astra多模态大模型展现逆天能力，引发全网关注。该模型通过写代码硬算物理约束方程，不仅能将碎纸精准拼回，还能还原马赛克下的微信聊天记录。测试显示，它甚至能通过视频追踪手指动作，猜中80%手机密码，或通过笔杆摆动复原字迹。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fac95f2bb34b889c76f22318e198abea",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "3578989",
+    "simhash": 13009838312776403182
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "曝GPT-6.3能还原微信打码聊天",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "该模型通过写代码硬算物理约束方程，不仅能将碎纸精准拼回，还能还原马赛克下的微信聊天记录",
+        "测试显示，它甚至能通过视频追踪手指动作，猜中80%手机密码，或通过笔杆摆动复原字迹"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "曝GPT-6.3能还原微信打码聊天",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9B%9DGPT-6.3%E8%83%BD%E8%BF%98%E5%8E%9F%E5%BE%AE%E4%BF%A1%E6%89%93%E7%A0%81%E8%81%8A%E5%A4%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "曝GPT-6.3能还原微",
+      "keywords": [
+        "Astra",
+        "GPT"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "曝GPT-6.3能还原微信打码聊天",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9B%9DGPT-6.3%E8%83%BD%E8%BF%98%E5%8E%9F%E5%BE%AE%E4%BF%A1%E6%89%93%E7%A0%81%E8%81%8A%E5%A4%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8b25e59f20e9"
+  }
+}

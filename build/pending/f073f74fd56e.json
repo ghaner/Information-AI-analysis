@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "f073f74fd56e",
+    "source_id": "cls_1151",
+    "source_name": "财联社·有声早报",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2564352",
+    "link": "https://www.cls.cn/detail/2564352",
+    "original_link": "",
+    "title": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
+    "body": "①上交所：全力维护市场稳定运行②机构：预计明年逾5000万部智能手机将搭载二手存储芯片③美股收涨，费城半导体指数涨近6%④科创半导体ETF华夏增持2股⑤中兴通讯拟向长鑫香港发行1.48亿股新H股。",
+    "image": "https://image.cls.cn/images/20261217/xz305c8E1T_1000x800.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T07:00:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "",
+    "simhash": 8467782706429766205
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美股科技"
+      ],
+      "what": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
+      "when": "2026-12-17T07:00:00+08:00",
+      "where": [
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股 ①上交所：全力维护市场稳定运行②机构：预计明年逾5000万部智能手机将搭载二手存储芯片③美股收涨，费城半导体指数涨近6%④科创半导体ETF华夏增持2股⑤中兴通讯拟向长鑫香港发行1.48亿股新H股"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "香港"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体",
+          "石油石化",
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·有声早报",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2564352"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美股科技",
+      "keywords": [
+        "美股科技",
+        "ETF",
+        "香港"
+      ],
+      "start_hint": "2026-12-17T07:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
+        "happened_at": "2026-12-17T07:00:00+08:00",
+        "reported_at": "2026-12-17T07:00:00+08:00",
+        "source": "https://www.cls.cn/detail/2564352"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f073f74fd56e"
+  }
+}

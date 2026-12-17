@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "60bde58a69f2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__2d1721d99b82570a75d5f1a0d7121ca16a6992dd",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__2d1721d99b82570a75d5f1a0d7121ca16a6992dd/",
+    "original_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGUwSGVVbGtrM1VSQzBwVVQ2WlRmTmZ3SDhhWVJBUVN4NWZKLXotMVdpMUhBTTZWeDhGak40T0VfOFZhTnJZdTZWM05yUmVia192MFhEdUZDbENEc2xhWUNTWWdvWGd0WV9ZLUhrTUhPd0lMYlpiamZNX3dBeEp3NzBReER1WU55ZnZobkEwdVhidWxTREh6RGtjRDRxSDVH?oc=5",
+    "title": "17. 食用感染炭疽病的河马肉后5人死亡，数十人住院 - USA Today",
+    "body": "5 dead after eating anthrax-infected hippo meat, dozens hospitalized ( news.google.com ) 05:13 #USA Today",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T05:13:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 4382344175314668330
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 食用感染炭疽病的河马肉后5人死亡，数十人住院 - USA Today",
+      "when": "2026-12-17T05:13:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 食用感染炭疽病的河马肉后5人死亡，数十人住院 - USA Today",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGUwSGVVbGtrM1VSQzBwVVQ2WlRmTmZ3SDhhWVJBUVN4NWZKLXotMVdpMUhBTTZWeDhGak40T0VfOFZhTnJZdTZWM05yUmVia192MFhEdUZDbENEc2xhWUNTWWdvWGd0WV9ZLUhrTUhPd0lMYlpiamZNX3dBeEp3NzBReER1WU55ZnZobkEwdVhidWxTREh6RGtjRDRxSDVH?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 食用感染炭疽病的",
+      "keywords": [
+        "Today",
+        "dozens",
+        "infected",
+        "com",
+        "hospitalized",
+        "after",
+        "dead",
+        "hippo",
+        "anthrax",
+        "meat",
+        "news",
+        "google",
+        "USA",
+        "eating"
+      ],
+      "start_hint": "2026-12-17T05:13:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 食用感染炭疽病的河马肉后5人死亡，数十人住院 - USA Today",
+        "happened_at": "2026-12-17T05:13:00+08:00",
+        "reported_at": "2026-12-17T05:13:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__2d1721d99b82570a75d5f1a0d7121ca16a6992dd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "60bde58a69f2"
+  }
+}

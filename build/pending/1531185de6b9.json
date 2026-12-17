@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1531185de6b9",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%89%AF%E4%B8%BB%E5%B8%AD%E8%B0%88AI%E5%92%8C%E8%83%BD%E6%BA%90%E6%B6%A8%E4%BB%B7",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%89%AF%E4%B8%BB%E5%B8%AD%E8%B0%88AI%E5%92%8C%E8%83%BD%E6%BA%90%E6%B6%A8%E4%BB%B7",
+    "original_link": "",
+    "title": "美联储副主席谈AI和能源涨价",
+    "body": "12月16日，美联储副主席鲍曼在纽约表示，能源涨价与AI基础设施建设推高通胀，她更关注通胀上行风险，并支持近期加息决定。",
+    "image": "http://t7.baidu.com/it/u=1224446718,156939461&fm=217&app=125&f=JPEG?w=800&h=411&s=7B063C6221374E3ADF64C9CA000030B3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "2025673",
+    "simhash": 18352551020651061038
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美联储副主席谈AI和能源涨价",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美联储副主席谈AI和能源涨价 12月16日，美联储副主席鲍曼在纽约表示，能源涨价与AI基础设施建设推高通胀，她更关注通胀上行风险，并支持近期加息决定"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美联储副主席谈AI和能源涨价",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%89%AF%E4%B8%BB%E5%B8%AD%E8%B0%88AI%E5%92%8C%E8%83%BD%E6%BA%90%E6%B6%A8%E4%BB%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美联储副主席谈AI和能源",
+      "keywords": [
+        "美联储"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美联储副主席谈AI和能源涨价",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%89%AF%E4%B8%BB%E5%B8%AD%E8%B0%88AI%E5%92%8C%E8%83%BD%E6%BA%90%E6%B6%A8%E4%BB%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1531185de6b9"
+  }
+}

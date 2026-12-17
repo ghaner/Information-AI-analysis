@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "8e5f08349287",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__5a3b7ac310123579567514477613c4c619764320",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__5a3b7ac310123579567514477613c4c619764320/",
+    "original_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1ltSVI2QkEwUFhYSUJFanJsLTc5bGR0YktJeUpPZ01yejdzYXFESk5xTWdXWGpkSVJ3ODhrS0RFRHpBQWQ2LWhIa1lPV01LNlEwZzRqV0JIUklZNFhPMHBTQnJub0kzWEtPOGh4dWlFSDFRemtuZGJqUnE3MVRUZFlkOEFrMW0zb1NZUEN1TGtXaUxxY3c?oc=5",
+    "title": "71. 首相确认，BBC放弃“Netflix税”后将由家庭征费提供资金 - Deadline",
+    "body": "BBC To Be Funded By Household Levy After Ditching “Netflix Tax,” Prime Minister Confirms ( news.google.com ) 12-16 #Deadline",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T14:37:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 7510171053456063479
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "71. 首相确认，BBC放弃“Netflix税”后将由家庭征费提供资金 - Deadline",
+      "when": "2026-12-16T14:37:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "71. 首相确认，BBC放弃“Netflix税”后将由家庭征费提供资金 - Deadline BBC To Be Funded By Household Levy After Ditching “Netflix Tax,” Prime Minister Confirms ( news.google.com ) 12-16 #Deadline"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "Netflix税",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__5a3b7ac310123579567514477613c4c619764320/"
+      },
+      {
+        "text": "Netflix Tax,",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__5a3b7ac310123579567514477613c4c619764320/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "71. 首相确认，BBC放弃“Netflix税”后将由家庭征费提供资金 - Deadline",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1ltSVI2QkEwUFhYSUJFanJsLTc5bGR0YktJeUpPZ01yejdzYXFESk5xTWdXWGpkSVJ3ODhrS0RFRHpBQWQ2LWhIa1lPV01LNlEwZzRqV0JIUklZNFhPMHBTQnJub0kzWEtPOGh4dWlFSDFRemtuZGJqUnE3MVRUZFlkOEFrMW0zb1NZUEN1TGtXaUxxY3c?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "71. 首相确认，BBC",
+      "keywords": [
+        "BBC",
+        "Tax",
+        "Confirms",
+        "com",
+        "Levy",
+        "Household",
+        "After",
+        "Funded",
+        "Minister",
+        "news",
+        "google",
+        "Ditching",
+        "Netflix",
+        "Deadline",
+        "Prime"
+      ],
+      "start_hint": "2026-12-16T14:37:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "71. 首相确认，BBC放弃“Netflix税”后将由家庭征费提供资金 - Deadline",
+        "happened_at": "2026-12-16T14:37:00+08:00",
+        "reported_at": "2026-12-16T14:37:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__5a3b7ac310123579567514477613c4c619764320/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8e5f08349287"
+  }
+}

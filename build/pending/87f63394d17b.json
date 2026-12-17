@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "87f63394d17b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__129664d16eecf7b908416760a26c889b6ca2adae",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__129664d16eecf7b908416760a26c889b6ca2adae/",
+    "original_link": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869605",
+    "title": "21. 台积电选定德克萨斯州建设新的芯片园区 - Taipei Times",
+    "body": "TSMC selects Texas for new chip campus ( www.taipeitimes.com ) 00:00 #Taipei Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 13882056693947387846
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 台积电选定德克萨斯州建设新的芯片园区 - Taipei Times",
+      "when": "2026-12-17T00:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 台积电选定德克萨斯州建设新的芯片园区 - Taipei Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869605"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 台积电选定德克萨",
+      "keywords": [
+        "Taipei",
+        "for",
+        "com",
+        "campus",
+        "chip",
+        "new",
+        "Times",
+        "taipeitimes",
+        "Texas",
+        "TSMC",
+        "www",
+        "selects"
+      ],
+      "start_hint": "2026-12-17T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 台积电选定德克萨斯州建设新的芯片园区 - Taipei Times",
+        "happened_at": "2026-12-17T00:00:00+08:00",
+        "reported_at": "2026-12-17T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__129664d16eecf7b908416760a26c889b6ca2adae/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "87f63394d17b"
+  }
+}

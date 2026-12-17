@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "dc781e9e6697",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__cd228259b60677ddc6d021b4accf2039c3753d49",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__cd228259b60677ddc6d021b4accf2039c3753d49/",
+    "original_link": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
+    "title": "4. 肯尼亚食用感染炭疽病的河马肉致5人死亡，另有23人入院 - PBS",
+    "body": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya ( www.pbs.org ) 05:22 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T05:22:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 12328068583206557108
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 肯尼亚食用感染炭疽病的河马肉致5人死亡，另有23人入院 - PBS",
+      "when": "2026-12-17T05:22:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 肯尼亚食用感染炭疽病的河马肉致5人死亡，另有23人入院 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 肯尼亚食用感染炭疽",
+      "keywords": [
+        "and",
+        "infected",
+        "kills",
+        "Kenya",
+        "meat",
+        "hippo",
+        "Anthrax",
+        "PBS",
+        "others",
+        "pbs",
+        "hospital",
+        "sends",
+        "people",
+        "www",
+        "org"
+      ],
+      "start_hint": "2026-12-17T05:22:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 肯尼亚食用感染炭疽病的河马肉致5人死亡，另有23人入院 - PBS",
+        "happened_at": "2026-12-17T05:22:10+08:00",
+        "reported_at": "2026-12-17T05:22:10+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__cd228259b60677ddc6d021b4accf2039c3753d49/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dc781e9e6697"
+  }
+}

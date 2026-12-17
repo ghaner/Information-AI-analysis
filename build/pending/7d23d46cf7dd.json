@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "7d23d46cf7dd",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__0deabc17393153a86619c241ae3f68bd0c39eb42",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__0deabc17393153a86619c241ae3f68bd0c39eb42/",
+    "original_link": "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy",
+    "title": "18. 联合国秘书长告别记者会因一名官员的反犹争议而陷入被动 - Fox News",
+    "body": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy ( www.foxnews.com ) 04:09 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T04:09:56+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 5016832934568477286
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 联合国秘书长告别记者会因一名官员的反犹争议而陷入被动 - Fox News",
+      "when": "2026-12-17T04:09:56+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "18. 联合国秘书长告别记者会因一名官员的反犹争议而陷入被动 - Fox News UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy ( www.foxnews.com ) 04:09 #Fox News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 联合国秘书长告别记者会因一名官员的反犹争议而陷入被动 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 联合国秘书长告别",
+      "keywords": [
+        "com",
+        "www",
+        "controversy",
+        "puts",
+        "Fox",
+        "official",
+        "over",
+        "antisemitism",
+        "联合国",
+        "farewell",
+        "News",
+        "defensive",
+        "foxnews",
+        "him",
+        "chief",
+        "presser"
+      ],
+      "start_hint": "2026-12-17T04:09:56+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 联合国秘书长告别记者会因一名官员的反犹争议而陷入被动 - Fox News",
+        "happened_at": "2026-12-17T04:09:56+08:00",
+        "reported_at": "2026-12-17T04:09:56+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__0deabc17393153a86619c241ae3f68bd0c39eb42/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7d23d46cf7dd"
+  }
+}

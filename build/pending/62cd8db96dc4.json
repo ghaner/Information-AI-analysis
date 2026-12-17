@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "62cd8db96dc4",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%88%E8%AF%84%EF%BC%9A%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E5%86%B2%E9%AB%98%E5%9B%9E%E8%90%BD%E5%8D%8A%E6%97%A5%E6%B6%A80.2%25",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%88%E8%AF%84%EF%BC%9A%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E5%86%B2%E9%AB%98%E5%9B%9E%E8%90%BD%E5%8D%8A%E6%97%A5%E6%B6%A80.2%25",
+    "original_link": "",
+    "title": "午评：创业板指冲高回落半日涨0.2%",
+    "body": "12月17日午盘，创业板指半日涨0.2%，成交约9015亿元。消费电子、量子科技、贵金属领涨，光伏设备领跌，超2600股上涨。",
+    "image": "http://t13.baidu.com/it/u=2795580051,1642018129&fm=225&app=113&f=JPEG?w=1080&h=1920&s=45743FC20D52BECE1C5C5433030010D0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "1683007",
+    "simhash": 8696388889157733019
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "量子科技"
+      ],
+      "what": "午评：创业板指冲高回落半日涨0.2%",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "午评：创业板指冲高回落半日涨0.2%",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%88%E8%AF%84%EF%BC%9A%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E5%86%B2%E9%AB%98%E5%9B%9E%E8%90%BD%E5%8D%8A%E6%97%A5%E6%B6%A80.2%25"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "量子科技",
+      "keywords": [
+        "量子科技"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "午评：创业板指冲高回落半日涨0.2%",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%88%E8%AF%84%EF%BC%9A%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E5%86%B2%E9%AB%98%E5%9B%9E%E8%90%BD%E5%8D%8A%E6%97%A5%E6%B6%A80.2%25"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "62cd8db96dc4"
+  }
+}

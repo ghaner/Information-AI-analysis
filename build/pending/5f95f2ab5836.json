@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "5f95f2ab5836",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__c9171175962e3052993a3870e0e65e9a355d1f41",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__c9171175962e3052993a3870e0e65e9a355d1f41/",
+    "original_link": "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/",
+    "title": "119. 英国通胀维持在3.6%，市场预计英国央行将加息 - Reuters",
+    "body": "UK inflation sticks at 3.6% ahead of expected BoE rate hike ( www.reuters.com ) 12-16 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T17:38:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 10252268016693287283
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "119. 英国通胀维持在3.6%，市场预计英国央行将加息 - Reuters",
+      "when": "2026-12-16T17:38:58+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "119. 英国通胀维持在3.6%，市场预计英国央行将加息 - Reuters UK inflation sticks at 3.6% ahead of expected BoE rate hike ( www.reuters.com ) 12-16 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "119. 英国通胀维持在3.6%，市场预计英国央行将加息 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "119. 英国通胀维持在",
+      "keywords": [
+        "sticks",
+        "com",
+        "BoE",
+        "inflation",
+        "ahead",
+        "reuters",
+        "Reuters",
+        "hike",
+        "英国",
+        "expected",
+        "rate",
+        "www",
+        "央行"
+      ],
+      "start_hint": "2026-12-16T17:38:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "119. 英国通胀维持在3.6%，市场预计英国央行将加息 - Reuters",
+        "happened_at": "2026-12-16T17:38:58+08:00",
+        "reported_at": "2026-12-16T17:38:58+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__c9171175962e3052993a3870e0e65e9a355d1f41/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5f95f2ab5836"
+  }
+}

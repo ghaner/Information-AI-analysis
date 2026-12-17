@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "7add8d7cf085",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__13b3326f4e6a826b88e47b5d6b7091a2b2e2947e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__13b3326f4e6a826b88e47b5d6b7091a2b2e2947e/",
+    "original_link": "https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/",
+    "title": "86. 网络安全初创公司 Cyera 目前估值达 200 亿美元，其创始人因此成为亿万富翁 - Forbes",
+    "body": "Security Startup Cyera Is Now Worth 20 Billion, Making Its Founders Billionaires ( www.forbes.com ) 12-16 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T19:30:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 11355195899323287346
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "网络安全初创公司"
+      ],
+      "what": "86. 网络安全初创公司 Cyera 目前估值达 200 亿美元，其创始人因此成为亿万富翁 - Forbes",
+      "when": "2026-12-16T19:30:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "86. 网络安全初创公司 Cyera 目前估值达 200 亿美元，其创始人因此成为亿万富翁 - Forbes Security Startup Cyera Is Now Worth 20 Billion, Making Its Founders Billionaires ( www.forbes.com ) 12-16 #Forbes"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "86. 网络安全初创公司 Cyera 目前估值达 200 亿美元，其创始人因此成为亿万富翁 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "网络安全初创公司",
+      "keywords": [
+        "Cyera",
+        "Billionaires",
+        "Security",
+        "com",
+        "Billion",
+        "Making",
+        "Its",
+        "forbes",
+        "Startup",
+        "Founders",
+        "Now",
+        "Forbes",
+        "网络安全初创公司",
+        "www",
+        "Worth"
+      ],
+      "start_hint": "2026-12-16T19:30:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "86. 网络安全初创公司 Cyera 目前估值达 200 亿美元，其创始人因此成为亿万富翁 - Forbes",
+        "happened_at": "2026-12-16T19:30:00+08:00",
+        "reported_at": "2026-12-16T19:30:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__13b3326f4e6a826b88e47b5d6b7091a2b2e2947e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7add8d7cf085"
+  }
+}

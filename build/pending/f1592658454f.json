@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f1592658454f",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E2%80%9C%E6%84%8F%E5%A4%96%E2%80%9D%E5%87%BB%E4%B8%AD%E8%81%94%E5%90%88%E5%9B%BD%E5%93%A8%E6%89%80",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E2%80%9C%E6%84%8F%E5%A4%96%E2%80%9D%E5%87%BB%E4%B8%AD%E8%81%94%E5%90%88%E5%9B%BD%E5%93%A8%E6%89%80",
+    "original_link": "",
+    "title": "以军承认“意外”击中联合国哨所",
+    "body": "12月16日，以军在叙利亚南部军事行动中误击联合国哨所，致4名尼泊尔籍维和人员遇难及十余人受伤，新总理艾森科特深表遗憾并下令彻查。",
+    "image": "http://t15.baidu.com/it/u=1364729845,3143814624&fm=225&app=113&f=JPEG?w=1575&h=886&s=80E249A60B608B5D24DCAD8D03001082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "1848293",
+    "simhash": 17221319759691837735
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "以军承认“意外”击中联合国哨所",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "以军承认“意外”击中联合国哨所 12月16日，以军在叙利亚南部军事行动中误击联合国哨所，致4名尼泊尔籍维和人员遇难及十余人受伤，新总理艾森科特深表遗憾并下令彻查"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以军承认“意外”击中联合国哨所",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E2%80%9C%E6%84%8F%E5%A4%96%E2%80%9D%E5%87%BB%E4%B8%AD%E8%81%94%E5%90%88%E5%9B%BD%E5%93%A8%E6%89%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以军承认“意外”击中联合",
+      "keywords": [
+        "联合国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以军承认“意外”击中联合国哨所",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E2%80%9C%E6%84%8F%E5%A4%96%E2%80%9D%E5%87%BB%E4%B8%AD%E8%81%94%E5%90%88%E5%9B%BD%E5%93%A8%E6%89%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f1592658454f"
+  }
+}

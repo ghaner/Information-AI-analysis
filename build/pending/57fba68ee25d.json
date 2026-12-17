@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "57fba68ee25d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8F%B2%E5%89%AF%E6%80%BB%E7%BB%9F%E5%8F%91%E9%BB%91%E7%99%BD%E7%85%A7%EF%BC%9A%E4%B8%BA%E6%9C%80%E5%9D%8F%E7%BB%93%E6%9E%9C%E4%BD%9C%E5%87%86%E5%A4%87",
+    "link": "https://www.baidu.com/s?wd=%E8%8F%B2%E5%89%AF%E6%80%BB%E7%BB%9F%E5%8F%91%E9%BB%91%E7%99%BD%E7%85%A7%EF%BC%9A%E4%B8%BA%E6%9C%80%E5%9D%8F%E7%BB%93%E6%9E%9C%E4%BD%9C%E5%87%86%E5%A4%87",
+    "original_link": "",
+    "title": "菲副总统发黑白照：为最坏结果作准备",
+    "body": "12月16日，菲律宾副总统莎拉在弹劾案裁决前夕发黑白照，称与人民站在一起并为最坏结果作准备；总统府回应称马科斯呼吁尊重接受裁决。此前莎拉曾表示，相关指控旨在破坏其2028年竞选总统计划。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3e2cb8e06060b41567729301bbc2786b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "3899353",
+    "simhash": 1700410945780179286
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "菲副总统发黑白照：为最坏结果作准备",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "菲副总统发黑白照：为最坏结果作准备 12月16日，菲律宾副总统莎拉在弹劾案裁决前夕发黑白照，称与人民站在一起并为最坏结果作准备；总统府回应称马科斯呼吁尊重接受裁决"
+      ],
+      "how": [
+        "此前莎拉曾表示，相关指控旨在破坏其2028年竞选总统计划"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "菲副总统发黑白照：为最坏结果作准备",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8F%B2%E5%89%AF%E6%80%BB%E7%BB%9F%E5%8F%91%E9%BB%91%E7%99%BD%E7%85%A7%EF%BC%9A%E4%B8%BA%E6%9C%80%E5%9D%8F%E7%BB%93%E6%9E%9C%E4%BD%9C%E5%87%86%E5%A4%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "菲副总统发黑白照：为最坏",
+      "keywords": [],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "菲副总统发黑白照：为最坏结果作准备",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8F%B2%E5%89%AF%E6%80%BB%E7%BB%9F%E5%8F%91%E9%BB%91%E7%99%BD%E7%85%A7%EF%BC%9A%E4%B8%BA%E6%9C%80%E5%9D%8F%E7%BB%93%E6%9E%9C%E4%BD%9C%E5%87%86%E5%A4%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "57fba68ee25d"
+  }
+}

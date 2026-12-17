@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "0f1645db5ec6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__1646e06c2be1f76d5eacef18937d99193e3a2cdd",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__1646e06c2be1f76d5eacef18937d99193e3a2cdd/",
+    "original_link": "https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/",
+    "title": "87. 美国政府结束对凯迪拉克F1车主旗下公司的调查 - The Race",
+    "body": "US government ends investigation into Cadillac F1 owner's firms ( www.the-race.com ) 12-16 #The Race",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T22:52:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 16125120456547349506
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国政府",
+        "车主旗下公司"
+      ],
+      "what": "87. 美国政府结束对凯迪拉克F1车主旗下公司的调查 - The Race",
+      "when": "2026-12-16T22:52:35+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "87. 美国政府结束对凯迪拉克F1车主旗下公司的调查 - The Race",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国政府",
+      "keywords": [
+        "com",
+        "ends",
+        "firms",
+        "the",
+        "美国政府",
+        "The",
+        "government",
+        "Race",
+        "owner",
+        "race",
+        "车主旗下公司",
+        "investigation",
+        "www",
+        "Cadillac",
+        "into",
+        "美国"
+      ],
+      "start_hint": "2026-12-16T22:52:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "87. 美国政府结束对凯迪拉克F1车主旗下公司的调查 - The Race",
+        "happened_at": "2026-12-16T22:52:35+08:00",
+        "reported_at": "2026-12-16T22:52:35+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_16__1646e06c2be1f76d5eacef18937d99193e3a2cdd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f1645db5ec6"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "fc5b56b46640",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__e833d7bdb1a3207e0a6322d47bc7fbb67cd0ae34",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__e833d7bdb1a3207e0a6322d47bc7fbb67cd0ae34/",
+    "original_link": "https://dodgersdigest.com/2026/12/16/guggenheim-mark-walters-insurers-no-longer-under-doj-probe-dodgers-owner-now-negotiating-to-avoid-indictments/",
+    "title": "35. Guggenheim 和 Mark Walter 的保险公司不再接受美国司法部调查，道奇队老板现正谈判以避免被起诉 - Dodgers Digest",
+    "body": "Guggenheim & Mark Walter’s insurers no longer under DOJ probe, Dodgers owner now negotiating to avoid indictments ( dodgersdigest.com ) 00:32 #Dodgers Digest",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T00:32:30+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 6415501365361623498
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "的保险公司"
+      ],
+      "what": "35. Guggenheim 和 Mark Walter 的保险公司不再接受美国司法部调查，道奇队老板现正谈判以避免被起诉 - Dodgers Digest",
+      "when": "2026-12-17T00:32:30+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "35. Guggenheim 和 Mark Walter 的保险公司不再接受美国司法部调查，道奇队老板现正谈判以避免被起诉 - Dodgers Digest Guggenheim & Mark Walter’s insurers no longer under DOJ probe, Dodgers owner now negotiating to avoid indictments ( dodgersdigest.com ) 00:32 #Dodgers Digest"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "35. Guggenheim 和 Mark Walter 的保险公司不再接受美国司法部调查，道奇队老板现正谈判以避免被起诉 - Dodgers Digest",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://dodgersdigest.com/2026/12/16/guggenheim-mark-walters-insurers-no-longer-under-doj-probe-dodgers-owner-now-negotiating-to-avoid-indictments/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "的保险公司",
+      "keywords": [
+        "Dodgers",
+        "negotiating",
+        "com",
+        "under",
+        "Guggenheim",
+        "indictments",
+        "DOJ",
+        "dodgersdigest",
+        "Digest",
+        "insurers",
+        "longer",
+        "Mark",
+        "owner",
+        "avoid",
+        "的保险公司",
+        "probe",
+        "Walter",
+        "now",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T00:32:30+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "35. Guggenheim 和 Mark Walter 的保险公司不再接受美国司法部调查，道奇队老板现正谈判以避免被起诉 - Dodgers Digest",
+        "happened_at": "2026-12-17T00:32:30+08:00",
+        "reported_at": "2026-12-17T00:32:30+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__e833d7bdb1a3207e0a6322d47bc7fbb67cd0ae34/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fc5b56b46640"
+  }
+}

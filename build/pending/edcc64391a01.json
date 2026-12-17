@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "edcc64391a01",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__155df6537cdf1153e4c8b1b377d61a9d22c7147d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__155df6537cdf1153e4c8b1b377d61a9d22c7147d/",
+    "original_link": "https://www.businessinsider.com/banks-cybersecurity-ai-warnings-2026-12",
+    "title": "11. 银行网络攻击警报声愈发响亮 - Business Insider",
+    "body": "The Drumbeat of Banking Cyberattack Warnings Is Getting Louder ( www.businessinsider.com ) 05:12 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T05:12:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 4127104525223143346
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 银行网络攻击警报声愈发响亮 - Business Insider",
+      "when": "2026-12-17T05:12:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 银行网络攻击警报声愈发响亮 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/banks-cybersecurity-ai-warnings-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 银行网络攻击警报",
+      "keywords": [
+        "com",
+        "Louder",
+        "businessinsider",
+        "The",
+        "Business",
+        "Banking",
+        "Insider",
+        "Getting",
+        "Warnings",
+        "www",
+        "Drumbeat",
+        "Cyberattack"
+      ],
+      "start_hint": "2026-12-17T05:12:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 银行网络攻击警报声愈发响亮 - Business Insider",
+        "happened_at": "2026-12-17T05:12:00+08:00",
+        "reported_at": "2026-12-17T05:12:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__155df6537cdf1153e4c8b1b377d61a9d22c7147d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "edcc64391a01"
+  }
+}

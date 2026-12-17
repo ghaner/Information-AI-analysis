@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "c464dfa7e7aa",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__2123fa69fe6b43a623d9cf71cd9612a695834545",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__2123fa69fe6b43a623d9cf71cd9612a695834545/",
+    "original_link": "https://www.usatoday.com/story/news/world/2026/12/16/trump-putin-g20-summit-doral/93255251007/",
+    "title": "67. 普京获得发声平台，特朗普因在多拉尔举办G20峰会受到审视 - USA Today",
+    "body": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral ( www.usatoday.com ) 12-16 #USA Today",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-16T18:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 16210406619096503115
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "67. 普京获得发声平台，特朗普因在多拉尔举办G20峰会受到审视 - USA Today",
+      "when": "2026-12-16T18:07:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "67. 普京获得发声平台，特朗普因在多拉尔举办G20峰会受到审视 - USA Today Putin gets a platform, Trump comes under scrutiny over G20 at Doral ( www.usatoday.com ) 12-16 #USA Today"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "67. 普京获得发声平台，特朗普因在多拉尔举办G20峰会受到审视 - USA Today",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.usatoday.com/story/news/world/2026/12/16/trump-putin-g20-summit-doral/93255251007/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "67. 普京获得发声平台",
+      "keywords": [
+        "Today",
+        "comes",
+        "com",
+        "www",
+        "under",
+        "scrutiny",
+        "G20",
+        "gets",
+        "特朗普",
+        "Putin",
+        "Trump",
+        "usatoday",
+        "over",
+        "Doral",
+        "platform",
+        "USA",
+        "普京"
+      ],
+      "start_hint": "2026-12-16T18:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "67. 普京获得发声平台，特朗普因在多拉尔举办G20峰会受到审视 - USA Today",
+        "happened_at": "2026-12-16T18:07:00+08:00",
+        "reported_at": "2026-12-16T18:07:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__2123fa69fe6b43a623d9cf71cd9612a695834545/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c464dfa7e7aa"
+  }
+}

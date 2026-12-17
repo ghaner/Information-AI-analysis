@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "0b990f30fcf4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__b72153fea97263fa779feb473c6839958dbe556d",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__b72153fea97263fa779feb473c6839958dbe556d/",
+    "original_link": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
+    "title": "19. 马克龙就特朗普有关乌克兰的言论予以谴责，泽连斯基在巴黎寻求导弹防御援助 - PBS",
+    "body": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris ( www.pbs.org ) 00:47 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T00:47:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 3478915974055986726
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 马克龙就特朗普有关乌克兰的言论予以谴责，泽连斯基在巴黎寻求导弹防御援助 - PBS",
+      "when": "2026-12-17T00:47:25+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 马克龙就特朗普有关乌克兰的言论予以谴责，泽连斯基在巴黎寻求导弹防御援助 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 马克龙就特朗普有",
+      "keywords": [
+        "help",
+        "Zelenskyy",
+        "特朗普",
+        "rebukes",
+        "over",
+        "Trump",
+        "pbs",
+        "Macron",
+        "his",
+        "seeks",
+        "defense",
+        "乌克兰",
+        "remarks",
+        "Ukraine",
+        "org",
+        "Paris",
+        "missile",
+        "PBS",
+        "www"
+      ],
+      "start_hint": "2026-12-17T00:47:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 马克龙就特朗普有关乌克兰的言论予以谴责，泽连斯基在巴黎寻求导弹防御援助 - PBS",
+        "happened_at": "2026-12-17T00:47:25+08:00",
+        "reported_at": "2026-12-17T00:47:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__b72153fea97263fa779feb473c6839958dbe556d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0b990f30fcf4"
+  }
+}

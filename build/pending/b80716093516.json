@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "b80716093516",
+    "source_id": "cls_1141",
+    "source_name": "财联社·每日投资预警",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2564389",
+    "link": "https://www.cls.cn/detail/2564389",
+    "original_link": "",
+    "title": "12月17日投资避雷针：这家上市公司踩雷私募 5240万元本金部分逾期",
+    "body": "①钛白粉企业年末集中宣涨，需求端表现依然疲软； ②百胜智能购买的私募基金产品合计5240万元存在无法收回风险； ③国际贵金属期货普遍收跌，COMEX黄金期货跌1.65%，COMEX白银期货跌1.81%。",
+    "image": "https://image.cls.cn/images/20261217/deHqzhaR75_1000x667.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T08:12:41+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "",
+    "simhash": 9923944597825981490
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "这家上市公司"
+      ],
+      "what": "12月17日投资避雷针：这家上市公司踩雷私募 5240万元本金部分逾期",
+      "when": "2026-12-17T08:12:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12月17日投资避雷针：这家上市公司踩雷私募 5240万元本金部分逾期",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·每日投资预警",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2564389"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "这家上市公司",
+      "keywords": [
+        "COMEX",
+        "这家上市公司"
+      ],
+      "start_hint": "2026-12-17T08:12:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12月17日投资避雷针：这家上市公司踩雷私募 5240万元本金部分逾期",
+        "happened_at": "2026-12-17T08:12:41+08:00",
+        "reported_at": "2026-12-17T08:12:41+08:00",
+        "source": "https://www.cls.cn/detail/2564389"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b80716093516"
+  }
+}

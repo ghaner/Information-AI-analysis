@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "b672510440d6",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BB%BA%E8%AE%AE%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8A%8A%E7%8E%BB%E7%92%83%E5%B8%AD%E7%89%8C%E5%B8%A6%E5%9B%9E%E5%AE%B6",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BB%BA%E8%AE%AE%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8A%8A%E7%8E%BB%E7%92%83%E5%B8%AD%E7%89%8C%E5%B8%A6%E5%9B%9E%E5%AE%B6",
+    "original_link": "",
+    "title": "特朗普建议领导人把玻璃席牌带回家",
+    "body": "当地时间12月15日，美国迈阿密G20峰会闭幕时，特朗普建议各国领导人将桌上的蓝色玻璃席牌带走留念，称其价格不菲，多名领导人当场响应。",
+    "image": "http://t14.baidu.com/it/u=1338225020,4054576915&fm=225&app=113&f=JPEG?w=640&h=360&s=BB80E90510D193846529B5F703001020",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "1558044",
+    "simhash": 17919752768436428552
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普建议领导人把玻璃席牌带回家",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "特朗普建议领导人把玻璃席牌带回家 当地时间12月15日，美国迈阿密G20峰会闭幕时，特朗普建议各国领导人将桌上的蓝色玻璃席牌带走留念，称其价格不菲，多名领导人当场响应"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普建议领导人把玻璃席牌带回家",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BB%BA%E8%AE%AE%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8A%8A%E7%8E%BB%E7%92%83%E5%B8%AD%E7%89%8C%E5%B8%A6%E5%9B%9E%E5%AE%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普建议领导人把玻璃席",
+      "keywords": [
+        "G20",
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普建议领导人把玻璃席牌带回家",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BB%BA%E8%AE%AE%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8A%8A%E7%8E%BB%E7%92%83%E5%B8%AD%E7%89%8C%E5%B8%A6%E5%9B%9E%E5%AE%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b672510440d6"
+  }
+}

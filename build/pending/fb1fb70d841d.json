@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "fb1fb70d841d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%BE%B3%E6%96%B0%E9%93%B6%E8%A1%8C%EF%BC%9A%E9%A2%84%E6%B5%8B%E9%9F%A9%E5%9B%BD%E6%98%8E%E5%B9%B4GDP%E5%A2%9E%E9%95%BF4%25",
+    "link": "https://www.baidu.com/s?wd=%E6%BE%B3%E6%96%B0%E9%93%B6%E8%A1%8C%EF%BC%9A%E9%A2%84%E6%B5%8B%E9%9F%A9%E5%9B%BD%E6%98%8E%E5%B9%B4GDP%E5%A2%9E%E9%95%BF4%25",
+    "original_link": "",
+    "title": "澳新银行：预测韩国明年GDP增长4%",
+    "body": "12月17日，澳新银行因AI热潮提振半导体需求，将韩国2026年与2027年GDP预测分别上调至3.9%和4%，预计家庭消费走强将支撑经济扩张。",
+    "image": "http://t15.baidu.com/it/u=428831514,3631661521&fm=225&app=113&f=JPEG?w=1080&h=1920&s=45517B86C504BDEF08C53519030080D0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "1364579",
+    "simhash": 18370839650232908760
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "澳新银行",
+        "澳新银行"
+      ],
+      "what": "澳新银行：预测韩国明年GDP增长4%",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "澳新银行：预测韩国明年GDP增长4% 12月17日，澳新银行因AI热潮提振半导体需求，将韩国2026年与2027年GDP预测分别上调至3.9%和4%，预计家庭消费走强将支撑经济扩张"
+      ],
+      "how": [
+        "澳新银行：预测韩国明年GDP增长4% 12月17日，澳新银行因AI热潮提振半导体需求，将韩国2026年与2027年GDP预测分别上调至3.9%和4%，预计家庭消费走强将支撑经济扩张"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "澳新银行：预测韩国明年GDP增长4%",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%BE%B3%E6%96%B0%E9%93%B6%E8%A1%8C%EF%BC%9A%E9%A2%84%E6%B5%8B%E9%9F%A9%E5%9B%BD%E6%98%8E%E5%B9%B4GDP%E5%A2%9E%E9%95%BF4%25"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "澳新银行",
+      "keywords": [
+        "GDP",
+        "韩国",
+        "澳新银行"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "澳新银行：预测韩国明年GDP增长4%",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%BE%B3%E6%96%B0%E9%93%B6%E8%A1%8C%EF%BC%9A%E9%A2%84%E6%B5%8B%E9%9F%A9%E5%9B%BD%E6%98%8E%E5%B9%B4GDP%E5%A2%9E%E9%95%BF4%25"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fb1fb70d841d"
+  }
+}

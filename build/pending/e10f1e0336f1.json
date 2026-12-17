@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "e10f1e0336f1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%82%B5%E6%B0%B8%E7%81%B5%EF%BC%9A%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AF%B9%E8%B0%83%E5%81%9C%E4%B8%A7%E5%A4%B1%E4%BF%A1%E5%BF%83",
+    "link": "https://www.baidu.com/s?wd=%E9%82%B5%E6%B0%B8%E7%81%B5%EF%BC%9A%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AF%B9%E8%B0%83%E5%81%9C%E4%B8%A7%E5%A4%B1%E4%BF%A1%E5%BF%83",
+    "original_link": "",
+    "title": "邵永灵：乌克兰对调停丧失信心",
+    "body": "邵永灵分析称，乌克兰对特朗普政府主导的调停丧失信心。12月11日美方单方面宣布停火引发乌方猜疑，双方关系紧张，乌方目前仅默默配合美方表演。",
+    "image": "http://t14.baidu.com/it/u=740710070,1904188449&fm=225&app=113&f=JPEG?w=1920&h=1080&s=6BD25785040304EA032CDDAA0300F013",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "2640975",
+    "simhash": 13220737621039758468
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "乌克兰对特朗普政府"
+      ],
+      "what": "邵永灵：乌克兰对调停丧失信心",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "12月11日美方单方面宣布停火引发乌方猜疑，双方关系紧张，乌方目前仅默默配合美方表演"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "邵永灵：乌克兰对调停丧失信心",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%82%B5%E6%B0%B8%E7%81%B5%EF%BC%9A%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AF%B9%E8%B0%83%E5%81%9C%E4%B8%A7%E5%A4%B1%E4%BF%A1%E5%BF%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "乌克兰对特朗普政府",
+      "keywords": [
+        "乌克兰对特朗普政府",
+        "特朗普",
+        "乌克兰"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "邵永灵：乌克兰对调停丧失信心",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%82%B5%E6%B0%B8%E7%81%B5%EF%BC%9A%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AF%B9%E8%B0%83%E5%81%9C%E4%B8%A7%E5%A4%B1%E4%BF%A1%E5%BF%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e10f1e0336f1"
+  }
+}

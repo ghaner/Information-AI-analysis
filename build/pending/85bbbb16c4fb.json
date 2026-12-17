@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "85bbbb16c4fb",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%95%99%E7%BB%99%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%94%BB%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E7%95%99%E7%BB%99%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%94%BB%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86",
+    "original_link": "",
+    "title": "留给美股反攻的时间不多了",
+    "body": "标普500指数12月迄今跌约5%，9至11月已连跌三个月，若12月继续收跌，将逼近1941年以来首次最后四个月全跌的纪录。市场担忧AI基建放缓与美联储加息，VIX仍高于长期均值，“圣诞老人行情”或成最后希望。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b55187fc43fe1befc0ccaa49c4991e5a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "3743583",
+    "simhash": 374582987808656517
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "留给美股反攻的时间不多了",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "留给美股反攻的时间不多了 标普500指数12月迄今跌约5%，9至11月已连跌三个月，若12月继续收跌，将逼近1941年以来首次最后四个月全跌的纪录"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "圣诞老人行情",
+        "source": "https://www.baidu.com/s?wd=%E7%95%99%E7%BB%99%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%94%BB%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "留给美股反攻的时间不多了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%95%99%E7%BB%99%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%94%BB%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "留给美股反攻的时间不多了",
+      "keywords": [
+        "VIX",
+        "美联储"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "留给美股反攻的时间不多了",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%95%99%E7%BB%99%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%94%BB%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "85bbbb16c4fb"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "07820409296d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AC%A7%E6%B4%B2%E4%BA%BA%E7%AA%81%E7%84%B6%E5%BC%80%E5%A7%8B%E7%A7%B0%E8%B5%9E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%A4%A7%E9%AA%82%E6%AC%A7%E5%85%83",
+    "link": "https://www.baidu.com/s?wd=%E6%AC%A7%E6%B4%B2%E4%BA%BA%E7%AA%81%E7%84%B6%E5%BC%80%E5%A7%8B%E7%A7%B0%E8%B5%9E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%A4%A7%E9%AA%82%E6%AC%A7%E5%85%83",
+    "original_link": "",
+    "title": "欧洲人突然开始称赞人民币大骂欧元",
+    "body": "近日，欧洲央行公布新版欧元纸币设计方案，因选用鸟类和欧盟建筑图案引发强烈争议。12月15日欧洲议会发布网帖后，大量网友表达不满，批其缺乏历史文化底蕴与进取心。部分网友将人民币作为正面案例对比，称人民币印有伟人和人民大会堂更具代表性。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5a661a382a951fefcccd12ac69c4238e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "1230950",
+    "simhash": 11738742286791127090
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "欧洲人突然开始称赞人民币大骂欧元",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "欧洲人突然开始称赞人民币大骂欧元 近日，欧洲央行公布新版欧元纸币设计方案，因选用鸟类和欧盟建筑图案引发强烈争议"
+      ],
+      "how": [
+        "部分网友将人民币作为正面案例对比，称人民币印有伟人和人民大会堂更具代表性"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "欧洲人突然开始称赞人民币大骂欧元",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AC%A7%E6%B4%B2%E4%BA%BA%E7%AA%81%E7%84%B6%E5%BC%80%E5%A7%8B%E7%A7%B0%E8%B5%9E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%A4%A7%E9%AA%82%E6%AC%A7%E5%85%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "欧洲人突然开始称赞人民币",
+      "keywords": [
+        "欧盟",
+        "央行",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "欧洲人突然开始称赞人民币大骂欧元",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AC%A7%E6%B4%B2%E4%BA%BA%E7%AA%81%E7%84%B6%E5%BC%80%E5%A7%8B%E7%A7%B0%E8%B5%9E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%A4%A7%E9%AA%82%E6%AC%A7%E5%85%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "07820409296d"
+  }
+}

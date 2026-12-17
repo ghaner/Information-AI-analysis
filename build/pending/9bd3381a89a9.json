@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "9bd3381a89a9",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%96%AF%E7%8B%82%E2%80%9C%E5%88%B7%E2%80%9D%E7%81%AB%E7%AE%AD",
+    "link": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%96%AF%E7%8B%82%E2%80%9C%E5%88%B7%E2%80%9D%E7%81%AB%E7%AE%AD",
+    "original_link": "",
+    "title": "山东疯狂“刷”火箭",
+    "body": "12月16日，力箭一号遥十六在山东日照附近海域点火升空。采用“一箭双星”的方式，将中国移动03星、泰景六号卫星精准送入530公里高度、倾角为55度的太阳同步轨道，发射任务取得圆满成功。网友感叹：山东疯狂“刷”火箭。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/39b9ae30d69df57f214b1a85a4c297f1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "5889381",
+    "simhash": 9322599123306821280
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "山东疯狂“刷”火箭",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "采用“一箭双星”的方式，将中国移动03星、泰景六号卫星精准送入530公里高度、倾角为55度的太阳同步轨道，发射任务取得圆满成功"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "山东疯狂“刷”火箭",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%96%AF%E7%8B%82%E2%80%9C%E5%88%B7%E2%80%9D%E7%81%AB%E7%AE%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "山东疯狂“刷”火箭",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "山东疯狂“刷”火箭",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%96%AF%E7%8B%82%E2%80%9C%E5%88%B7%E2%80%9D%E7%81%AB%E7%AE%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9bd3381a89a9"
+  }
+}

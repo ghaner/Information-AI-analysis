@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "c7bec8869382",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__624869756dacdc4c3b6c5a6a8741436b8e7fd4ca",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__624869756dacdc4c3b6c5a6a8741436b8e7fd4ca/",
+    "original_link": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain",
+    "title": "1. Andy Burnham将在其“英国计划”中禁止儿童拥有智能手机 ITV News - ITVX",
+    "body": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain' ITV News ( www.itv.com ) 06:34 #ITVX",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T06:34:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 15205264772153111103
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. Andy Burnham将在其“英国计划”中禁止儿童拥有智能手机 ITV News - ITVX",
+      "when": "2026-12-17T06:34:59+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "1. Andy Burnham将在其“英国计划”中禁止儿童拥有智能手机 ITV News - ITVX Andy Burnham to ban children from owning smartphones in his 'plan for Britain' ITV News ( www.itv.com ) 06:34 #ITVX"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. Andy Burnham将在其“英国计划”中禁止儿童拥有智能手机 ITV News - ITVX",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. Andy Burn",
+      "keywords": [
+        "ITVX",
+        "for",
+        "ITV",
+        "Britain",
+        "com",
+        "itv",
+        "from",
+        "smartphones",
+        "plan",
+        "ban",
+        "News",
+        "children",
+        "owning",
+        "his",
+        "Andy",
+        "英国",
+        "Burnham",
+        "www"
+      ],
+      "start_hint": "2026-12-17T06:34:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. Andy Burnham将在其“英国计划”中禁止儿童拥有智能手机 ITV News - ITVX",
+        "happened_at": "2026-12-17T06:34:59+08:00",
+        "reported_at": "2026-12-17T06:34:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__624869756dacdc4c3b6c5a6a8741436b8e7fd4ca/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c7bec8869382"
+  }
+}

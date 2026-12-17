@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1191210899ca",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%B3%E5%8C%97%E5%8E%BF%E5%9F%8E+%E6%88%90%E4%BA%86%E4%B8%AD%E4%BA%A7%E7%9A%84%E2%80%9C%E6%89%AB%E8%B4%A7%E5%A4%A9%E5%A0%82%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8C%97%E5%8E%BF%E5%9F%8E+%E6%88%90%E4%BA%86%E4%B8%AD%E4%BA%A7%E7%9A%84%E2%80%9C%E6%89%AB%E8%B4%A7%E5%A4%A9%E5%A0%82%E2%80%9D",
+    "original_link": "",
+    "title": "河北县城 成了中产的“扫货天堂”",
+    "body": "今年入冬以来，众多北京中产涌入河北固安等环京服装城扫货冬装。因内搭仅30元等低价优势，吸引大量消费者。此前，2014年北京疏解非核心功能，大红门等批发市场搬迁至河北，老主顾习惯追随。如今永定城已整改服务区分批零，年交易额持续增长，带动超18万人就业。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e125d5de240b74995009a61f69dfe031",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "4354225",
+    "simhash": 12791918080086165578
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "河北县城 成了中产的“扫货天堂”",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "因内搭仅30元等低价优势，吸引大量消费者"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "河北县城 成了中产的“扫货天堂”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8C%97%E5%8E%BF%E5%9F%8E+%E6%88%90%E4%BA%86%E4%B8%AD%E4%BA%A7%E7%9A%84%E2%80%9C%E6%89%AB%E8%B4%A7%E5%A4%A9%E5%A0%82%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "河北县城 成了中产的“扫",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "河北县城 成了中产的“扫货天堂”",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8C%97%E5%8E%BF%E5%9F%8E+%E6%88%90%E4%BA%86%E4%B8%AD%E4%BA%A7%E7%9A%84%E2%80%9C%E6%89%AB%E8%B4%A7%E5%A4%A9%E5%A0%82%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1191210899ca"
+  }
+}

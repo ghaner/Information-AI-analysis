@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "e2ffd1c6aebd",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E8%AE%B0%E8%80%85%E5%9C%A8%E7%BE%8E%E9%81%AD%E6%89%A3%E6%8A%BC%EF%BC%9A%E5%B7%B2%E4%B9%98%E4%BF%84G20%E9%A3%9E%E6%9C%BA%E8%BF%94%E5%9B%9E",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E8%AE%B0%E8%80%85%E5%9C%A8%E7%BE%8E%E9%81%AD%E6%89%A3%E6%8A%BC%EF%BC%9A%E5%B7%B2%E4%B9%98%E4%BF%84G20%E9%A3%9E%E6%9C%BA%E8%BF%94%E5%9B%9E",
+    "original_link": "",
+    "title": "俄记者在美遭扣押：已乘俄G20飞机返回",
+    "body": "16日消息，此前在美国被扣押的俄罗斯记者阿金琴科已获释，正搭乘俄罗斯出席G20峰会代表团飞机从迈阿密返回。此前，阿金琴科于2日在华盛顿遭美国国土安全部人员扣押并被没收汽车，俄方称美方指控其违反移民法不合法。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/48ce7d920314663b9b92aa1a0277cb1c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "3118957",
+    "simhash": 7055483606444268974
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄记者在美遭扣押：已乘俄G20飞机返回",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄记者在美遭扣押：已乘俄G20飞机返回",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E8%AE%B0%E8%80%85%E5%9C%A8%E7%BE%8E%E9%81%AD%E6%89%A3%E6%8A%BC%EF%BC%9A%E5%B7%B2%E4%B9%98%E4%BF%84G20%E9%A3%9E%E6%9C%BA%E8%BF%94%E5%9B%9E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄记者在美遭扣押：已乘俄",
+      "keywords": [
+        "G20",
+        "俄罗斯",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄记者在美遭扣押：已乘俄G20飞机返回",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E8%AE%B0%E8%80%85%E5%9C%A8%E7%BE%8E%E9%81%AD%E6%89%A3%E6%8A%BC%EF%BC%9A%E5%B7%B2%E4%B9%98%E4%BF%84G20%E9%A3%9E%E6%9C%BA%E8%BF%94%E5%9B%9E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e2ffd1c6aebd"
+  }
+}

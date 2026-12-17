@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "6f4471058c65",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E6%9C%80%E5%90%8E%E4%B8%80%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD",
+    "link": "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E6%9C%80%E5%90%8E%E4%B8%80%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD",
+    "original_link": "",
+    "title": "古特雷斯最后一场记者会点赞中国",
+    "body": "当地时间12月16日，古特雷斯在卸任前最后一场记者会上高度肯定中国‌，称中国始终是支持多边主义和联合国的重要力量，也是联合国维和行动最重要的出兵国之一，其贡献“极其重要”。‌‌",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9ff82a3284c83fbd4e25b54a76b19b06",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "3278132",
+    "simhash": 1323588662633710120
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "古特雷斯最后一场记者会点赞中国",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "古特雷斯最后一场记者会点赞中国",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E6%9C%80%E5%90%8E%E4%B8%80%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "古特雷斯最后一场记者会点",
+      "keywords": [
+        "联合国",
+        "中国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "古特雷斯最后一场记者会点赞中国",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E6%9C%80%E5%90%8E%E4%B8%80%E5%9C%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E7%82%B9%E8%B5%9E%E4%B8%AD%E5%9B%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6f4471058c65"
+  }
+}

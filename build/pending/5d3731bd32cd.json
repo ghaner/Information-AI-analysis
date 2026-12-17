@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "5d3731bd32cd",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%8E%E5%9C%A8%E6%98%8E%E8%BE%9F%E8%B0%A3%E5%A4%AB%E4%BA%BA%E6%88%B41%E4%BA%BF%E9%9F%A9%E5%85%83%E6%89%8B%E9%93%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%9C%A8%E6%98%8E%E8%BE%9F%E8%B0%A3%E5%A4%AB%E4%BA%BA%E6%88%B41%E4%BA%BF%E9%9F%A9%E5%85%83%E6%89%8B%E9%93%BE",
+    "original_link": "",
+    "title": "李在明辟谣夫人戴1亿韩元手链",
+    "body": "当地时间12月14日，韩国第一夫人金惠京出席G20午宴的配饰被网传价值1亿韩元。总统李在明辟谣称，该手链实为在南大门市场花费1万多韩元购买的平价饰品。",
+    "image": "http://t15.baidu.com/it/u=4014440129,3509290033&fm=225&app=113&f=JPEG?w=1080&h=1920&s=E340E1AE88D549ED4A8D355B03001092",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "928396",
+    "simhash": 396757680232435592
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "李在明辟谣夫人戴1亿韩元手链",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "李在明辟谣夫人戴1亿韩元手链",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%8E%E5%9C%A8%E6%98%8E%E8%BE%9F%E8%B0%A3%E5%A4%AB%E4%BA%BA%E6%88%B41%E4%BA%BF%E9%9F%A9%E5%85%83%E6%89%8B%E9%93%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "李在明辟谣夫人戴1亿韩元",
+      "keywords": [
+        "G20",
+        "韩国"
+      ],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "李在明辟谣夫人戴1亿韩元手链",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%9C%A8%E6%98%8E%E8%BE%9F%E8%B0%A3%E5%A4%AB%E4%BA%BA%E6%88%B41%E4%BA%BF%E9%9F%A9%E5%85%83%E6%89%8B%E9%93%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5d3731bd32cd"
+  }
+}

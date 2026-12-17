@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "331e0be3568a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__2ca46159a9773f4f1d4d3d15c21c5bbd19a6e556",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__2ca46159a9773f4f1d4d3d15c21c5bbd19a6e556/",
+    "original_link": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c",
+    "title": "30. 印度和欧盟签署“史上最大协议”，在远离美国的同时建立贸易伙伴关系 - AP News",
+    "body": "India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US ( apnews.com ) 00:46 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T00:46:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-17T14:18:14+08:00",
+    "hot_score": "",
+    "simhash": 15671634655079550254
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "30. 印度和欧盟签署“史上最大协议”，在远离美国的同时建立贸易伙伴关系 - AP News",
+      "when": "2026-12-17T00:46:00+08:00",
+      "where": [
+        "美国",
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "史上最大协议",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__2ca46159a9773f4f1d4d3d15c21c5bbd19a6e556/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. 印度和欧盟签署“史上最大协议”，在远离美国的同时建立贸易伙伴关系 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "30. 印度和欧盟签署“",
+      "keywords": [
+        "and",
+        "apnews",
+        "com",
+        "India",
+        "partnerships",
+        "trade",
+        "all",
+        "the",
+        "they",
+        "from",
+        "欧盟",
+        "News",
+        "deals",
+        "印度",
+        "mother",
+        "build",
+        "away",
+        "sign",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T00:46:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. 印度和欧盟签署“史上最大协议”，在远离美国的同时建立贸易伙伴关系 - AP News",
+        "happened_at": "2026-12-17T00:46:00+08:00",
+        "reported_at": "2026-12-17T00:46:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_16__2ca46159a9773f4f1d4d3d15c21c5bbd19a6e556/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "331e0be3568a"
+  }
+}

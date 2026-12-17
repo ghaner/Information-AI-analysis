@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "03b5a3be6508",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%85%A8%E7%90%83%E8%AE%A2%E5%8D%95%E6%B6%8C%E6%9D%A5+%E2%80%9C%E5%86%B7%E2%80%9D%E8%A3%85%E5%A4%87%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80",
+    "link": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E8%AE%A2%E5%8D%95%E6%B6%8C%E6%9D%A5+%E2%80%9C%E5%86%B7%E2%80%9D%E8%A3%85%E5%A4%87%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80",
+    "original_link": "",
+    "title": "全球订单涌来 “冷”装备火力全开",
+    "body": "12月16日哈尔滨冰雪大世界开园，冰雪消费持续升温。目前，黑龙江、辽宁、山东等地冰雪装备企业满负荷生产，国产冰刀、滑雪服及手套等持续抢占海外市场。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2595891103a365136a5c8e39f2355ef6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T14:18:16+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-17T14:18:16+08:00",
+    "hot_score": "4568461",
+    "simhash": 19703256188471824
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "全球订单涌来 “冷”装备火力全开",
+      "when": "2026-12-17T14:18:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "全球订单涌来 “冷”装备火力全开",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E8%AE%A2%E5%8D%95%E6%B6%8C%E6%9D%A5+%E2%80%9C%E5%86%B7%E2%80%9D%E8%A3%85%E5%A4%87%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "全球订单涌来 “冷”装备",
+      "keywords": [],
+      "start_hint": "2026-12-17T14:18:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "全球订单涌来 “冷”装备火力全开",
+        "happened_at": "2026-12-17T14:18:16+08:00",
+        "reported_at": "2026-12-17T14:18:16+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E8%AE%A2%E5%8D%95%E6%B6%8C%E6%9D%A5+%E2%80%9C%E5%86%B7%E2%80%9D%E8%A3%85%E5%A4%87%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "03b5a3be6508"
+  }
+}
