@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "79483fde3082",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%96%B0%E7%94%B5%E6%A2%AF%E8%BF%9B%E6%A5%BC%E4%B8%BA%E5%95%A5%E5%81%9C%E5%9C%A8%E2%80%9C%E4%B8%B4%E9%97%A8%E4%B8%80%E8%84%9A%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%96%B0%E7%94%B5%E6%A2%AF%E8%BF%9B%E6%A5%BC%E4%B8%BA%E5%95%A5%E5%81%9C%E5%9C%A8%E2%80%9C%E4%B8%B4%E9%97%A8%E4%B8%80%E8%84%9A%E2%80%9D",
+    "original_link": "",
+    "title": "新电梯进楼为啥停在“临门一脚”",
+    "body": "北京朝阳区富力城小区引进108部拟获超长期特别国债补贴的新电梯，需居民签字动用公维金分摊费用。居民比价发现，项目为整机更换、不保留可用旧件，同品牌两梯总价较隔壁保留旧件方案高出近10万元。且公示未明确更换方式，居民查实后拒绝签字，更新停在“临门一脚”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/df24f7799ef92742d2baf9bc97731c38",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "3965818",
+    "simhash": 4979628971741507545
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "新电梯进楼为啥停在“临门一脚”",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "新电梯进楼为啥停在“临门一脚”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%96%B0%E7%94%B5%E6%A2%AF%E8%BF%9B%E6%A5%BC%E4%B8%BA%E5%95%A5%E5%81%9C%E5%9C%A8%E2%80%9C%E4%B8%B4%E9%97%A8%E4%B8%80%E8%84%9A%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "新电梯进楼为啥停在“临门",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "新电梯进楼为啥停在“临门一脚”",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%96%B0%E7%94%B5%E6%A2%AF%E8%BF%9B%E6%A5%BC%E4%B8%BA%E5%95%A5%E5%81%9C%E5%9C%A8%E2%80%9C%E4%B8%B4%E9%97%A8%E4%B8%80%E8%84%9A%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "79483fde3082"
+  }
+}

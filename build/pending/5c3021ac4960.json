@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "5c3021ac4960",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f17888bf2526c8048afc1d60e4e1579e295d935e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f17888bf2526c8048afc1d60e4e1579e295d935e/",
+    "original_link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+    "title": "115. 欧洲央行将利率上调25个基点至2.75% - Financial Times",
+    "body": "ECB raises interest rates a quarter point to 2.75% ( www.ft.com ) 12-17 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T21:15:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 6161135950755805538
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "115. 欧洲央行将利率上调25个基点至2.75% - Financial Times",
+      "when": "2026-12-17T21:15:12+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "115. 欧洲央行将利率上调25个基点至2.75% - Financial Times ECB raises interest rates a quarter point to 2.75% ( www.ft.com ) 12-17 #Financial Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "115. 欧洲央行将利率上调25个基点至2.75% - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "115. 欧洲央行将利率",
+      "keywords": [
+        "Times",
+        "rates",
+        "ECB",
+        "point",
+        "com",
+        "央行",
+        "interest",
+        "Financial",
+        "raises",
+        "www",
+        "quarter",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-17T21:15:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "115. 欧洲央行将利率上调25个基点至2.75% - Financial Times",
+        "happened_at": "2026-12-17T21:15:12+08:00",
+        "reported_at": "2026-12-17T21:15:12+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f17888bf2526c8048afc1d60e4e1579e295d935e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5c3021ac4960"
+  }
+}

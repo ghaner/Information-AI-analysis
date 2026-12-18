@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "86e42175b1ab",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__068b9f6d1c39b679f208bdeb95eb4ae692206bbe",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__068b9f6d1c39b679f208bdeb95eb4ae692206bbe/",
+    "original_link": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html",
+    "title": "106. 英伟达股价腰斩——债券市场早已预见：每日图表 - Yahoo Finance",
+    "body": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day ( finance.yahoo.com ) 12-17 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T22:10:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 12533327195735793071
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "106. 英伟达股价腰斩——债券市场早已预见：每日图表 - Yahoo Finance",
+      "when": "2026-12-17T22:10:34+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "106. 英伟达股价腰斩——债券市场早已预见：每日图表 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "106. 英伟达股价腰斩",
+      "keywords": [
+        "market",
+        "com",
+        "saw",
+        "stock",
+        "coming",
+        "Nvidia",
+        "finance",
+        "Yahoo",
+        "cut",
+        "and",
+        "half",
+        "英伟达",
+        "bond",
+        "Finance",
+        "yahoo",
+        "Chart",
+        "Day",
+        "got",
+        "the"
+      ],
+      "start_hint": "2026-12-17T22:10:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "106. 英伟达股价腰斩——债券市场早已预见：每日图表 - Yahoo Finance",
+        "happened_at": "2026-12-17T22:10:34+08:00",
+        "reported_at": "2026-12-17T22:10:34+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__068b9f6d1c39b679f208bdeb95eb4ae692206bbe/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "86e42175b1ab"
+  }
+}

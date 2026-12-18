@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "27f0eb8c8140",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=Anthropic%E5%8F%91%E5%B8%83%E6%95%B0%E7%99%BE%E4%B8%AA%E2%80%9CClaude%E7%8C%9C%E6%83%B3%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=Anthropic%E5%8F%91%E5%B8%83%E6%95%B0%E7%99%BE%E4%B8%AA%E2%80%9CClaude%E7%8C%9C%E6%83%B3%E2%80%9D",
+    "original_link": "",
+    "title": "Anthropic发布数百个“Claude猜想”",
+    "body": "12月17日，Anthropic发布数百条Claude生成的生物学猜想，设最高1亿美元资助邀科学家验证，四分之三猜想由内部模型在4周内发现。",
+    "image": "http://t13.baidu.com/it/u=3144391702,2822769024&fm=225&app=113&f=JPEG?w=1120&h=630&s=4A2C306211C8CCE81CCDE8DE0100D0B2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "441949",
+    "simhash": 16251416300840363223
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "Anthropic发布数百个“Claude猜想”",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "Claude猜想",
+        "source": "https://www.baidu.com/s?wd=Anthropic%E5%8F%91%E5%B8%83%E6%95%B0%E7%99%BE%E4%B8%AA%E2%80%9CClaude%E7%8C%9C%E6%83%B3%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "Anthropic发布数百个“Claude猜想”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=Anthropic%E5%8F%91%E5%B8%83%E6%95%B0%E7%99%BE%E4%B8%AA%E2%80%9CClaude%E7%8C%9C%E6%83%B3%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "Anthropic发布数",
+      "keywords": [
+        "Claude",
+        "Anthropic"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "Anthropic发布数百个“Claude猜想”",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=Anthropic%E5%8F%91%E5%B8%83%E6%95%B0%E7%99%BE%E4%B8%AA%E2%80%9CClaude%E7%8C%9C%E6%83%B3%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "27f0eb8c8140"
+  }
+}

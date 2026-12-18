@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "83d292d854f1",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f1f8d546f88b571d738580f550dfbb0298019c16",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f1f8d546f88b571d738580f550dfbb0298019c16/",
+    "original_link": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
+    "title": "164. Character.AI 获法院批准，以 2500 万美元出售其业务 - Reuters",
+    "body": "Character.AI gets court approval to sell its business for 25 million ( www.reuters.com ) 12-17 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T07:28:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 16164403903092117371
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "164. Character.AI 获法院批准，以 2500 万美元出售其业务 - Reuters",
+      "when": "2026-12-17T07:28:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "164. Character.AI 获法院批准，以 2500 万美元出售其业务 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "164. Charact",
+      "keywords": [
+        "court",
+        "million",
+        "www",
+        "Character",
+        "its",
+        "com",
+        "business",
+        "approval",
+        "for",
+        "sell",
+        "reuters",
+        "gets",
+        "Reuters"
+      ],
+      "start_hint": "2026-12-17T07:28:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "164. Character.AI 获法院批准，以 2500 万美元出售其业务 - Reuters",
+        "happened_at": "2026-12-17T07:28:37+08:00",
+        "reported_at": "2026-12-17T07:28:37+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f1f8d546f88b571d738580f550dfbb0298019c16/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "83d292d854f1"
+  }
+}

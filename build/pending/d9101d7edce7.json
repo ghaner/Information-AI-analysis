@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d9101d7edce7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f1b920d6b2d411b9982f55eece2bb87fc80e800d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f1b920d6b2d411b9982f55eece2bb87fc80e800d/",
+    "original_link": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
+    "title": "91. 英国央行维持利率不变，令投资者措手不及，但可能在2月采取行动 - Reuters",
+    "body": "Bank of England wrong-foots investors by holding rates but could move in February ( www.reuters.com ) 12-17 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T21:06:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:31+08:00",
+    "hot_score": "",
+    "simhash": 8545436126950938086
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "91. 英国央行维持利率不变，令投资者措手不及，但可能在2月采取行动 - Reuters",
+      "when": "2026-12-17T21:06:31+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "91. 英国央行维持利率不变，令投资者措手不及，但可能在2月采取行动 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "91. 英国央行维持利率",
+      "keywords": [
+        "rates",
+        "move",
+        "英国",
+        "wrong",
+        "com",
+        "February",
+        "央行",
+        "holding",
+        "investors",
+        "Bank",
+        "but",
+        "reuters",
+        "could",
+        "England",
+        "foots",
+        "www",
+        "Reuters"
+      ],
+      "start_hint": "2026-12-17T21:06:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "91. 英国央行维持利率不变，令投资者措手不及，但可能在2月采取行动 - Reuters",
+        "happened_at": "2026-12-17T21:06:31+08:00",
+        "reported_at": "2026-12-17T21:06:31+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__f1b920d6b2d411b9982f55eece2bb87fc80e800d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d9101d7edce7"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "b7f5472546a4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__c5002ce5570fb746af22f6b1cb33c88979be5b1f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__c5002ce5570fb746af22f6b1cb33c88979be5b1f/",
+    "original_link": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e",
+    "title": "28. 美光营收增长飙升，股票回购授权额度增加360亿美元 - WSJ",
+    "body": "Micron Revenue Growth Soars, Buyback Authorization Boosted by 36 Billion ( www.wsj.com ) 05:34 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T05:34:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:31+08:00",
+    "hot_score": "",
+    "simhash": 14566266416428171752
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "28. 美光营收增长飙升，股票回购授权额度增加360亿美元 - WSJ",
+      "when": "2026-12-18T05:34:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 美光营收增长飙升，股票回购授权额度增加360亿美元 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "28. 美光营收增长飙升",
+      "keywords": [
+        "Growth",
+        "Soars",
+        "com",
+        "WSJ",
+        "wsj",
+        "Revenue",
+        "Micron",
+        "Boosted",
+        "Authorization",
+        "www",
+        "Billion",
+        "Buyback"
+      ],
+      "start_hint": "2026-12-18T05:34:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 美光营收增长飙升，股票回购授权额度增加360亿美元 - WSJ",
+        "happened_at": "2026-12-18T05:34:00+08:00",
+        "reported_at": "2026-12-18T05:34:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__c5002ce5570fb746af22f6b1cb33c88979be5b1f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b7f5472546a4"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "7590560526f9",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8A%92%E6%A0%BC%E8%AF%B4%E7%89%B9%E6%96%AF%E6%8B%89%E4%BC%9A%E5%A4%B1%E8%B4%A5%E5%8D%B4%E6%8A%95%E8%B5%84%E6%AF%94%E4%BA%9A%E8%BF%AA",
+    "link": "https://www.baidu.com/s?wd=%E8%8A%92%E6%A0%BC%E8%AF%B4%E7%89%B9%E6%96%AF%E6%8B%89%E4%BC%9A%E5%A4%B1%E8%B4%A5%E5%8D%B4%E6%8A%95%E8%B5%84%E6%AF%94%E4%BA%9A%E8%BF%AA",
+    "original_link": "",
+    "title": "芒格说特斯拉会失败却投资比亚迪",
+    "body": "北京时间12月18日，马斯克发文回忆芒格2009年当面看衰特斯拉，却隐瞒已投资比亚迪。此前，伯克希尔高管披露2016年芒格曾无视马斯克对比亚迪的质疑并加倍持仓。目前伯克希尔已清仓结束17年投资，期间比亚迪股价涨超20倍。有特斯拉投资者称若当年投马斯克公司回报或更丰。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/60a6349ddea158e275f38cbbcbce77e2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "2485957",
+    "simhash": 16783049803171909109
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "资者称若当年投马斯克公司"
+      ],
+      "what": "芒格说特斯拉会失败却投资比亚迪",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "芒格说特斯拉会失败却投资比亚迪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8A%92%E6%A0%BC%E8%AF%B4%E7%89%B9%E6%96%AF%E6%8B%89%E4%BC%9A%E5%A4%B1%E8%B4%A5%E5%8D%B4%E6%8A%95%E8%B5%84%E6%AF%94%E4%BA%9A%E8%BF%AA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "资者称若当年投马斯克公司",
+      "keywords": [
+        "马斯克",
+        "称若当年投马斯克公司",
+        "特斯拉",
+        "北京"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "芒格说特斯拉会失败却投资比亚迪",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8A%92%E6%A0%BC%E8%AF%B4%E7%89%B9%E6%96%AF%E6%8B%89%E4%BC%9A%E5%A4%B1%E8%B4%A5%E5%8D%B4%E6%8A%95%E8%B5%84%E6%AF%94%E4%BA%9A%E8%BF%AA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7590560526f9"
+  }
+}

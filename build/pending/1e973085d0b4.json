@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "1e973085d0b4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__708109c1bf37948ce3bbfb912e1895d346bedcff",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__708109c1bf37948ce3bbfb912e1895d346bedcff/",
+    "original_link": "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784",
+    "title": "44. 消息人士：莫迪总理与泽连斯基讨论印度提出的俄乌和平方案三大要点 - NDTV",
+    "body": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources ( www.ndtv.com ) 12-17 #NDTV",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T18:46:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 14357763157008581042
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 消息人士：莫迪总理与泽连斯基讨论印度提出的俄乌和平方案三大要点 - NDTV",
+      "when": "2026-12-17T18:46:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 消息人士：莫迪总理与泽连斯基讨论印度提出的俄乌和平方案三大要点 - NDTV",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 消息人士：莫迪总",
+      "keywords": [
+        "Zelensky",
+        "Discuss",
+        "印度",
+        "Ukraine",
+        "www",
+        "India",
+        "ndtv",
+        "Part",
+        "Russia",
+        "com",
+        "Modi",
+        "Proposal",
+        "Sources",
+        "NDTV",
+        "Peace"
+      ],
+      "start_hint": "2026-12-17T18:46:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 消息人士：莫迪总理与泽连斯基讨论印度提出的俄乌和平方案三大要点 - NDTV",
+        "happened_at": "2026-12-17T18:46:00+08:00",
+        "reported_at": "2026-12-17T18:46:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__708109c1bf37948ce3bbfb912e1895d346bedcff/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1e973085d0b4"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "9d43786c606f",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__84b361615721540f3e4733afc2a6884ca76c1a42",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__84b361615721540f3e4733afc2a6884ca76c1a42/",
+    "original_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+    "title": "32. 欧盟通过针对运动员和加密货币的新一轮对俄制裁方案 - Reuters",
+    "body": "EU adopts new Russia sanctions package targeting athletes and crypto ( news.google.com ) 01:08 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T01:08:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 5631488204690504575
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 欧盟通过针对运动员和加密货币的新一轮对俄制裁方案 - Reuters",
+      "when": "2026-12-18T01:08:48+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "32. 欧盟通过针对运动员和加密货币的新一轮对俄制裁方案 - Reuters EU adopts new Russia sanctions package targeting athletes and crypto ( news.google.com ) 01:08 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 欧盟通过针对运动员和加密货币的新一轮对俄制裁方案 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 欧盟通过针对运动",
+      "keywords": [
+        "欧盟",
+        "crypto",
+        "Russia",
+        "targeting",
+        "new",
+        "adopts",
+        "sanctions",
+        "com",
+        "athletes",
+        "news",
+        "package",
+        "and",
+        "google",
+        "Reuters"
+      ],
+      "start_hint": "2026-12-18T01:08:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 欧盟通过针对运动员和加密货币的新一轮对俄制裁方案 - Reuters",
+        "happened_at": "2026-12-18T01:08:48+08:00",
+        "reported_at": "2026-12-18T01:08:48+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__84b361615721540f3e4733afc2a6884ca76c1a42/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9d43786c606f"
+  }
+}

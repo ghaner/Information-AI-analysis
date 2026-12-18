@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "b3879419bcca",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A2027%E5%B9%B46%E6%9C%88%E5%89%8D%E5%B0%86%E6%8E%A7%E5%88%B6%E9%A1%BF%E5%B7%B4%E6%96%AF",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A2027%E5%B9%B46%E6%9C%88%E5%89%8D%E5%B0%86%E6%8E%A7%E5%88%B6%E9%A1%BF%E5%B7%B4%E6%96%AF",
+    "original_link": "",
+    "title": "普京：2027年6月前将控制顿巴斯",
+    "body": "12月16日，彭博社称普京有信心在2027年6月前控制顿巴斯剩余领土，随后准备就结束俄乌冲突谈判。",
+    "image": "http://t13.baidu.com/it/u=2771775377,1096299329&fm=225&app=113&f=JPEG?w=788&h=1051&s=CE10628EC0570BED3A3265B10300F017",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "2796735",
+    "simhash": 99090017548980308
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京：2027年6月前将控制顿巴斯",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "普京：2027年6月前将控制顿巴斯 12月16日，彭博社称普京有信心在2027年6月前控制顿巴斯剩余领土，随后准备就结束俄乌冲突谈判"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京：2027年6月前将控制顿巴斯",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A2027%E5%B9%B46%E6%9C%88%E5%89%8D%E5%B0%86%E6%8E%A7%E5%88%B6%E9%A1%BF%E5%B7%B4%E6%96%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京：2027年6月前将",
+      "keywords": [
+        "普京"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京：2027年6月前将控制顿巴斯",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A2027%E5%B9%B46%E6%9C%88%E5%89%8D%E5%B0%86%E6%8E%A7%E5%88%B6%E9%A1%BF%E5%B7%B4%E6%96%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b3879419bcca"
+  }
+}

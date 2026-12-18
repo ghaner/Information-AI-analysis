@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "585a4eba9072",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__d9be55bcbf7bf4db1bc0fbdaed29464dd933c96b",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__d9be55bcbf7bf4db1bc0fbdaed29464dd933c96b/",
+    "original_link": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
+    "title": "79. 以色列在叙利亚发动“意外”袭击，造成4名联合国维和人员死亡 - Euronews.com",
+    "body": "Four UN troops killed after 'accidental' Israeli strike in Syria ( www.euronews.com ) 12-17 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T12:20:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 5127478867534693292
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "79. 以色列在叙利亚发动“意外”袭击，造成4名联合国维和人员死亡 - Euronews.com",
+      "when": "2026-12-17T12:20:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "79. 以色列在叙利亚发动“意外”袭击，造成4名联合国维和人员死亡 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "79. 以色列在叙利亚发",
+      "keywords": [
+        "killed",
+        "www",
+        "after",
+        "Euronews",
+        "euronews",
+        "strike",
+        "com",
+        "accidental",
+        "Syria",
+        "联合国",
+        "以色列",
+        "Four",
+        "Israeli",
+        "troops"
+      ],
+      "start_hint": "2026-12-17T12:20:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "79. 以色列在叙利亚发动“意外”袭击，造成4名联合国维和人员死亡 - Euronews.com",
+        "happened_at": "2026-12-17T12:20:58+08:00",
+        "reported_at": "2026-12-17T12:20:58+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__d9be55bcbf7bf4db1bc0fbdaed29464dd933c96b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "585a4eba9072"
+  }
+}

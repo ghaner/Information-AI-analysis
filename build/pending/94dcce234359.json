@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "94dcce234359",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8B%97%E5%AD%90%E5%8E%BB%E5%8C%BB%E9%99%A2%E7%9C%8B%E7%97%85%E9%81%87%E8%A7%81%E7%8B%AE%E5%AD%90%E5%87%BA%E5%B0%BD%E6%B4%8B%E7%9B%B8",
+    "link": "https://www.baidu.com/s?wd=%E7%8B%97%E5%AD%90%E5%8E%BB%E5%8C%BB%E9%99%A2%E7%9C%8B%E7%97%85%E9%81%87%E8%A7%81%E7%8B%AE%E5%AD%90%E5%87%BA%E5%B0%BD%E6%B4%8B%E7%9B%B8",
+    "original_link": "",
+    "title": "狗子去医院看病遇见狮子出尽洋相",
+    "body": "近日，一只阿拉斯加犬去医院看病时偶遇狮子。此前它没看到狮子时威风凛凛地迈着大步往前走，突然看到狮子后瞬间没了气势，趴在地上不敢走了。狗子：我感觉我的病突然好了。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/50a1d4c76d1a9b75775484958e729326",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "5417480",
+    "simhash": 13855020715204198954
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "狗子去医院看病遇见狮子出尽洋相",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "狗子去医院看病遇见狮子出尽洋相",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8B%97%E5%AD%90%E5%8E%BB%E5%8C%BB%E9%99%A2%E7%9C%8B%E7%97%85%E9%81%87%E8%A7%81%E7%8B%AE%E5%AD%90%E5%87%BA%E5%B0%BD%E6%B4%8B%E7%9B%B8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "狗子去医院看病遇见狮子出",
+      "keywords": [],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "狗子去医院看病遇见狮子出尽洋相",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8B%97%E5%AD%90%E5%8E%BB%E5%8C%BB%E9%99%A2%E7%9C%8B%E7%97%85%E9%81%87%E8%A7%81%E7%8B%AE%E5%AD%90%E5%87%BA%E5%B0%BD%E6%B4%8B%E7%9B%B8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "94dcce234359"
+  }
+}

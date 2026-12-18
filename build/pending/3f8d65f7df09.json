@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "3f8d65f7df09",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__1ab3c57d2448c92b198a176b1fd591e9444491a1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__1ab3c57d2448c92b198a176b1fd591e9444491a1/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house",
+    "title": "156. 参议院通过禁止中国汽车法案，为众议院最终表决铺路 - Bloomberg",
+    "body": "Senate Passes Chinese Car Ban, Setting Up Final House Vote ( www.bloomberg.com ) 12-17 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T08:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 15970154249340523024
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "156. 参议院通过禁止中国汽车法案，为众议院最终表决铺路 - Bloomberg",
+      "when": "2026-12-17T08:07:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "156. 参议院通过禁止中国汽车法案，为众议院最终表决铺路 - Bloomberg Senate Passes Chinese Car Ban, Setting Up Final House Vote ( www.bloomberg.com ) 12-17 #Bloomberg"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "156. 参议院通过禁止中国汽车法案，为众议院最终表决铺路 - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "156. 参议院通过禁止",
+      "keywords": [
+        "Final",
+        "Passes",
+        "Chinese",
+        "Vote",
+        "bloomberg",
+        "com",
+        "Bloomberg",
+        "Car",
+        "House",
+        "Senate",
+        "Ban",
+        "www",
+        "Setting",
+        "中国"
+      ],
+      "start_hint": "2026-12-17T08:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "156. 参议院通过禁止中国汽车法案，为众议院最终表决铺路 - Bloomberg",
+        "happened_at": "2026-12-17T08:07:00+08:00",
+        "reported_at": "2026-12-17T08:07:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__1ab3c57d2448c92b198a176b1fd591e9444491a1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3f8d65f7df09"
+  }
+}

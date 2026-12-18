@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "6e5647ef7231",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%A4%A7%E9%99%86%E8%B4%A6%E5%8F%B7%E6%8D%A2%E5%8C%BA%E9%A1%BB%E7%AD%89%E5%BE%8590%E5%A4%A9",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%A4%A7%E9%99%86%E8%B4%A6%E5%8F%B7%E6%8D%A2%E5%8C%BA%E9%A1%BB%E7%AD%89%E5%BE%8590%E5%A4%A9",
+    "original_link": "",
+    "title": "苹果大陆账号换区须等待90天",
+    "body": "当地时间12月17日，苹果收紧Apple账户换区限制，转入中国大陆须绑定+86手机号且等待90天。自2027年1月21日起，转出后转回亦需等待90天。",
+    "image": "http://t8.baidu.com/it/u=574999283,1503873335&fm=217&app=125&f=JPEG?w=800&h=533&s=DF3A31C11CD63FC8661819160300C0C2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "2636081",
+    "simhash": 4941636000540237588
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "苹果大陆账号换区须等待90天",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "苹果大陆账号换区须等待90天",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%A4%A7%E9%99%86%E8%B4%A6%E5%8F%B7%E6%8D%A2%E5%8C%BA%E9%A1%BB%E7%AD%89%E5%BE%8590%E5%A4%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "苹果大陆账号换区须等待9",
+      "keywords": [
+        "Apple",
+        "苹果",
+        "中国"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "苹果大陆账号换区须等待90天",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%A4%A7%E9%99%86%E8%B4%A6%E5%8F%B7%E6%8D%A2%E5%8C%BA%E9%A1%BB%E7%AD%89%E5%BE%8590%E5%A4%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6e5647ef7231"
+  }
+}

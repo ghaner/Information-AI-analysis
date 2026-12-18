@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "6cc0a44645cd",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__e97a7428d8be25e6fd475a00a9a005c43a0f342f",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__e97a7428d8be25e6fd475a00a9a005c43a0f342f/",
+    "original_link": "https://www.dw.com/en/france-le-pens-rn-rejects-calls-to-skip-holocaust-survivor-memorial/a-80241467",
+    "title": "67. 法国：勒庞领导的极右翼国民联盟拒绝接受不参加大屠杀幸存者吉内特·科林卡纪念活动的呼吁 - DW.com",
+    "body": "France: Le Pen's far-right RN party rejects calls to skip memorial for Holocaust survivor Ginette Kolinka ( www.dw.com ) 12-17 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T12:49:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 6027042967432712924
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "67. 法国：勒庞领导的极右翼国民联盟拒绝接受不参加大屠杀幸存者吉内特·科林卡纪念活动的呼吁 - DW.com",
+      "when": "2026-12-17T12:49:43+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "67. 法国：勒庞领导的极右翼国民联盟拒绝接受不参加大屠杀幸存者吉内特·科林卡纪念活动的呼吁 - DW.com France: Le Pen's far-right RN party rejects calls to skip memorial for Holocaust survivor Ginette Kolinka ( www.dw.com ) 12-17 #DW.com"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "67. 法国：勒庞领导的极右翼国民联盟拒绝接受不参加大屠杀幸存者吉内特·科林卡纪念活动的呼吁 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/france-le-pens-rn-rejects-calls-to-skip-holocaust-survivor-memorial/a-80241467"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "67. 法国：勒庞领导的",
+      "keywords": [
+        "Ginette",
+        "survivor",
+        "Pen",
+        "Kolinka",
+        "France",
+        "rejects",
+        "com",
+        "party",
+        "calls",
+        "skip",
+        "Holocaust",
+        "法国",
+        "for",
+        "memorial",
+        "far",
+        "www",
+        "right"
+      ],
+      "start_hint": "2026-12-17T12:49:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "67. 法国：勒庞领导的极右翼国民联盟拒绝接受不参加大屠杀幸存者吉内特·科林卡纪念活动的呼吁 - DW.com",
+        "happened_at": "2026-12-17T12:49:43+08:00",
+        "reported_at": "2026-12-17T12:49:43+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__e97a7428d8be25e6fd475a00a9a005c43a0f342f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6cc0a44645cd"
+  }
+}

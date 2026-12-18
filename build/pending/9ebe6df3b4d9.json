@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "9ebe6df3b4d9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E7%A7%B0%E4%BF%84%E7%99%BD%E9%81%AD%E4%BE%B5%E7%95%A5%E6%89%8D%E7%94%A8%E2%80%9C%E6%A6%9B%E6%A0%91%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E7%A7%B0%E4%BF%84%E7%99%BD%E9%81%AD%E4%BE%B5%E7%95%A5%E6%89%8D%E7%94%A8%E2%80%9C%E6%A6%9B%E6%A0%91%E2%80%9D",
+    "original_link": "",
+    "title": "卢卡申科称俄白遭侵略才用“榛树”",
+    "body": "12月17日，白俄罗斯总统卢卡申科称，仅在北约对俄白发动侵略时才会动用“榛树”导弹。他指控西方企图开辟“第二战线”，并确认该导弹已部署至白境内。",
+    "image": "http://t13.baidu.com/it/u=324888706,3441494206&fm=225&app=113&f=JPEG?w=1082&h=608&s=0BA47523CCB098846708BFF7030030A7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "2322466",
+    "simhash": 1626553893431666148
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "卢卡申科称俄白遭侵略才用“榛树”",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "卢卡申科称俄白遭侵略才用“榛树”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E7%A7%B0%E4%BF%84%E7%99%BD%E9%81%AD%E4%BE%B5%E7%95%A5%E6%89%8D%E7%94%A8%E2%80%9C%E6%A6%9B%E6%A0%91%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "卢卡申科称俄白遭侵略才用",
+      "keywords": [
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "卢卡申科称俄白遭侵略才用“榛树”",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E7%A7%B0%E4%BF%84%E7%99%BD%E9%81%AD%E4%BE%B5%E7%95%A5%E6%89%8D%E7%94%A8%E2%80%9C%E6%A6%9B%E6%A0%91%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9ebe6df3b4d9"
+  }
+}

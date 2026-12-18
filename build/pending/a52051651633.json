@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "a52051651633",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__9b7dee6506fe1406d7875838e17a2ca385cf302c",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__9b7dee6506fe1406d7875838e17a2ca385cf302c/",
+    "original_link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+    "title": "70. 伊朗如何利用数十亿美元黄金规避美国制裁 - The New York Times",
+    "body": "How Iran Uses Billions in Gold to Evade U.S. Sanctions ( www.nytimes.com ) 12-17 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T18:00:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 5153813108408471851
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "70. 伊朗如何利用数十亿美元黄金规避美国制裁 - The New York Times",
+      "when": "2026-12-17T18:00:35+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "70. 伊朗如何利用数十亿美元黄金规避美国制裁 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "70. 伊朗如何利用数十",
+      "keywords": [
+        "Times",
+        "伊朗",
+        "www",
+        "How",
+        "Gold",
+        "The",
+        "Billions",
+        "com",
+        "York",
+        "Evade",
+        "Uses",
+        "nytimes",
+        "Sanctions",
+        "New",
+        "Iran",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T18:00:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 伊朗如何利用数十亿美元黄金规避美国制裁 - The New York Times",
+        "happened_at": "2026-12-17T18:00:35+08:00",
+        "reported_at": "2026-12-17T18:00:35+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__9b7dee6506fe1406d7875838e17a2ca385cf302c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a52051651633"
+  }
+}

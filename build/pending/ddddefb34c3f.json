@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "ddddefb34c3f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__84f3c14069c063a9488e6c553b430eab2d6eb8d9",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__84f3c14069c063a9488e6c553b430eab2d6eb8d9/",
+    "original_link": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+    "title": "95. 中国企业寻求获取AI芯片，在与美国的猫鼠游戏中周旋 - Reuters",
+    "body": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US ( www.reuters.com ) 12-17 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T20:02:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 10364600936122163006
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "95. 中国企业寻求获取AI芯片，在与美国的猫鼠游戏中周旋 - Reuters",
+      "when": "2026-12-17T20:02:49+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "95. 中国企业寻求获取AI芯片，在与美国的猫鼠游戏中周旋 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "95. 中国企业寻求获取",
+      "keywords": [
+        "with",
+        "www",
+        "cat",
+        "companies",
+        "Chinese",
+        "mouse",
+        "com",
+        "reuters",
+        "for",
+        "hunt",
+        "and",
+        "game",
+        "access",
+        "chips",
+        "Reuters",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T20:02:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "95. 中国企业寻求获取AI芯片，在与美国的猫鼠游戏中周旋 - Reuters",
+        "happened_at": "2026-12-17T20:02:49+08:00",
+        "reported_at": "2026-12-17T20:02:49+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__84f3c14069c063a9488e6c553b430eab2d6eb8d9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ddddefb34c3f"
+  }
+}

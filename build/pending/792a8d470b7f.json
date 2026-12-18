@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "792a8d470b7f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9",
+    "link": "https://www.baidu.com/s?wd=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9",
+    "original_link": "",
+    "title": "几十元手搓“保暖房”火了 太危险",
+    "body": "近日，社交平台兴起用金属架、塑料膜和暖风机搭建“自制保暖房”局部取暖。有网友称保温膜曾被烤出焦痕险些出事。对此，消防救援人员提示，该保暖房存在易引燃起火、缺氧中毒及电气火灾等隐患。应急管理部提醒，尽量不搭建使用此类保暖棚。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5dcb2b38fdb02b40060303501f18d258",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "4167981",
+    "simhash": 16144305643984162344
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "几十元手搓“保暖房”火了 太危险",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "几十元手搓“保暖房”火了 太危险",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "几十元手搓“保暖房”火了",
+      "keywords": [],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "几十元手搓“保暖房”火了 太危险",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "792a8d470b7f"
+  }
+}

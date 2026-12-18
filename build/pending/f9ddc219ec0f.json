@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "f9ddc219ec0f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__a3cc115e3b6515d5ccba599a50bbbdeb33b1b951",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__a3cc115e3b6515d5ccba599a50bbbdeb33b1b951/",
+    "original_link": "https://www.realtor.com/news/trends/pending-home-sales-fall-november-2026-housing-update/",
+    "title": "93. 待完成房屋销售连续第三个月创纪录下滑 - Realtor.com",
+    "body": "Pending Home Sales Fall to a Record Row for Third Straight Month ( www.realtor.com ) 12-17 #Realtor.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T23:10:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:31+08:00",
+    "hot_score": "",
+    "simhash": 7760283401234664246
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "93. 待完成房屋销售连续第三个月创纪录下滑 - Realtor.com",
+      "when": "2026-12-17T23:10:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "93. 待完成房屋销售连续第三个月创纪录下滑 - Realtor.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.realtor.com/news/trends/pending-home-sales-fall-november-2026-housing-update/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "93. 待完成房屋销售连",
+      "keywords": [
+        "Pending",
+        "Home",
+        "Third",
+        "www",
+        "Record",
+        "Realtor",
+        "com",
+        "Straight",
+        "Row",
+        "realtor",
+        "for",
+        "Sales",
+        "Month",
+        "Fall"
+      ],
+      "start_hint": "2026-12-17T23:10:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "93. 待完成房屋销售连续第三个月创纪录下滑 - Realtor.com",
+        "happened_at": "2026-12-17T23:10:06+08:00",
+        "reported_at": "2026-12-17T23:10:06+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__a3cc115e3b6515d5ccba599a50bbbdeb33b1b951/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f9ddc219ec0f"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "7bf05c651171",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__5d1ed5fdb57709ed16dc8b8529b7e18e2a808412",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__5d1ed5fdb57709ed16dc8b8529b7e18e2a808412/",
+    "original_link": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/",
+    "title": "25. 据报道，伊朗在24小时内袭击中东地区至少8艘油轮 - The Times of Israel",
+    "body": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours ( www.timesofisrael.com ) 01:30 #The Times of Israel",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T01:30:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 17565417511652089259
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 据报道，伊朗在24小时内袭击中东地区至少8艘油轮 - The Times of Israel",
+      "when": "2026-12-18T01:30:48+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 据报道，伊朗在24小时内袭击中东地区至少8艘油轮 - The Times of Israel",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 据报道，伊朗在2",
+      "keywords": [
+        "Times",
+        "伊朗",
+        "reportedly",
+        "oil",
+        "timesofisrael",
+        "The",
+        "tankers",
+        "Mideast",
+        "com",
+        "hits",
+        "least",
+        "hours",
+        "within",
+        "www",
+        "Israel",
+        "Iran",
+        "across",
+        "中东"
+      ],
+      "start_hint": "2026-12-18T01:30:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 据报道，伊朗在24小时内袭击中东地区至少8艘油轮 - The Times of Israel",
+        "happened_at": "2026-12-18T01:30:48+08:00",
+        "reported_at": "2026-12-18T01:30:48+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__5d1ed5fdb57709ed16dc8b8529b7e18e2a808412/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7bf05c651171"
+  }
+}

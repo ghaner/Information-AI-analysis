@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "a30d79476287",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__b2a8c80a8bbcd5bc128a64db2de770999e8fc7e8",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__b2a8c80a8bbcd5bc128a64db2de770999e8fc7e8/",
+    "original_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEpXWmRpa01mdkdZS2VDNjFpU2RpamVCVjNSTXBYcEczS3BnaTdUdDdvN2FLTzFFeGxmaURkeVB2c0JDckJXTHhvcUhIREhSekM2Wjhjc3M3Mzg5a2RQQWtTOWdyMm8tQjNlLUEwNlNoOC1oRmRUVGV3bnc0VW5WMktpTEx4N05xTUJ5bHNPMndLSEFQMnF2ZFIxaWtIM3J1SzNSOENOQkFybnJkY1ZnX1BleUxQM2xEVTI0?oc=5",
+    "title": "64. 美方特使见证下，俄罗斯和乌克兰进行战争以来最大规模的战俘交换 - PBS",
+    "body": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch ( news.google.com ) 12-17 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T06:19:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 2136212165542226340
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "64. 美方特使见证下，俄罗斯和乌克兰进行战争以来最大规模的战俘交换 - PBS",
+      "when": "2026-12-17T06:19:44+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "64. 美方特使见证下，俄罗斯和乌克兰进行战争以来最大规模的战俘交换 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEpXWmRpa01mdkdZS2VDNjFpU2RpamVCVjNSTXBYcEczS3BnaTdUdDdvN2FLTzFFeGxmaURkeVB2c0JDckJXTHhvcUhIREhSekM2Wjhjc3M3Mzg5a2RQQWtTOWdyMm8tQjNlLUEwNlNoOC1oRmRUVGV3bnc0VW5WMktpTEx4N05xTUJ5bHNPMndLSEFQMnF2ZFIxaWtIM3J1SzNSOENOQkFybnJkY1ZnX1BleUxQM2xEVTI0?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "64. 美方特使见证下，",
+      "keywords": [
+        "conduct",
+        "prisoner",
+        "Ukraine",
+        "biggest",
+        "envoys",
+        "watch",
+        "Russia",
+        "俄罗斯",
+        "com",
+        "the",
+        "war",
+        "news",
+        "their",
+        "and",
+        "PBS",
+        "swap",
+        "google",
+        "乌克兰"
+      ],
+      "start_hint": "2026-12-17T06:19:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "64. 美方特使见证下，俄罗斯和乌克兰进行战争以来最大规模的战俘交换 - PBS",
+        "happened_at": "2026-12-17T06:19:44+08:00",
+        "reported_at": "2026-12-17T06:19:44+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__b2a8c80a8bbcd5bc128a64db2de770999e8fc7e8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a30d79476287"
+  }
+}

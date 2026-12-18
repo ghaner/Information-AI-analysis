@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "f4efd93ca095",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__c07ffe1fa714496b6631a9ec2dabd03838e6a572",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__c07ffe1fa714496b6631a9ec2dabd03838e6a572/",
+    "original_link": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc",
+    "title": "52. 一艘与沙特有关联的油轮在吉布提近海沉没，7人失踪 - AP News",
+    "body": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing ( apnews.com ) 12-17 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T16:20:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 18093308901022992262
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "52. 一艘与沙特有关联的油轮在吉布提近海沉没，7人失踪 - AP News",
+      "when": "2026-12-17T16:20:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 一艘与沙特有关联的油轮在吉布提近海沉没，7人失踪 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "52. 一艘与沙特有关联",
+      "keywords": [
+        "Saudi",
+        "missing",
+        "apnews",
+        "oil",
+        "linked",
+        "com",
+        "are",
+        "News",
+        "Djibouti",
+        "off",
+        "and",
+        "sank",
+        "people",
+        "tanker"
+      ],
+      "start_hint": "2026-12-17T16:20:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 一艘与沙特有关联的油轮在吉布提近海沉没，7人失踪 - AP News",
+        "happened_at": "2026-12-17T16:20:00+08:00",
+        "reported_at": "2026-12-17T16:20:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__c07ffe1fa714496b6631a9ec2dabd03838e6a572/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f4efd93ca095"
+  }
+}

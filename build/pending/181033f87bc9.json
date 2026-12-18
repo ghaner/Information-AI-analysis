@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "181033f87bc9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__35d3d896c208ca18bddf1584571dfbc24939c610",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__35d3d896c208ca18bddf1584571dfbc24939c610/",
+    "original_link": "https://www.newser.com/story/401885/antisemitism-inquiry-releases-findings-on-bondi-beach-attack.html",
+    "title": "3. 调查未将邦迪袭击归咎于情报失误 - Newser",
+    "body": "Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures ( www.newser.com ) 08:54 #Newser",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T08:54:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 13891181203918168406
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 调查未将邦迪袭击归咎于情报失误 - Newser",
+      "when": "2026-12-18T08:54:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "3. 调查未将邦迪袭击归咎于情报失误 - Newser Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures ( www.newser.com ) 08:54 #Newser"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 调查未将邦迪袭击归咎于情报失误 - Newser",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newser.com/story/401885/antisemitism-inquiry-releases-findings-on-bondi-beach-attack.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 调查未将邦迪袭击归",
+      "keywords": [
+        "www",
+        "Blame",
+        "Attack",
+        "Failures",
+        "newser",
+        "Newser",
+        "com",
+        "Inquiry",
+        "Intelligence",
+        "Bondi",
+        "Doesn"
+      ],
+      "start_hint": "2026-12-18T08:54:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 调查未将邦迪袭击归咎于情报失误 - Newser",
+        "happened_at": "2026-12-18T08:54:00+08:00",
+        "reported_at": "2026-12-18T08:54:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__35d3d896c208ca18bddf1584571dfbc24939c610/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "181033f87bc9"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "8c511c9af3c4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%B8%BE%E6%8A%A5%E2%80%9C%E6%9A%97%E9%BB%91%E2%80%9D%E5%A4%96%E5%8D%96",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%B8%BE%E6%8A%A5%E2%80%9C%E6%9A%97%E9%BB%91%E2%80%9D%E5%A4%96%E5%8D%96",
+    "original_link": "",
+    "title": "杭州大学生举报“暗黑”外卖",
+    "body": "近日，杭州多名大学生反映吃了大学城周边外卖后上吐下泻。记者暗访滨江大学城文耀大厦发现，部分商家食材敞开放置、后厨环境脏乱，甚至有人叼烟制作餐食，外卖评分却高达4.7分。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8403b36be145151c44c76048086f064f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "3907771",
+    "simhash": 112171711048597070
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "杭州大学",
+        "杭州多名大学",
+        "生反映吃了大学",
+        "记者暗访滨江大学"
+      ],
+      "what": "杭州大学生举报“暗黑”外卖",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "杭州大学生举报“暗黑”外卖",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%B8%BE%E6%8A%A5%E2%80%9C%E6%9A%97%E9%BB%91%E2%80%9D%E5%A4%96%E5%8D%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "杭州大学",
+      "keywords": [
+        "杭州多名大学",
+        "生反映吃了大学",
+        "记者暗访滨江大学",
+        "杭州大学"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "杭州大学生举报“暗黑”外卖",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%B8%BE%E6%8A%A5%E2%80%9C%E6%9A%97%E9%BB%91%E2%80%9D%E5%A4%96%E5%8D%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8c511c9af3c4"
+  }
+}

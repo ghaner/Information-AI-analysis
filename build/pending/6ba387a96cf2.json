@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "6ba387a96cf2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__feec91793562c3a236f5500060900be48c24835f",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__feec91793562c3a236f5500060900be48c24835f/",
+    "original_link": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+    "title": "28. 安迪·伯纳姆称，英国将在2030年前废除议会中未经选举产生的上议院 - PBS",
+    "body": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030 ( www.pbs.org ) 12-17 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T23:28:56+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 5897036580048231030
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "28. 安迪·伯纳姆称，英国将在2030年前废除议会中未经选举产生的上议院 - PBS",
+      "when": "2026-12-17T23:28:56+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "28. 安迪·伯纳姆称，英国将在2030年前废除议会中未经选举产生的上议院 - PBS Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030 ( www.pbs.org ) 12-17 #PBS"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 安迪·伯纳姆称，英国将在2030年前废除议会中未经选举产生的上议院 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "28. 安迪·伯纳姆称，",
+      "keywords": [
+        "Andy",
+        "Burnham",
+        "Parliament",
+        "unelected",
+        "英国",
+        "before",
+        "pbs",
+        "org",
+        "will",
+        "says",
+        "House",
+        "Lords",
+        "abolish",
+        "PBS",
+        "www"
+      ],
+      "start_hint": "2026-12-17T23:28:56+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 安迪·伯纳姆称，英国将在2030年前废除议会中未经选举产生的上议院 - PBS",
+        "happened_at": "2026-12-17T23:28:56+08:00",
+        "reported_at": "2026-12-17T23:28:56+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__feec91793562c3a236f5500060900be48c24835f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6ba387a96cf2"
+  }
+}

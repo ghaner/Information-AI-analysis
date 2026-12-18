@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "b31c28bd4ee3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__10d040dfd1b19b8373e203596ed16b3cbab07abe",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__10d040dfd1b19b8373e203596ed16b3cbab07abe/",
+    "original_link": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
+    "title": "6. 卢卡申科威胁称，美方特使离开白俄罗斯后数小时内将发射俄罗斯“榛树”导弹 - Fox News",
+    "body": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit ( www.foxnews.com ) 08:57 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T08:57:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 15972956321104465463
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 卢卡申科威胁称，美方特使离开白俄罗斯后数小时内将发射俄罗斯“榛树”导弹 - Fox News",
+      "when": "2026-12-18T08:57:37+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "6. 卢卡申科威胁称，美方特使离开白俄罗斯后数小时内将发射俄罗斯“榛树”导弹 - Fox News Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit ( www.foxnews.com ) 08:57 #Fox News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 卢卡申科威胁称，美方特使离开白俄罗斯后数小时内将发射俄罗斯“榛树”导弹 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 卢卡申科威胁称，美",
+      "keywords": [
+        "Lukashenko",
+        "missile",
+        "fire",
+        "envoys",
+        "threatens",
+        "俄罗斯",
+        "foxnews",
+        "hours",
+        "exit",
+        "News",
+        "com",
+        "Belarus",
+        "Fox",
+        "Russian",
+        "Oreshnik",
+        "www",
+        "within"
+      ],
+      "start_hint": "2026-12-18T08:57:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 卢卡申科威胁称，美方特使离开白俄罗斯后数小时内将发射俄罗斯“榛树”导弹 - Fox News",
+        "happened_at": "2026-12-18T08:57:37+08:00",
+        "reported_at": "2026-12-18T08:57:37+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__10d040dfd1b19b8373e203596ed16b3cbab07abe/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b31c28bd4ee3"
+  }
+}

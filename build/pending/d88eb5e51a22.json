@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "d88eb5e51a22",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%8C%BB%E9%99%A2%E6%9C%89%E4%BA%BA%E8%A2%AB%E7%A0%8D13%E5%88%80%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%8C%BB%E9%99%A2%E6%9C%89%E4%BA%BA%E8%A2%AB%E7%A0%8D13%E5%88%80%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
+    "original_link": "",
+    "title": "“四川一医院有人被砍13刀”系谣言",
+    "body": "网传乐至县医院外学生砍人致伤的消息是谣言。视频系外地旧素材，造谣人员编造地点、情节博取流量，8名相关人员已被处罚。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/31e04d08a81752dcd39c6c15c835fb6c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "6852019",
+    "simhash": 12393045932802457744
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“四川一医院有人被砍13刀”系谣言",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "四川一医院有人被砍13刀",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%8C%BB%E9%99%A2%E6%9C%89%E4%BA%BA%E8%A2%AB%E7%A0%8D13%E5%88%80%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“四川一医院有人被砍13刀”系谣言",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%8C%BB%E9%99%A2%E6%9C%89%E4%BA%BA%E8%A2%AB%E7%A0%8D13%E5%88%80%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“四川一医院有人被砍13",
+      "keywords": [],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“四川一医院有人被砍13刀”系谣言",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%8C%BB%E9%99%A2%E6%9C%89%E4%BA%BA%E8%A2%AB%E7%A0%8D13%E5%88%80%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d88eb5e51a22"
+  }
+}

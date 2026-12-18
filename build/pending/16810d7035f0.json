@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "16810d7035f0",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E5%90%8E%E7%A7%BB%E6%9C%80%E7%BB%88%E5%8F%97%E7%9B%8A%E7%9A%84%E6%98%AF%E6%99%AE%E9%80%9A%E6%B6%88%E8%B4%B9%E8%80%85",
+    "link": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E5%90%8E%E7%A7%BB%E6%9C%80%E7%BB%88%E5%8F%97%E7%9B%8A%E7%9A%84%E6%98%AF%E6%99%AE%E9%80%9A%E6%B6%88%E8%B4%B9%E8%80%85",
+    "original_link": "",
+    "title": "消费税后移最终受益的是普通消费者",
+    "body": "12月14日三部门公告，2027年1月1日起部分商品消费税征收环节后移。此次调整不增税费，纳税人仍为卖家，税负基本不变，普通人无需多花钱。",
+    "image": "http://t14.baidu.com/it/u=3478035577,3954576865&fm=225&app=113&f=JPEG?w=720&h=1280&s=80375F30772153115EF465C6010050A2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "614772",
+    "simhash": 6972821048938003424
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "消费税后移最终受益的是普通消费者",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "消费税后移最终受益的是普通消费者 12月14日三部门公告，2027年1月1日起部分商品消费税征收环节后移"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "消费税后移最终受益的是普通消费者",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E5%90%8E%E7%A7%BB%E6%9C%80%E7%BB%88%E5%8F%97%E7%9B%8A%E7%9A%84%E6%98%AF%E6%99%AE%E9%80%9A%E6%B6%88%E8%B4%B9%E8%80%85"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "消费税后移最终受益的是普",
+      "keywords": [],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "消费税后移最终受益的是普通消费者",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E5%90%8E%E7%A7%BB%E6%9C%80%E7%BB%88%E5%8F%97%E7%9B%8A%E7%9A%84%E6%98%AF%E6%99%AE%E9%80%9A%E6%B6%88%E8%B4%B9%E8%80%85"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "16810d7035f0"
+  }
+}

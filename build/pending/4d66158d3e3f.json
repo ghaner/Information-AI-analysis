@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "4d66158d3e3f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%B0%86%E5%90%8E%E9%A9%B1%E7%BA%AF%E7%94%B5%E5%AE%B6%E8%BD%BF%E6%89%93%E5%85%A59%E4%B8%87%E5%85%83%E7%BA%A7",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%B0%86%E5%90%8E%E9%A9%B1%E7%BA%AF%E7%94%B5%E5%AE%B6%E8%BD%BF%E6%89%93%E5%85%A59%E4%B8%87%E5%85%83%E7%BA%A7",
+    "original_link": "",
+    "title": "比亚迪将后驱纯电家轿打入9万元级",
+    "body": "12月16日，比亚迪第三代秦PLUS EV上市，限时优享价9.69万起。新车将后置后驱与后五连杆引入9万元级市场，重塑纯电家轿底盘标准。",
+    "image": "http://t15.baidu.com/it/u=1921167912,2261464334&fm=225&app=113&f=JPEG?w=1080&h=607&s=39F25686CD9108CA180BA23E0300F053",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "2953461",
+    "simhash": 2461270288949174450
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "比亚迪将后驱纯电家轿打入9万元级",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "比亚迪将后驱纯电家轿打入9万元级 12月16日，比亚迪第三代秦PLUS EV上市，限时优享价9.69万起",
+        "新车将后置后驱与后五连杆引入9万元级市场，重塑纯电家轿底盘标准"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "比亚迪将后驱纯电家轿打入9万元级",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%B0%86%E5%90%8E%E9%A9%B1%E7%BA%AF%E7%94%B5%E5%AE%B6%E8%BD%BF%E6%89%93%E5%85%A59%E4%B8%87%E5%85%83%E7%BA%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比亚迪将后驱纯电家轿打入",
+      "keywords": [
+        "PLUS"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "比亚迪将后驱纯电家轿打入9万元级",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%B0%86%E5%90%8E%E9%A9%B1%E7%BA%AF%E7%94%B5%E5%AE%B6%E8%BD%BF%E6%89%93%E5%85%A59%E4%B8%87%E5%85%83%E7%BA%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4d66158d3e3f"
+  }
+}

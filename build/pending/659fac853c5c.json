@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "659fac853c5c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__51ebb0c17acc9ffa700fcf172da6c15fd52506d2",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__51ebb0c17acc9ffa700fcf172da6c15fd52506d2/",
+    "original_link": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/",
+    "title": "12. TikTok 因有害且易令人上瘾的设计被欧盟处以创纪录的 20 亿美元罚款 - Reuters",
+    "body": "TikTok fined record 2 billion by EU over harmful addictive designs ( www.reuters.com ) 03:21 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T03:21:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 11625520871123408819
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12. TikTok 因有害且易令人上瘾的设计被欧盟处以创纪录的 20 亿美元罚款 - Reuters",
+      "when": "2026-12-18T03:21:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "12. TikTok 因有害且易令人上瘾的设计被欧盟处以创纪录的 20 亿美元罚款 - Reuters TikTok fined record 2 billion by EU over harmful addictive designs ( www.reuters.com ) 03:21 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. TikTok 因有害且易令人上瘾的设计被欧盟处以创纪录的 20 亿美元罚款 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12. TikTok 因",
+      "keywords": [
+        "designs",
+        "TikTok",
+        "欧盟",
+        "fined",
+        "record",
+        "addictive",
+        "com",
+        "harmful",
+        "reuters",
+        "billion",
+        "over",
+        "www",
+        "Reuters"
+      ],
+      "start_hint": "2026-12-18T03:21:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. TikTok 因有害且易令人上瘾的设计被欧盟处以创纪录的 20 亿美元罚款 - Reuters",
+        "happened_at": "2026-12-18T03:21:43+08:00",
+        "reported_at": "2026-12-18T03:21:43+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__51ebb0c17acc9ffa700fcf172da6c15fd52506d2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "659fac853c5c"
+  }
+}

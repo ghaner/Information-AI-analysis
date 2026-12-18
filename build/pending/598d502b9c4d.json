@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "598d502b9c4d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__bef2848e7cb526eb92f1030292b18fd768d18c04",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__bef2848e7cb526eb92f1030292b18fd768d18c04/",
+    "original_link": "https://www.nbcnews.com/world/france/holocaust-survivors-memorial-threatens-le-pens-image-rehab-france-rcna614875",
+    "title": "36. 一位大屠杀幸存者的纪念馆威胁到法国极右翼摆脱其黑暗历史的企图 - NBC News",
+    "body": "A Holocaust survivor’s memorial threatens the far right’s bid to shake off its dark past in France ( www.nbcnews.com ) 12-17 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T18:54:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 17458716917592741518
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "36. 一位大屠杀幸存者的纪念馆威胁到法国极右翼摆脱其黑暗历史的企图 - NBC News",
+      "when": "2026-12-17T18:54:47+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "36. 一位大屠杀幸存者的纪念馆威胁到法国极右翼摆脱其黑暗历史的企图 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/france/holocaust-survivors-memorial-threatens-le-pens-image-rehab-france-rcna614875"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "36. 一位大屠杀幸存者",
+      "keywords": [
+        "survivor",
+        "France",
+        "com",
+        "shake",
+        "its",
+        "off",
+        "past",
+        "法国",
+        "memorial",
+        "dark",
+        "right",
+        "threatens",
+        "the",
+        "News",
+        "Holocaust",
+        "nbcnews",
+        "far",
+        "bid",
+        "www",
+        "NBC"
+      ],
+      "start_hint": "2026-12-17T18:54:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "36. 一位大屠杀幸存者的纪念馆威胁到法国极右翼摆脱其黑暗历史的企图 - NBC News",
+        "happened_at": "2026-12-17T18:54:47+08:00",
+        "reported_at": "2026-12-17T18:54:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__bef2848e7cb526eb92f1030292b18fd768d18c04/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "598d502b9c4d"
+  }
+}

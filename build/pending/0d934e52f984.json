@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "0d934e52f984",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__8d8afa62b2c4d1c67dcbcb79423df6a458984945",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__8d8afa62b2c4d1c67dcbcb79423df6a458984945/",
+    "original_link": "https://www.reuters.com/world/us/us-weekly-jobless-claims-lowest-more-than-57-years-2026-12-17/",
+    "title": "54. 美国每周初请失业金人数创57年多来新低 - Reuters",
+    "body": "US weekly jobless claims lowest in more than 57 years ( www.reuters.com ) 12-17 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T21:46:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:31+08:00",
+    "hot_score": "",
+    "simhash": 13980129187318881779
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "54. 美国每周初请失业金人数创57年多来新低 - Reuters",
+      "when": "2026-12-17T21:46:43+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "54. 美国每周初请失业金人数创57年多来新低 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/us/us-weekly-jobless-claims-lowest-more-than-57-years-2026-12-17/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "54. 美国每周初请失业",
+      "keywords": [
+        "more",
+        "weekly",
+        "claims",
+        "lowest",
+        "com",
+        "jobless",
+        "than",
+        "reuters",
+        "years",
+        "www",
+        "Reuters",
+        "美国"
+      ],
+      "start_hint": "2026-12-17T21:46:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "54. 美国每周初请失业金人数创57年多来新低 - Reuters",
+        "happened_at": "2026-12-17T21:46:43+08:00",
+        "reported_at": "2026-12-17T21:46:43+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__8d8afa62b2c4d1c67dcbcb79423df6a458984945/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0d934e52f984"
+  }
+}

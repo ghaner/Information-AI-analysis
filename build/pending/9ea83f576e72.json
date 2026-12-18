@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "9ea83f576e72",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__767e6e666e09a3e9e669769a0e897360f8fefb2f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__767e6e666e09a3e9e669769a0e897360f8fefb2f/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-having-one-worst-213901668.html",
+    "title": "159. 英伟达股价正经历史上最糟糕的季度之一。以下是我对这只股票的最新看法。 - Yahoo Finance",
+    "body": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. ( finance.yahoo.com ) 12-17 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T05:39:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 16558983276922352683
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "159. 英伟达股价正经历史上最糟糕的季度之一。以下是我对这只股票的最新看法。 - Yahoo Finance",
+      "when": "2026-12-17T05:39:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "159. 英伟达股价正经历史上最糟糕的季度之一。以下是我对这只股票的最新看法。 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-having-one-worst-213901668.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "159. 英伟达股价正经",
+      "keywords": [
+        "History",
+        "Worst",
+        "Finance",
+        "Nvidia",
+        "Here",
+        "finance",
+        "com",
+        "One",
+        "Having",
+        "the",
+        "Yahoo",
+        "Quarters",
+        "yahoo",
+        "Now",
+        "Its",
+        "英伟达",
+        "Stock",
+        "Take"
+      ],
+      "start_hint": "2026-12-17T05:39:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "159. 英伟达股价正经历史上最糟糕的季度之一。以下是我对这只股票的最新看法。 - Yahoo Finance",
+        "happened_at": "2026-12-17T05:39:01+08:00",
+        "reported_at": "2026-12-17T05:39:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__767e6e666e09a3e9e669769a0e897360f8fefb2f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9ea83f576e72"
+  }
+}

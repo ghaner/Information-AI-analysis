@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "92f7c86d9734",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__55d3a099bd8de80c96b812d3be820f3173cb23e8",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__55d3a099bd8de80c96b812d3be820f3173cb23e8/",
+    "original_link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/iran-widens-geographic-reach-of-attacks-on-oil-tankers-PpheaFIjwUxgPJuFG3l2",
+    "title": "37. 伊朗扩大对油轮袭击的地理范围 - WSJ",
+    "body": "Iran Widens Geographic Reach of Attacks on Oil Tankers ( www.wsj.com ) 12-17 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T18:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 14079892010419734985
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "37. 伊朗扩大对油轮袭击的地理范围 - WSJ",
+      "when": "2026-12-17T18:04:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 伊朗扩大对油轮袭击的地理范围 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/iran-widens-geographic-reach-of-attacks-on-oil-tankers-PpheaFIjwUxgPJuFG3l2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "37. 伊朗扩大对油轮袭",
+      "keywords": [
+        "伊朗",
+        "Attacks",
+        "Widens",
+        "Tankers",
+        "Reach",
+        "com",
+        "WSJ",
+        "wsj",
+        "Oil",
+        "Geographic",
+        "www",
+        "Iran"
+      ],
+      "start_hint": "2026-12-17T18:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 伊朗扩大对油轮袭击的地理范围 - WSJ",
+        "happened_at": "2026-12-17T18:04:00+08:00",
+        "reported_at": "2026-12-17T18:04:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__55d3a099bd8de80c96b812d3be820f3173cb23e8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "92f7c86d9734"
+  }
+}

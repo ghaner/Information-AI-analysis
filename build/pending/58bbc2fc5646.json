@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "58bbc2fc5646",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__2c4b472be00d0e428e30f2b6052311e200fdf44f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__2c4b472be00d0e428e30f2b6052311e200fdf44f/",
+    "original_link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+    "title": "127. 默克和莫德纳的mRNA癌症疫苗在膀胱癌治疗中显现疗效 - STAT",
+    "body": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer ( www.statnews.com ) 12-17 #STAT",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T19:47:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 6864051798351631558
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "127. 默克和莫德纳的mRNA癌症疫苗在膀胱癌治疗中显现疗效 - STAT",
+      "when": "2026-12-17T19:47:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "127. 默克和莫德纳的mRNA癌症疫苗在膀胱癌治疗中显现疗效 - STAT",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "127. 默克和莫德纳的",
+      "keywords": [
+        "statnews",
+        "sign",
+        "www",
+        "vaccine",
+        "cancer",
+        "com",
+        "shows",
+        "mRNA",
+        "STAT",
+        "bladder",
+        "and",
+        "efficacy",
+        "from",
+        "Moderna",
+        "Merck"
+      ],
+      "start_hint": "2026-12-17T19:47:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "127. 默克和莫德纳的mRNA癌症疫苗在膀胱癌治疗中显现疗效 - STAT",
+        "happened_at": "2026-12-17T19:47:12+08:00",
+        "reported_at": "2026-12-17T19:47:12+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__2c4b472be00d0e428e30f2b6052311e200fdf44f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "58bbc2fc5646"
+  }
+}

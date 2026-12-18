@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "c6b745e2ac1e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__d52a2792bd4c9212ac46850cc29c2d168a9f1766",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__d52a2792bd4c9212ac46850cc29c2d168a9f1766/",
+    "original_link": "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/",
+    "title": "46. 美国众议院投票通过禁止中国汽车的法案，并提交给特朗普 - Reuters",
+    "body": "US House votes to approve Chinese car ban, sends to Trump ( www.reuters.com ) 05:45 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T05:45:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:31+08:00",
+    "hot_score": "",
+    "simhash": 16167947407658472800
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 美国众议院投票通过禁止中国汽车的法案，并提交给特朗普 - Reuters",
+      "when": "2026-12-18T05:45:31+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "46. 美国众议院投票通过禁止中国汽车的法案，并提交给特朗普 - Reuters US House votes to approve Chinese car ban, sends to Trump ( www.reuters.com ) 05:45 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 美国众议院投票通过禁止中国汽车的法案，并提交给特朗普 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 美国众议院投票通",
+      "keywords": [
+        "votes",
+        "特朗普",
+        "approve",
+        "Trump",
+        "Chinese",
+        "sends",
+        "com",
+        "House",
+        "reuters",
+        "ban",
+        "car",
+        "www",
+        "Reuters",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-18T05:45:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 美国众议院投票通过禁止中国汽车的法案，并提交给特朗普 - Reuters",
+        "happened_at": "2026-12-18T05:45:31+08:00",
+        "reported_at": "2026-12-18T05:45:31+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__d52a2792bd4c9212ac46850cc29c2d168a9f1766/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c6b745e2ac1e"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "603ce3aa18fe",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__11a289566128094aee699b186f5764d86e7a306b",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__11a289566128094aee699b186f5764d86e7a306b/",
+    "original_link": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
+    "title": "21. 欧盟制裁唐纳德·特朗普之子婚礼资助人 - ProPublica",
+    "body": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions ( www.propublica.org ) 02:50 #ProPublica",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T02:50:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 14360093581844943740
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 欧盟制裁唐纳德·特朗普之子婚礼资助人 - ProPublica",
+      "when": "2026-12-18T02:50:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 欧盟制裁唐纳德·特朗普之子婚礼资助人 - ProPublica",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.propublica.org/article/kremlev-banned-european-union-sanctions"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 欧盟制裁唐纳德·",
+      "keywords": [
+        "Hits",
+        "Union",
+        "欧盟",
+        "ProPublica",
+        "Donald",
+        "Benefactor",
+        "With",
+        "www",
+        "propublica",
+        "org",
+        "European",
+        "Trump",
+        "Wedding",
+        "Sanctions",
+        "特朗普"
+      ],
+      "start_hint": "2026-12-18T02:50:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 欧盟制裁唐纳德·特朗普之子婚礼资助人 - ProPublica",
+        "happened_at": "2026-12-18T02:50:00+08:00",
+        "reported_at": "2026-12-18T02:50:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__11a289566128094aee699b186f5764d86e7a306b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "603ce3aa18fe"
+  }
+}

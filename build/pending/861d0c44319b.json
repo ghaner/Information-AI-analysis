@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "861d0c44319b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__d98c24c54f1e5f5f2a7e0c69f60cded396ab1c17",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__d98c24c54f1e5f5f2a7e0c69f60cded396ab1c17/",
+    "original_link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "title": "139. 纽约市议会就亚马逊数月来一直反对的配送法案进行表决 - CNBC",
+    "body": "New York City Council votes on delivery bill Amazon has fought for months ( www.cnbc.com ) 12-17 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T19:00:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 15170009986569561864
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "139. 纽约市议会就亚马逊数月来一直反对的配送法案进行表决 - CNBC",
+      "when": "2026-12-17T19:00:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "139. 纽约市议会就亚马逊数月来一直反对的配送法案进行表决 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "139. 纽约市议会就亚",
+      "keywords": [
+        "votes",
+        "Council",
+        "bill",
+        "City",
+        "CNBC",
+        "has",
+        "York",
+        "delivery",
+        "months",
+        "for",
+        "com",
+        "Amazon",
+        "www",
+        "New",
+        "fought",
+        "亚马逊",
+        "cnbc"
+      ],
+      "start_hint": "2026-12-17T19:00:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "139. 纽约市议会就亚马逊数月来一直反对的配送法案进行表决 - CNBC",
+        "happened_at": "2026-12-17T19:00:01+08:00",
+        "reported_at": "2026-12-17T19:00:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_17__d98c24c54f1e5f5f2a7e0c69f60cded396ab1c17/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "861d0c44319b"
+  }
+}

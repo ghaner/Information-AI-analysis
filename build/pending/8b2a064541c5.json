@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "8b2a064541c5",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9E%97%E8%82%AF%E6%8A%8A%E8%B1%AA%E5%8D%8E%E8%BD%A6%E5%8D%96%E8%BF%9B15%E4%B8%87%E5%85%83%E7%BA%A7%E4%BB%8D%E6%B2%A1%E9%94%80%E9%87%8F",
+    "link": "https://www.baidu.com/s?wd=%E6%9E%97%E8%82%AF%E6%8A%8A%E8%B1%AA%E5%8D%8E%E8%BD%A6%E5%8D%96%E8%BF%9B15%E4%B8%87%E5%85%83%E7%BA%A7%E4%BB%8D%E6%B2%A1%E9%94%80%E9%87%8F",
+    "original_link": "",
+    "title": "林肯把豪华车卖进15万元级仍没销量",
+    "body": "2026年前11个月，林肯四款国产主力车型合计零售同比下滑43.22%。林肯将豪华车卖进15万元级市场，新款林肯Z上市即降价近三成，但低价难换销量，经销商陷入亏损。此前，林肯自2022年后未推全新车型且无新能源车。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/056fe1a99921bc7440d4afd4ba6c63eb",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "4213010",
+    "simhash": 3019401411616083253
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "林肯把豪华车卖进15万元级仍没销量",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "林肯将豪华车卖进15万元级市场，新款林肯Z上市即降价近三成，但低价难换销量，经销商陷入亏损"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "林肯把豪华车卖进15万元级仍没销量",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9E%97%E8%82%AF%E6%8A%8A%E8%B1%AA%E5%8D%8E%E8%BD%A6%E5%8D%96%E8%BF%9B15%E4%B8%87%E5%85%83%E7%BA%A7%E4%BB%8D%E6%B2%A1%E9%94%80%E9%87%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "林肯把豪华车卖进15万元",
+      "keywords": [],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "林肯把豪华车卖进15万元级仍没销量",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9E%97%E8%82%AF%E6%8A%8A%E8%B1%AA%E5%8D%8E%E8%BD%A6%E5%8D%96%E8%BF%9B15%E4%B8%87%E5%85%83%E7%BA%A7%E4%BB%8D%E6%B2%A1%E9%94%80%E9%87%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8b2a064541c5"
+  }
+}

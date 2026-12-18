@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "a002f2f13133",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__dc513c0d4ab3ffa33c8a94a60277659ee9a91521",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__dc513c0d4ab3ffa33c8a94a60277659ee9a91521/",
+    "original_link": "https://apnews.com/article/japan-military-hazing-death-arrest-4c927c05565b763cd57193a81fd2a8a3",
+    "title": "55. 日本警方逮捕5名男子，涉嫌袭击一名后来死亡的陆军中尉 - AP News",
+    "body": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died ( apnews.com ) 12-17 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-17T19:03:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-18T13:42:32+08:00",
+    "hot_score": "",
+    "simhash": 3347534600958627973
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "55. 日本警方逮捕5名男子，涉嫌袭击一名后来死亡的陆军中尉 - AP News",
+      "when": "2026-12-17T19:03:47+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "55. 日本警方逮捕5名男子，涉嫌袭击一名后来死亡的陆军中尉 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/japan-military-hazing-death-arrest-4c927c05565b763cd57193a81fd2a8a3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "55. 日本警方逮捕5名",
+      "keywords": [
+        "later",
+        "apnews",
+        "Japanese",
+        "alleged",
+        "police",
+        "com",
+        "lieutenant",
+        "assault",
+        "News",
+        "died",
+        "men",
+        "army",
+        "over",
+        "arrest",
+        "who",
+        "日本"
+      ],
+      "start_hint": "2026-12-17T19:03:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "55. 日本警方逮捕5名男子，涉嫌袭击一名后来死亡的陆军中尉 - AP News",
+        "happened_at": "2026-12-17T19:03:47+08:00",
+        "reported_at": "2026-12-17T19:03:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_17__dc513c0d4ab3ffa33c8a94a60277659ee9a91521/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a002f2f13133"
+  }
+}

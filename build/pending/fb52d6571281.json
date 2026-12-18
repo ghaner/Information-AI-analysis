@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "fb52d6571281",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%9B%B6%E5%85%B3%E7%A8%8E%E6%94%BF%E7%AD%96%E8%AE%A9%E9%9D%9E%E6%B4%B2%E5%86%9C%E4%BA%A7%E5%93%81%E9%A6%99%E9%A3%98%E9%A4%90%E6%A1%8C",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%9B%B6%E5%85%B3%E7%A8%8E%E6%94%BF%E7%AD%96%E8%AE%A9%E9%9D%9E%E6%B4%B2%E5%86%9C%E4%BA%A7%E5%93%81%E9%A6%99%E9%A3%98%E9%A4%90%E6%A1%8C",
+    "original_link": "",
+    "title": "中国零关税政策让非洲农产品香飘餐桌",
+    "body": "5月1日起，中国对53个非洲建交国全面实施零关税举措，推动南非柑橘、肯尼亚牛油果等非洲优质农产品加速进入中国市场，显著丰富国内消费者餐桌。",
+    "image": "http://t7.baidu.com/it/u=3589684070,2515783789&fm=3035&app=3035&f=JPEG?w=1200&h=800&s=A6C4974756522BDA44B0E4950300D08F",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "3742344",
+    "simhash": 126471397198267220
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国零关税政策让非洲农产品香飘餐桌",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国零关税政策让非洲农产品香飘餐桌",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%9B%B6%E5%85%B3%E7%A8%8E%E6%94%BF%E7%AD%96%E8%AE%A9%E9%9D%9E%E6%B4%B2%E5%86%9C%E4%BA%A7%E5%93%81%E9%A6%99%E9%A3%98%E9%A4%90%E6%A1%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国零关税政策让非洲农产",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国零关税政策让非洲农产品香飘餐桌",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%9B%B6%E5%85%B3%E7%A8%8E%E6%94%BF%E7%AD%96%E8%AE%A9%E9%9D%9E%E6%B4%B2%E5%86%9C%E4%BA%A7%E5%93%81%E9%A6%99%E9%A3%98%E9%A4%90%E6%A1%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fb52d6571281"
+  }
+}

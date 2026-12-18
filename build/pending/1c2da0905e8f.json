@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "1c2da0905e8f",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%87%BA%E5%B8%AD%E5%8F%82%E9%99%A2%E5%90%AC%E8%AF%81%E4%BC%9A%E5%8A%9B%E6%8C%BA%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%87%BA%E5%B8%AD%E5%8F%82%E9%99%A2%E5%90%AC%E8%AF%81%E4%BC%9A%E5%8A%9B%E6%8C%BA%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+    "original_link": "",
+    "title": "美商务部长出席参院听证会力挺英伟达",
+    "body": "美东时间12月17日，美国商务部长卢特尼克出席参议院听证会，就英伟达AI芯片出口管制作证。其明确表示不应起诉英伟达CEO黄仁勋，称其未危害国家安全。受此影响，英伟达股价涨超11%。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b7321f82e5943ece1c03c9f0a13cd0ad",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "3579798",
+    "simhash": 363160054751174688
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美商务部长出席参院听证会力挺英伟达",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "受此影响，英伟达股价涨超11%"
+      ],
+      "how": [
+        "其明确表示不应起诉英伟达CEO黄仁勋，称其未危害国家安全"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美商务部长出席参院听证会力挺英伟达",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%87%BA%E5%B8%AD%E5%8F%82%E9%99%A2%E5%90%AC%E8%AF%81%E4%BC%9A%E5%8A%9B%E6%8C%BA%E8%8B%B1%E4%BC%9F%E8%BE%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美商务部长出席参院听证会",
+      "keywords": [
+        "CEO",
+        "英伟达",
+        "美国"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美商务部长出席参院听证会力挺英伟达",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%87%BA%E5%B8%AD%E5%8F%82%E9%99%A2%E5%90%AC%E8%AF%81%E4%BC%9A%E5%8A%9B%E6%8C%BA%E8%8B%B1%E4%BC%9F%E8%BE%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1c2da0905e8f"
+  }
+}

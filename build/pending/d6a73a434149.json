@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "d6a73a434149",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AD%A6%E8%80%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%AE%9E%E7%8E%B0%E5%8D%81%E5%B9%B4%E6%9D%A5%E6%9C%80%E7%A8%B3%E5%AE%9A%E4%B8%80%E5%B9%B4",
+    "link": "https://www.baidu.com/s?wd=%E5%AD%A6%E8%80%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%AE%9E%E7%8E%B0%E5%8D%81%E5%B9%B4%E6%9D%A5%E6%9C%80%E7%A8%B3%E5%AE%9A%E4%B8%80%E5%B9%B4",
+    "original_link": "",
+    "title": "学者：中美关系实现十年来最稳定一年",
+    "body": "12月，中美元首在迈阿密举行年内第四次会晤。学者吴心伯指出，两国确立建设性战略稳定关系新定位，使今年成为过去十年最稳定一年。",
+    "image": "http://t15.baidu.com/it/u=2442447456,3496396516&fm=225&app=113&f=JPEG?w=720&h=960&s=DDBA2CD742EA8EEC50104CBE03001003",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "2020979",
+    "simhash": 10557141334298615812
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "学者：中美关系实现十年来最稳定一年",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "学者：中美关系实现十年来最稳定一年",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AD%A6%E8%80%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%AE%9E%E7%8E%B0%E5%8D%81%E5%B9%B4%E6%9D%A5%E6%9C%80%E7%A8%B3%E5%AE%9A%E4%B8%80%E5%B9%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "学者：中美关系实现十年来",
+      "keywords": [],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "学者：中美关系实现十年来最稳定一年",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%A6%E8%80%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%AE%9E%E7%8E%B0%E5%8D%81%E5%B9%B4%E6%9D%A5%E6%9C%80%E7%A8%B3%E5%AE%9A%E4%B8%80%E5%B9%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d6a73a434149"
+  }
+}

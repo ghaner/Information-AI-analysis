@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "490742b6412b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E8%AD%A6%E5%91%8A%E5%8C%97%E7%BA%A6%E5%8B%BF%E4%BE%B5%E7%95%A5%E7%99%BD%E4%BF%84%E5%92%8C%E4%BF%84%E7%BD%97%E6%96%AF",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E8%AD%A6%E5%91%8A%E5%8C%97%E7%BA%A6%E5%8B%BF%E4%BE%B5%E7%95%A5%E7%99%BD%E4%BF%84%E5%92%8C%E4%BF%84%E7%BD%97%E6%96%AF",
+    "original_link": "",
+    "title": "卢卡申科警告北约勿侵略白俄和俄罗斯",
+    "body": "当地时间12月17日，白俄罗斯总统卢卡申科警告北约勿侵略，称若爆发三战将是“最后一战”，若俄白遭侵略将亲自按下“榛树”导弹按钮。",
+    "image": "http://t15.baidu.com/it/u=2678310450,179278897&fm=225&app=113&f=JPEG?w=1120&h=630&s=7B84E90B16B01DAB3509AD340300D023",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:42:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-18T13:42:33+08:00",
+    "hot_score": "1215771",
+    "simhash": 7086832639070660447
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "卢卡申科警告北约勿侵略白俄和俄罗斯",
+      "when": "2026-12-18T13:42:33+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "卢卡申科警告北约勿侵略白俄和俄罗斯 当地时间12月17日，白俄罗斯总统卢卡申科警告北约勿侵略，称若爆发三战将是“最后一战”，若俄白遭侵略将亲自按下“榛树”导弹按钮"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "卢卡申科警告北约勿侵略白俄和俄罗斯",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E8%AD%A6%E5%91%8A%E5%8C%97%E7%BA%A6%E5%8B%BF%E4%BE%B5%E7%95%A5%E7%99%BD%E4%BF%84%E5%92%8C%E4%BF%84%E7%BD%97%E6%96%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "卢卡申科警告北约勿侵略白",
+      "keywords": [
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-18T13:42:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "卢卡申科警告北约勿侵略白俄和俄罗斯",
+        "happened_at": "2026-12-18T13:42:33+08:00",
+        "reported_at": "2026-12-18T13:42:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E8%AD%A6%E5%91%8A%E5%8C%97%E7%BA%A6%E5%8B%BF%E4%BE%B5%E7%95%A5%E7%99%BD%E4%BF%84%E5%92%8C%E4%BF%84%E7%BD%97%E6%96%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "490742b6412b"
+  }
+}
