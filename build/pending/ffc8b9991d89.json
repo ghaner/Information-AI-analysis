@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "ffc8b9991d89",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__65803a097ded0dab4e4089993d2f93e7a0707766",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__65803a097ded0dab4e4089993d2f93e7a0707766/",
+    "original_link": "https://www.ibtimes.com/estonia-defense-minister-russia-potential-nato-attack-3811087",
+    "title": "11. 一个北约国家的国防部长称，莫斯科已“开始为可能对北约发动的袭击做准备” - International Business Times",
+    "body": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO' - International Business Times ( www.ibtimes.com ) 04:08",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T04:08:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 14807368994305754774
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 一个北约国家的国防部长称，莫斯科已“开始为可能对北约发动的袭击做准备” - International Business Times",
+      "when": "2026-12-19T04:08:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "开始为可能对北约发动的袭击做准备",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__65803a097ded0dab4e4089993d2f93e7a0707766/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 一个北约国家的国防部长称，莫斯科已“开始为可能对北约发动的袭击做准备” - International Business Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ibtimes.com/estonia-defense-minister-russia-potential-nato-attack-3811087"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 一个北约国家的国",
+      "keywords": [
+        "Attack",
+        "International",
+        "Defense",
+        "Country",
+        "Times",
+        "Preparations",
+        "Moscow",
+        "www",
+        "Against",
+        "Has",
+        "Business",
+        "Possible",
+        "Says",
+        "Minister",
+        "ibtimes",
+        "NATO",
+        "com",
+        "For",
+        "Begun"
+      ],
+      "start_hint": "2026-12-19T04:08:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 一个北约国家的国防部长称，莫斯科已“开始为可能对北约发动的袭击做准备” - International Business Times",
+        "happened_at": "2026-12-19T04:08:33+08:00",
+        "reported_at": "2026-12-19T04:08:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__65803a097ded0dab4e4089993d2f93e7a0707766/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ffc8b9991d89"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "bbae19623e7e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%88%9D%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F%E8%B0%83%E6%95%B4%E6%9C%89%E6%9C%9B%E9%A2%86%E5%85%88FOMC",
+    "link": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%88%9D%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F%E8%B0%83%E6%95%B4%E6%9C%89%E6%9C%9B%E9%A2%86%E5%85%88FOMC",
+    "original_link": "",
+    "title": "明年初加息预期调整有望领先FOMC",
+    "body": "12月19日，中信证券指出，明年初加息预期调整有望领先于1月FOMC，流动性预期改善或推动美股估值修复，但趋势反转仍赖于AI投资信心恢复。",
+    "image": "http://t14.baidu.com/it/u=547056775,3344610911&fm=225&app=113&f=JPEG?w=1080&h=1920&s=4D516F8E41043CEF08C5351B0300C0D0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "896709",
+    "simhash": 5102728514835058818
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "明年初加息预期调整有望领先FOMC",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "明年初加息预期调整有望领先FOMC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%88%9D%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F%E8%B0%83%E6%95%B4%E6%9C%89%E6%9C%9B%E9%A2%86%E5%85%88FOMC"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "明年初加息预期调整有望领",
+      "keywords": [
+        "FOMC"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "明年初加息预期调整有望领先FOMC",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%88%9D%E5%8A%A0%E6%81%AF%E9%A2%84%E6%9C%9F%E8%B0%83%E6%95%B4%E6%9C%89%E6%9C%9B%E9%A2%86%E5%85%88FOMC"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bbae19623e7e"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c695a1c0f832",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%85%83%E5%8A%BF%E5%88%9B%E9%80%BE%E4%B8%A4%E5%B9%B4%E6%9D%A5%E6%9C%80%E9%95%BF%E5%91%A8%E8%BF%9E%E6%B6%A8%E7%BA%AA%E5%BD%95",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%85%83%E5%8A%BF%E5%88%9B%E9%80%BE%E4%B8%A4%E5%B9%B4%E6%9D%A5%E6%9C%80%E9%95%BF%E5%91%A8%E8%BF%9E%E6%B6%A8%E7%BA%AA%E5%BD%95",
+    "original_link": "",
+    "title": "美元势创逾两年来最长周连涨纪录",
+    "body": "12月19日，美元势将连续第八周上涨，创逾两年来最长连涨纪录。美联储加息预期升温及AI投资热潮吸引全球资金涌入，成为推动本轮涨势的核心驱动力。",
+    "image": "http://t8.baidu.com/it/u=1402502958,3997468310&fm=217&app=125&f=JPEG?w=800&h=856&s=9BD46D8647A716A9A4328A290300A04A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "1370168",
+    "simhash": 15827497625618088915
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美元势创逾两年来最长周连涨纪录",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美元势创逾两年来最长周连涨纪录 12月19日，美元势将连续第八周上涨，创逾两年来最长连涨纪录"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美元势创逾两年来最长周连涨纪录",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%85%83%E5%8A%BF%E5%88%9B%E9%80%BE%E4%B8%A4%E5%B9%B4%E6%9D%A5%E6%9C%80%E9%95%BF%E5%91%A8%E8%BF%9E%E6%B6%A8%E7%BA%AA%E5%BD%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美元势创逾两年来最长周连",
+      "keywords": [
+        "美联储"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美元势创逾两年来最长周连涨纪录",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%85%83%E5%8A%BF%E5%88%9B%E9%80%BE%E4%B8%A4%E5%B9%B4%E6%9D%A5%E6%9C%80%E9%95%BF%E5%91%A8%E8%BF%9E%E6%B6%A8%E7%BA%AA%E5%BD%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c695a1c0f832"
+  }
+}

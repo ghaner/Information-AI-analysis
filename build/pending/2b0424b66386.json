@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "2b0424b66386",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__528beb35a3e8582e25e90b5b7ad58c96de7a7fde",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__528beb35a3e8582e25e90b5b7ad58c96de7a7fde/",
+    "original_link": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
+    "title": "56. 加拿大总理警告称，网络攻击可能导致整座城市断网 - Sky News",
+    "body": "Cyber attacks could cut off entire cities, warns Canadian PM ( news.sky.com ) 12-18 #Sky News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T05:46:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 8513892422070895778
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 加拿大总理警告称，网络攻击可能导致整座城市断网 - Sky News",
+      "when": "2026-12-18T05:46:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 加拿大总理警告称，网络攻击可能导致整座城市断网 - Sky News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 加拿大总理警告称",
+      "keywords": [
+        "Sky",
+        "news",
+        "sky",
+        "warns",
+        "Canadian",
+        "Cyber",
+        "cut",
+        "cities",
+        "off",
+        "News",
+        "could",
+        "entire",
+        "attacks",
+        "com"
+      ],
+      "start_hint": "2026-12-18T05:46:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 加拿大总理警告称，网络攻击可能导致整座城市断网 - Sky News",
+        "happened_at": "2026-12-18T05:46:33+08:00",
+        "reported_at": "2026-12-18T05:46:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__528beb35a3e8582e25e90b5b7ad58c96de7a7fde/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2b0424b66386"
+  }
+}

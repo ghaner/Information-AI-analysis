@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "76673de2eac1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%86%9B%E6%80%BB%E5%8F%82%E8%B0%8B%E9%95%BF%EF%BC%9A%E5%8C%97%E7%BA%A6%E5%8A%A0%E5%BC%BA%E5%8C%97%E6%9E%81%E5%86%9B%E4%BA%8B%E5%AD%98%E5%9C%A8",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%86%9B%E6%80%BB%E5%8F%82%E8%B0%8B%E9%95%BF%EF%BC%9A%E5%8C%97%E7%BA%A6%E5%8A%A0%E5%BC%BA%E5%8C%97%E6%9E%81%E5%86%9B%E4%BA%8B%E5%AD%98%E5%9C%A8",
+    "original_link": "",
+    "title": "俄军总参谋长：北约加强北极军事存在",
+    "body": "12月18日，俄武装力量总参谋长格拉西莫夫在莫斯科表示，北约正加强在北极地区的军事存在，每年派出约300架次军机并举行多达20场大型演习。",
+    "image": "http://t9.baidu.com/it/u=675262168,685264668&fm=217&app=125&f=JPEG?w=690&h=388&s=68B87FDB62252D1FD2800D3103001042",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "435014",
+    "simhash": 16168329501753887045
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄军总参谋长：北约加强北极军事存在",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "俄军总参谋长：北约加强北极军事存在 12月18日，俄武装力量总参谋长格拉西莫夫在莫斯科表示，北约正加强在北极地区的军事存在，每年派出约300架次军机并举行多达20场大型演习"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄军总参谋长：北约加强北极军事存在",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%86%9B%E6%80%BB%E5%8F%82%E8%B0%8B%E9%95%BF%EF%BC%9A%E5%8C%97%E7%BA%A6%E5%8A%A0%E5%BC%BA%E5%8C%97%E6%9E%81%E5%86%9B%E4%BA%8B%E5%AD%98%E5%9C%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄军总参谋长：北约加强北",
+      "keywords": [],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄军总参谋长：北约加强北极军事存在",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%86%9B%E6%80%BB%E5%8F%82%E8%B0%8B%E9%95%BF%EF%BC%9A%E5%8C%97%E7%BA%A6%E5%8A%A0%E5%BC%BA%E5%8C%97%E6%9E%81%E5%86%9B%E4%BA%8B%E5%AD%98%E5%9C%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "76673de2eac1"
+  }
+}

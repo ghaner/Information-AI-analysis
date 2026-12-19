@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1c4babad003a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8E%8E%E6%8B%89%E9%81%AD%E7%BD%A2%E5%85%8D%E5%90%8E%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E7%8E%B0%E8%BA%AB",
+    "link": "https://www.baidu.com/s?wd=%E8%8E%8E%E6%8B%89%E9%81%AD%E7%BD%A2%E5%85%8D%E5%90%8E%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E7%8E%B0%E8%BA%AB",
+    "original_link": "",
+    "title": "莎拉遭罢免后首次公开现身",
+    "body": "菲律宾副总统、前总统杜特尔特之女莎拉12月17日遭弹劾罢免。18日，她现身了一场宗教活动，随后在面对媒体时就弹劾案表态。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/56f217d3eccf2954a7a673227b888f85",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "3582209",
+    "simhash": 8882531160508973358
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "莎拉遭罢免后首次公开现身",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "莎拉遭罢免后首次公开现身",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8E%8E%E6%8B%89%E9%81%AD%E7%BD%A2%E5%85%8D%E5%90%8E%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E7%8E%B0%E8%BA%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "莎拉遭罢免后首次公开现身",
+      "keywords": [],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "莎拉遭罢免后首次公开现身",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8E%8E%E6%8B%89%E9%81%AD%E7%BD%A2%E5%85%8D%E5%90%8E%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E7%8E%B0%E8%BA%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1c4babad003a"
+  }
+}

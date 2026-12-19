@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "832bdf4be384",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E%E8%BD%A6%E8%BE%86%E5%AF%B9%E4%B8%9A%E7%BB%A9%E4%B8%8D%E4%BA%A7%E7%94%9F%E9%87%8D%E5%A4%A7%E5%BD%B1%E5%93%8D",
+    "link": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E%E8%BD%A6%E8%BE%86%E5%AF%B9%E4%B8%9A%E7%BB%A9%E4%B8%8D%E4%BA%A7%E7%94%9F%E9%87%8D%E5%A4%A7%E5%BD%B1%E5%93%8D",
+    "original_link": "",
+    "title": "江淮：召回车辆对业绩不产生重大影响",
+    "body": "12月19日，江淮汽车发布公告，针对尊界V800制动踏板总成支架断裂问题启动召回并致歉。江淮称初步评估召回对当期经营业绩不产生重大影响，但对部分车型销售产生一定影响。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/083b6651d2f6ad8f157d8f7ce2e7beef",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "4571474",
+    "simhash": 17085138028176933526
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "江淮：召回车辆对业绩不产生重大影响",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "江淮：召回车辆对业绩不产生重大影响 12月19日，江淮汽车发布公告，针对尊界V800制动踏板总成支架断裂问题启动召回并致歉"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "江淮：召回车辆对业绩不产生重大影响",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E%E8%BD%A6%E8%BE%86%E5%AF%B9%E4%B8%9A%E7%BB%A9%E4%B8%8D%E4%BA%A7%E7%94%9F%E9%87%8D%E5%A4%A7%E5%BD%B1%E5%93%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "江淮：召回车辆对业绩不产",
+      "keywords": [
+        "V800"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "江淮：召回车辆对业绩不产生重大影响",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E%E8%BD%A6%E8%BE%86%E5%AF%B9%E4%B8%9A%E7%BB%A9%E4%B8%8D%E4%BA%A7%E7%94%9F%E9%87%8D%E5%A4%A7%E5%BD%B1%E5%93%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "832bdf4be384"
+  }
+}

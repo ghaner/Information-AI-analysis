@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "35b997fe154c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%A4%84%E4%BA%8E%E5%8E%86%E5%8F%B2%E6%9C%80%E4%BD%B3%E6%B0%B4%E5%B9%B3",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%A4%84%E4%BA%8E%E5%8E%86%E5%8F%B2%E6%9C%80%E4%BD%B3%E6%B0%B4%E5%B9%B3",
+    "original_link": "",
+    "title": "特朗普：中美关系处于历史最佳水平",
+    "body": "当地时间12月18日，特朗普回应中美贸易休战协议延期问题时表示，目前没看到什么阻碍因素，双方相处得很好。他认为当前中美关系可能处于历史最佳时期。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f3332aecf8021516ea734718ed5a7245",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "4211138",
+    "simhash": 6626185049702741761
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普：中美关系处于历史最佳水平",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "特朗普：中美关系处于历史最佳水平 当地时间12月18日，特朗普回应中美贸易休战协议延期问题时表示，目前没看到什么阻碍因素，双方相处得很好"
+      ],
+      "how": [
+        "特朗普：中美关系处于历史最佳水平 当地时间12月18日，特朗普回应中美贸易休战协议延期问题时表示，目前没看到什么阻碍因素，双方相处得很好"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普：中美关系处于历史最佳水平",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%A4%84%E4%BA%8E%E5%8E%86%E5%8F%B2%E6%9C%80%E4%BD%B3%E6%B0%B4%E5%B9%B3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普：中美关系处于历史",
+      "keywords": [
+        "特朗普"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普：中美关系处于历史最佳水平",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB%E5%A4%84%E4%BA%8E%E5%8E%86%E5%8F%B2%E6%9C%80%E4%BD%B3%E6%B0%B4%E5%B9%B3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "35b997fe154c"
+  }
+}

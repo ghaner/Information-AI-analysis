@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "824554fd3e27",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__81161b3935fec18e6f527599c75ea638ca97a12f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__81161b3935fec18e6f527599c75ea638ca97a12f/",
+    "original_link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html",
+    "title": "65. 美光令人失望的业绩指引拖累英伟达、Sandisk及其他芯片股 - Yahoo Finance",
+    "body": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks ( finance.yahoo.com ) 12-18 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T21:55:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 14246366287936624673
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "65. 美光令人失望的业绩指引拖累英伟达、Sandisk及其他芯片股 - Yahoo Finance",
+      "when": "2026-12-18T21:55:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "65. 美光令人失望的业绩指引拖累英伟达、Sandisk及其他芯片股 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "65. 美光令人失望的业",
+      "keywords": [
+        "stocks",
+        "Yahoo",
+        "drags",
+        "down",
+        "Nvidia",
+        "Micron",
+        "英伟达",
+        "other",
+        "Sandisk",
+        "and",
+        "chip",
+        "Finance",
+        "guidance",
+        "disappointing",
+        "finance",
+        "yahoo",
+        "com"
+      ],
+      "start_hint": "2026-12-18T21:55:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "65. 美光令人失望的业绩指引拖累英伟达、Sandisk及其他芯片股 - Yahoo Finance",
+        "happened_at": "2026-12-18T21:55:18+08:00",
+        "reported_at": "2026-12-18T21:55:18+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__81161b3935fec18e6f527599c75ea638ca97a12f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "824554fd3e27"
+  }
+}

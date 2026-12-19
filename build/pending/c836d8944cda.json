@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c836d8944cda",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%90%8D%E5%B8%88%E6%B1%A4%E5%AE%B6%E5%87%A4%E6%80%92%E6%96%A5%E5%B0%91%E5%84%BF%E8%AF%BB%E7%89%A9%E4%B8%91%E5%8C%96%E5%B2%B3%E9%A3%9E",
+    "link": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%90%8D%E5%B8%88%E6%B1%A4%E5%AE%B6%E5%87%A4%E6%80%92%E6%96%A5%E5%B0%91%E5%84%BF%E8%AF%BB%E7%89%A9%E4%B8%91%E5%8C%96%E5%B2%B3%E9%A3%9E",
+    "original_link": "",
+    "title": "考研名师汤家凤怒斥少儿读物丑化岳飞",
+    "body": "12月18日，考研名师汤家凤发文怒斥小学生读物中华美德故事插图。他直言，读物把岳飞画成岳飞太郎，质问这种形象是高大还是猥琐，“你们想向年轻一代传递什么？”",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fa6e7c099f20869f0b2ca75d1a78e448",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "4098883",
+    "simhash": 345142980549776051
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "考研名师汤家凤怒斥少儿读物丑化岳飞",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "你们想向年轻一代传递什么？",
+        "source": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%90%8D%E5%B8%88%E6%B1%A4%E5%AE%B6%E5%87%A4%E6%80%92%E6%96%A5%E5%B0%91%E5%84%BF%E8%AF%BB%E7%89%A9%E4%B8%91%E5%8C%96%E5%B2%B3%E9%A3%9E"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "考研名师汤家凤怒斥少儿读物丑化岳飞",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%90%8D%E5%B8%88%E6%B1%A4%E5%AE%B6%E5%87%A4%E6%80%92%E6%96%A5%E5%B0%91%E5%84%BF%E8%AF%BB%E7%89%A9%E4%B8%91%E5%8C%96%E5%B2%B3%E9%A3%9E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "考研名师汤家凤怒斥少儿读",
+      "keywords": [],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "考研名师汤家凤怒斥少儿读物丑化岳飞",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%90%8D%E5%B8%88%E6%B1%A4%E5%AE%B6%E5%87%A4%E6%80%92%E6%96%A5%E5%B0%91%E5%84%BF%E8%AF%BB%E7%89%A9%E4%B8%91%E5%8C%96%E5%B2%B3%E9%A3%9E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c836d8944cda"
+  }
+}

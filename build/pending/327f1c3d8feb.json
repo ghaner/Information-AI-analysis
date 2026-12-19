@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "327f1c3d8feb",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A5%BF%E6%96%B9%E8%AF%AD%E5%A2%83%E9%99%B7%E9%98%B1%E5%9B%B0%E4%B8%8D%E4%BD%8F%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E8%A5%BF%E6%96%B9%E8%AF%AD%E5%A2%83%E9%99%B7%E9%98%B1%E5%9B%B0%E4%B8%8D%E4%BD%8F%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E2%80%9D",
+    "original_link": "",
+    "title": "西方语境陷阱困不住“中国制造”",
+    "body": "12月19日，经济日报等媒体发文指出，西方抛出的“中国冲击2.0”话语陷阱，无法阻挡中国高端制造业在新能源等领域的产业升级。",
+    "image": "http://t8.baidu.com/it/u=789109453,2561266581&fm=217&app=125&f=JPEG?w=588&h=302&s=91B3729556A8954B4410F42E0300F053",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "1853447",
+    "simhash": 16406196196144861501
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "西方语境陷阱困不住“中国制造”",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "中国冲击2.0",
+        "source": "https://www.baidu.com/s?wd=%E8%A5%BF%E6%96%B9%E8%AF%AD%E5%A2%83%E9%99%B7%E9%98%B1%E5%9B%B0%E4%B8%8D%E4%BD%8F%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "西方语境陷阱困不住“中国制造”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A5%BF%E6%96%B9%E8%AF%AD%E5%A2%83%E9%99%B7%E9%98%B1%E5%9B%B0%E4%B8%8D%E4%BD%8F%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "西方语境陷阱困不住“中国",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "西方语境陷阱困不住“中国制造”",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A5%BF%E6%96%B9%E8%AF%AD%E5%A2%83%E9%99%B7%E9%98%B1%E5%9B%B0%E4%B8%8D%E4%BD%8F%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "327f1c3d8feb"
+  }
+}

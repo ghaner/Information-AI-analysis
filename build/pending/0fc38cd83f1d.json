@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0fc38cd83f1d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D",
+    "original_link": "",
+    "title": "江淮汽车交了200亿“学费”",
+    "body": "12月19日，三部门联合调查组通报尊界V800制动踏板断裂问题，定性为支架结构强度设计缺陷。江淮汽车同日备案召回计划，涉及3款车型共25321辆。此前10月8日，第三方测试曝光尊界V800刹车踏板断裂，车企曾回应称“非标准工况”并自检合格。历经73天风波，江淮汽车市值累计蒸发超200亿元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cb2bd0dca4d0a96397ab4b386e2eee15",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "5894098",
+    "simhash": 2388966500670178069
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "江淮汽车交了200亿“学费”",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "江淮汽车同日备案召回计划，涉及3款车型共25321辆"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "江淮汽车交了200亿“学费”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "江淮汽车交了200亿“学",
+      "keywords": [
+        "V800"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "江淮汽车交了200亿“学费”",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0fc38cd83f1d"
+  }
+}

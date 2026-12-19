@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "e9033567b118",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__29157c701c76c2d545db7fe5aa2d2e91799ae73f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__29157c701c76c2d545db7fe5aa2d2e91799ae73f/",
+    "original_link": "https://www.fool.com/investing/2026/12/18/broadcom-ceo-hock-tan-just-delivered-terrible-news-for-nvidia-stock-investors/",
+    "title": "85. 博通CEO陈福阳刚刚给英伟达股票投资者带来了坏消息 - The Motley Fool",
+    "body": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors ( www.fool.com ) 12-18 #The Motley Fool",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T16:00:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 2110035843356427182
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "85. 博通CEO陈福阳刚刚给英伟达股票投资者带来了坏消息 - The Motley Fool",
+      "when": "2026-12-18T16:00:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "85. 博通CEO陈福阳刚刚给英伟达股票投资者带来了坏消息 - The Motley Fool",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.fool.com/investing/2026/12/18/broadcom-ceo-hock-tan-just-delivered-terrible-news-for-nvidia-stock-investors/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "85. 博通CEO陈福阳",
+      "keywords": [
+        "Broadcom",
+        "Motley",
+        "Hock",
+        "Tan",
+        "www",
+        "Delivered",
+        "Stock",
+        "英伟达",
+        "News",
+        "CEO",
+        "The",
+        "Just",
+        "Investors",
+        "fool",
+        "com",
+        "Terrible",
+        "Nvidia",
+        "for",
+        "Fool"
+      ],
+      "start_hint": "2026-12-18T16:00:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "85. 博通CEO陈福阳刚刚给英伟达股票投资者带来了坏消息 - The Motley Fool",
+        "happened_at": "2026-12-18T16:00:01+08:00",
+        "reported_at": "2026-12-18T16:00:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__29157c701c76c2d545db7fe5aa2d2e91799ae73f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e9033567b118"
+  }
+}

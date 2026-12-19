@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "186284c33faf",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__0f405476ce87c05b205ff20ae07a20502f3a8151",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__0f405476ce87c05b205ff20ae07a20502f3a8151/",
+    "original_link": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448",
+    "title": "38. 德国各州批准成立委员会，探讨取缔极右翼德国选择党（AfD）的法律依据 - DW.com",
+    "body": "German states approves commission to explore legal grounds for banning the far-right AfD party ( www.dw.com ) 12-18 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T19:23:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 15380588405307181934
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "德国各州批准成立委员会"
+      ],
+      "what": "38. 德国各州批准成立委员会，探讨取缔极右翼德国选择党（AfD）的法律依据 - DW.com",
+      "when": "2026-12-18T19:23:25+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. 德国各州批准成立委员会，探讨取缔极右翼德国选择党（AfD）的法律依据 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "德国各州批准成立委员会",
+      "keywords": [
+        "the",
+        "AfD",
+        "德国",
+        "for",
+        "right",
+        "legal",
+        "grounds",
+        "party",
+        "states",
+        "commission",
+        "German",
+        "approves",
+        "banning",
+        "far",
+        "explore",
+        "德国各州批准成立委员会",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-18T19:23:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. 德国各州批准成立委员会，探讨取缔极右翼德国选择党（AfD）的法律依据 - DW.com",
+        "happened_at": "2026-12-18T19:23:25+08:00",
+        "reported_at": "2026-12-18T19:23:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__0f405476ce87c05b205ff20ae07a20502f3a8151/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "186284c33faf"
+  }
+}

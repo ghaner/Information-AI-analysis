@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "4a2bbfedd1bf",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__985b46605b004e82aafe4a81a2250918a7024b1a",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__985b46605b004e82aafe4a81a2250918a7024b1a/",
+    "original_link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+    "title": "51. 德国将赋予情报机构广泛的新权力 - The New York Times",
+    "body": "Germany Is Set to Give Vast New Powers to Intelligence Agencies ( www.nytimes.com ) 12-18 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T13:00:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 15746475144199009578
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "51. 德国将赋予情报机构广泛的新权力 - The New York Times",
+      "when": "2026-12-18T13:00:18+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "51. 德国将赋予情报机构广泛的新权力 - The New York Times Germany Is Set to Give Vast New Powers to Intelligence Agencies ( www.nytimes.com ) 12-18 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "51. 德国将赋予情报机构广泛的新权力 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "51. 德国将赋予情报机",
+      "keywords": [
+        "Vast",
+        "Give",
+        "Powers",
+        "德国",
+        "Intelligence",
+        "Germany",
+        "New",
+        "nytimes",
+        "The",
+        "Times",
+        "Agencies",
+        "York",
+        "Set",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-18T13:00:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "51. 德国将赋予情报机构广泛的新权力 - The New York Times",
+        "happened_at": "2026-12-18T13:00:18+08:00",
+        "reported_at": "2026-12-18T13:00:18+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__985b46605b004e82aafe4a81a2250918a7024b1a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4a2bbfedd1bf"
+  }
+}

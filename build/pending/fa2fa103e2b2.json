@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "fa2fa103e2b2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__7ec7725c2f6b2fd4467fd5c4b1923b8c27f2a108",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__7ec7725c2f6b2fd4467fd5c4b1923b8c27f2a108/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/microns-63-6-billion-earnings-130510810.html",
+    "title": "56. 美光630亿美元的业绩超预期，仍未能阻止股价暴跌 - Yahoo Finance",
+    "body": "Micron's 63.6 Billion Earnings Beat Fails to Stop Brutal Selloff ( finance.yahoo.com ) 12-18 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T21:05:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 16242587936390335745
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 美光630亿美元的业绩超预期，仍未能阻止股价暴跌 - Yahoo Finance",
+      "when": "2026-12-18T21:05:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 美光630亿美元的业绩超预期，仍未能阻止股价暴跌 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/microns-63-6-billion-earnings-130510810.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 美光630亿美元",
+      "keywords": [
+        "Yahoo",
+        "Micron",
+        "Earnings",
+        "Selloff",
+        "Finance",
+        "com",
+        "Brutal",
+        "finance",
+        "yahoo",
+        "Stop",
+        "Fails",
+        "Billion",
+        "Beat"
+      ],
+      "start_hint": "2026-12-18T21:05:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 美光630亿美元的业绩超预期，仍未能阻止股价暴跌 - Yahoo Finance",
+        "happened_at": "2026-12-18T21:05:10+08:00",
+        "reported_at": "2026-12-18T21:05:10+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__7ec7725c2f6b2fd4467fd5c4b1923b8c27f2a108/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa2fa103e2b2"
+  }
+}

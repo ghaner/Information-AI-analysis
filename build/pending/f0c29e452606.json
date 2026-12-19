@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f0c29e452606",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%90%AF%E5%A2%83%E6%B1%BD%E8%BD%A6%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E9%87%8F%E7%A0%B4%E4%B8%87",
+    "link": "https://www.baidu.com/s?wd=%E5%90%AF%E5%A2%83%E6%B1%BD%E8%BD%A6%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E9%87%8F%E7%A0%B4%E4%B8%87",
+    "original_link": "",
+    "title": "启境汽车累计交付量破万",
+    "body": "12月19日，启境汽车第10000台新车在漠河正式交付，短道速滑世界冠军韩天宇成为第10000位车主并提走启境GX7。",
+    "image": "http://t8.baidu.com/it/u=1444481190,2921110104&fm=217&app=125&f=JPEG?w=690&h=653&s=BD248B187E4672CC41E09CC7030070B7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "2333242",
+    "simhash": 9383990022723217278
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "启境汽车累计交付量破万",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "启境汽车累计交付量破万",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%90%AF%E5%A2%83%E6%B1%BD%E8%BD%A6%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E9%87%8F%E7%A0%B4%E4%B8%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "启境汽车累计交付量破万",
+      "keywords": [
+        "GX7"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "启境汽车累计交付量破万",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%90%AF%E5%A2%83%E6%B1%BD%E8%BD%A6%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E9%87%8F%E7%A0%B4%E4%B8%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f0c29e452606"
+  }
+}

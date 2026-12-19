@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "b3dd65a75135",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__7d039c66f1e0af009d414db2a8d71ceded87bba5",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__7d039c66f1e0af009d414db2a8d71ceded87bba5/",
+    "original_link": "https://www.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl",
+    "title": "28. 小艇在移民枢纽兰佩杜萨附近撞上礁石，15人遇难，其中包括一名穿着印有“Hope”字样T恤的女孩 - CNN",
+    "body": "Girl wearing ‘Hope’ t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa ( www.cnn.com ) 12-18 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T23:23:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 4721270679011348519
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "28. 小艇在移民枢纽兰佩杜萨附近撞上礁石，15人遇难，其中包括一名穿着印有“Hope”字样T恤的女孩 - CNN",
+      "when": "2026-12-18T23:23:25+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 小艇在移民枢纽兰佩杜萨附近撞上礁石，15人遇难，其中包括一名穿着印有“Hope”字样T恤的女孩 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "28. 小艇在移民枢纽兰",
+      "keywords": [
+        "Lampedusa",
+        "killed",
+        "near",
+        "migrant",
+        "rocks",
+        "hub",
+        "shirt",
+        "Hope",
+        "among",
+        "Girl",
+        "wearing",
+        "CNN",
+        "hits",
+        "after",
+        "cnn",
+        "dinghy",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-18T23:23:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 小艇在移民枢纽兰佩杜萨附近撞上礁石，15人遇难，其中包括一名穿着印有“Hope”字样T恤的女孩 - CNN",
+        "happened_at": "2026-12-18T23:23:25+08:00",
+        "reported_at": "2026-12-18T23:23:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__7d039c66f1e0af009d414db2a8d71ceded87bba5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b3dd65a75135"
+  }
+}

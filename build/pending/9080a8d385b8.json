@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "9080a8d385b8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__24b0bd8bf2fc054729a382d4da2231d1d29b2deb",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__24b0bd8bf2fc054729a382d4da2231d1d29b2deb/",
+    "original_link": "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1",
+    "title": "31. 德国MTU考虑对英国航空航天集团Melrose提出反向收购报价 - Financial Times",
+    "body": "Germany’s MTU considers counter-offer for UK aerospace group Melrose ( www.ft.com ) 01:28 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T01:28:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 6027564142899381234
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "考虑对英国航空航天集团"
+      ],
+      "what": "31. 德国MTU考虑对英国航空航天集团Melrose提出反向收购报价 - Financial Times",
+      "when": "2026-12-19T01:28:52+08:00",
+      "where": [
+        "英国",
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. 德国MTU考虑对英国航空航天集团Melrose提出反向收购报价 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国",
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "考虑对英国航空航天集团",
+      "keywords": [
+        "counter",
+        "德国",
+        "虑对英国航空航天集团",
+        "for",
+        "Germany",
+        "英国",
+        "aerospace",
+        "considers",
+        "Times",
+        "Melrose",
+        "MTU",
+        "Financial",
+        "group",
+        "offer",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-19T01:28:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. 德国MTU考虑对英国航空航天集团Melrose提出反向收购报价 - Financial Times",
+        "happened_at": "2026-12-19T01:28:52+08:00",
+        "reported_at": "2026-12-19T01:28:52+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__24b0bd8bf2fc054729a382d4da2231d1d29b2deb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9080a8d385b8"
+  }
+}

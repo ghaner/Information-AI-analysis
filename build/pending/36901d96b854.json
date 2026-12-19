@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "36901d96b854",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B5%8E%E5%8D%97-1%E2%84%83%E5%86%BB%E5%88%B0%E6%80%80%E7%96%91%E4%BA%BA%E7%94%9F+%E4%BD%93%E6%84%9F%E5%A0%AA%E6%AF%94-20%E2%84%83",
+    "link": "https://www.baidu.com/s?wd=%E6%B5%8E%E5%8D%97-1%E2%84%83%E5%86%BB%E5%88%B0%E6%80%80%E7%96%91%E4%BA%BA%E7%94%9F+%E4%BD%93%E6%84%9F%E5%A0%AA%E6%AF%94-20%E2%84%83",
+    "original_link": "",
+    "title": "济南-1℃冻到怀疑人生 体感堪比-20℃",
+    "body": "近日，不少济南市民在社交平台发帖讨论，表示济南的-1℃冻到怀疑人生，体感堪比-20℃，出门被刺骨的寒风冻得措手不及，还发出灵魂拷问：“是我不抗冻了？”",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9cc4972de260eea39000025425961324",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "3619798",
+    "simhash": 13836256527640256654
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "济南-1℃冻到怀疑人生 体感堪比-20℃",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "济南-1℃冻到怀疑人生 体感堪比-20℃ 近日，不少济南市民在社交平台发帖讨论，表示济南的-1℃冻到怀疑人生，体感堪比-20℃，出门被刺骨的寒风冻得措手不及，还发出灵魂拷问：“是我不抗冻了"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "是我不抗冻了？",
+        "source": "https://www.baidu.com/s?wd=%E6%B5%8E%E5%8D%97-1%E2%84%83%E5%86%BB%E5%88%B0%E6%80%80%E7%96%91%E4%BA%BA%E7%94%9F+%E4%BD%93%E6%84%9F%E5%A0%AA%E6%AF%94-20%E2%84%83"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "济南-1℃冻到怀疑人生 体感堪比-20℃",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B5%8E%E5%8D%97-1%E2%84%83%E5%86%BB%E5%88%B0%E6%80%80%E7%96%91%E4%BA%BA%E7%94%9F+%E4%BD%93%E6%84%9F%E5%A0%AA%E6%AF%94-20%E2%84%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "济南-1℃冻到怀疑人生 ",
+      "keywords": [],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "济南-1℃冻到怀疑人生 体感堪比-20℃",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B5%8E%E5%8D%97-1%E2%84%83%E5%86%BB%E5%88%B0%E6%80%80%E7%96%91%E4%BA%BA%E7%94%9F+%E4%BD%93%E6%84%9F%E5%A0%AA%E6%AF%94-20%E2%84%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "36901d96b854"
+  }
+}

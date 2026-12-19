@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "32fd997a4058",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BA%93%E9%87%8C%E5%85%A8%E8%BA%AB%E8%A3%B9%E5%86%B0%E8%A2%8B",
+    "link": "https://www.baidu.com/s?wd=%E5%BA%93%E9%87%8C%E5%85%A8%E8%BA%AB%E8%A3%B9%E5%86%B0%E8%A2%8B",
+    "original_link": "",
+    "title": "库里全身裹冰袋",
+    "body": "17年征战留下一身伤痛！近日，库里在场边被拍到全身多处裹着厚厚冰袋。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a5ec2688da8360dd39d2c5419dc92245",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "4646903",
+    "simhash": 6078781814326733490
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "库里全身裹冰袋",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "库里全身裹冰袋",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BA%93%E9%87%8C%E5%85%A8%E8%BA%AB%E8%A3%B9%E5%86%B0%E8%A2%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "库里全身裹冰袋",
+      "keywords": [],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "库里全身裹冰袋",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BA%93%E9%87%8C%E5%85%A8%E8%BA%AB%E8%A3%B9%E5%86%B0%E8%A2%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "32fd997a4058"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "d0f2cede5795",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__4607b5e12ef73efbbb52c3b2c6a5ef2101a87c1b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__4607b5e12ef73efbbb52c3b2c6a5ef2101a87c1b/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html",
+    "title": "103. 美国股指期货下跌；Micron股价在乐观的财报发布后继续走低 - Yahoo Finance",
+    "body": "U.S. stock futures fall; Micron slides past upbeat earnings ( finance.yahoo.com ) 12-18 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T09:12:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 17657315263711618470
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "103. 美国股指期货下跌；Micron股价在乐观的财报发布后继续走低 - Yahoo Finance",
+      "when": "2026-12-18T09:12:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "103. 美国股指期货下跌；Micron股价在乐观的财报发布后继续走低 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "103. 美国股指期货下",
+      "keywords": [
+        "Yahoo",
+        "slides",
+        "Micron",
+        "futures",
+        "earnings",
+        "Finance",
+        "stock",
+        "past",
+        "finance",
+        "upbeat",
+        "yahoo",
+        "fall",
+        "com",
+        "美国"
+      ],
+      "start_hint": "2026-12-18T09:12:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "103. 美国股指期货下跌；Micron股价在乐观的财报发布后继续走低 - Yahoo Finance",
+        "happened_at": "2026-12-18T09:12:00+08:00",
+        "reported_at": "2026-12-18T09:12:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__4607b5e12ef73efbbb52c3b2c6a5ef2101a87c1b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d0f2cede5795"
+  }
+}

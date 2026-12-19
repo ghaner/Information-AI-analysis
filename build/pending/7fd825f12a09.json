@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "7fd825f12a09",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__7713f028a8be8e1d9411a96b946690a345c9ee7e",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__7713f028a8be8e1d9411a96b946690a345c9ee7e/",
+    "original_link": "https://www.nbcnews.com/world/united-kingdom/uk-pm-andy-burnham-vows-work-king-charles-replace-historic-house-lords-rcna615304",
+    "title": "43. 英国首相安迪·伯纳姆誓言与查尔斯国王合作，取代历史悠久的上议院 - NBC News",
+    "body": "U.K. PM Andy Burnham vows to work with King Charles to replace historic House of Lords ( www.nbcnews.com ) 12-18 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T17:40:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 14558174619252717244
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "43. 英国首相安迪·伯纳姆誓言与查尔斯国王合作，取代历史悠久的上议院 - NBC News",
+      "when": "2026-12-18T17:40:47+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "43. 英国首相安迪·伯纳姆誓言与查尔斯国王合作，取代历史悠久的上议院 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/united-kingdom/uk-pm-andy-burnham-vows-work-king-charles-replace-historic-house-lords-rcna615304"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "43. 英国首相安迪·伯",
+      "keywords": [
+        "nbcnews",
+        "with",
+        "Charles",
+        "replace",
+        "英国",
+        "Andy",
+        "House",
+        "work",
+        "com",
+        "News",
+        "vows",
+        "Burnham",
+        "King",
+        "NBC",
+        "Lords",
+        "historic",
+        "www"
+      ],
+      "start_hint": "2026-12-18T17:40:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "43. 英国首相安迪·伯纳姆誓言与查尔斯国王合作，取代历史悠久的上议院 - NBC News",
+        "happened_at": "2026-12-18T17:40:47+08:00",
+        "reported_at": "2026-12-18T17:40:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__7713f028a8be8e1d9411a96b946690a345c9ee7e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7fd825f12a09"
+  }
+}

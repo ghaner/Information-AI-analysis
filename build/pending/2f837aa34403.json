@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "2f837aa34403",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__8764b5a2ff5e1ca276073a7634d6c6ed3639d805",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__8764b5a2ff5e1ca276073a7634d6c6ed3639d805/",
+    "original_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5",
+    "title": "52. 俄罗斯进攻行动评估，2026年12月17日 - 战争研究所",
+    "body": "Russian Offensive Campaign Assessment, December 17, 2026 - Institute for the Study of War ( news.google.com ) 12-18",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T11:30:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 859436216326776757
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "战争研究所"
+      ],
+      "what": "52. 俄罗斯进攻行动评估，2026年12月17日 - 战争研究所",
+      "when": "2026-12-18T11:30:36+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 俄罗斯进攻行动评估，2026年12月17日 - 战争研究所",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "战争研究所",
+      "keywords": [
+        "the",
+        "War",
+        "news",
+        "战争研究所",
+        "Russian",
+        "Campaign",
+        "Offensive",
+        "for",
+        "December",
+        "Study",
+        "Assessment",
+        "google",
+        "Institute",
+        "com",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-18T11:30:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 俄罗斯进攻行动评估，2026年12月17日 - 战争研究所",
+        "happened_at": "2026-12-18T11:30:36+08:00",
+        "reported_at": "2026-12-18T11:30:36+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__8764b5a2ff5e1ca276073a7634d6c6ed3639d805/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2f837aa34403"
+  }
+}

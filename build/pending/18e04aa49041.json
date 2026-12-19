@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "18e04aa49041",
+    "source_id": "xuangutong_jingxuan",
+    "source_name": "选股通·精选",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://xuangutong.com.cn/article/1313236",
+    "link": "https://xuangutong.com.cn/article/1313236",
+    "original_link": "https://xuangutong.com.cn/article/1313236",
+    "title": "12月18日主题复盘 | 海南板块集体爆发，核聚变、电力表现活跃",
+    "body": "市场全天高开低走，创业板指跌超1%。海南自贸概念逆势走强，海峡股份、海马汽车、海汽集团、凯撒旅业等十余股涨停。电力股盘中拉升，梅雁吉祥、大连热电、华电辽能涨停。",
+    "image": "https://image.xuangubao.com.cn/FtvTDiAUXANYnOD6auXsoGWIVOoo",
+    "stocks": [
+      "海马汽车",
+      "海峡股份"
+    ],
+    "plates": [],
+    "published_at": "2026-12-18T16:33:44+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-19T13:31:13+08:00",
+    "hot_score": "",
+    "simhash": 11641415002095969473
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "海汽集团"
+      ],
+      "what": "12月18日主题复盘 | 海南板块集体爆发，核聚变、电力表现活跃",
+      "when": "2026-12-18T16:33:44+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12月18日主题复盘 | 海南板块集体爆发，核聚变、电力表现活跃",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "报道直接标注 A 股个股/板块",
+        "sectors": [
+          "电力设备"
+        ],
+        "stocks": [
+          "海马汽车",
+          "海峡股份"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "选股通·精选",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://xuangutong.com.cn/article/1313236"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "海汽集团",
+      "keywords": [
+        "海汽集团",
+        "海马汽车",
+        "海峡股份"
+      ],
+      "start_hint": "2026-12-18T16:33:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12月18日主题复盘 | 海南板块集体爆发，核聚变、电力表现活跃",
+        "happened_at": "2026-12-18T16:33:44+08:00",
+        "reported_at": "2026-12-18T16:33:44+08:00",
+        "source": "https://xuangutong.com.cn/article/1313236"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "18e04aa49041"
+  }
+}

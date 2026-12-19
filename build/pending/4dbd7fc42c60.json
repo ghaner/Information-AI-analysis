@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "4dbd7fc42c60",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__03d1775cda7bdcf8f17a71afbb9d8def443ec736",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__03d1775cda7bdcf8f17a71afbb9d8def443ec736/",
+    "original_link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+    "title": "68. 今日股市：美光财报公布后，道指、标普500指数和纳斯达克期货涨跌互现 - Yahoo Finance",
+    "body": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings ( finance.yahoo.com ) 12-18 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T21:54:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 17675259155922045732
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "68. 今日股市：美光财报公布后，道指、标普500指数和纳斯达克期货涨跌互现 - Yahoo Finance",
+      "when": "2026-12-18T21:54:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "68. 今日股市：美光财报公布后，道指、标普500指数和纳斯达克期货涨跌互现 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "68. 今日股市：美光财",
+      "keywords": [
+        "Yahoo",
+        "yahoo",
+        "Nasdaq",
+        "after",
+        "market",
+        "Stock",
+        "futures",
+        "Micron",
+        "mixed",
+        "earnings",
+        "Finance",
+        "finance",
+        "today",
+        "Dow",
+        "com"
+      ],
+      "start_hint": "2026-12-18T21:54:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "68. 今日股市：美光财报公布后，道指、标普500指数和纳斯达克期货涨跌互现 - Yahoo Finance",
+        "happened_at": "2026-12-18T21:54:45+08:00",
+        "reported_at": "2026-12-18T21:54:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__03d1775cda7bdcf8f17a71afbb9d8def443ec736/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4dbd7fc42c60"
+  }
+}

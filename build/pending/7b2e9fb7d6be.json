@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7b2e9fb7d6be",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E9%9D%9E%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%97%A0%E5%A9%9A%E5%89%8D%E5%91%8A%E7%9F%A5%E4%B9%89%E5%8A%A1",
+    "link": "https://www.baidu.com/s?wd=%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E9%9D%9E%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%97%A0%E5%A9%9A%E5%89%8D%E5%91%8A%E7%9F%A5%E4%B9%89%E5%8A%A1",
+    "original_link": "",
+    "title": "试管婴儿非重大疾病无婚前告知义务",
+    "body": "近日，女方因男方试管婴儿身份退婚引纠纷案已达成和解。针对网友关于试管婴儿身份需婚前告知的争议，律师表示，试管婴儿非重大疾病，无婚前告知义务。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d0358177f5b3d27a4625a8558964886a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "5026824",
+    "simhash": 4079307728557100088
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "试管婴儿非重大疾病无婚前告知义务",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "试管婴儿非重大疾病无婚前告知义务 近日，女方因男方试管婴儿身份退婚引纠纷案已达成和解"
+      ],
+      "how": [
+        "针对网友关于试管婴儿身份需婚前告知的争议，律师表示，试管婴儿非重大疾病，无婚前告知义务"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "试管婴儿非重大疾病无婚前告知义务",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E9%9D%9E%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%97%A0%E5%A9%9A%E5%89%8D%E5%91%8A%E7%9F%A5%E4%B9%89%E5%8A%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "试管婴儿非重大疾病无婚前",
+      "keywords": [],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "试管婴儿非重大疾病无婚前告知义务",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E9%9D%9E%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%97%A0%E5%A9%9A%E5%89%8D%E5%91%8A%E7%9F%A5%E4%B9%89%E5%8A%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7b2e9fb7d6be"
+  }
+}

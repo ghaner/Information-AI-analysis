@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "060a84072a25",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B0%8A%E7%95%8C%E4%B8%AA%E6%A1%88%E6%9C%89%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E5%85%B1%E8%AF%86",
+    "link": "https://www.baidu.com/s?wd=%E5%B0%8A%E7%95%8C%E4%B8%AA%E6%A1%88%E6%9C%89%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E5%85%B1%E8%AF%86",
+    "original_link": "",
+    "title": "尊界个案有中国汽车高质量发展共识",
+    "body": "19日，三部门公布尊界V800刹车踏板断裂事件调查结果，指出江淮汽车支架结构强度设计存在问题。随后江淮汽车备案召回计划并启动召回。文章指出，此事系江淮设计经验不足引发的个案，召回是产业常态，不应据此否定中国汽车高质量发展成就。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/bc810b4b1da72ba5d68bd8f21f217676",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "2804044",
+    "simhash": 16190462488365925342
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "尊界个案有中国汽车高质量发展共识",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "随后江淮汽车备案召回计划并启动召回"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "尊界个案有中国汽车高质量发展共识",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B0%8A%E7%95%8C%E4%B8%AA%E6%A1%88%E6%9C%89%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E5%85%B1%E8%AF%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "尊界个案有中国汽车高质量",
+      "keywords": [
+        "V800",
+        "中国"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "尊界个案有中国汽车高质量发展共识",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B0%8A%E7%95%8C%E4%B8%AA%E6%A1%88%E6%9C%89%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E5%85%B1%E8%AF%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "060a84072a25"
+  }
+}

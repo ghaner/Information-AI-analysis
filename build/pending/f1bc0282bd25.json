@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "f1bc0282bd25",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B6%88%E5%A4%B1%E7%9A%84%E2%80%9C%E6%B1%BD%E9%85%8D%E5%9F%8E%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%B6%88%E5%A4%B1%E7%9A%84%E2%80%9C%E6%B1%BD%E9%85%8D%E5%9F%8E%E2%80%9D",
+    "original_link": "",
+    "title": "消失的“汽配城”",
+    "body": "近期多地汽配城因火灾相继被停业整顿。分析指出，火灾仅是导火索，真正改变行业命运的是2027年1月起实施的3C认证新规及电商冲击，传统靠信息差生存的模式失效。结论认为，汽配城不会消失但将洗牌，运营方需向提供合规等增值服务的“服务商”转型。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/75f0efe1f8c162a58230abf062589a77",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "3103741",
+    "simhash": 17411171180914318239
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "消失的“汽配城”",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "消失的“汽配城” 近期多地汽配城因火灾相继被停业整顿"
+      ],
+      "how": [
+        "结论认为，汽配城不会消失但将洗牌，运营方需向提供合规等增值服务的“服务商”转型"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "消失的“汽配城”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B6%88%E5%A4%B1%E7%9A%84%E2%80%9C%E6%B1%BD%E9%85%8D%E5%9F%8E%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "消失的“汽配城”",
+      "keywords": [],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "消失的“汽配城”",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B6%88%E5%A4%B1%E7%9A%84%E2%80%9C%E6%B1%BD%E9%85%8D%E5%9F%8E%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f1bc0282bd25"
+  }
+}

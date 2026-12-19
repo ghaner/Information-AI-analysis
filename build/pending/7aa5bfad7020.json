@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "7aa5bfad7020",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=8%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E",
+    "link": "https://www.baidu.com/s?wd=8%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E",
+    "original_link": "",
+    "title": "8国外长发表联合声明",
+    "body": "当地时间12月18日，埃及、巴基斯坦、沙特阿拉伯、土耳其、法国、德国、意大利和英国八国外长在德国柏林举行会议并就海湾地区局势发表联合声明。八国外长在联合声明中对美国、以色列与伊朗之间的冲突现状表示关切，并重申支持当前旨在防止海湾地区局势进一步升级的外交努力。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f34df209ddd5f70827a74dc224c417c8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "1236796",
+    "simhash": 1347808222074671739
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8国外长发表联合声明",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "美国",
+        "英国",
+        "法国",
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "八国外长在联合声明中对美国、以色列与伊朗之间的冲突现状表示关切，并重申支持当前旨在防止海湾地区局势进一步升级的外交努力"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8国外长发表联合声明",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "英国",
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=8%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8国外长发表联合声明",
+      "keywords": [
+        "以色列",
+        "法国",
+        "德国",
+        "英国",
+        "伊朗",
+        "美国"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8国外长发表联合声明",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=8%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7aa5bfad7020"
+  }
+}

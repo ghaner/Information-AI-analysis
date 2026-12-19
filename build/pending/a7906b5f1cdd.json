@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a7906b5f1cdd",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BD%8F%E9%85%92%E5%BA%97%E5%8F%91%E7%8E%B0HIV%E8%AF%95%E5%89%82%E7%B3%BB%E6%91%86%E6%8B%8D%E6%95%B2%E8%AF%88",
+    "link": "https://www.baidu.com/s?wd=%E4%BD%8F%E9%85%92%E5%BA%97%E5%8F%91%E7%8E%B0HIV%E8%AF%95%E5%89%82%E7%B3%BB%E6%91%86%E6%8B%8D%E6%95%B2%E8%AF%88",
+    "original_link": "",
+    "title": "住酒店发现HIV试剂系摆拍敲诈",
+    "body": "近日，一男子住酒店称发现HIV试剂。河北三河：网民自行放置后拍视频敲诈酒店，已刑拘。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cd2939c417124be0d38b6e4e86eb7473",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "6852867",
+    "simhash": 312049200127790367
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "住酒店发现HIV试剂系摆拍敲诈",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "住酒店发现HIV试剂系摆拍敲诈",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BD%8F%E9%85%92%E5%BA%97%E5%8F%91%E7%8E%B0HIV%E8%AF%95%E5%89%82%E7%B3%BB%E6%91%86%E6%8B%8D%E6%95%B2%E8%AF%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "住酒店发现HIV试剂系摆",
+      "keywords": [
+        "HIV"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "住酒店发现HIV试剂系摆拍敲诈",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BD%8F%E9%85%92%E5%BA%97%E5%8F%91%E7%8E%B0HIV%E8%AF%95%E5%89%82%E7%B3%BB%E6%91%86%E6%8B%8D%E6%95%B2%E8%AF%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a7906b5f1cdd"
+  }
+}

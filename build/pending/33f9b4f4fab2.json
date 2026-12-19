@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "33f9b4f4fab2",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E25321%E8%BE%86%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6",
+    "link": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E25321%E8%BE%86%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6",
+    "original_link": "",
+    "title": "江淮：召回25321辆尊界汽车",
+    "body": "日前，安徽江淮汽车集团股份有限公司向国家市场监督管理总局备案召回计划。自即日起，召回部分尊界S800、V800及V680汽车共计25321辆。因制动踏板总成设计原因，极端情况下可能造成功能失效存安全隐患，江淮汽车将对召回车辆免费更换优化后的制动踏板总成以消除隐患。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/eb76a74e8cf9f88f4c2c126b91a6edfa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "5430975",
+    "simhash": 3217909914291112469
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "安徽江淮汽车集团",
+        "股份有限公司"
+      ],
+      "what": "江淮：召回25321辆尊界汽车",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因制动踏板总成设计原因，极端情况下可能造成功能失效存安全隐患，江淮汽车将对召回车辆免费更换优化后的制动踏板总成以消除隐患"
+      ],
+      "how": [
+        "江淮：召回25321辆尊界汽车 日前，安徽江淮汽车集团股份有限公司向国家市场监督管理总局备案召回计划",
+        "因制动踏板总成设计原因，极端情况下可能造成功能失效存安全隐患，江淮汽车将对召回车辆免费更换优化后的制动踏板总成以消除隐患"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "江淮：召回25321辆尊界汽车",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E25321%E8%BE%86%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "安徽江淮汽车集团",
+      "keywords": [
+        "V680",
+        "V800",
+        "安徽江淮汽车集团",
+        "股份有限公司",
+        "S800"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "江淮：召回25321辆尊界汽车",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E25321%E8%BE%86%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "33f9b4f4fab2"
+  }
+}

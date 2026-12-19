@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "8c06a739a5c1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E4%BC%97%E9%9B%86%E4%BC%9A%E5%8F%8D%E5%AF%B9%E4%BF%AE%E8%AE%A2%E2%80%9C%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E4%BC%97%E9%9B%86%E4%BC%9A%E5%8F%8D%E5%AF%B9%E4%BF%AE%E8%AE%A2%E2%80%9C%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E2%80%9D",
+    "original_link": "",
+    "title": "日本民众集会反对修订“安保三文件”",
+    "body": "当地时间12月18日下午，日本政府内阁决议通过新版“安保三文件”，大量日本民众自发在首相官邸前举行集会抗议。民众指出，政府未经国会充分讨论擅自扩军备武，缺乏对战争反思；在物价持续上涨背景下增防卫费，将加重生活负担、削减民生开支并推高物价。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9dda8110e4483cb4e94d7406f03c0506",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "3267644",
+    "simhash": 10726835348764878089
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "日本政府"
+      ],
+      "what": "日本民众集会反对修订“安保三文件”",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日本民众集会反对修订“安保三文件” 当地时间12月18日下午，日本政府内阁决议通过新版“安保三文件”，大量日本民众自发在首相官邸前举行集会抗议",
+        "民众指出，政府未经国会充分讨论擅自扩军备武，缺乏对战争反思；在物价持续上涨背景下增防卫费，将加重生活负担、削减民生开支并推高物价"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本民众集会反对修订“安保三文件”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E4%BC%97%E9%9B%86%E4%BC%9A%E5%8F%8D%E5%AF%B9%E4%BF%AE%E8%AE%A2%E2%80%9C%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本政府",
+      "keywords": [
+        "日本",
+        "日本政府"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本民众集会反对修订“安保三文件”",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E4%BC%97%E9%9B%86%E4%BC%9A%E5%8F%8D%E5%AF%B9%E4%BF%AE%E8%AE%A2%E2%80%9C%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8c06a739a5c1"
+  }
+}

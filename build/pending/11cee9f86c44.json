@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "11cee9f86c44",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E6%B1%AA%E7%8E%89%E8%B0%88%E7%BB%BF%E8%89%B2%E7%AE%97%E5%8A%9B",
+    "link": "https://www.baidu.com/s?wd=%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E6%B1%AA%E7%8E%89%E8%B0%88%E7%BB%BF%E8%89%B2%E7%AE%97%E5%8A%9B",
+    "original_link": "",
+    "title": "清华大学汪玉谈绿色算力",
+    "body": "12月，清华大学教授汪玉指出发展绿色算力需算好“能效账”，推动模型与芯片协同。他提出算力基础设施下一站是自进化，即用AI优化AI，构建国产软硬件双向正循环。",
+    "image": "http://gips0.baidu.com/it/u=767363431,367074943&fm=3066&app=3066&f=JPEG?w=3368&h=1896",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "741747",
+    "simhash": 11907314181385525502
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "清华大学",
+        "清华大学"
+      ],
+      "what": "清华大学汪玉谈绿色算力",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "清华大学汪玉谈绿色算力",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体",
+          "算力"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E6%B1%AA%E7%8E%89%E8%B0%88%E7%BB%BF%E8%89%B2%E7%AE%97%E5%8A%9B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "清华大学",
+      "keywords": [
+        "清华大学"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "清华大学汪玉谈绿色算力",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E6%B1%AA%E7%8E%89%E8%B0%88%E7%BB%BF%E8%89%B2%E7%AE%97%E5%8A%9B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "11cee9f86c44"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "ff5fc430f380",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__0952a6af727e016ec60bbd455a3e7371a879b1bb",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__0952a6af727e016ec60bbd455a3e7371a879b1bb/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+    "title": "3. 加迪·艾森科特指责以色列极右翼在袭击巴勒斯坦人后煽动种族主义暴力 - The Guardian",
+    "body": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians ( www.theguardian.com ) 02:13 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T02:13:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 4766505750377156013
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 加迪·艾森科特指责以色列极右翼在袭击巴勒斯坦人后煽动种族主义暴力 - The Guardian",
+      "when": "2026-12-19T02:13:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 加迪·艾森科特指责以色列极右翼在袭击巴勒斯坦人后煽动种族主义暴力 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 加迪·艾森科特指责",
+      "keywords": [
+        "racist",
+        "after",
+        "www",
+        "以色列",
+        "Eisenkot",
+        "Israeli",
+        "Palestinians",
+        "inciting",
+        "far",
+        "The",
+        "theguardian",
+        "Guardian",
+        "right",
+        "violence",
+        "com",
+        "Gadi",
+        "巴勒斯坦",
+        "accuses",
+        "attacks"
+      ],
+      "start_hint": "2026-12-19T02:13:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 加迪·艾森科特指责以色列极右翼在袭击巴勒斯坦人后煽动种族主义暴力 - The Guardian",
+        "happened_at": "2026-12-19T02:13:00+08:00",
+        "reported_at": "2026-12-19T02:13:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__0952a6af727e016ec60bbd455a3e7371a879b1bb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ff5fc430f380"
+  }
+}

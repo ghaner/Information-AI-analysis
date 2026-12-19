@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "baae4dde3311",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%85%A4%E7%9F%BF%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%87%B442%E6%AD%BB",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%85%A4%E7%9F%BF%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%87%B442%E6%AD%BB",
+    "original_link": "",
+    "title": "印度煤矿爆炸事故致42死",
+    "body": "当地时间12月18日，印度东部煤矿爆炸事故警方已逮捕3名涉案人员。该事故遇难人数已升至42人，目前专业救援队等正参与搜救，但因井下存在大量有毒气体且有二次爆炸风险，救援工作面临困难。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/33afeb5facb5c3df0e9034ebaeedc7af",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "4059297",
+    "simhash": 8529765614087419777
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "印度煤矿爆炸事故致42死",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "该事故遇难人数已升至42人，目前专业救援队等正参与搜救，但因井下存在大量有毒气体且有二次爆炸风险，救援工作面临困难"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "印度煤矿爆炸事故致42死",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%85%A4%E7%9F%BF%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%87%B442%E6%AD%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "印度煤矿爆炸事故致42死",
+      "keywords": [
+        "印度"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "印度煤矿爆炸事故致42死",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%85%A4%E7%9F%BF%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%87%B442%E6%AD%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "baae4dde3311"
+  }
+}

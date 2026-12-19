@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "bc0a27735220",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%99%BE%E4%BA%BF%E8%8D%AF%E4%BC%81%E8%91%A3%E4%BA%8B%E9%95%BF%E6%AD%A3%E9%85%8D%E5%90%88%E8%B0%83%E6%9F%A5",
+    "link": "https://www.baidu.com/s?wd=%E7%99%BE%E4%BA%BF%E8%8D%AF%E4%BC%81%E8%91%A3%E4%BA%8B%E9%95%BF%E6%AD%A3%E9%85%8D%E5%90%88%E8%B0%83%E6%9F%A5",
+    "original_link": "",
+    "title": "百亿药企董事长正配合调查",
+    "body": "12月18日，先声药业公告董事长兼CEO任晋生正配合调查，事由未披露。调查与公司事务无直接关系，业务正常，其妻王熙暂代职责。",
+    "image": "http://t13.baidu.com/it/u=999361353,2919612841&fm=225&app=113&f=JPEG?w=658&h=370&s=8DC86F86131205EBC40C399D03008042",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:31:14+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-19T13:31:14+08:00",
+    "hot_score": "2161685",
+    "simhash": 9591457553834483396
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "调查与公司"
+      ],
+      "what": "百亿药企董事长正配合调查",
+      "when": "2026-12-19T13:31:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "百亿药企董事长正配合调查",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%99%BE%E4%BA%BF%E8%8D%AF%E4%BC%81%E8%91%A3%E4%BA%8B%E9%95%BF%E6%AD%A3%E9%85%8D%E5%90%88%E8%B0%83%E6%9F%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "调查与公司",
+      "keywords": [
+        "调查与公司",
+        "CEO"
+      ],
+      "start_hint": "2026-12-19T13:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "百亿药企董事长正配合调查",
+        "happened_at": "2026-12-19T13:31:14+08:00",
+        "reported_at": "2026-12-19T13:31:14+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%99%BE%E4%BA%BF%E8%8D%AF%E4%BC%81%E8%91%A3%E4%BA%8B%E9%95%BF%E6%AD%A3%E9%85%8D%E5%90%88%E8%B0%83%E6%9F%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bc0a27735220"
+  }
+}

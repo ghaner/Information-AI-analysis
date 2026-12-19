@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "746da6072f78",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__6f4e15d45c3e50547e585df07852b7b3e8065433",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__6f4e15d45c3e50547e585df07852b7b3e8065433/",
+    "original_link": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-ac731228e358c4618576d9e6d4d056ce",
+    "title": "26. 印度东部遭爆炸袭击的煤矿死亡人数升至42人 - AP News",
+    "body": "Death toll at explosion-hit coal mine in eastern India rises to 42 ( apnews.com ) 12-18 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T22:18:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 4913639386398287352
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 印度东部遭爆炸袭击的煤矿死亡人数升至42人 - AP News",
+      "when": "2026-12-18T22:18:00+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 印度东部遭爆炸袭击的煤矿死亡人数升至42人 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-ac731228e358c4618576d9e6d4d056ce"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 印度东部遭爆炸袭",
+      "keywords": [
+        "explosion",
+        "mine",
+        "eastern",
+        "hit",
+        "India",
+        "apnews",
+        "toll",
+        "rises",
+        "com",
+        "News",
+        "coal",
+        "印度",
+        "Death"
+      ],
+      "start_hint": "2026-12-18T22:18:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 印度东部遭爆炸袭击的煤矿死亡人数升至42人 - AP News",
+        "happened_at": "2026-12-18T22:18:00+08:00",
+        "reported_at": "2026-12-18T22:18:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__6f4e15d45c3e50547e585df07852b7b3e8065433/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "746da6072f78"
+  }
+}

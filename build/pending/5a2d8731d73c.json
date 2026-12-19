@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "5a2d8731d73c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__f29b89289ef8427163e11e66deec63737d5d15ec",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__f29b89289ef8427163e11e66deec63737d5d15ec/",
+    "original_link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-nike-falls-as-revenue-and-eps-continue-to-slide/",
+    "title": "4. 今日股市，12月18日：Nike营收和每股收益持续下滑，股价走低 - The Motley Fool",
+    "body": "Stock Market Today, Dec. 18: Nike Falls as Revenue and EPS Continue to Slide ( www.fool.com ) 05:46 #The Motley Fool",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T05:46:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 14827678116737128174
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 今日股市，12月18日：Nike营收和每股收益持续下滑，股价走低 - The Motley Fool",
+      "when": "2026-12-19T05:46:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 今日股市，12月18日：Nike营收和每股收益持续下滑，股价走低 - The Motley Fool",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-nike-falls-as-revenue-and-eps-continue-to-slide/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 今日股市，12月1",
+      "keywords": [
+        "Continue",
+        "Stock",
+        "Revenue",
+        "EPS",
+        "Motley",
+        "and",
+        "Today",
+        "Falls",
+        "Market",
+        "Nike",
+        "Slide",
+        "fool",
+        "Fool",
+        "The",
+        "Dec",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-19T05:46:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 今日股市，12月18日：Nike营收和每股收益持续下滑，股价走低 - The Motley Fool",
+        "happened_at": "2026-12-19T05:46:21+08:00",
+        "reported_at": "2026-12-19T05:46:21+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__f29b89289ef8427163e11e66deec63737d5d15ec/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5a2d8731d73c"
+  }
+}

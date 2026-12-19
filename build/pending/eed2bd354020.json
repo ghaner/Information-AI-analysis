@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "eed2bd354020",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__f9516b6855620e43fc32200f56a57a06aa364f45",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__f9516b6855620e43fc32200f56a57a06aa364f45/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
+    "title": "108. 随着人工智能乐观情绪回归，科技股飙升，Nvidia股价大涨 - Bloomberg",
+    "body": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar ( www.bloomberg.com ) 12-18 #Bloomberg",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T05:34:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 5040760190533825120
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "108. 随着人工智能乐观情绪回归，科技股飙升，Nvidia股价大涨 - Bloomberg",
+      "when": "2026-12-18T05:34:29+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "108. 随着人工智能乐观情绪回归，科技股飙升，Nvidia股价大涨 - Bloomberg",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "108. 随着人工智能乐",
+      "keywords": [
+        "Bloomberg",
+        "Nvidia",
+        "Surge",
+        "bloomberg",
+        "and",
+        "www",
+        "Returns",
+        "Shares",
+        "Soar",
+        "Tech",
+        "Optimism",
+        "com",
+        "Stocks"
+      ],
+      "start_hint": "2026-12-18T05:34:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "108. 随着人工智能乐观情绪回归，科技股飙升，Nvidia股价大涨 - Bloomberg",
+        "happened_at": "2026-12-18T05:34:29+08:00",
+        "reported_at": "2026-12-18T05:34:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_18__f9516b6855620e43fc32200f56a57a06aa364f45/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "eed2bd354020"
+  }
+}

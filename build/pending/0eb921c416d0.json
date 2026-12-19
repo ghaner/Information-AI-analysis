@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "0eb921c416d0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__73a110ed90430e12c7aebd5dacf174d6ced29539",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__73a110ed90430e12c7aebd5dacf174d6ced29539/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+    "title": "10. 英国计划废除拥有700年历史的上议院：接下来会发生什么？ - Al Jazeera",
+    "body": "UK plans to abolish 700-year-old House of Lords: What happens next? ( www.aljazeera.com ) 12-18 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T18:16:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 5296504752213881378
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 英国计划废除拥有700年历史的上议院：接下来会发生什么？ - Al Jazeera",
+      "when": "2026-12-18T18:16:25+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "10. 英国计划废除拥有700年历史的上议院：接下来会发生什么"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 英国计划废除拥有700年历史的上议院：接下来会发生什么？ - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 英国计划废除拥有",
+      "keywords": [
+        "Jazeera",
+        "year",
+        "What",
+        "plans",
+        "www",
+        "英国",
+        "abolish",
+        "House",
+        "old",
+        "next",
+        "aljazeera",
+        "Lords",
+        "com",
+        "happens"
+      ],
+      "start_hint": "2026-12-18T18:16:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 英国计划废除拥有700年历史的上议院：接下来会发生什么？ - Al Jazeera",
+        "happened_at": "2026-12-18T18:16:25+08:00",
+        "reported_at": "2026-12-18T18:16:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__73a110ed90430e12c7aebd5dacf174d6ced29539/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0eb921c416d0"
+  }
+}

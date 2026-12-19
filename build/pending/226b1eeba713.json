@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "226b1eeba713",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__715962ec414878a178dd396c9d9f76cae72e3217",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__715962ec414878a178dd396c9d9f76cae72e3217/",
+    "original_link": "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/",
+    "title": "44. 日本将建造VLS潜艇，考虑采用核动力并削减水面舰队规模目标 - Naval News",
+    "body": "Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target ( www.navalnews.com ) 12-18 #Naval News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-18T17:00:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-19T13:31:11+08:00",
+    "hot_score": "",
+    "simhash": 14911790520941399738
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 日本将建造VLS潜艇，考虑采用核动力并削减水面舰队规模目标 - Naval News",
+      "when": "2026-12-18T17:00:06+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "44. 日本将建造VLS潜艇，考虑采用核动力并削减水面舰队规模目标 - Naval News Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target ( www.navalnews.com ) 12-18 #Naval News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 日本将建造VLS潜艇，考虑采用核动力并削减水面舰队规模目标 - Naval News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 日本将建造VLS",
+      "keywords": [
+        "Surface",
+        "Target",
+        "Build",
+        "Submarines",
+        "and",
+        "Fleet",
+        "日本",
+        "VLS",
+        "navalnews",
+        "Propulsion",
+        "Consider",
+        "Nuclear",
+        "News",
+        "Cut",
+        "Naval",
+        "Japan",
+        "com",
+        "www"
+      ],
+      "start_hint": "2026-12-18T17:00:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 日本将建造VLS潜艇，考虑采用核动力并削减水面舰队规模目标 - Naval News",
+        "happened_at": "2026-12-18T17:00:06+08:00",
+        "reported_at": "2026-12-18T17:00:06+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_18__715962ec414878a178dd396c9d9f76cae72e3217/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "226b1eeba713"
+  }
+}
