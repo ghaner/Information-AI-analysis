@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "32425d805089",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__24a9cdb9e8c54d6fdb28f4032f3510fb2e1000c3",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__24a9cdb9e8c54d6fdb28f4032f3510fb2e1000c3/",
+    "original_link": "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/",
+    "title": "72. 外交官称，秘书长人选未能达成协议后，联合国将选出临时负责人 - Reuters",
+    "body": "UN to pick caretaker chief after no deal on secretary-general, diplomat says ( www.reuters.com ) 12-19 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T07:39:41+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 14155428947403103991
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "72. 外交官称，秘书长人选未能达成协议后，联合国将选出临时负责人 - Reuters",
+      "when": "2026-12-19T07:39:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "72. 外交官称，秘书长人选未能达成协议后，联合国将选出临时负责人 - Reuters UN to pick caretaker chief after no deal on secretary-general, diplomat says ( www.reuters.com ) 12-19 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "72. 外交官称，秘书长人选未能达成协议后，联合国将选出临时负责人 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "72. 外交官称，秘书长",
+      "keywords": [
+        "general",
+        "reuters",
+        "联合国",
+        "secretary",
+        "caretaker",
+        "diplomat",
+        "pick",
+        "chief",
+        "after",
+        "Reuters",
+        "www",
+        "com",
+        "says",
+        "deal"
+      ],
+      "start_hint": "2026-12-19T07:39:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "72. 外交官称，秘书长人选未能达成协议后，联合国将选出临时负责人 - Reuters",
+        "happened_at": "2026-12-19T07:39:41+08:00",
+        "reported_at": "2026-12-19T07:39:41+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__24a9cdb9e8c54d6fdb28f4032f3510fb2e1000c3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "32425d805089"
+  }
+}

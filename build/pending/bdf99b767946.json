@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "bdf99b767946",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__a3d9c74fbafac29076894424936397ee2a97cc35",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__a3d9c74fbafac29076894424936397ee2a97cc35/",
+    "original_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWNabU5zaVNzQ0pfTzlmRkliSWJMMkswNldNLUgtcVc3LW5MTEd0dTRIT2g5QXRtV0dwM3dxZGNWNFJLeW5yd1JEcGFOUi1uU0cwZk5raHFiUnJLWnlCLXplMjZOWnJocmhETlhGU2twVkNkenlYZ0dyWnhuTE1KeEF1T1cxT0tkVW1Nb0dxelhZX09LS296UHhoZWNYcUVxRzBSSVZ0M09UN3Va?oc=5",
+    "title": "14. 孟加拉国前总理谢赫·哈西娜支持者与警方发生冲突，4人死亡 - Dawn",
+    "body": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh ( news.google.com ) 00:41 #Dawn",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T00:41:59+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 15611534634201457081
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 孟加拉国前总理谢赫·哈西娜支持者与警方发生冲突，4人死亡 - Dawn",
+      "when": "2026-12-20T00:41:59+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 孟加拉国前总理谢赫·哈西娜支持者与警方发生冲突，4人死亡 - Dawn",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWNabU5zaVNzQ0pfTzlmRkliSWJMMkswNldNLUgtcVc3LW5MTEd0dTRIT2g5QXRtV0dwM3dxZGNWNFJLeW5yd1JEcGFOUi1uU0cwZk5raHFiUnJLWnlCLXplMjZOWnJocmhETlhGU2twVkNkenlYZ0dyWnhuTE1KeEF1T1cxT0tkVW1Nb0dxelhZX09LS296UHhoZWNYcUVxRzBSSVZ0M09UN3Va?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 孟加拉国前总理谢",
+      "keywords": [
+        "police",
+        "Clashes",
+        "news",
+        "Sheikh",
+        "kill",
+        "Dawn",
+        "com",
+        "between",
+        "supporters",
+        "Bangladesh",
+        "Hasina",
+        "google"
+      ],
+      "start_hint": "2026-12-20T00:41:59+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 孟加拉国前总理谢赫·哈西娜支持者与警方发生冲突，4人死亡 - Dawn",
+        "happened_at": "2026-12-20T00:41:59+08:00",
+        "reported_at": "2026-12-20T00:41:59+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__a3d9c74fbafac29076894424936397ee2a97cc35/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bdf99b767946"
+  }
+}

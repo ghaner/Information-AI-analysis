@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "039428ba12d9",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E6%8B%9F%E5%AF%B9%E4%BB%A5%E5%86%9B%E5%94%AE+%E4%BB%A5%E6%80%BB%E7%90%86%E5%8D%B3%E5%B0%86%E8%AE%BF%E7%BE%8E",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%8B%9F%E5%AF%B9%E4%BB%A5%E5%86%9B%E5%94%AE+%E4%BB%A5%E6%80%BB%E7%90%86%E5%8D%B3%E5%B0%86%E8%AE%BF%E7%BE%8E",
+    "original_link": "",
+    "title": "美拟对以军售 以总理即将访美",
+    "body": "12月19日，美国务院通报拟向以色列出售约70亿美元武器。12月22日，以色列总理将赴美与特朗普会晤，探讨军售、加沙局势及伊朗核问题。",
+    "image": "http://t9.baidu.com/it/u=3868829987,2979639730&fm=3035&app=3035&f=JPEG?w=1024&h=683&s=295218C44423B54748DD898903003082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:37+08:00",
+    "hot_score": "2322101",
+    "simhash": 17733971252546516516
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美拟对以军售 以总理即将访美",
+      "when": "2026-12-20T13:26:37+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美拟对以军售 以总理即将访美 12月19日，美国务院通报拟向以色列出售约70亿美元武器",
+        "12月22日，以色列总理将赴美与特朗普会晤，探讨军售、加沙局势及伊朗核问题"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美拟对以军售 以总理即将访美",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E6%8B%9F%E5%AF%B9%E4%BB%A5%E5%86%9B%E5%94%AE+%E4%BB%A5%E6%80%BB%E7%90%86%E5%8D%B3%E5%B0%86%E8%AE%BF%E7%BE%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美拟对以军售 以总理即将",
+      "keywords": [
+        "以色列",
+        "特朗普",
+        "伊朗",
+        "美国"
+      ],
+      "start_hint": "2026-12-20T13:26:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美拟对以军售 以总理即将访美",
+        "happened_at": "2026-12-20T13:26:37+08:00",
+        "reported_at": "2026-12-20T13:26:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%8B%9F%E5%AF%B9%E4%BB%A5%E5%86%9B%E5%94%AE+%E4%BB%A5%E6%80%BB%E7%90%86%E5%8D%B3%E5%B0%86%E8%AE%BF%E7%BE%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "039428ba12d9"
+  }
+}

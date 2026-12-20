@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "603cd5f633a4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__4260aac983398819e30e547ffa06b70e6712f6b0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__4260aac983398819e30e547ffa06b70e6712f6b0/",
+    "original_link": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
+    "title": "71. Google DeepMind 安全研究员辞职，警告可能出现“AI 切尔诺贝利” - Gizmodo",
+    "body": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ ( gizmodo.com ) 12-19 #Gizmodo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T12:02:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 8479161185460094375
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "71. Google DeepMind 安全研究员辞职，警告可能出现“AI 切尔诺贝利” - Gizmodo",
+      "when": "2026-12-19T12:02:57+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "AI 切尔诺贝利",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__4260aac983398819e30e547ffa06b70e6712f6b0/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "71. Google DeepMind 安全研究员辞职，警告可能出现“AI 切尔诺贝利” - Gizmodo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "71. Google D",
+      "keywords": [
+        "Chernobyl",
+        "Safety",
+        "DeepMind",
+        "Warns",
+        "gizmodo",
+        "Researcher",
+        "Gizmodo",
+        "com",
+        "Google",
+        "Resigns"
+      ],
+      "start_hint": "2026-12-19T12:02:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "71. Google DeepMind 安全研究员辞职，警告可能出现“AI 切尔诺贝利” - Gizmodo",
+        "happened_at": "2026-12-19T12:02:57+08:00",
+        "reported_at": "2026-12-19T12:02:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__4260aac983398819e30e547ffa06b70e6712f6b0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "603cd5f633a4"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "50ab6c0b8e0e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__09ba031db0e833b8925570d4841927956335df84",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__09ba031db0e833b8925570d4841927956335df84/",
+    "original_link": "https://apnews.com/article/shopping-super-saturday-inflation-5e64cc04e2c0a309e88e63e9d3aca818",
+    "title": "16. 圣诞节前的最后一个星期六，意味着数百万人该去购物了 - AP News",
+    "body": "The last Saturday before Christmas means it’s time for millions of people to go shopping ( apnews.com ) 04:23 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T04:23:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 4709866702458029630
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "16. 圣诞节前的最后一个星期六，意味着数百万人该去购物了 - AP News",
+      "when": "2026-12-20T04:23:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "16. 圣诞节前的最后一个星期六，意味着数百万人该去购物了 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/shopping-super-saturday-inflation-5e64cc04e2c0a309e88e63e9d3aca818"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "16. 圣诞节前的最后一",
+      "keywords": [
+        "time",
+        "shopping",
+        "The",
+        "Christmas",
+        "apnews",
+        "last",
+        "before",
+        "Saturday",
+        "millions",
+        "means",
+        "com",
+        "people",
+        "News",
+        "for"
+      ],
+      "start_hint": "2026-12-20T04:23:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "16. 圣诞节前的最后一个星期六，意味着数百万人该去购物了 - AP News",
+        "happened_at": "2026-12-20T04:23:00+08:00",
+        "reported_at": "2026-12-20T04:23:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__09ba031db0e833b8925570d4841927956335df84/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "50ab6c0b8e0e"
+  }
+}

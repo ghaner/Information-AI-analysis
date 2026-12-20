@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "408293949303",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E6%95%B0%E6%9C%88",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E6%95%B0%E6%9C%88",
+    "original_link": "",
+    "title": "美特斯邦威被曝欠薪数月",
+    "body": "12月18日，美邦服饰股价收跌9.71%首次跌破1元。多名员工爆料遭欠薪数月、补偿金打折，且有供应商公开催讨款项长达一年。此前，美特斯邦威于12月17日发布全员信，承认自身滞后并承诺逐步兑现工资及补偿。目前，因不满补偿方案，部分员工已向相关部门投诉。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/101ea1b0c56cd47f668e5f098817bc04",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "4647299",
+    "simhash": 14429819706965969219
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美特斯邦威被曝欠薪数月",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "目前，因不满补偿方案，部分员工已向相关部门投诉"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美特斯邦威被曝欠薪数月",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E6%95%B0%E6%9C%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美特斯邦威被曝欠薪数月",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美特斯邦威被曝欠薪数月",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E6%95%B0%E6%9C%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "408293949303"
+  }
+}

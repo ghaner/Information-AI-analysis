@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "119cc94982bc",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E7%83%82%E6%99%BA%E9%A9%BE%E4%B8%8D%E9%85%8D%E6%94%B6%E8%B4%B9+%E5%A5%BD%E6%99%BA%E9%A9%BE%E4%B8%8D%E8%AF%A5%E5%85%8D%E8%B4%B9%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E7%83%82%E6%99%BA%E9%A9%BE%E4%B8%8D%E9%85%8D%E6%94%B6%E8%B4%B9+%E5%A5%BD%E6%99%BA%E9%A9%BE%E4%B8%8D%E8%AF%A5%E5%85%8D%E8%B4%B9%E2%80%9D",
+    "original_link": "",
+    "title": "“烂智驾不配收费 好智驾不该免费”",
+    "body": "近期，多家车企调整智驾服务转向收费引发争议，舆论指责车企变相加价。媒体评论，国内消费者习惯免费逻辑，而智驾收费是撬动5亿车主付费意识升级的破局点。若拿烂智驾半成品来收费，将坐实割韭菜印象，破坏全产业健康发展。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4b12e192b6be79b49fe9118fb0fa8b6b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "4059179",
+    "simhash": 1087290791208692779
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“烂智驾不配收费 好智驾不该免费”",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "若拿烂智驾半成品来收费，将坐实割韭菜印象，破坏全产业健康发展"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "烂智驾不配收费 好智驾不该免费",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E7%83%82%E6%99%BA%E9%A9%BE%E4%B8%8D%E9%85%8D%E6%94%B6%E8%B4%B9+%E5%A5%BD%E6%99%BA%E9%A9%BE%E4%B8%8D%E8%AF%A5%E5%85%8D%E8%B4%B9%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“烂智驾不配收费 好智驾不该免费”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E7%83%82%E6%99%BA%E9%A9%BE%E4%B8%8D%E9%85%8D%E6%94%B6%E8%B4%B9+%E5%A5%BD%E6%99%BA%E9%A9%BE%E4%B8%8D%E8%AF%A5%E5%85%8D%E8%B4%B9%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“烂智驾不配收费 好智驾",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“烂智驾不配收费 好智驾不该免费”",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E7%83%82%E6%99%BA%E9%A9%BE%E4%B8%8D%E9%85%8D%E6%94%B6%E8%B4%B9+%E5%A5%BD%E6%99%BA%E9%A9%BE%E4%B8%8D%E8%AF%A5%E5%85%8D%E8%B4%B9%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "119cc94982bc"
+  }
+}

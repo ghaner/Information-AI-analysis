@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "a684d60679d8",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%87%8D%E5%8D%A1%E5%B8%AD%E5%8D%B7%E5%85%A8%E7%90%83",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%87%8D%E5%8D%A1%E5%B8%AD%E5%8D%B7%E5%85%A8%E7%90%83",
+    "original_link": "",
+    "title": "中国电动重卡席卷全球",
+    "body": "11月，中国新能源重卡单月渗透率达68.85%。中国电动重卡加速出海并深入欧洲等市场，正重塑全球商用车格局与能源剧本。",
+    "image": "http://t7.baidu.com/it/u=387976953,727854810&fm=3035&app=3035&f=JPEG?w=1200&h=800&s=D082F1BC440394EB52A1108C03006099",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "895660",
+    "simhash": 14121439143659741528
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国电动重卡席卷全球",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "中国",
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国电动重卡席卷全球",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%87%8D%E5%8D%A1%E5%B8%AD%E5%8D%B7%E5%85%A8%E7%90%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国电动重卡席卷全球",
+      "keywords": [
+        "中国",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国电动重卡席卷全球",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%87%8D%E5%8D%A1%E5%B8%AD%E5%8D%B7%E5%85%A8%E7%90%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a684d60679d8"
+  }
+}

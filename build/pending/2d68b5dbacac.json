@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "2d68b5dbacac",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__f4bc39d56eb7b21a6a1e70aeadf246d23ed95ee0",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__f4bc39d56eb7b21a6a1e70aeadf246d23ed95ee0/",
+    "original_link": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+    "title": "64. 《沙丘：第三部》中国提前放映因达赖喇嘛争议取消 - Variety",
+    "body": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy ( variety.com ) 12-19 #Variety",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T15:52:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 3379336416874627628
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "64. 《沙丘：第三部》中国提前放映因达赖喇嘛争议取消 - Variety",
+      "when": "2026-12-19T15:52:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "64. 《沙丘：第三部》中国提前放映因达赖喇嘛争议取消 - Variety ‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy ( variety.com ) 12-19 #Variety"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "64. 《沙丘：第三部》中国提前放映因达赖喇嘛争议取消 - Variety",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "64. 《沙丘：第三部》",
+      "keywords": [
+        "Variety",
+        "China",
+        "Part",
+        "Canceled",
+        "variety",
+        "Advance",
+        "Screenings",
+        "Dune",
+        "Amid",
+        "com",
+        "Lama",
+        "Three",
+        "Dalai",
+        "Controversy",
+        "中国"
+      ],
+      "start_hint": "2026-12-19T15:52:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "64. 《沙丘：第三部》中国提前放映因达赖喇嘛争议取消 - Variety",
+        "happened_at": "2026-12-19T15:52:00+08:00",
+        "reported_at": "2026-12-19T15:52:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__f4bc39d56eb7b21a6a1e70aeadf246d23ed95ee0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2d68b5dbacac"
+  }
+}

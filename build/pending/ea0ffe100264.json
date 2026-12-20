@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "ea0ffe100264",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%84%9F%E8%B0%A2%E6%97%A5%E6%9C%AC%E8%BF%BD%E5%8A%A035%E4%BA%BF%E7%BE%8E%E5%85%83%E6%8F%B4%E5%8A%A9",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%84%9F%E8%B0%A2%E6%97%A5%E6%9C%AC%E8%BF%BD%E5%8A%A035%E4%BA%BF%E7%BE%8E%E5%85%83%E6%8F%B4%E5%8A%A9",
+    "original_link": "",
+    "title": "泽连斯基感谢日本追加35亿美元援助",
+    "body": "12月19日，泽连斯基发文感谢日本首相高市早苗，宣布日方将通过世界银行机制向乌追加35亿美元援助，以增强乌财政韧性并补充冬季能源支持。",
+    "image": "http://t15.baidu.com/it/u=2069158346,717712870&fm=225&app=113&f=JPEG?w=1080&h=1920&s=88FB61865F67B6C818FD99960300D089",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:37+08:00",
+    "hot_score": "915042",
+    "simhash": 432394086864584757
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "宣布日方将通过世界银行"
+      ],
+      "what": "泽连斯基感谢日本追加35亿美元援助",
+      "when": "2026-12-20T13:26:37+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "泽连斯基感谢日本追加35亿美元援助 12月19日，泽连斯基发文感谢日本首相高市早苗，宣布日方将通过世界银行机制向乌追加35亿美元援助，以增强乌财政韧性并补充冬季能源支持"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "泽连斯基感谢日本追加35亿美元援助",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%84%9F%E8%B0%A2%E6%97%A5%E6%9C%AC%E8%BF%BD%E5%8A%A035%E4%BA%BF%E7%BE%8E%E5%85%83%E6%8F%B4%E5%8A%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "宣布日方将通过世界银行",
+      "keywords": [
+        "日本",
+        "布日方将通过世界银行"
+      ],
+      "start_hint": "2026-12-20T13:26:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "泽连斯基感谢日本追加35亿美元援助",
+        "happened_at": "2026-12-20T13:26:37+08:00",
+        "reported_at": "2026-12-20T13:26:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%84%9F%E8%B0%A2%E6%97%A5%E6%9C%AC%E8%BF%BD%E5%8A%A035%E4%BA%BF%E7%BE%8E%E5%85%83%E6%8F%B4%E5%8A%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ea0ffe100264"
+  }
+}

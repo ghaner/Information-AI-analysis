@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "bf2d78f377b5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__05313e43848a3b3c9ba587e3ec2e6ce92a256b62",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__05313e43848a3b3c9ba587e3ec2e6ce92a256b62/",
+    "original_link": "https://apnews.com/article/russia-ukraine-war-drones-civilians-kramatorsk-front-9b87764335c5c5020e77283813c752ee",
+    "title": "70. 俄罗斯无人机已将这座乌克兰城市变成了少数仍留在当地居民的死亡地带 - AP News",
+    "body": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents ( apnews.com ) 12-19 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T13:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 17899375189112341782
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "70. 俄罗斯无人机已将这座乌克兰城市变成了少数仍留在当地居民的死亡地带 - AP News",
+      "when": "2026-12-19T13:01:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "70. 俄罗斯无人机已将这座乌克兰城市变成了少数仍留在当地居民的死亡地带 - AP News Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents ( apnews.com ) 12-19 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "70. 俄罗斯无人机已将这座乌克兰城市变成了少数仍留在当地居民的死亡地带 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/russia-ukraine-war-drones-civilians-kramatorsk-front-9b87764335c5c5020e77283813c752ee"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "70. 俄罗斯无人机已将",
+      "keywords": [
+        "this",
+        "turned",
+        "residents",
+        "乌克兰",
+        "俄罗斯",
+        "have",
+        "kill",
+        "Ukrainian",
+        "for",
+        "drones",
+        "city",
+        "into",
+        "com",
+        "zone",
+        "its",
+        "few",
+        "apnews",
+        "remaining",
+        "News",
+        "Russian"
+      ],
+      "start_hint": "2026-12-19T13:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 俄罗斯无人机已将这座乌克兰城市变成了少数仍留在当地居民的死亡地带 - AP News",
+        "happened_at": "2026-12-19T13:01:00+08:00",
+        "reported_at": "2026-12-19T13:01:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__05313e43848a3b3c9ba587e3ec2e6ce92a256b62/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bf2d78f377b5"
+  }
+}

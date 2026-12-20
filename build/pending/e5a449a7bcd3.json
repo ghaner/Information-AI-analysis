@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e5a449a7bcd3",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%AF%BB%E4%B9%A6%E4%B8%8D%E5%A6%82%E5%BD%93%E4%B8%BB%E6%92%AD%E5%90%97",
+    "link": "https://www.baidu.com/s?wd=%E8%AF%BB%E4%B9%A6%E4%B8%8D%E5%A6%82%E5%BD%93%E4%B8%BB%E6%92%AD%E5%90%97",
+    "original_link": "",
+    "title": "读书不如当主播吗",
+    "body": "近日，人民日报评“读书不如当主播”在部分青少年中流行。文章指出，这是幸存者偏差带来的误解，截至今年5月底全行业累计开通近2.11亿个主播账号，但头部主播极少数，多数从业者收入有限。文章呼吁青少年安心读书，莫急于求成；平台需承担引导责任，切勿鼓吹网红经济乱了孩子心智。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/66673889ccb258efcc3e9cdf9bd17bab",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "6093469",
+    "simhash": 9626034493467308792
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "读书不如当主播吗",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "读书不如当主播",
+        "source": "https://www.baidu.com/s?wd=%E8%AF%BB%E4%B9%A6%E4%B8%8D%E5%A6%82%E5%BD%93%E4%B8%BB%E6%92%AD%E5%90%97"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "读书不如当主播吗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%AF%BB%E4%B9%A6%E4%B8%8D%E5%A6%82%E5%BD%93%E4%B8%BB%E6%92%AD%E5%90%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "读书不如当主播吗",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "读书不如当主播吗",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%AF%BB%E4%B9%A6%E4%B8%8D%E5%A6%82%E5%BD%93%E4%B8%BB%E6%92%AD%E5%90%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e5a449a7bcd3"
+  }
+}

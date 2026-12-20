@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "752545608ed0",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D",
+    "original_link": "",
+    "title": "朋友圈只敢晒“二级快乐”",
+    "body": "不少年轻人因怕引发攀比，面对升职获奖等喜事朋友圈只敢晒“二级快乐”，甚至选择沉默。对此，媒体评论指出，分享喜悦是一份体贴，但不应成默认规则。与其劝幸福者退让，不如让攀比心退场，少一些攀比，多一些平常心。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7ab24afba7a91f102a8f06bd46f14439",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "5029283",
+    "simhash": 3783799465664988360
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "朋友圈只敢晒“二级快乐”",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "朋友圈只敢晒“二级快乐” 不少年轻人因怕引发攀比，面对升职获奖等喜事朋友圈只敢晒“二级快乐”，甚至选择沉默"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "朋友圈只敢晒“二级快乐”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "朋友圈只敢晒“二级快乐”",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "朋友圈只敢晒“二级快乐”",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "752545608ed0"
+  }
+}

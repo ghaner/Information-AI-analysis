@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "ad4ad2251d2c",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B9%B4%E5%86%8590%E5%AE%B6%E4%BC%81%E4%B8%9A%E7%BB%88%E6%AD%A2A%E8%82%A1IPO",
+    "link": "https://www.baidu.com/s?wd=%E5%B9%B4%E5%86%8590%E5%AE%B6%E4%BC%81%E4%B8%9A%E7%BB%88%E6%AD%A2A%E8%82%A1IPO",
+    "original_link": "",
+    "title": "年内90家企业终止A股IPO",
+    "body": "12月17日，中盐股份撤回申请，成为年内第90家终止A股IPO的企业。临近年关撤单加速，监管重点审核募投合理性，叠加部分企业业绩下滑，导致终止数量攀升。",
+    "image": "http://t13.baidu.com/it/u=142283837,1042964770&fm=225&app=113&f=JPEG?w=1080&h=1920&s=65507E867D9B99E756BCA53B03005043",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "1229879",
+    "simhash": 17038608155279738118
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "年内90家企业终止A股IPO",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "年内90家企业终止A股IPO",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B9%B4%E5%86%8590%E5%AE%B6%E4%BC%81%E4%B8%9A%E7%BB%88%E6%AD%A2A%E8%82%A1IPO"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "年内90家企业终止A股I",
+      "keywords": [
+        "IPO"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "年内90家企业终止A股IPO",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B9%B4%E5%86%8590%E5%AE%B6%E4%BC%81%E4%B8%9A%E7%BB%88%E6%AD%A2A%E8%82%A1IPO"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ad4ad2251d2c"
+  }
+}

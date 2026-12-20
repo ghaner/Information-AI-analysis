@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "5e1c4c050553",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%85%AC%E5%B8%83%E9%87%8D%E5%A4%A7%E7%94%B5%E8%AF%88%E6%A1%88%E5%AE%A1%E7%90%86%E6%97%B6%E9%97%B4%E8%A1%A8",
+    "link": "https://www.baidu.com/s?wd=%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%85%AC%E5%B8%83%E9%87%8D%E5%A4%A7%E7%94%B5%E8%AF%88%E6%A1%88%E5%AE%A1%E7%90%86%E6%97%B6%E9%97%B4%E8%A1%A8",
+    "original_link": "",
+    "title": "柬埔寨公布重大电诈案审理时间表",
+    "body": "当地时间12月17日，柬埔寨法院预计2027年1月开庭审理太子集团等重大电诈案。现已查封超2000宗不动产并冻结逾3亿美元资金，涉案数十亿美元资产或收归国有。",
+    "image": "http://t15.baidu.com/it/u=1703666464,2745208918&fm=225&app=113&f=JPEG?w=1080&h=607&s=4F012F8E9EB289EB140C52270300F0E6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:37+08:00",
+    "hot_score": "3743226",
+    "simhash": 7416328852127603349
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "月开庭审理太子集团"
+      ],
+      "what": "柬埔寨公布重大电诈案审理时间表",
+      "when": "2026-12-20T13:26:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "柬埔寨公布重大电诈案审理时间表",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%85%AC%E5%B8%83%E9%87%8D%E5%A4%A7%E7%94%B5%E8%AF%88%E6%A1%88%E5%AE%A1%E7%90%86%E6%97%B6%E9%97%B4%E8%A1%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "月开庭审理太子集团",
+      "keywords": [
+        "月开庭审理太子集团"
+      ],
+      "start_hint": "2026-12-20T13:26:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "柬埔寨公布重大电诈案审理时间表",
+        "happened_at": "2026-12-20T13:26:37+08:00",
+        "reported_at": "2026-12-20T13:26:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%85%AC%E5%B8%83%E9%87%8D%E5%A4%A7%E7%94%B5%E8%AF%88%E6%A1%88%E5%AE%A1%E7%90%86%E6%97%B6%E9%97%B4%E8%A1%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5e1c4c050553"
+  }
+}

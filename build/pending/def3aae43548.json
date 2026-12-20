@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "def3aae43548",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B5%B7%E8%87%AA%E8%A2%AB%E6%9B%9D%E5%B0%86%E6%96%B0%E8%AE%BE%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%90%E7%94%A8%E9%83%A8%E9%98%9F",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B5%B7%E8%87%AA%E8%A2%AB%E6%9B%9D%E5%B0%86%E6%96%B0%E8%AE%BE%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%90%E7%94%A8%E9%83%A8%E9%98%9F",
+    "original_link": "",
+    "title": "日本海自被曝将新设无人机运用部队",
+    "body": "12月19日曝光的日本防卫预算案显示，日本海上自卫队将新设无人机运用部队，并研发潜射高超音速导弹及在硫磺岛建战斗机据点，以强化远程攻击能力。",
+    "image": "http://t15.baidu.com/it/u=2637079299,3589255333&fm=225&app=113&f=JPEG?w=658&h=370&s=883A6F912C4302CE5494E004030070D3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:37+08:00",
+    "hot_score": "2475891",
+    "simhash": 14898541127786913860
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本海自被曝将新设无人机运用部队",
+      "when": "2026-12-20T13:26:37+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日本海自被曝将新设无人机运用部队 12月19日曝光的日本防卫预算案显示，日本海上自卫队将新设无人机运用部队，并研发潜射高超音速导弹及在硫磺岛建战斗机据点，以强化远程攻击能力"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本海自被曝将新设无人机运用部队",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B5%B7%E8%87%AA%E8%A2%AB%E6%9B%9D%E5%B0%86%E6%96%B0%E8%AE%BE%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%90%E7%94%A8%E9%83%A8%E9%98%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本海自被曝将新设无人机",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-20T13:26:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本海自被曝将新设无人机运用部队",
+        "happened_at": "2026-12-20T13:26:37+08:00",
+        "reported_at": "2026-12-20T13:26:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B5%B7%E8%87%AA%E8%A2%AB%E6%9B%9D%E5%B0%86%E6%96%B0%E8%AE%BE%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%90%E7%94%A8%E9%83%A8%E9%98%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "def3aae43548"
+  }
+}

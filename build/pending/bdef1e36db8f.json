@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "bdef1e36db8f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__f2a3932c1e1dcd65b4e257f1d5fcb3b287ed23ae",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__f2a3932c1e1dcd65b4e257f1d5fcb3b287ed23ae/",
+    "original_link": "https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12",
+    "title": "37. 他们上大学时梦想着获得年薪六位数的科技工作。仅仅4年，AI就改写了获得这类工作的规则。 - Business Insider",
+    "body": "They went to college dreaming of six-figure tech jobs. In just 4 years, AI rewrote the rules for getting one. ( www.businessinsider.com ) 12-19 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T18:17:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 16809669390436503594
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "他们上大学",
+        "想着获得年薪六位数的科技"
+      ],
+      "what": "37. 他们上大学时梦想着获得年薪六位数的科技工作。仅仅4年，AI就改写了获得这类工作的规则。 - Business Insider",
+      "when": "2026-12-19T18:17:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 他们上大学时梦想着获得年薪六位数的科技工作。仅仅4年，AI就改写了获得这类工作的规则。 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "他们上大学",
+      "keywords": [
+        "went",
+        "www",
+        "the",
+        "six",
+        "获得年薪六位数的科技",
+        "tech",
+        "他们上大学",
+        "just",
+        "They",
+        "for",
+        "dreaming",
+        "rules",
+        "businessinsider",
+        "Business",
+        "rewrote",
+        "getting",
+        "com",
+        "one",
+        "Insider",
+        "years",
+        "figure",
+        "jobs",
+        "college"
+      ],
+      "start_hint": "2026-12-19T18:17:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 他们上大学时梦想着获得年薪六位数的科技工作。仅仅4年，AI就改写了获得这类工作的规则。 - Business Insider",
+        "happened_at": "2026-12-19T18:17:00+08:00",
+        "reported_at": "2026-12-19T18:17:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__f2a3932c1e1dcd65b4e257f1d5fcb3b287ed23ae/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bdef1e36db8f"
+  }
+}

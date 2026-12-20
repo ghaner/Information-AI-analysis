@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "322ac81c19e4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__2dd73980cdee217e15036a8b17439d7761be049c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__2dd73980cdee217e15036a8b17439d7761be049c/",
+    "original_link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+    "title": "81. 美国将数十家公司列入贸易黑名单 - The New York Times",
+    "body": "U.S. Adds Dozens of Companies to Trade Blacklist ( www.nytimes.com ) 12-19 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T07:48:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 5153445251996937514
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国将数十家公司"
+      ],
+      "what": "81. 美国将数十家公司列入贸易黑名单 - The New York Times",
+      "when": "2026-12-19T07:48:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "81. 美国将数十家公司列入贸易黑名单 - The New York Times U.S. Adds Dozens of Companies to Trade Blacklist ( www.nytimes.com ) 12-19 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "81. 美国将数十家公司列入贸易黑名单 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国将数十家公司",
+      "keywords": [
+        "Dozens",
+        "nytimes",
+        "The",
+        "Times",
+        "Adds",
+        "New",
+        "Trade",
+        "com",
+        "www",
+        "York",
+        "Blacklist",
+        "美国将数十家公司",
+        "Companies",
+        "美国"
+      ],
+      "start_hint": "2026-12-19T07:48:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "81. 美国将数十家公司列入贸易黑名单 - The New York Times",
+        "happened_at": "2026-12-19T07:48:00+08:00",
+        "reported_at": "2026-12-19T07:48:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__2dd73980cdee217e15036a8b17439d7761be049c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "322ac81c19e4"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "7a0398b02a32",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%B6%E8%AF%97%E6%96%87%E6%99%9210%E5%B2%81%E5%92%8C30%E5%B2%81%E5%90%88%E7%85%A7",
+    "link": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%B6%E8%AF%97%E6%96%87%E6%99%9210%E5%B2%81%E5%92%8C30%E5%B2%81%E5%90%88%E7%85%A7",
+    "original_link": "",
+    "title": "傅园慧叶诗文晒10岁和30岁合照",
+    "body": "12月19日，游泳名将傅园慧、叶诗文晒出两张合影：一张是两人十岁时的合照，一张是三十岁时的近照，配文“一起长大的童年”“一转眼都已经这么大”，网友直呼“神仙友谊”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2106e09367b7aaee83f7fa668a040a49",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "3898014",
+    "simhash": 17136726511798291511
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "傅园慧叶诗文晒10岁和30岁合照",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "傅园慧叶诗文晒10岁和30岁合照 12月19日，游泳名将傅园慧、叶诗文晒出两张合影：一张是两人十岁时的合照，一张是三十岁时的近照，配文“一起长大的童年”“一转眼都已经这么大”，网友直呼“神仙友谊”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "一起长大的童年",
+        "source": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%B6%E8%AF%97%E6%96%87%E6%99%9210%E5%B2%81%E5%92%8C30%E5%B2%81%E5%90%88%E7%85%A7"
+      },
+      {
+        "text": "一转眼都已经这么大",
+        "source": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%B6%E8%AF%97%E6%96%87%E6%99%9210%E5%B2%81%E5%92%8C30%E5%B2%81%E5%90%88%E7%85%A7"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "傅园慧叶诗文晒10岁和30岁合照",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%B6%E8%AF%97%E6%96%87%E6%99%9210%E5%B2%81%E5%92%8C30%E5%B2%81%E5%90%88%E7%85%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "傅园慧叶诗文晒10岁和3",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "傅园慧叶诗文晒10岁和30岁合照",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%B6%E8%AF%97%E6%96%87%E6%99%9210%E5%B2%81%E5%92%8C30%E5%B2%81%E5%90%88%E7%85%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7a0398b02a32"
+  }
+}

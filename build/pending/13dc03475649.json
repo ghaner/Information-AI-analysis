@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "13dc03475649",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A%E4%B8%AD%E5%9B%BDAI%E6%A0%B8%E5%BF%83%E4%BA%A7%E4%B8%9A%E8%A7%84%E6%A8%A1%E5%B0%86%E8%BE%BE2.1%E4%B8%87%E4%BA%BF",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A%E4%B8%AD%E5%9B%BDAI%E6%A0%B8%E5%BF%83%E4%BA%A7%E4%B8%9A%E8%A7%84%E6%A8%A1%E5%B0%86%E8%BE%BE2.1%E4%B8%87%E4%BA%BF",
+    "original_link": "",
+    "title": "机构：中国AI核心产业规模将达2.1万亿",
+    "body": "12月18日，赛迪顾问在京发布趋势预测，2027年中国AI核心产业规模将达2.1万亿元，增长动力转向价值兑现，大模型与具身智能成主要增量。",
+    "image": "http://t9.baidu.com/it/u=86367006,12837734&fm=217&app=125&f=JPEG?w=800&h=532&s=6B1218C34731118E0909B8930300C091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "760255",
+    "simhash": 2662370962771237588
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "机构：中国AI核心产业规模将达2.1万亿",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "机构：中国AI核心产业规模将达2.1万亿 12月18日，赛迪顾问在京发布趋势预测，2027年中国AI核心产业规模将达2.1万亿元，增长动力转向价值兑现，大模型与具身智能成主要增量"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "机构：中国AI核心产业规模将达2.1万亿",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A%E4%B8%AD%E5%9B%BDAI%E6%A0%B8%E5%BF%83%E4%BA%A7%E4%B8%9A%E8%A7%84%E6%A8%A1%E5%B0%86%E8%BE%BE2.1%E4%B8%87%E4%BA%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "机构：中国AI核心产业规",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "机构：中国AI核心产业规模将达2.1万亿",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A%E4%B8%AD%E5%9B%BDAI%E6%A0%B8%E5%BF%83%E4%BA%A7%E4%B8%9A%E8%A7%84%E6%A8%A1%E5%B0%86%E8%BE%BE2.1%E4%B8%87%E4%BA%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "13dc03475649"
+  }
+}

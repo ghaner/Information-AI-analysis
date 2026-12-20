@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "484003606c32",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A2%9C%E5%AD%90%E7%9D%A1%E8%A7%89%E5%A5%BD%E5%A4%84%E8%AE%A9%E4%BA%BA%E6%84%8F%E6%83%B3%E4%B8%8D%E5%88%B0",
+    "link": "https://www.baidu.com/s?wd=%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A2%9C%E5%AD%90%E7%9D%A1%E8%A7%89%E5%A5%BD%E5%A4%84%E8%AE%A9%E4%BA%BA%E6%84%8F%E6%83%B3%E4%B8%8D%E5%88%B0",
+    "original_link": "",
+    "title": "冬天穿袜子睡觉好处让人意想不到",
+    "body": "中医认为，脚为 “精气之根”。冬季穿袜入睡，可减少寒邪侵袭、促进血液循环，并有助于改善睡眠、调养脏腑。手脚冰凉、睡眠浅等四类人群适宜尝试；但脚汗多、下肢水肿等五类人群不宜，否则可能加重病情，或影响下肢血液循环。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a91d5aae0350923f79cae073052d7378",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "7332639",
+    "simhash": 12161816193569817809
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "冬天穿袜子睡觉好处让人意想不到",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "冬天穿袜子睡觉好处让人意想不到",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A2%9C%E5%AD%90%E7%9D%A1%E8%A7%89%E5%A5%BD%E5%A4%84%E8%AE%A9%E4%BA%BA%E6%84%8F%E6%83%B3%E4%B8%8D%E5%88%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "冬天穿袜子睡觉好处让人意",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "冬天穿袜子睡觉好处让人意想不到",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A2%9C%E5%AD%90%E7%9D%A1%E8%A7%89%E5%A5%BD%E5%A4%84%E8%AE%A9%E4%BA%BA%E6%84%8F%E6%83%B3%E4%B8%8D%E5%88%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "484003606c32"
+  }
+}

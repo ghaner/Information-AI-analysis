@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "5bf89b135732",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E6%B7%B1%E7%9C%BC%E7%AA%9D%E9%81%97%E4%BC%A0%E6%AF%8D%E4%BA%B2",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E6%B7%B1%E7%9C%BC%E7%AA%9D%E9%81%97%E4%BC%A0%E6%AF%8D%E4%BA%B2",
+    "original_link": "",
+    "title": "沈阳保洁大叔深眼窝遗传母亲",
+    "body": "近日，沈阳保洁大叔陈景福‌回应‌深眼窝遗传自山东籍母亲‌，澄清无混血血统。他解释眉眼深邃源于母亲，父亲为东北人，且日常仅用香皂洗脸，从不刻意护肤。‌‌",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3ff890f01b6cff04033bd4bac2d3e187",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "6952347",
+    "simhash": 15403307478232281019
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "沈阳保洁大叔深眼窝遗传母亲",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "沈阳保洁大叔深眼窝遗传母亲",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E6%B7%B1%E7%9C%BC%E7%AA%9D%E9%81%97%E4%BC%A0%E6%AF%8D%E4%BA%B2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "沈阳保洁大叔深眼窝遗传母",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "沈阳保洁大叔深眼窝遗传母亲",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E6%B7%B1%E7%9C%BC%E7%AA%9D%E9%81%97%E4%BC%A0%E6%AF%8D%E4%BA%B2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5bf89b135732"
+  }
+}

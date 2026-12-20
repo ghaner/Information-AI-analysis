@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "3a4a0cd6f93b",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%98%8E%E6%97%A9%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E5%B0%86%E5%88%9B%E6%96%B0%E4%BD%8E",
+    "link": "https://www.baidu.com/s?wd=%E6%98%8E%E6%97%A9%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E5%B0%86%E5%88%9B%E6%96%B0%E4%BD%8E",
+    "original_link": "",
+    "title": "明早全国多地气温将创新低",
+    "body": "今天起，全国大部雨雪冰冻天气结束，开启三天左右降水间歇期。受辐射降温和雪后寒影响，天晴不等于回暖，明日早晨全国多地气温将降至近期低点，大范围刷新下半年以来气温新低。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/537209a7bd9b7e5bad5fbcd001ed2dfe",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "3812516",
+    "simhash": 11494246425618723396
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "明早全国多地气温将创新低",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "受辐射降温和雪后寒影响，天晴不等于回暖，明日早晨全国多地气温将降至近期低点，大范围刷新下半年以来气温新低"
+      ],
+      "how": [
+        "明早全国多地气温将创新低 今天起，全国大部雨雪冰冻天气结束，开启三天左右降水间歇期",
+        "受辐射降温和雪后寒影响，天晴不等于回暖，明日早晨全国多地气温将降至近期低点，大范围刷新下半年以来气温新低"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "明早全国多地气温将创新低",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%98%8E%E6%97%A9%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E5%B0%86%E5%88%9B%E6%96%B0%E4%BD%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "明早全国多地气温将创新低",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "明早全国多地气温将创新低",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%98%8E%E6%97%A9%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E5%B0%86%E5%88%9B%E6%96%B0%E4%BD%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3a4a0cd6f93b"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ed82f3b6e090",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%9D%90%E7%BB%BF%E7%9A%AE%E8%BD%A6%E5%8A%9D%E9%98%BB%E5%90%B8%E7%83%9F%E8%A2%AB%E5%88%97%E8%BD%A6%E9%95%BF%E9%A9%B3%E5%9B%9E",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%9D%90%E7%BB%BF%E7%9A%AE%E8%BD%A6%E5%8A%9D%E9%98%BB%E5%90%B8%E7%83%9F%E8%A2%AB%E5%88%97%E8%BD%A6%E9%95%BF%E9%A9%B3%E5%9B%9E",
+    "original_link": "",
+    "title": "女子坐绿皮车劝阻吸烟被列车长驳回",
+    "body": "近日，一女子乘坐绿皮火车时，发现车厢连接处有乘客吸烟，遂上前劝阻并找来列车长处理。列车长予以驳回，表示车厢内部不允许吸烟，但车厢连接处设有烟灰缸，该区域允许吸烟。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fc71496db911e7dab2c42d3d0bcc943c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "7039807",
+    "simhash": 7302770175117697280
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "女子坐绿皮车劝阻吸烟被列车长驳回",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "列车长予以驳回，表示车厢内部不允许吸烟，但车厢连接处设有烟灰缸，该区域允许吸烟"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "女子坐绿皮车劝阻吸烟被列车长驳回",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%9D%90%E7%BB%BF%E7%9A%AE%E8%BD%A6%E5%8A%9D%E9%98%BB%E5%90%B8%E7%83%9F%E8%A2%AB%E5%88%97%E8%BD%A6%E9%95%BF%E9%A9%B3%E5%9B%9E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "女子坐绿皮车劝阻吸烟被列",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "女子坐绿皮车劝阻吸烟被列车长驳回",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%9D%90%E7%BB%BF%E7%9A%AE%E8%BD%A6%E5%8A%9D%E9%98%BB%E5%90%B8%E7%83%9F%E8%A2%AB%E5%88%97%E8%BD%A6%E9%95%BF%E9%A9%B3%E5%9B%9E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ed82f3b6e090"
+  }
+}

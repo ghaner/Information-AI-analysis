@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "2ee6622ae074",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__bbb81a0c8e376887a4bc19a625d7e9fadd047978",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__bbb81a0c8e376887a4bc19a625d7e9fadd047978/",
+    "original_link": "https://www.newsnationnow.com/business/nyc-delivery-protection-act-law-amazon-ups/",
+    "title": "6. 亚马逊警告称，纽约市配送法可能导致5,000个工作岗位流失，每笔订单成本增加5美元 - NewsNation",
+    "body": "Amazon warns NYC delivery law could cost 5,000 jobs, add 5 per order ( www.newsnationnow.com ) 02:45 #NewsNation",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T02:45:19+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 5496078884034773986
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 亚马逊警告称，纽约市配送法可能导致5,000个工作岗位流失，每笔订单成本增加5美元 - NewsNation",
+      "when": "2026-12-20T02:45:19+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 亚马逊警告称，纽约市配送法可能导致5,000个工作岗位流失，每笔订单成本增加5美元 - NewsNation",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newsnationnow.com/business/nyc-delivery-protection-act-law-amazon-ups/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 亚马逊警告称，纽约",
+      "keywords": [
+        "warns",
+        "亚马逊",
+        "per",
+        "NYC",
+        "delivery",
+        "NewsNation",
+        "could",
+        "cost",
+        "add",
+        "com",
+        "Amazon",
+        "www",
+        "law",
+        "order",
+        "newsnationnow",
+        "jobs"
+      ],
+      "start_hint": "2026-12-20T02:45:19+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 亚马逊警告称，纽约市配送法可能导致5,000个工作岗位流失，每笔订单成本增加5美元 - NewsNation",
+        "happened_at": "2026-12-20T02:45:19+08:00",
+        "reported_at": "2026-12-20T02:45:19+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__bbb81a0c8e376887a4bc19a625d7e9fadd047978/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2ee6622ae074"
+  }
+}

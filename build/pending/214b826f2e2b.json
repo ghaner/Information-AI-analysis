@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "214b826f2e2b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__d0a45d0034320ee0547cd5532b4d8e60e2f0ebb4",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__d0a45d0034320ee0547cd5532b4d8e60e2f0ebb4/",
+    "original_link": "https://www.ms.now/news/nvidia-letter-new-details-trump-administrations-role-jensen-huang-reinstatement",
+    "title": "66. 有关特朗普政府在英伟达首席执行官复职中所起作用的新细节浮出水面 - MS NOW",
+    "body": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement ( www.ms.now ) 12-19 #MS NOW",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T10:57:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 14247144961505956906
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "有关特朗普政府"
+      ],
+      "what": "66. 有关特朗普政府在英伟达首席执行官复职中所起作用的新细节浮出水面 - MS NOW",
+      "when": "2026-12-19T10:57:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "66. 有关特朗普政府在英伟达首席执行官复职中所起作用的新细节浮出水面 - MS NOW",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ms.now/news/nvidia-letter-new-details-trump-administrations-role-jensen-huang-reinstatement"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "有关特朗普政府",
+      "keywords": [
+        "emerge",
+        "Trump",
+        "CEO",
+        "Nvidia",
+        "details",
+        "reinstatement",
+        "administration",
+        "role",
+        "about",
+        "New",
+        "NOW",
+        "www",
+        "有关特朗普政府",
+        "特朗普",
+        "英伟达",
+        "now"
+      ],
+      "start_hint": "2026-12-19T10:57:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "66. 有关特朗普政府在英伟达首席执行官复职中所起作用的新细节浮出水面 - MS NOW",
+        "happened_at": "2026-12-19T10:57:49+08:00",
+        "reported_at": "2026-12-19T10:57:49+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__d0a45d0034320ee0547cd5532b4d8e60e2f0ebb4/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "214b826f2e2b"
+  }
+}

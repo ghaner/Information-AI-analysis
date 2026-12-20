@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "017eadfb5f24",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%8E%E6%96%8C%EF%BC%9A%E5%85%A8%E6%96%B0ET5T%E9%A2%84%E8%AE%A2%E9%87%8F%E8%B6%85%E5%87%BA%E5%86%85%E9%83%A8%E9%A2%84%E6%9C%9F",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%EF%BC%9A%E5%85%A8%E6%96%B0ET5T%E9%A2%84%E8%AE%A2%E9%87%8F%E8%B6%85%E5%87%BA%E5%86%85%E9%83%A8%E9%A2%84%E6%9C%9F",
+    "original_link": "",
+    "title": "李斌：全新ET5T预订量超出内部预期",
+    "body": "12月19日，蔚来在武汉发布全新ET5T。李斌表示新车预订量超出内部预期，创品牌史上同期最高，有信心引领中国旅行车市场进入黄金时代。",
+    "image": "http://t13.baidu.com/it/u=3168425911,1237610214&fm=225&app=113&f=JPEG?w=1080&h=1920&s=516F2BE28366B4EC0C6D2A0B030050D6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "2799889",
+    "simhash": 11408354279858110044
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "李斌：全新ET5T预订量超出内部预期",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "李斌表示新车预订量超出内部预期，创品牌史上同期最高，有信心引领中国旅行车市场进入黄金时代"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "李斌：全新ET5T预订量超出内部预期",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%EF%BC%9A%E5%85%A8%E6%96%B0ET5T%E9%A2%84%E8%AE%A2%E9%87%8F%E8%B6%85%E5%87%BA%E5%86%85%E9%83%A8%E9%A2%84%E6%9C%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "李斌：全新ET5T预订量",
+      "keywords": [
+        "ET5T",
+        "中国"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "李斌：全新ET5T预订量超出内部预期",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%EF%BC%9A%E5%85%A8%E6%96%B0ET5T%E9%A2%84%E8%AE%A2%E9%87%8F%E8%B6%85%E5%87%BA%E5%86%85%E9%83%A8%E9%A2%84%E6%9C%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "017eadfb5f24"
+  }
+}

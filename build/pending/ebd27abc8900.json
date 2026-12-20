@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ebd27abc8900",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=15%E5%B2%81%E7%94%B7%E5%AD%A9%E7%A1%AE%E8%AF%8A%E8%82%BE%E8%A1%B0%E7%AB%AD+%E5%B7%B2%E9%9C%80%E8%82%BE%E7%A7%BB%E6%A4%8D",
+    "link": "https://www.baidu.com/s?wd=15%E5%B2%81%E7%94%B7%E5%AD%A9%E7%A1%AE%E8%AF%8A%E8%82%BE%E8%A1%B0%E7%AB%AD+%E5%B7%B2%E9%9C%80%E8%82%BE%E7%A7%BB%E6%A4%8D",
+    "original_link": "",
+    "title": "15岁男孩确诊肾衰竭 已需肾移植",
+    "body": "近日，河南郑州‌一‌15岁男孩‌确诊‌肾衰竭‌，已需‌透析‌或‌肾移植‌。医生指其长期‌熬夜‌、‌喝饮料‌及‌重油重盐‌是致病诱因，疾病改变其人生轨迹。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/77e9f023f94bf5791e610592fac4a2e2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "3985804",
+    "simhash": 12496795750077826570
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "15岁男孩确诊肾衰竭 已需肾移植",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "医生指其长期‌熬夜‌、‌喝饮料‌及‌重油重盐‌是致病诱因，疾病改变其人生轨迹"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "15岁男孩确诊肾衰竭 已需肾移植",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=15%E5%B2%81%E7%94%B7%E5%AD%A9%E7%A1%AE%E8%AF%8A%E8%82%BE%E8%A1%B0%E7%AB%AD+%E5%B7%B2%E9%9C%80%E8%82%BE%E7%A7%BB%E6%A4%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "15岁男孩确诊肾衰竭 已",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "15岁男孩确诊肾衰竭 已需肾移植",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=15%E5%B2%81%E7%94%B7%E5%AD%A9%E7%A1%AE%E8%AF%8A%E8%82%BE%E8%A1%B0%E7%AB%AD+%E5%B7%B2%E9%9C%80%E8%82%BE%E7%A7%BB%E6%A4%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ebd27abc8900"
+  }
+}

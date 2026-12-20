@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "b74af881c65f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E7%94%B5%E6%B1%A0%E5%92%8C%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E7%94%B5%E6%B1%A0%E5%92%8C%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8",
+    "original_link": "",
+    "title": "李斌谈电池和芯片价格上涨",
+    "body": "12月20日，蔚来CEO李斌表示，受原材料及存储芯片涨价影响，公司有信心实现全年Non-GAAP盈利，将靠经营提效与供应链标准化对冲成本风险。",
+    "image": "http://t15.baidu.com/it/u=4026600967,2926796045&fm=225&app=113&f=JPEG?w=1080&h=1920&s=12397D84D0493B4D7032C0370300804B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "3276613",
+    "simhash": 16433496139672131212
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "李斌谈电池和芯片价格上涨",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "李斌谈电池和芯片价格上涨 12月20日，蔚来CEO李斌表示，受原材料及存储芯片涨价影响，公司有信心实现全年Non-GAAP盈利，将靠经营提效与供应链标准化对冲成本风险"
+      ],
+      "how": [
+        "李斌谈电池和芯片价格上涨 12月20日，蔚来CEO李斌表示，受原材料及存储芯片涨价影响，公司有信心实现全年Non-GAAP盈利，将靠经营提效与供应链标准化对冲成本风险"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "李斌谈电池和芯片价格上涨",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E7%94%B5%E6%B1%A0%E5%92%8C%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "李斌谈电池和芯片价格上涨",
+      "keywords": [
+        "CEO",
+        "GAAP",
+        "Non"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "李斌谈电池和芯片价格上涨",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E7%94%B5%E6%B1%A0%E5%92%8C%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b74af881c65f"
+  }
+}

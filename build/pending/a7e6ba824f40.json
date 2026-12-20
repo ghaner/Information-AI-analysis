@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "a7e6ba824f40",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%89%E6%98%9F%E7%94%B5%E5%AD%90%E5%B0%86%E5%9C%A8CES%E4%B8%8A%E5%8F%91%E5%B8%83%E6%B4%97%E7%83%98%E4%B8%80%E4%BD%93%E6%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E7%94%B5%E5%AD%90%E5%B0%86%E5%9C%A8CES%E4%B8%8A%E5%8F%91%E5%B8%83%E6%B4%97%E7%83%98%E4%B8%80%E4%BD%93%E6%9C%BA",
+    "original_link": "",
+    "title": "三星电子将在CES上发布洗烘一体机",
+    "body": "三星电子将于当地时间2027年1月5日开幕的CES 2027上发布新款Bespoke AI Combo洗烘一体机，搭载特别护理程序，轻松护理高档及功能性衣物。",
+    "image": "http://t14.baidu.com/it/u=2518201051,2774605684&fm=225&app=113&f=JPEG?w=1080&h=1920&s=6D547E863D9F1BE747FCA53B03005043",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "2012083",
+    "simhash": 14258622443903924933
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "三星电子将在CES上发布洗烘一体机",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "三星电子将在CES上发布洗烘一体机 三星电子将于当地时间2027年1月5日开幕的CES 2027上发布新款Bespoke AI Combo洗烘一体机，搭载特别护理程序，轻松护理高档及功能性衣物"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "三星电子将在CES上发布洗烘一体机",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E7%94%B5%E5%AD%90%E5%B0%86%E5%9C%A8CES%E4%B8%8A%E5%8F%91%E5%B8%83%E6%B4%97%E7%83%98%E4%B8%80%E4%BD%93%E6%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "三星电子将在CES上发布",
+      "keywords": [
+        "Bespoke",
+        "Combo",
+        "CES"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "三星电子将在CES上发布洗烘一体机",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E7%94%B5%E5%AD%90%E5%B0%86%E5%9C%A8CES%E4%B8%8A%E5%8F%91%E5%B8%83%E6%B4%97%E7%83%98%E4%B8%80%E4%BD%93%E6%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a7e6ba824f40"
+  }
+}

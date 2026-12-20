@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "f08399f03faa",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__19c809e00861e75a2994337133fc39ed486c515f",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__19c809e00861e75a2994337133fc39ed486c515f/",
+    "original_link": "https://www.the-sun.com/news/17467038/paris-barricades-france-christmas-riots/",
+    "title": "63. 巴黎设置路障，警方“宣战”，法国严阵以待圣诞骚乱 - The Sun",
+    "body": "Paris erects barricades & cops ‘declare war’ as France braces for Xmas riots ( www.the-sun.com ) 12-19 #The Sun",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T07:49:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 3162214840956855742
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "63. 巴黎设置路障，警方“宣战”，法国严阵以待圣诞骚乱 - The Sun",
+      "when": "2026-12-19T07:49:03+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "63. 巴黎设置路障，警方“宣战”，法国严阵以待圣诞骚乱 - The Sun",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.the-sun.com/news/17467038/paris-barricades-france-christmas-riots/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "63. 巴黎设置路障，警",
+      "keywords": [
+        "法国",
+        "The",
+        "Paris",
+        "barricades",
+        "sun",
+        "cops",
+        "declare",
+        "France",
+        "Sun",
+        "war",
+        "braces",
+        "riots",
+        "www",
+        "the",
+        "com",
+        "erects",
+        "for",
+        "Xmas"
+      ],
+      "start_hint": "2026-12-19T07:49:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "63. 巴黎设置路障，警方“宣战”，法国严阵以待圣诞骚乱 - The Sun",
+        "happened_at": "2026-12-19T07:49:03+08:00",
+        "reported_at": "2026-12-19T07:49:03+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__19c809e00861e75a2994337133fc39ed486c515f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f08399f03faa"
+  }
+}

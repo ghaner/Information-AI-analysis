@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "412a0fb89e62",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B0%B7%E6%AD%8C%E4%B8%8B%E9%A5%BA%E5%AD%90%E5%BC%8F%E5%8F%91AI%E6%A8%A1%E5%9E%8B",
+    "link": "https://www.baidu.com/s?wd=%E8%B0%B7%E6%AD%8C%E4%B8%8B%E9%A5%BA%E5%AD%90%E5%BC%8F%E5%8F%91AI%E6%A8%A1%E5%9E%8B",
+    "original_link": "",
+    "title": "谷歌下饺子式发AI模型",
+    "body": "12月19日，谷歌发布Gemini Helium模型，距前代仅36天。其“下饺子”式发模型因命名混乱与幻觉率飙升遭质疑，背后系谢尔盖·布林重塑AI战略并亲自分配算力。",
+    "image": "http://t8.baidu.com/it/u=149608500,1034178805&fm=217&app=125&f=JPEG?w=800&h=520&s=1EE4960A2A7396D44560D2970300C085",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "1374957",
+    "simhash": 15712221895512358992
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "谷歌下饺子式发AI模型",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "其“下饺子”式发模型因命名混乱与幻觉率飙升遭质疑，背后系谢尔盖·布林重塑AI战略并亲自分配算力"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "谷歌下饺子式发AI模型",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "算力"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B0%B7%E6%AD%8C%E4%B8%8B%E9%A5%BA%E5%AD%90%E5%BC%8F%E5%8F%91AI%E6%A8%A1%E5%9E%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "谷歌下饺子式发AI模型",
+      "keywords": [
+        "Gemini",
+        "谷歌",
+        "Helium"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "谷歌下饺子式发AI模型",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B0%B7%E6%AD%8C%E4%B8%8B%E9%A5%BA%E5%AD%90%E5%BC%8F%E5%8F%91AI%E6%A8%A1%E5%9E%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "412a0fb89e62"
+  }
+}

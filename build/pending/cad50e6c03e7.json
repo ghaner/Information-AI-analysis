@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "cad50e6c03e7",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E6%96%87%E7%A7%80%EF%BC%9A%E5%85%B3%E6%B3%A8%E5%B0%B1%E4%B8%9A%E7%BB%93%E6%9E%84%E6%80%A7%E7%9F%9B%E7%9B%BE",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E6%96%87%E7%A7%80%EF%BC%9A%E5%85%B3%E6%B3%A8%E5%B0%B1%E4%B8%9A%E7%BB%93%E6%9E%84%E6%80%A7%E7%9F%9B%E7%9B%BE",
+    "original_link": "",
+    "title": "韩文秀：关注就业结构性矛盾",
+    "body": "12月20日，第18届中国经济年会在北京举办。中央财办副主任韩文秀在会上表示，明年高校毕业生等劳动力供给刚性增长，就业结构性矛盾突出。我国将发挥中小微企业和服务业吸纳就业作用，并加强对人工智能就业影响的监测评估和有效应对，促进高质量充分就业。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7aaca3bf72f8d6117fa01b248b8800f6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "3895742",
+    "simhash": 18377380518552418441
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "韩文秀：关注就业结构性矛盾",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "中国",
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中央财办副主任韩文秀在会上表示，明年高校毕业生等劳动力供给刚性增长，就业结构性矛盾突出",
+        "我国将发挥中小微企业和服务业吸纳就业作用，并加强对人工智能就业影响的监测评估和有效应对，促进高质量充分就业"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩文秀：关注就业结构性矛盾",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E6%96%87%E7%A7%80%EF%BC%9A%E5%85%B3%E6%B3%A8%E5%B0%B1%E4%B8%9A%E7%BB%93%E6%9E%84%E6%80%A7%E7%9F%9B%E7%9B%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩文秀：关注就业结构性矛",
+      "keywords": [
+        "中国",
+        "北京"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩文秀：关注就业结构性矛盾",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E6%96%87%E7%A7%80%EF%BC%9A%E5%85%B3%E6%B3%A8%E5%B0%B1%E4%B8%9A%E7%BB%93%E6%9E%84%E6%80%A7%E7%9F%9B%E7%9B%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cad50e6c03e7"
+  }
+}

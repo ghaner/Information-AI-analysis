@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7ab2c9c4b8b8",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%88%AB%E5%8F%AA%E7%9F%A5%E9%81%93%E5%90%83%E9%A5%BA%E5%AD%90%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%88%AB%E5%8F%AA%E7%9F%A5%E9%81%93%E5%90%83%E9%A5%BA%E5%AD%90%E4%BA%86",
+    "original_link": "",
+    "title": "冬至别只知道吃饺子了",
+    "body": "近日，专家提醒，冬至将至，除了吃饺子，也可多吃牛羊肉等6种食材以温阳驱寒、补养气血。同时提醒大众食补因人而异，切勿盲目大量进补，保暖、适度活动与休息才是冬季养生根本。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c117818a6b953d3913684acd94c12d9c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "5139196",
+    "simhash": 18068083575520812894
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "冬至别只知道吃饺子了",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "同时提醒大众食补因人而异，切勿盲目大量进补，保暖、适度活动与休息才是冬季养生根本"
+      ],
+      "how": [
+        "冬至别只知道吃饺子了 近日，专家提醒，冬至将至，除了吃饺子，也可多吃牛羊肉等6种食材以温阳驱寒、补养气血"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "冬至别只知道吃饺子了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%88%AB%E5%8F%AA%E7%9F%A5%E9%81%93%E5%90%83%E9%A5%BA%E5%AD%90%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "冬至别只知道吃饺子了",
+      "keywords": [],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "冬至别只知道吃饺子了",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%88%AB%E5%8F%AA%E7%9F%A5%E9%81%93%E5%90%83%E9%A5%BA%E5%AD%90%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7ab2c9c4b8b8"
+  }
+}

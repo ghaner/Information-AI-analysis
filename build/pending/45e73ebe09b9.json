@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "45e73ebe09b9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__e7b8964d1bfdcf1875d69fef37e548598fc50f88",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__e7b8964d1bfdcf1875d69fef37e548598fc50f88/",
+    "original_link": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
+    "title": "24. 伊朗将海上战事扩大至霍尔木兹海峡以外，瞄准锚泊船只 - New York Post",
+    "body": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor ( nypost.com ) 00:56 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T00:56:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 15042849843927613507
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "24. 伊朗将海上战事扩大至霍尔木兹海峡以外，瞄准锚泊船只 - New York Post",
+      "when": "2026-12-20T00:56:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "24. 伊朗将海上战事扩大至霍尔木兹海峡以外，瞄准锚泊船只 - New York Post Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor ( nypost.com ) 00:56 #New York Post"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 伊朗将海上战事扩大至霍尔木兹海峡以外，瞄准锚泊船只 - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "24. 伊朗将海上战事扩",
+      "keywords": [
+        "maritime",
+        "Strait",
+        "Hormuz",
+        "Iran",
+        "targeting",
+        "nypost",
+        "ships",
+        "New",
+        "widens",
+        "anchor",
+        "beyond",
+        "Post",
+        "York",
+        "com",
+        "伊朗",
+        "war"
+      ],
+      "start_hint": "2026-12-20T00:56:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 伊朗将海上战事扩大至霍尔木兹海峡以外，瞄准锚泊船只 - New York Post",
+        "happened_at": "2026-12-20T00:56:00+08:00",
+        "reported_at": "2026-12-20T00:56:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__e7b8964d1bfdcf1875d69fef37e548598fc50f88/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "45e73ebe09b9"
+  }
+}

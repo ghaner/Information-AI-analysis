@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "c90c25754e79",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E5%86%8D%E7%88%86%E5%8F%91%E7%A4%BA%E5%A8%81+%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%8F%91%E8%A1%A8%E8%AE%B2%E8%AF%9D",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%8D%E7%88%86%E5%8F%91%E7%A4%BA%E5%A8%81+%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%8F%91%E8%A1%A8%E8%AE%B2%E8%AF%9D",
+    "original_link": "",
+    "title": "以再爆发示威 内塔尼亚胡发表讲话",
+    "body": "12月19日，以色列特拉维夫爆发大规模反政府示威，抗议者堵塞高速公路并纵火，致至少6名警员受伤。前总理内塔尼亚胡通过视频发表讲话，谴责现政府依赖阿拉伯党派支持，誓言将在国会及街头等地继续战斗。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4e9699d76f56c3e79f7dffdd97495be1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "5699030",
+    "simhash": 3052798550202079336
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "特拉维夫爆发大规模反政府",
+        "谴责现政府"
+      ],
+      "what": "以再爆发示威 内塔尼亚胡发表讲话",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "以再爆发示威 内塔尼亚胡发表讲话 12月19日，以色列特拉维夫爆发大规模反政府示威，抗议者堵塞高速公路并纵火，致至少6名警员受伤"
+      ],
+      "how": [
+        "前总理内塔尼亚胡通过视频发表讲话，谴责现政府依赖阿拉伯党派支持，誓言将在国会及街头等地继续战斗"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以再爆发示威 内塔尼亚胡发表讲话",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%8D%E7%88%86%E5%8F%91%E7%A4%BA%E5%A8%81+%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%8F%91%E8%A1%A8%E8%AE%B2%E8%AF%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特拉维夫爆发大规模反政府",
+      "keywords": [
+        "谴责现政府",
+        "以色列",
+        "维夫爆发大规模反政府"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以再爆发示威 内塔尼亚胡发表讲话",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%8D%E7%88%86%E5%8F%91%E7%A4%BA%E5%A8%81+%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%8F%91%E8%A1%A8%E8%AE%B2%E8%AF%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c90c25754e79"
+  }
+}

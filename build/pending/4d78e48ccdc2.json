@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "4d78e48ccdc2",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=Stellantis%E8%AE%A1%E5%88%92%E4%B8%8A%E8%B0%83%E7%BE%8E%E5%9B%BD%E8%BD%A6%E5%9E%8B%E5%94%AE%E4%BB%B7",
+    "link": "https://www.baidu.com/s?wd=Stellantis%E8%AE%A1%E5%88%92%E4%B8%8A%E8%B0%83%E7%BE%8E%E5%9B%BD%E8%BD%A6%E5%9E%8B%E5%94%AE%E4%BB%B7",
+    "original_link": "",
+    "title": "Stellantis计划上调美国车型售价",
+    "body": "Stellantis计划2027年1月起上调美国全系车型售价，涨幅至少2%。主因AI与汽车业对存储芯片需求攀升推高成本，调价或涉标价、运费及选装套餐等。",
+    "image": "http://t15.baidu.com/it/u=2719139908,1070535340&fm=225&app=113&f=JPEG?w=658&h=370&s=50350774035E4DC84EFC31DA030050BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "272073",
+    "simhash": 9577020114281643774
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "Stellantis计划上调美国车型售价",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "主因AI与汽车业对存储芯片需求攀升推高成本，调价或涉标价、运费及选装套餐等"
+      ],
+      "how": [
+        "Stellantis计划上调美国车型售价 Stellantis计划2027年1月起上调美国全系车型售价，涨幅至少2%"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "Stellantis计划上调美国车型售价",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=Stellantis%E8%AE%A1%E5%88%92%E4%B8%8A%E8%B0%83%E7%BE%8E%E5%9B%BD%E8%BD%A6%E5%9E%8B%E5%94%AE%E4%BB%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "Stellantis计划",
+      "keywords": [
+        "Stellantis",
+        "美国"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "Stellantis计划上调美国车型售价",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=Stellantis%E8%AE%A1%E5%88%92%E4%B8%8A%E8%B0%83%E7%BE%8E%E5%9B%BD%E8%BD%A6%E5%9E%8B%E5%94%AE%E4%BB%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4d78e48ccdc2"
+  }
+}

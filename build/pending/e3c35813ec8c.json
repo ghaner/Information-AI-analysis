@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "e3c35813ec8c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%9B%85%E8%99%8E%E5%85%9C%E5%94%AE%E5%81%87%E4%BE%B5%E5%8D%8E%E5%8F%B2%E6%96%99%E7%89%9F%E5%88%A9",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%9B%85%E8%99%8E%E5%85%9C%E5%94%AE%E5%81%87%E4%BE%B5%E5%8D%8E%E5%8F%B2%E6%96%99%E7%89%9F%E5%88%A9",
+    "original_link": "",
+    "title": "日本雅虎兜售假侵华史料牟利",
+    "body": "近期，日本雅虎‌拍卖平台出现大量‌伪造的抗战史料‌，商家将‌普通旧照片‌复制打印并包装为“‌独家侵华罪证‌”高价售卖，精准收割‌爱国青少年‌，形成黑色产业链。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a91c68add21d0d23dc6031c7d9bd272a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:37+08:00",
+    "hot_score": "3587183",
+    "simhash": 16260814433569444098
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本雅虎兜售假侵华史料牟利",
+      "when": "2026-12-20T13:26:37+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日本雅虎兜售假侵华史料牟利 近期，日本雅虎‌拍卖平台出现大量‌伪造的抗战史料‌，商家将‌普通旧照片‌复制打印并包装为“‌独家侵华罪证‌”高价售卖，精准收割‌爱国青少年‌，形成黑色产业链"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "‌独家侵华罪证‌",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%9B%85%E8%99%8E%E5%85%9C%E5%94%AE%E5%81%87%E4%BE%B5%E5%8D%8E%E5%8F%B2%E6%96%99%E7%89%9F%E5%88%A9"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本雅虎兜售假侵华史料牟利",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%9B%85%E8%99%8E%E5%85%9C%E5%94%AE%E5%81%87%E4%BE%B5%E5%8D%8E%E5%8F%B2%E6%96%99%E7%89%9F%E5%88%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本雅虎兜售假侵华史料牟",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-20T13:26:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本雅虎兜售假侵华史料牟利",
+        "happened_at": "2026-12-20T13:26:37+08:00",
+        "reported_at": "2026-12-20T13:26:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%9B%85%E8%99%8E%E5%85%9C%E5%94%AE%E5%81%87%E4%BE%B5%E5%8D%8E%E5%8F%B2%E6%96%99%E7%89%9F%E5%88%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e3c35813ec8c"
+  }
+}

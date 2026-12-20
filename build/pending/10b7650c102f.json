@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "10b7650c102f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__631241efd0421fb3b2215ce911a02689e290fa5f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__631241efd0421fb3b2215ce911a02689e290fa5f/",
+    "original_link": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
+    "title": "17. 据报道，FAA负责人正推动在空中交通管制中更多地采用AI - Gizmodo",
+    "body": "FAA Head Reportedly Pushing for More AI Air Traffic Control ( gizmodo.com ) 02:07 #Gizmodo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T02:07:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 4726906059948625390
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 据报道，FAA负责人正推动在空中交通管制中更多地采用AI - Gizmodo",
+      "when": "2026-12-20T02:07:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 据报道，FAA负责人正推动在空中交通管制中更多地采用AI - Gizmodo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 据报道，FAA负",
+      "keywords": [
+        "Air",
+        "Head",
+        "FAA",
+        "Reportedly",
+        "More",
+        "gizmodo",
+        "Gizmodo",
+        "Pushing",
+        "com",
+        "Traffic",
+        "Control",
+        "for"
+      ],
+      "start_hint": "2026-12-20T02:07:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 据报道，FAA负责人正推动在空中交通管制中更多地采用AI - Gizmodo",
+        "happened_at": "2026-12-20T02:07:36+08:00",
+        "reported_at": "2026-12-20T02:07:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__631241efd0421fb3b2215ce911a02689e290fa5f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "10b7650c102f"
+  }
+}

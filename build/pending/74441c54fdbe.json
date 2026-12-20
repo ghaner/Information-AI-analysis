@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "74441c54fdbe",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__a05bada5d3d7a11c0c7980fbb692d1d74a7ecfba",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__a05bada5d3d7a11c0c7980fbb692d1d74a7ecfba/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+    "title": "9. 法国部署7万名警察，遏制因高昂生活成本引发的抗议活动 - The Washington Post",
+    "body": "France deploys 70,000 police to stanch protests over high costs ( www.washingtonpost.com ) 06:10 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T06:10:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 11711314926565561002
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "9. 法国部署7万名警察，遏制因高昂生活成本引发的抗议活动 - The Washington Post",
+      "when": "2026-12-20T06:10:34+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "9. 法国部署7万名警察，遏制因高昂生活成本引发的抗议活动 - The Washington Post France deploys 70,000 police to stanch protests over high costs ( www.washingtonpost.com ) 06:10 #The Washington Post"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "9. 法国部署7万名警察，遏制因高昂生活成本引发的抗议活动 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "9. 法国部署7万名警察",
+      "keywords": [
+        "法国",
+        "police",
+        "costs",
+        "The",
+        "high",
+        "France",
+        "stanch",
+        "com",
+        "deploys",
+        "www",
+        "Post",
+        "protests",
+        "washingtonpost",
+        "Washington",
+        "over"
+      ],
+      "start_hint": "2026-12-20T06:10:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. 法国部署7万名警察，遏制因高昂生活成本引发的抗议活动 - The Washington Post",
+        "happened_at": "2026-12-20T06:10:34+08:00",
+        "reported_at": "2026-12-20T06:10:34+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__a05bada5d3d7a11c0c7980fbb692d1d74a7ecfba/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "74441c54fdbe"
+  }
+}

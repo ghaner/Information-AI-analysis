@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "d163e202fe86",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__ebe2a6f390e4773314d5939df399b2089edf445f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__ebe2a6f390e4773314d5939df399b2089edf445f/",
+    "original_link": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
+    "title": "83. 美国商务部将数十家外国企业列入黑名单，其中包括 Megaspeed 旗下部门 - The Hill",
+    "body": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit ( thehill.com ) 12-19 #The Hill",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T09:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 2229355098877799275
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "83. 美国商务部将数十家外国企业列入黑名单，其中包括 Megaspeed 旗下部门 - The Hill",
+      "when": "2026-12-19T09:07:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "83. 美国商务部将数十家外国企业列入黑名单，其中包括 Megaspeed 旗下部门 - The Hill Commerce Department blacklists dozens of foreign firms, including Megaspeed unit ( thehill.com ) 12-19 #The Hill"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "83. 美国商务部将数十家外国企业列入黑名单，其中包括 Megaspeed 旗下部门 - The Hill",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "83. 美国商务部将数十",
+      "keywords": [
+        "Megaspeed",
+        "blacklists",
+        "dozens",
+        "The",
+        "foreign",
+        "firms",
+        "Department",
+        "including",
+        "thehill",
+        "com",
+        "unit",
+        "Commerce",
+        "Hill",
+        "美国"
+      ],
+      "start_hint": "2026-12-19T09:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "83. 美国商务部将数十家外国企业列入黑名单，其中包括 Megaspeed 旗下部门 - The Hill",
+        "happened_at": "2026-12-19T09:07:00+08:00",
+        "reported_at": "2026-12-19T09:07:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_19__ebe2a6f390e4773314d5939df399b2089edf445f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d163e202fe86"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "c689f05af14f",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__3cfef6e05ad122a81e61dc1abe01d429fc1dd619",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__3cfef6e05ad122a81e61dc1abe01d429fc1dd619/",
+    "original_link": "https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html",
+    "title": "32. 爱沙尼亚国防部长称，俄罗斯正在为与北约开战做准备 - The Independent",
+    "body": "Russia is preparing for war with Nato, Estonian defence minister claims ( www.independent.co.uk ) 12-19 #The Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T22:12:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 5118348870673281525
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 爱沙尼亚国防部长称，俄罗斯正在为与北约开战做准备 - The Independent",
+      "when": "2026-12-19T22:12:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 爱沙尼亚国防部长称，俄罗斯正在为与北约开战做准备 - The Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 爱沙尼亚国防部长",
+      "keywords": [
+        "俄罗斯",
+        "The",
+        "preparing",
+        "independent",
+        "Russia",
+        "with",
+        "Estonian",
+        "www",
+        "defence",
+        "minister",
+        "Independent",
+        "Nato",
+        "claims",
+        "war",
+        "for"
+      ],
+      "start_hint": "2026-12-19T22:12:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 爱沙尼亚国防部长称，俄罗斯正在为与北约开战做准备 - The Independent",
+        "happened_at": "2026-12-19T22:12:00+08:00",
+        "reported_at": "2026-12-19T22:12:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__3cfef6e05ad122a81e61dc1abe01d429fc1dd619/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c689f05af14f"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "06e22443fe7b",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86",
+    "original_link": "",
+    "title": "傅园慧又火了",
+    "body": "日前，傅园慧在北京体育大学博士生课堂上做汇报的视频走红，她在讲台演示蝶泳动作被网友夸赞有教师天赋。此前，她曾因2016年里约奥运会“洪荒之力”爆红，后转型成为浙江大学体育老师。2026年6月，北京体育大学公布博士研究生拟录取名单，傅园慧在列，报读运动训练与竞赛方向。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/50e6f7840c699dc8316943872f7a8064",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T13:26:36+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-20T13:26:36+08:00",
+    "hot_score": "7238036",
+    "simhash": 3099058400718359062
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "傅园慧在北京体育大学",
+        "后转型成为浙江大学",
+        "北京体育大学"
+      ],
+      "what": "傅园慧又火了",
+      "when": "2026-12-20T13:26:36+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "此前，她曾因2016年里约奥运会“洪荒之力”爆红，后转型成为浙江大学体育老师"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "傅园慧又火了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "傅园慧在北京体育大学",
+      "keywords": [
+        "后转型成为浙江大学",
+        "傅园慧在北京体育大学",
+        "北京体育大学",
+        "北京"
+      ],
+      "start_hint": "2026-12-20T13:26:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "傅园慧又火了",
+        "happened_at": "2026-12-20T13:26:36+08:00",
+        "reported_at": "2026-12-20T13:26:36+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "06e22443fe7b"
+  }
+}

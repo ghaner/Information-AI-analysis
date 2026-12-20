@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "7b6f0846f783",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__b82ef531bdb7928efab2d55bd84fdf10652e4716",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__b82ef531bdb7928efab2d55bd84fdf10652e4716/",
+    "original_link": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
+    "title": "26. 三艘船在罗马尼亚黑海沿岸遭无人机袭击 - POLITICO.eu",
+    "body": "Three ships hit by drones off Romania’s Black Sea coast ( www.politico.eu ) 12-19 #POLITICO.eu",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-19T18:05:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-20T13:26:35+08:00",
+    "hot_score": "",
+    "simhash": 15017816530235556567
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 三艘船在罗马尼亚黑海沿岸遭无人机袭击 - POLITICO.eu",
+      "when": "2026-12-19T18:05:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 三艘船在罗马尼亚黑海沿岸遭无人机袭击 - POLITICO.eu",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 三艘船在罗马尼亚",
+      "keywords": [
+        "Black",
+        "drones",
+        "POLITICO",
+        "ships",
+        "off",
+        "hit",
+        "Romania",
+        "politico",
+        "www",
+        "Three",
+        "coast",
+        "Sea"
+      ],
+      "start_hint": "2026-12-19T18:05:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 三艘船在罗马尼亚黑海沿岸遭无人机袭击 - POLITICO.eu",
+        "happened_at": "2026-12-19T18:05:00+08:00",
+        "reported_at": "2026-12-19T18:05:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_19__b82ef531bdb7928efab2d55bd84fdf10652e4716/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7b6f0846f783"
+  }
+}
