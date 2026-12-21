@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "4b7c4b76a375",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A2%AB%E6%8C%87%E8%AE%A9%E5%91%98%E5%B7%A5%E8%87%AA%E6%8E%8F%E8%85%B0%E5%8C%85%E6%95%91%E4%B8%9A%E7%BB%A9",
+    "link": "https://www.baidu.com/s?wd=%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A2%AB%E6%8C%87%E8%AE%A9%E5%91%98%E5%B7%A5%E8%87%AA%E6%8E%8F%E8%85%B0%E5%8C%85%E6%95%91%E4%B8%9A%E7%BB%A9",
+    "original_link": "",
+    "title": "屈臣氏被指让员工自掏腰包救业绩",
+    "body": "近期，全国多地多位屈臣氏员工爆料称，为完成考核指标，不得不自掏腰包冲业绩。起因是屈臣氏考核压力大，特别是11月上线的“新供给”业务销售冷门产品且无价格优势。员工为免遭上级施压自费买货，导致门店服务动作变形，影响消费者体验。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/83742120b11fbdfdf33a7fc7daa0e9cb",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "3590723",
+    "simhash": 416939299422875829
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "屈臣氏被指让员工自掏腰包救业绩",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "起因是屈臣氏考核压力大，特别是11月上线的“新供给”业务销售冷门产品且无价格优势"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "屈臣氏被指让员工自掏腰包救业绩",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A2%AB%E6%8C%87%E8%AE%A9%E5%91%98%E5%B7%A5%E8%87%AA%E6%8E%8F%E8%85%B0%E5%8C%85%E6%95%91%E4%B8%9A%E7%BB%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "屈臣氏被指让员工自掏腰包",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "屈臣氏被指让员工自掏腰包救业绩",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A2%AB%E6%8C%87%E8%AE%A9%E5%91%98%E5%B7%A5%E8%87%AA%E6%8E%8F%E8%85%B0%E5%8C%85%E6%95%91%E4%B8%9A%E7%BB%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4b7c4b76a375"
+  }
+}

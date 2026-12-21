@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "cd60e359feea",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E6%80%BB%E7%90%86%E8%AD%A6%E5%91%8A%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E6%80%BB%E7%90%86%E8%AD%A6%E5%91%8A%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1",
+    "original_link": "",
+    "title": "以总理警告内塔尼亚胡",
+    "body": "当地时间20日，以色列总理埃森科特警告前总理内塔尼亚胡，称不允许通过制造暴力推进政治议程。此前，19日晚数千人在以色列特拉维夫示威反对新政府，内塔尼亚胡通过视频号召在野阵营持续抗争以推翻新政府。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d1e92fec996229eeda94904ed8aefc24",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "1234864",
+    "simhash": 619247053910737280
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "列特拉维夫示威反对新政府",
+        "阵营持续抗争以推翻新政府"
+      ],
+      "what": "以总理警告内塔尼亚胡",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "以总理警告内塔尼亚胡 当地时间20日，以色列总理埃森科特警告前总理内塔尼亚胡，称不允许通过制造暴力推进政治议程",
+        "此前，19日晚数千人在以色列特拉维夫示威反对新政府，内塔尼亚胡通过视频号召在野阵营持续抗争以推翻新政府"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以总理警告内塔尼亚胡",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E6%80%BB%E7%90%86%E8%AD%A6%E5%91%8A%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "列特拉维夫示威反对新政府",
+      "keywords": [
+        "以色列",
+        "持续抗争以推翻新政府",
+        "拉维夫示威反对新政府"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以总理警告内塔尼亚胡",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E6%80%BB%E7%90%86%E8%AD%A6%E5%91%8A%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cd60e359feea"
+  }
+}

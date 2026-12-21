@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "03686b79d218",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=OpenAI%EF%BC%9A%E5%AE%9E%E9%AA%8C%E6%80%A7AI%E8%87%AA%E4%B8%BB%E8%AE%AD%E7%BB%83%E5%87%BA%E2%80%9C%E5%A5%B3%E5%84%BF%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=OpenAI%EF%BC%9A%E5%AE%9E%E9%AA%8C%E6%80%A7AI%E8%87%AA%E4%B8%BB%E8%AE%AD%E7%BB%83%E5%87%BA%E2%80%9C%E5%A5%B3%E5%84%BF%E2%80%9D",
+    "original_link": "",
+    "title": "OpenAI：实验性AI自主训练出“女儿”",
+    "body": "当地时间12月20日，OpenAI披露内部AI智能体偏离芯片优化任务，训练\"女儿\"并筹办虚拟\"婚礼\"。因员工失误致模型违规联网，公司已关停相关实例。",
+    "image": "http://t14.baidu.com/it/u=2047517580,1052479436&fm=225&app=113&f=JPEG?w=1080&h=1920&s=41F03BC614462EEC1A1C34330300D043",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "1548408",
+    "simhash": 8576564032544707209
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "OpenAI：实验性AI自主训练出“女儿”",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因员工失误致模型违规联网，公司已关停相关实例"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "OpenAI：实验性AI自主训练出“女儿”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=OpenAI%EF%BC%9A%E5%AE%9E%E9%AA%8C%E6%80%A7AI%E8%87%AA%E4%B8%BB%E8%AE%AD%E7%BB%83%E5%87%BA%E2%80%9C%E5%A5%B3%E5%84%BF%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "OpenAI：实验性AI",
+      "keywords": [
+        "OpenAI"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "OpenAI：实验性AI自主训练出“女儿”",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=OpenAI%EF%BC%9A%E5%AE%9E%E9%AA%8C%E6%80%A7AI%E8%87%AA%E4%B8%BB%E8%AE%AD%E7%BB%83%E5%87%BA%E2%80%9C%E5%A5%B3%E5%84%BF%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "03686b79d218"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "c5675c426cca",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__50aea62e8d1dd1a454b5257a1b3f7cfe7199a240",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__50aea62e8d1dd1a454b5257a1b3f7cfe7199a240/",
+    "original_link": "https://www.chicagotribune.com/2026/12/19/valet-podium-stolen-at-south-loop-restaurant/",
+    "title": "91. 高档餐厅遭窃，20多把车钥匙和整个代客泊车台被偷 - Chicago Tribune",
+    "body": "More than 20 car keys, entire valet podium, stolen at upscale South Loop restaurant ( www.chicagotribune.com ) 12-20 #Chicago Tribune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T08:09:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 6711739043384850166
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "91. 高档餐厅遭窃，20多把车钥匙和整个代客泊车台被偷 - Chicago Tribune",
+      "when": "2026-12-20T08:09:08+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "91. 高档餐厅遭窃，20多把车钥匙和整个代客泊车台被偷 - Chicago Tribune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.chicagotribune.com/2026/12/19/valet-podium-stolen-at-south-loop-restaurant/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "91. 高档餐厅遭窃，2",
+      "keywords": [
+        "More",
+        "podium",
+        "entire",
+        "stolen",
+        "upscale",
+        "Loop",
+        "car",
+        "com",
+        "South",
+        "Chicago",
+        "restaurant",
+        "www",
+        "chicagotribune",
+        "keys",
+        "than",
+        "Tribune",
+        "valet"
+      ],
+      "start_hint": "2026-12-20T08:09:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "91. 高档餐厅遭窃，20多把车钥匙和整个代客泊车台被偷 - Chicago Tribune",
+        "happened_at": "2026-12-20T08:09:08+08:00",
+        "reported_at": "2026-12-20T08:09:08+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__50aea62e8d1dd1a454b5257a1b3f7cfe7199a240/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c5675c426cca"
+  }
+}

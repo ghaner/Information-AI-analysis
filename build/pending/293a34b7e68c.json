@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "293a34b7e68c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__f213a3e5cc010100df6e0e463b8279eaade12473",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__f213a3e5cc010100df6e0e463b8279eaade12473/",
+    "original_link": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+    "title": "52. 沙特领导的联军称，胡塞武装无人机袭击了吉达一家天然气公司 - Reuters",
+    "body": "Saudi-led coalition says Houthi drone struck gas company in Jeddah ( www.reuters.com ) 12-20 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T16:14:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 15173258973183924243
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "袭击了吉达一家天然气公司"
+      ],
+      "what": "52. 沙特领导的联军称，胡塞武装无人机袭击了吉达一家天然气公司 - Reuters",
+      "when": "2026-12-20T16:14:52+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 沙特领导的联军称，胡塞武装无人机袭击了吉达一家天然气公司 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "袭击了吉达一家天然气公司",
+      "keywords": [
+        "struck",
+        "reuters",
+        "coalition",
+        "says",
+        "com",
+        "gas",
+        "company",
+        "led",
+        "Houthi",
+        "www",
+        "了吉达一家天然气公司",
+        "Saudi",
+        "drone",
+        "Reuters",
+        "Jeddah"
+      ],
+      "start_hint": "2026-12-20T16:14:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 沙特领导的联军称，胡塞武装无人机袭击了吉达一家天然气公司 - Reuters",
+        "happened_at": "2026-12-20T16:14:52+08:00",
+        "reported_at": "2026-12-20T16:14:52+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__f213a3e5cc010100df6e0e463b8279eaade12473/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "293a34b7e68c"
+  }
+}

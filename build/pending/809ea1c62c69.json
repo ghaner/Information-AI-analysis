@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "809ea1c62c69",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__604066a005c173cf8ebd94cddbbd35b514f43ce0",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__604066a005c173cf8ebd94cddbbd35b514f43ce0/",
+    "original_link": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+    "title": "32. 俄罗斯在乌克兰造成4人死亡，基辅以200架无人机和导弹袭击克里米亚刻赤大桥 - AP News",
+    "body": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles ( apnews.com ) 12-20 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T23:19:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 5721242970194211210
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 俄罗斯在乌克兰造成4人死亡，基辅以200架无人机和导弹袭击克里米亚刻赤大桥 - AP News",
+      "when": "2026-12-20T23:19:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 俄罗斯在乌克兰造成4人死亡，基辅以200架无人机和导弹袭击克里米亚刻赤大桥 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 俄罗斯在乌克兰造",
+      "keywords": [
+        "apnews",
+        "乌克兰",
+        "Kyiv",
+        "Russia",
+        "kills",
+        "with",
+        "com",
+        "俄罗斯",
+        "Kerch",
+        "drones",
+        "attacks",
+        "Bridge",
+        "Crimea",
+        "and",
+        "missiles",
+        "Ukraine",
+        "News"
+      ],
+      "start_hint": "2026-12-20T23:19:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 俄罗斯在乌克兰造成4人死亡，基辅以200架无人机和导弹袭击克里米亚刻赤大桥 - AP News",
+        "happened_at": "2026-12-20T23:19:00+08:00",
+        "reported_at": "2026-12-20T23:19:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__604066a005c173cf8ebd94cddbbd35b514f43ce0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "809ea1c62c69"
+  }
+}

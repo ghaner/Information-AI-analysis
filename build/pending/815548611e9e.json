@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "815548611e9e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%87%E6%96%AF%E6%BC%94%E8%AE%B2%E9%81%AD%E5%96%9D%E5%80%92%E5%BD%A9%E5%BD%93%E4%BC%97%E7%88%86%E7%B2%97%E5%8F%A3",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%87%E6%96%AF%E6%BC%94%E8%AE%B2%E9%81%AD%E5%96%9D%E5%80%92%E5%BD%A9%E5%BD%93%E4%BC%97%E7%88%86%E7%B2%97%E5%8F%A3",
+    "original_link": "",
+    "title": "万斯演讲遭喝倒彩当众爆粗口",
+    "body": "近日，美国副总统万斯出席活动演讲时多次遭嘘声和抗议打断，当众爆粗口反击并邀请抗议者上台。当时抗议者高喊“反对万斯”和“不要再打仗”，万斯称其为“几个小喽啰”，支持者则高喊“美国”。随后，这群抗议者被工作人员带离会场。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c61b9d42f1fe9ffde16afa23b0907b3f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "1544553",
+    "simhash": 1299288515920963108
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "万斯演讲遭喝倒彩当众爆粗口",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "万斯演讲遭喝倒彩当众爆粗口",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%87%E6%96%AF%E6%BC%94%E8%AE%B2%E9%81%AD%E5%96%9D%E5%80%92%E5%BD%A9%E5%BD%93%E4%BC%97%E7%88%86%E7%B2%97%E5%8F%A3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "万斯演讲遭喝倒彩当众爆粗",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "万斯演讲遭喝倒彩当众爆粗口",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%87%E6%96%AF%E6%BC%94%E8%AE%B2%E9%81%AD%E5%96%9D%E5%80%92%E5%BD%A9%E5%BD%93%E4%BC%97%E7%88%86%E7%B2%97%E5%8F%A3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "815548611e9e"
+  }
+}

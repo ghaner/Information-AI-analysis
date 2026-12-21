@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "8634e544cd09",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AC%A7%E7%BE%8E%E6%97%A5%E9%9F%A9%E5%AF%8C%E8%B1%AA%E7%9A%84%E5%84%BF%E5%A5%B3%E9%83%BD%E8%B7%91%E5%8E%BB%E5%8D%B7AI%E8%B5%9B%E9%81%93",
+    "link": "https://www.baidu.com/s?wd=%E6%AC%A7%E7%BE%8E%E6%97%A5%E9%9F%A9%E5%AF%8C%E8%B1%AA%E7%9A%84%E5%84%BF%E5%A5%B3%E9%83%BD%E8%B7%91%E5%8E%BB%E5%8D%B7AI%E8%B5%9B%E9%81%93",
+    "original_link": "",
+    "title": "欧美日韩富豪的儿女都跑去卷AI赛道",
+    "body": "近两年，欧美日韩顶级富豪子女不再局限于金融历练或接班家族企业，集体涌入AI赛道。此前豪门子女多进投行或接班，如今三星长女入职谷歌，黄仁勋儿女进英伟达，盖茨女儿创立AI购物平台。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/36e31e42e87dabcdcac19ae3b0487627",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "272478",
+    "simhash": 14691091364568178735
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "欧美日韩富豪的儿女都跑去卷AI赛道",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "欧美日韩富豪的儿女都跑去卷AI赛道",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AC%A7%E7%BE%8E%E6%97%A5%E9%9F%A9%E5%AF%8C%E8%B1%AA%E7%9A%84%E5%84%BF%E5%A5%B3%E9%83%BD%E8%B7%91%E5%8E%BB%E5%8D%B7AI%E8%B5%9B%E9%81%93"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "欧美日韩富豪的儿女都跑去",
+      "keywords": [
+        "谷歌",
+        "英伟达"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "欧美日韩富豪的儿女都跑去卷AI赛道",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AC%A7%E7%BE%8E%E6%97%A5%E9%9F%A9%E5%AF%8C%E8%B1%AA%E7%9A%84%E5%84%BF%E5%A5%B3%E9%83%BD%E8%B7%91%E5%8E%BB%E5%8D%B7AI%E8%B5%9B%E9%81%93"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8634e544cd09"
+  }
+}

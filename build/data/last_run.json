@@ -1,66 +1,48 @@
 {
-  "started_at": "2026-12-20T13:26:35+08:00",
+  "started_at": "2026-12-21T13:59:12+08:00",
   "mode": "ci",
   "sources": [
     {
       "id": "buzzing_livescience",
       "status": "OK",
       "raw": 300,
-      "fresh": 6
+      "fresh": 8
     },
     {
       "id": "buzzing_nature",
       "status": "OK",
       "raw": 300,
-      "fresh": 13
-    },
-    {
-      "id": "buzzing_finance",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 77
-    },
-    {
-      "id": "buzzing_news",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 68
+      "fresh": 1
     },
     {
       "id": "buzzing_sciencealert",
       "status": "OK",
       "raw": 300,
-      "fresh": 10
+      "fresh": 11
     },
     {
-      "id": "cls_1151",
+      "id": "buzzing_finance",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 85
+    },
+    {
+      "id": "buzzing_news",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 70
+    },
+    {
+      "id": "cls_1161",
       "status": "OK",
       "raw": 20,
-      "fresh": 2
-    },
-    {
-      "id": "baidu_realtime",
-      "status": "OK",
-      "raw": 51,
-      "fresh": 51
+      "fresh": 6
     },
     {
       "id": "baidu_finance",
       "status": "OK",
-      "raw": 29,
-      "fresh": 29
-    },
-    {
-      "id": "xuangutong_jingxuan",
-      "status": "OK(API)",
-      "raw": 4,
-      "fresh": 2
-    },
-    {
-      "id": "cls_1141",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 1
+      "raw": 30,
+      "fresh": 30
     },
     {
       "id": "baidu_internation",
@@ -69,19 +51,31 @@
       "fresh": 30
     },
     {
-      "id": "xuangutong_jihui",
-      "status": "OK(API)",
-      "raw": 1,
-      "fresh": 1
+      "id": "baidu_realtime",
+      "status": "OK",
+      "raw": 51,
+      "fresh": 51
     },
     {
-      "id": "cls_1161",
+      "id": "cls_1141",
       "status": "OK",
       "raw": 20,
-      "fresh": 3
+      "fresh": 2
     },
     {
-      "id": "cls_1160",
+      "id": "cls_1151",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 2
+    },
+    {
+      "id": "xuangutong_jihui",
+      "status": "OK(API)",
+      "raw": 9,
+      "fresh": 9
+    },
+    {
+      "id": "cls_1135",
       "status": "OK",
       "raw": 20,
       "fresh": 1
@@ -93,23 +87,29 @@
       "fresh": 1
     },
     {
-      "id": "cls_1135",
+      "id": "cls_1160",
       "status": "OK",
       "raw": 20,
-      "fresh": 1
+      "fresh": 2
+    },
+    {
+      "id": "xuangutong_jingxuan",
+      "status": "OK(API)",
+      "raw": 4,
+      "fresh": 4
     }
   ],
-  "fetched": 296,
-  "after_dedupe": 237,
-  "deduped": 59,
+  "fetched": 313,
+  "after_dedupe": 266,
+  "deduped": 47,
   "analysis_engines": {
-    "rule": 237
+    "rule": 266
   },
-  "events": 2243,
-  "touched": 209,
+  "events": 2340,
+  "touched": 225,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-20T13:30:19+08:00"
+  "finished_at": "2026-12-21T14:02:27+08:00"
 }

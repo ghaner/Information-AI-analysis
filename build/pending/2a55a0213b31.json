@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "2a55a0213b31",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B9%8C%E7%A7%B0%E8%A2%AD%E5%87%BB%E4%BF%84%E7%BD%97%E6%96%AF%E5%8D%97%E9%83%A8%E4%B8%80%E5%A4%84%E7%82%BC%E6%B2%B9%E5%8E%82",
+    "link": "https://www.baidu.com/s?wd=%E4%B9%8C%E7%A7%B0%E8%A2%AD%E5%87%BB%E4%BF%84%E7%BD%97%E6%96%AF%E5%8D%97%E9%83%A8%E4%B8%80%E5%A4%84%E7%82%BC%E6%B2%B9%E5%8E%82",
+    "original_link": "",
+    "title": "乌称袭击俄罗斯南部一处炼油厂",
+    "body": "18日晚至19日凌晨，乌军袭击俄克拉斯诺达尔边疆区的伊利斯基炼油厂及无人机港并引发火灾。该厂年加工石油约660万吨，为俄军供燃料。",
+    "image": "http://t15.baidu.com/it/u=4006022234,4255193778&fm=225&app=113&f=JPEG?w=1080&h=1920&s=05707B861D2386CC48E5F50B030070C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "3275239",
+    "simhash": 11197334382724789295
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "乌称袭击俄罗斯南部一处炼油厂",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "乌称袭击俄罗斯南部一处炼油厂",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B9%8C%E7%A7%B0%E8%A2%AD%E5%87%BB%E4%BF%84%E7%BD%97%E6%96%AF%E5%8D%97%E9%83%A8%E4%B8%80%E5%A4%84%E7%82%BC%E6%B2%B9%E5%8E%82"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "乌称袭击俄罗斯南部一处炼",
+      "keywords": [
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "乌称袭击俄罗斯南部一处炼油厂",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B9%8C%E7%A7%B0%E8%A2%AD%E5%87%BB%E4%BF%84%E7%BD%97%E6%96%AF%E5%8D%97%E9%83%A8%E4%B8%80%E5%A4%84%E7%82%BC%E6%B2%B9%E5%8E%82"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2a55a0213b31"
+  }
+}

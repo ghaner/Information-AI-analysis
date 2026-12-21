@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e0971800f8e6",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E6%80%80%E5%AD%95+%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%84%91%E7%98%AB%E5%8F%AF%E4%BB%A5%E8%A6%81%E5%AD%A9%E5%AD%90",
+    "link": "https://www.baidu.com/s?wd=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E6%80%80%E5%AD%95+%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%84%91%E7%98%AB%E5%8F%AF%E4%BB%A5%E8%A6%81%E5%AD%A9%E5%AD%90",
+    "original_link": "",
+    "title": "脑瘫女孩怀孕 医生：脑瘫可以要孩子",
+    "body": "哈尔滨27岁杨蕾7个月大确诊脑瘫，康复十年从轮椅到独立行走，男方追半年并为她定居当地，今年5月领证，目前已怀孕4个月。医生表示：脑瘫患者可以要孩子。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/99f933f5df5b2f5f8c2c79201c35eeb4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "5798140",
+    "simhash": 18377755128166478720
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "脑瘫女孩怀孕 医生：脑瘫可以要孩子",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "医生表示：脑瘫患者可以要孩子"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "脑瘫女孩怀孕 医生：脑瘫可以要孩子",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E6%80%80%E5%AD%95+%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%84%91%E7%98%AB%E5%8F%AF%E4%BB%A5%E8%A6%81%E5%AD%A9%E5%AD%90"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "脑瘫女孩怀孕 医生：脑瘫",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "脑瘫女孩怀孕 医生：脑瘫可以要孩子",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E6%80%80%E5%AD%95+%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%84%91%E7%98%AB%E5%8F%AF%E4%BB%A5%E8%A6%81%E5%AD%A9%E5%AD%90"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e0971800f8e6"
+  }
+}

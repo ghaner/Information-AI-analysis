@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "65918955b613",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__005f85c78e4d0a86ef0faa616ed71d64e3ebdcc1",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__005f85c78e4d0a86ef0faa616ed71d64e3ebdcc1/",
+    "original_link": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+    "title": "29. 4名巴基斯坦人在伊朗锡斯坦-俾路支斯坦省袭击中身亡，2人受伤：外交部 - Dawn",
+    "body": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO ( www.dawn.com ) 00:13 #Dawn",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T00:13:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 8344174704236963280
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "29. 4名巴基斯坦人在伊朗锡斯坦-俾路支斯坦省袭击中身亡，2人受伤：外交部 - Dawn",
+      "when": "2026-12-21T00:13:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "29. 4名巴基斯坦人在伊朗锡斯坦-俾路支斯坦省袭击中身亡，2人受伤：外交部 - Dawn 4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO ( www.dawn.com ) 00:13 #Dawn"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "29. 4名巴基斯坦人在伊朗锡斯坦-俾路支斯坦省袭击中身亡，2人受伤：外交部 - Dawn",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "29. 4名巴基斯坦人在",
+      "keywords": [
+        "Pakistanis",
+        "Sistan",
+        "Dawn",
+        "伊朗",
+        "Baluchestan",
+        "com",
+        "killed",
+        "www",
+        "Iran",
+        "dawn",
+        "injured",
+        "attack"
+      ],
+      "start_hint": "2026-12-21T00:13:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "29. 4名巴基斯坦人在伊朗锡斯坦-俾路支斯坦省袭击中身亡，2人受伤：外交部 - Dawn",
+        "happened_at": "2026-12-21T00:13:31+08:00",
+        "reported_at": "2026-12-21T00:13:31+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__005f85c78e4d0a86ef0faa616ed71d64e3ebdcc1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "65918955b613"
+  }
+}

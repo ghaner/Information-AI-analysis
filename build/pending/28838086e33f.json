@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "28838086e33f",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%BB%E6%97%A5%E7%BE%8E%E5%86%9B%E5%A3%AB%E5%85%B5%E6%8A%A2%E8%B5%B0%E7%94%B5%E8%84%91%E8%84%9A%E8%B8%A2%E5%BA%97%E5%91%98",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%BB%E6%97%A5%E7%BE%8E%E5%86%9B%E5%A3%AB%E5%85%B5%E6%8A%A2%E8%B5%B0%E7%94%B5%E8%84%91%E8%84%9A%E8%B8%A2%E5%BA%97%E5%91%98",
+    "original_link": "",
+    "title": "驻日美军士兵抢走电脑脚踢店员",
+    "body": "12月19日，一名22岁驻日美军士兵在广岛市一风俗店盗窃电脑，逃跑时脚踢店员致其受伤。该士兵驾车逃逸约两小时后被捕，案件被定性为抢劫致伤。",
+    "image": "http://t14.baidu.com/it/u=265689312,1105236681&fm=225&app=113&f=JPEG?w=720&h=405&s=3BA02F8B1C5534CE268DD2D803003015",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "4529734",
+    "simhash": 5729951013600393257
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "驻日美军士兵抢走电脑脚踢店员",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "驻日美军士兵抢走电脑脚踢店员 12月19日，一名22岁驻日美军士兵在广岛市一风俗店盗窃电脑，逃跑时脚踢店员致其受伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "驻日美军士兵抢走电脑脚踢店员",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%BB%E6%97%A5%E7%BE%8E%E5%86%9B%E5%A3%AB%E5%85%B5%E6%8A%A2%E8%B5%B0%E7%94%B5%E8%84%91%E8%84%9A%E8%B8%A2%E5%BA%97%E5%91%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "驻日美军士兵抢走电脑脚踢",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "驻日美军士兵抢走电脑脚踢店员",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%BB%E6%97%A5%E7%BE%8E%E5%86%9B%E5%A3%AB%E5%85%B5%E6%8A%A2%E8%B5%B0%E7%94%B5%E8%84%91%E8%84%9A%E8%B8%A2%E5%BA%97%E5%91%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "28838086e33f"
+  }
+}

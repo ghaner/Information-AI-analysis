@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1f7019cacef1",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94",
+    "original_link": "",
+    "title": "上海清退几万辆网约车？官方回应",
+    "body": "近日，针对网传上海清退几万辆网约车，上海交通委回应称，此前自去年11月成立专班起，每月均在清退不合规人车。目前上海合规车共10余万辆，日单量维持200万单以上，运力充足。受此影响，合规司机单量与收入明显上升，有司机称日流水翻倍。高峰期运力或波动，已要求平台优化调度。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4f63bb1736ac09a8df2fbb7bff322c7b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "3798143",
+    "simhash": 9446441548572772923
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "上海清退几万辆网约车？官方回应",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "受此影响，合规司机单量与收入明显上升，有司机称日流水翻倍"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "上海清退几万辆网约车？官方回应",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上海清退几万辆网约车？官",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "上海清退几万辆网约车？官方回应",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1f7019cacef1"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "e4795a406ab9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__688a84bc54c8ce06ce9b9452e4348a8681b3a17d",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__688a84bc54c8ce06ce9b9452e4348a8681b3a17d/",
+    "original_link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+    "title": "48. 真主党支持者在贝鲁特抗议黎巴嫩政府 - The New York Times",
+    "body": "Hezbollah Supporters Protest Lebanese Government in Beirut ( www.nytimes.com ) 12-20 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T19:34:16+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 15529807033236911914
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "者在贝鲁特抗议黎巴嫩政府"
+      ],
+      "what": "48. 真主党支持者在贝鲁特抗议黎巴嫩政府 - The New York Times",
+      "when": "2026-12-20T19:34:16+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "48. 真主党支持者在贝鲁特抗议黎巴嫩政府 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "者在贝鲁特抗议黎巴嫩政府",
+      "keywords": [
+        "York",
+        "The",
+        "Lebanese",
+        "Government",
+        "Beirut",
+        "com",
+        "Times",
+        "New",
+        "Hezbollah",
+        "Protest",
+        "www",
+        "Supporters",
+        "贝鲁特抗议黎巴嫩政府",
+        "nytimes"
+      ],
+      "start_hint": "2026-12-20T19:34:16+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "48. 真主党支持者在贝鲁特抗议黎巴嫩政府 - The New York Times",
+        "happened_at": "2026-12-20T19:34:16+08:00",
+        "reported_at": "2026-12-20T19:34:16+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__688a84bc54c8ce06ce9b9452e4348a8681b3a17d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e4795a406ab9"
+  }
+}

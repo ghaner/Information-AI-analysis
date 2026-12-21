@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "6df091923b27",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%B8%B8%E5%AE%A2%E4%BB%8E%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%B8%B8%E2%80%9D%E5%88%B0%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%B4%AD%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%B8%B8%E5%AE%A2%E4%BB%8E%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%B8%B8%E2%80%9D%E5%88%B0%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%B4%AD%E2%80%9D",
+    "original_link": "",
+    "title": "韩国游客从“中国游”到“中国购”",
+    "body": "2025年1至8月，赴华韩国游客达198.75万人次。受免签政策推动，韩国游客赴华消费从“中国游”向“中国购”转变，国货品牌与特色零食成购物新热点。",
+    "image": "http://t7.baidu.com/it/u=675052101,4294660184&fm=3035&app=3035&f=JPEG?w=1024&h=683&s=FB01498118123ECC7E3055A003007012",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "3430398",
+    "simhash": 7522058346957903048
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "韩国游客从“中国游”到“中国购”",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "中国",
+        "韩国"
+      ],
+      "why": [
+        "受免签政策推动，韩国游客赴华消费从“中国游”向“中国购”转变，国货品牌与特色零食成购物新热点"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩国游客从“中国游”到“中国购”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "旅游出行"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%B8%B8%E5%AE%A2%E4%BB%8E%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%B8%B8%E2%80%9D%E5%88%B0%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%B4%AD%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩国游客从“中国游”到“",
+      "keywords": [
+        "韩国",
+        "中国"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩国游客从“中国游”到“中国购”",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%B8%B8%E5%AE%A2%E4%BB%8E%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%B8%B8%E2%80%9D%E5%88%B0%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%B4%AD%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6df091923b27"
+  }
+}

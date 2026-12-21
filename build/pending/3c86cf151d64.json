@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "3c86cf151d64",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__2f24adc3f6af43f2b561438562d41cdb1def7c04",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__2f24adc3f6af43f2b561438562d41cdb1def7c04/",
+    "original_link": "https://timesofindia.indiatimes.com/world/rest-of-world/malaysia-headed-for-snap-polls-key-ally-loses-confidence-in-pm-anwar-withdraws-support-days-after-his-claim-of-plot-to-topple-govt/articleshow/136908783.cms",
+    "title": "2. 马来西亚将提前举行大选？关键盟友对安瓦尔总理“失去信心”，在他……后数日撤回支持 - The Times of India",
+    "body": "Malaysia headed for snap polls? Key ally 'loses confidence' in PM Anwar, withdraws support days after his ( timesofindia.indiatimes.com ) 10:49 #The Times of India",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T10:49:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 7200132684628344710
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. 马来西亚将提前举行大选？关键盟友对安瓦尔总理“失去信心”，在他……后数日撤回支持 - The Times of India",
+      "when": "2026-12-21T10:49:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "2. 马来西亚将提前举行大选"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. 马来西亚将提前举行大选？关键盟友对安瓦尔总理“失去信心”，在他……后数日撤回支持 - The Times of India",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://timesofindia.indiatimes.com/world/rest-of-world/malaysia-headed-for-snap-polls-key-ally-loses-confidence-in-pm-anwar-withdraws-support-days-after-his-claim-of-plot-to-topple-govt/articleshow/136908783.cms"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. 马来西亚将提前举行",
+      "keywords": [
+        "for",
+        "The",
+        "loses",
+        "com",
+        "support",
+        "after",
+        "Malaysia",
+        "confidence",
+        "Key",
+        "ally",
+        "India",
+        "Anwar",
+        "polls",
+        "timesofindia",
+        "indiatimes",
+        "his",
+        "days",
+        "Times",
+        "withdraws",
+        "snap",
+        "headed"
+      ],
+      "start_hint": "2026-12-21T10:49:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 马来西亚将提前举行大选？关键盟友对安瓦尔总理“失去信心”，在他……后数日撤回支持 - The Times of India",
+        "happened_at": "2026-12-21T10:49:00+08:00",
+        "reported_at": "2026-12-21T10:49:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__2f24adc3f6af43f2b561438562d41cdb1def7c04/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3c86cf151d64"
+  }
+}

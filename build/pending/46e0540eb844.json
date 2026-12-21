@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "46e0540eb844",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__2792a87f3956f04e0ddc00fdcebe206ac3e5a92a",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__2792a87f3956f04e0ddc00fdcebe206ac3e5a92a/",
+    "original_link": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+    "title": "72. 报告：美国情报部门认为俄罗斯参与了塞尔维亚工厂爆炸事件 - The Hill",
+    "body": "US intelligence sees Russian involvement in Serbian factory explosion: Report ( thehill.com ) 12-20 #The Hill",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T10:56:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 17880420361123898148
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "72. 报告：美国情报部门认为俄罗斯参与了塞尔维亚工厂爆炸事件 - The Hill",
+      "when": "2026-12-20T10:56:00+08:00",
+      "where": [
+        "美国",
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "72. 报告：美国情报部门认为俄罗斯参与了塞尔维亚工厂爆炸事件 - The Hill",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "72. 报告：美国情报部",
+      "keywords": [
+        "Serbian",
+        "The",
+        "involvement",
+        "factory",
+        "俄罗斯",
+        "com",
+        "thehill",
+        "Russian",
+        "Report",
+        "explosion",
+        "intelligence",
+        "Hill",
+        "sees",
+        "美国"
+      ],
+      "start_hint": "2026-12-20T10:56:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "72. 报告：美国情报部门认为俄罗斯参与了塞尔维亚工厂爆炸事件 - The Hill",
+        "happened_at": "2026-12-20T10:56:00+08:00",
+        "reported_at": "2026-12-20T10:56:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__2792a87f3956f04e0ddc00fdcebe206ac3e5a92a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "46e0540eb844"
+  }
+}

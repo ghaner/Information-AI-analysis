@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "a2bd8dfbad08",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A9%AC%E6%96%AF%E5%85%8B%E7%82%AE%E8%BD%B0%EF%BC%81Anthropic%E7%8A%AF%E4%BC%97%E6%80%92",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A9%AC%E6%96%AF%E5%85%8B%E7%82%AE%E8%BD%B0%EF%BC%81Anthropic%E7%8A%AF%E4%BC%97%E6%80%92",
+    "original_link": "",
+    "title": "英伟达马斯克炮轰！Anthropic犯众怒",
+    "body": "近日，Anthropic宣布下一代Opus模型禁止外部用户开展大模型预训练研究，自家内部模型却不受约束，引发广泛批评。英伟达、马斯克、杨立昆等业内人士和开发者纷纷反对，社区出现弃用、开源反制行动，不少科研也被误拦截，外界质疑其借安全设置壁垒。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e9337aaf5d882233a78cbaec3e4e4d38",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "4528162",
+    "simhash": 9227892578853180466
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "英伟达马斯克炮轰！Anthropic犯众怒",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "Anthropic犯众怒 近日，Anthropic宣布下一代Opus模型禁止外部用户开展大模型预训练研究，自家内部模型却不受约束，引发广泛批评"
+      ],
+      "how": [
+        "Anthropic犯众怒 近日，Anthropic宣布下一代Opus模型禁止外部用户开展大模型预训练研究，自家内部模型却不受约束，引发广泛批评"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英伟达马斯克炮轰！Anthropic犯众怒",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A9%AC%E6%96%AF%E5%85%8B%E7%82%AE%E8%BD%B0%EF%BC%81Anthropic%E7%8A%AF%E4%BC%97%E6%80%92"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英伟达马斯克炮轰！Ant",
+      "keywords": [
+        "马斯克",
+        "Anthropic",
+        "Opus",
+        "英伟达"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英伟达马斯克炮轰！Anthropic犯众怒",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A9%AC%E6%96%AF%E5%85%8B%E7%82%AE%E8%BD%B0%EF%BC%81Anthropic%E7%8A%AF%E4%BC%97%E6%80%92"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a2bd8dfbad08"
+  }
+}

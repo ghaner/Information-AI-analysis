@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "f8cb651f966d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%90%B4%E9%95%87%E5%AE%87%E5%84%BF%E5%AD%90%E7%9C%8B%E5%AE%8C%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E6%B0%94%E5%BE%97%E7%9D%A1%E4%B8%8D%E7%9D%80",
+    "link": "https://www.baidu.com/s?wd=%E5%90%B4%E9%95%87%E5%AE%87%E5%84%BF%E5%AD%90%E7%9C%8B%E5%AE%8C%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E6%B0%94%E5%BE%97%E7%9D%A1%E4%B8%8D%E7%9D%80",
+    "original_link": "",
+    "title": "吴镇宇儿子看完《复联5》气得睡不着",
+    "body": "近日，吴镇宇儿子费曼发长文吐槽《复联5》，直指其剧情断裂、角色过载且牺牲廉价。此前，不少网友吐槽该片不像一部电影，更像《复联6》的预告片。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/558ee09dbc0bb904eaa9280609653055",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "6759425",
+    "simhash": 11567285205071413020
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "吴镇宇儿子看完《复联5》气得睡不着",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "吴镇宇儿子看完《复联5》气得睡不着",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%90%B4%E9%95%87%E5%AE%87%E5%84%BF%E5%AD%90%E7%9C%8B%E5%AE%8C%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E6%B0%94%E5%BE%97%E7%9D%A1%E4%B8%8D%E7%9D%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "吴镇宇儿子看完《复联5》",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "吴镇宇儿子看完《复联5》气得睡不着",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%90%B4%E9%95%87%E5%AE%87%E5%84%BF%E5%AD%90%E7%9C%8B%E5%AE%8C%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E6%B0%94%E5%BE%97%E7%9D%A1%E4%B8%8D%E7%9D%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f8cb651f966d"
+  }
+}

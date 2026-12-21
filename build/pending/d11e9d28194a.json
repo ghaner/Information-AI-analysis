@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d11e9d28194a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E5%B0%8F%E5%9B%9B%E8%BD%AE%E2%80%9D+%E6%8E%8F%E7%A9%BA%E8%80%81%E5%A4%96%E9%92%B1%E5%8C%85",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E5%B0%8F%E5%9B%9B%E8%BD%AE%E2%80%9D+%E6%8E%8F%E7%A9%BA%E8%80%81%E5%A4%96%E9%92%B1%E5%8C%85",
+    "original_link": "",
+    "title": "中国“小四轮” 掏空老外钱包",
+    "body": "今年三季度，中国全地形车企业春风动力在海外逆势热销，卖出7.15万辆，均价同比提升20%，毛利率达32.1%远超海外巨头。其成功源于产品高性价比及贴合农场主需求；同时允许经销商灵活下单去库存，缓解了欧美品牌库存积压痛点，吸引大量当地经销商转投代理。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/28593503ae830f5d348cbc8e0474430f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "3904590",
+    "simhash": 3054829670845338069
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国“小四轮” 掏空老外钱包",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国“小四轮” 掏空老外钱包",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E5%B0%8F%E5%9B%9B%E8%BD%AE%E2%80%9D+%E6%8E%8F%E7%A9%BA%E8%80%81%E5%A4%96%E9%92%B1%E5%8C%85"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国“小四轮” 掏空老外",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国“小四轮” 掏空老外钱包",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E5%B0%8F%E5%9B%9B%E8%BD%AE%E2%80%9D+%E6%8E%8F%E7%A9%BA%E8%80%81%E5%A4%96%E9%92%B1%E5%8C%85"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d11e9d28194a"
+  }
+}

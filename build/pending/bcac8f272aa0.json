@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "bcac8f272aa0",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%88%E4%B9%B1%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%88%E4%B9%B1%E4%BA%86",
+    "original_link": "",
+    "title": "以色列又乱了",
+    "body": "当地时间12月19日，以色列特拉维夫爆发大规模反政府骚乱。示威者抗议艾森科特新政府，与警方冲突致数十人受伤。前总理内塔尼亚胡号召推翻政府，全国局势动荡。",
+    "image": "http://t15.baidu.com/it/u=103557625,3040616466&fm=225&app=113&f=JPEG?w=480&h=853&s=8A705C81C030D9DE0A3491B10300A080",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "2651022",
+    "simhash": 330245130331465553
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "特拉维夫爆发大规模反政府",
+        "示威者抗议艾森科特新政府",
+        "理内塔尼亚胡号召推翻政府"
+      ],
+      "what": "以色列又乱了",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "示威者抗议艾森科特新政府，与警方冲突致数十人受伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以色列又乱了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%88%E4%B9%B1%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特拉维夫爆发大规模反政府",
+      "keywords": [
+        "塔尼亚胡号召推翻政府",
+        "以色列",
+        "者抗议艾森科特新政府",
+        "维夫爆发大规模反政府"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以色列又乱了",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%88%E4%B9%B1%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bcac8f272aa0"
+  }
+}

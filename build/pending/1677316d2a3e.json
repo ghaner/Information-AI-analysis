@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1677316d2a3e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8A%B1%E5%9D%9B%E7%99%BD%E9%AA%A8%E6%A1%88%E6%AD%BB%E8%80%85%E5%84%BF%E5%AD%9030%E5%B9%B4%E6%B2%A1%E8%BF%87%E7%94%9F%E6%97%A5",
+    "link": "https://www.baidu.com/s?wd=%E8%8A%B1%E5%9D%9B%E7%99%BD%E9%AA%A8%E6%A1%88%E6%AD%BB%E8%80%85%E5%84%BF%E5%AD%9030%E5%B9%B4%E6%B2%A1%E8%BF%87%E7%94%9F%E6%97%A5",
+    "original_link": "",
+    "title": "花坛白骨案死者儿子30年没过生日",
+    "body": "四川泸州花坛白骨案二审将于12月22日开庭。1997年吴某萍失踪，2025年白骨被发现，一审陈某芬被判死刑后上诉。死者儿子黄平自母亲失踪后近30年没过生日，他称案件结束会带母亲遗照四处看看。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9b65a6d80b300d12be890552d0e7e607",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "3697500",
+    "simhash": 390898685372530892
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "花坛白骨案死者儿子30年没过生日",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "花坛白骨案死者儿子30年没过生日 四川泸州花坛白骨案二审将于12月22日开庭"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "花坛白骨案死者儿子30年没过生日",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8A%B1%E5%9D%9B%E7%99%BD%E9%AA%A8%E6%A1%88%E6%AD%BB%E8%80%85%E5%84%BF%E5%AD%9030%E5%B9%B4%E6%B2%A1%E8%BF%87%E7%94%9F%E6%97%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "花坛白骨案死者儿子30年",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "花坛白骨案死者儿子30年没过生日",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8A%B1%E5%9D%9B%E7%99%BD%E9%AA%A8%E6%A1%88%E6%AD%BB%E8%80%85%E5%84%BF%E5%AD%9030%E5%B9%B4%E6%B2%A1%E8%BF%87%E7%94%9F%E6%97%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1677316d2a3e"
+  }
+}

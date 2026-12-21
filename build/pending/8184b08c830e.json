@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "8184b08c830e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__77f7a126462ee3a2a07fb02ae1bfb31b36c6f7f7",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__77f7a126462ee3a2a07fb02ae1bfb31b36c6f7f7/",
+    "original_link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "title": "14. 教宗欢迎古巴释放囚犯和乌克兰停火的圣诞倡议 - NPR",
+    "body": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine ( www.npr.org ) 12-20 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T22:12:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 13894767658148043541
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 教宗欢迎古巴释放囚犯和乌克兰停火的圣诞倡议 - NPR",
+      "when": "2026-12-20T22:12:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 教宗欢迎古巴释放囚犯和乌克兰停火的圣诞倡议 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 教宗欢迎古巴释放",
+      "keywords": [
+        "乌克兰",
+        "prisoner",
+        "npr",
+        "org",
+        "initiatives",
+        "release",
+        "and",
+        "welcomes",
+        "www",
+        "Ukraine",
+        "NPR",
+        "Christmas",
+        "Cuba",
+        "ceasefire",
+        "Pope"
+      ],
+      "start_hint": "2026-12-20T22:12:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 教宗欢迎古巴释放囚犯和乌克兰停火的圣诞倡议 - NPR",
+        "happened_at": "2026-12-20T22:12:40+08:00",
+        "reported_at": "2026-12-20T22:12:40+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__77f7a126462ee3a2a07fb02ae1bfb31b36c6f7f7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8184b08c830e"
+  }
+}

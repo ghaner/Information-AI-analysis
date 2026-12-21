@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "3e102533a318",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__5b01eb1c59a5dbda4a7fd965c454c9acb3216200",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__5b01eb1c59a5dbda4a7fd965c454c9acb3216200/",
+    "original_link": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+    "title": "8. 中东袭击加剧供应担忧，油价上涨 - Reuters",
+    "body": "Oil prices rise on supply worries stoked by Middle East attacks ( www.reuters.com ) 09:31 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T09:31:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 16521241590865387186
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 中东袭击加剧供应担忧，油价上涨 - Reuters",
+      "when": "2026-12-21T09:31:14+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 中东袭击加剧供应担忧，油价上涨 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 中东袭击加剧供应担",
+      "keywords": [
+        "reuters",
+        "com",
+        "prices",
+        "Oil",
+        "worries",
+        "attacks",
+        "stoked",
+        "East",
+        "www",
+        "rise",
+        "supply",
+        "Reuters",
+        "Middle",
+        "中东"
+      ],
+      "start_hint": "2026-12-21T09:31:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 中东袭击加剧供应担忧，油价上涨 - Reuters",
+        "happened_at": "2026-12-21T09:31:14+08:00",
+        "reported_at": "2026-12-21T09:31:14+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__5b01eb1c59a5dbda4a7fd965c454c9acb3216200/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3e102533a318"
+  }
+}

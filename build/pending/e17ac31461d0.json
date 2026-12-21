@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e17ac31461d0",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__8c32588ac5b5e4709aa4dbb94b79d831dbb160b5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__8c32588ac5b5e4709aa4dbb94b79d831dbb160b5/",
+    "original_link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+    "title": "3. 取消发射！SpaceX 因发射台燃料泄漏取消星舰第 16 次飞行发射（视频） - Space",
+    "body": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video) ( www.space.com ) 05:29 #Space",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T05:29:41+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 5155310336860357427
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3. 取消发射！SpaceX 因发射台燃料泄漏取消星舰第 16 次飞行发射（视频） - Space",
+      "when": "2026-12-21T05:29:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "SpaceX 因发射台燃料泄漏取消星舰第 16 次飞行发射（视频） - Space Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video) ( www.space.com ) 05:29 #Space"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 取消发射！SpaceX 因发射台燃料泄漏取消星舰第 16 次飞行发射（视频） - Space",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3. 取消发射！Spac",
+      "keywords": [
+        "space",
+        "Starship",
+        "Flight",
+        "leak",
+        "pad",
+        "Abort",
+        "com",
+        "scrubs",
+        "fuel",
+        "launch",
+        "due",
+        "www",
+        "video",
+        "SpaceX",
+        "Space"
+      ],
+      "start_hint": "2026-12-21T05:29:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 取消发射！SpaceX 因发射台燃料泄漏取消星舰第 16 次飞行发射（视频） - Space",
+        "happened_at": "2026-12-21T05:29:41+08:00",
+        "reported_at": "2026-12-21T05:29:41+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__8c32588ac5b5e4709aa4dbb94b79d831dbb160b5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e17ac31461d0"
+  }
+}

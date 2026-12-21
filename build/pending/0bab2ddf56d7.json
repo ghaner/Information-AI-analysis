@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0bab2ddf56d7",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%80%81%E8%99%8E%E8%B8%A9%E5%A1%8C%E5%86%B0%E9%9D%A2%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E5%9C%B0%E8%B7%91%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E8%80%81%E8%99%8E%E8%B8%A9%E5%A1%8C%E5%86%B0%E9%9D%A2%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E5%9C%B0%E8%B7%91%E4%BA%86",
+    "original_link": "",
+    "title": "老虎踩塌冰面乱七八糟地跑了",
+    "body": "12月19日，河南洛阳一动物园内十几只东北虎在冰面玩耍时踩塌冰层，一只老虎落水，岸边同伴围观并将其挤回水中。园方回应称落水老虎已自行上岸，无动物受伤。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/632a73f05f8d30cabd34794b3476be32",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "5700480",
+    "simhash": 8811026353782277582
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "老虎踩塌冰面乱七八糟地跑了",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "园方回应称落水老虎已自行上岸，无动物受伤"
+      ],
+      "how": [
+        "老虎踩塌冰面乱七八糟地跑了 12月19日，河南洛阳一动物园内十几只东北虎在冰面玩耍时踩塌冰层，一只老虎落水，岸边同伴围观并将其挤回水中"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "老虎踩塌冰面乱七八糟地跑了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%80%81%E8%99%8E%E8%B8%A9%E5%A1%8C%E5%86%B0%E9%9D%A2%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E5%9C%B0%E8%B7%91%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "老虎踩塌冰面乱七八糟地跑",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "老虎踩塌冰面乱七八糟地跑了",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%80%81%E8%99%8E%E8%B8%A9%E5%A1%8C%E5%86%B0%E9%9D%A2%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E5%9C%B0%E8%B7%91%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0bab2ddf56d7"
+  }
+}

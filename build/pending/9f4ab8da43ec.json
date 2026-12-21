@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "9f4ab8da43ec",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6",
+    "original_link": "",
+    "title": "英伟达回应Anthropic限制AI研究",
+    "body": "近日，Anthropic宣布扩大AI安全限制措施后，相关举措持续引发科技行业争议。当地时间12月20日，英伟达官方X账号“NVIDIA AI”公开发声，称“试图限制研究让我们感到困惑”，并转发了一段公司CEO黄仁勋此前接受采访的视频。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6b9c691738a1d4f2cdc56390d89d830c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "594405",
+    "simhash": 9230408992714229001
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "相关举措持续引发科技",
+        "并转发了一段公司"
+      ],
+      "what": "英伟达回应Anthropic限制AI研究",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "当地时间12月20日，英伟达官方X账号“NVIDIA AI”公开发声，称“试图限制研究让我们感到困惑”，并转发了一段公司CEO黄仁勋此前接受采访的视频"
+      ],
+      "how": [
+        "英伟达回应Anthropic限制AI研究 近日，Anthropic宣布扩大AI安全限制措施后，相关举措持续引发科技行业争议"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "NVIDIA AI",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6"
+      },
+      {
+        "text": "试图限制研究让我们感到困惑",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英伟达回应Anthropic限制AI研究",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "相关举措持续引发科技",
+      "keywords": [
+        "并转发了一段公司",
+        "Anthropic",
+        "NVIDIA",
+        "CEO",
+        "相关举措持续引发科技",
+        "英伟达"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英伟达回应Anthropic限制AI研究",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9f4ab8da43ec"
+  }
+}

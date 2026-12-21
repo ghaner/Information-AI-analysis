@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "3856344670d0",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=80%E5%B2%81%E7%BD%97%E5%AE%B6%E8%8B%B1%E8%87%AA%E6%9B%9D%E8%82%8C%E8%82%89%E6%B5%81%E5%A4%B1%E5%B7%B2%E7%AB%99%E4%B8%8D%E7%A8%B3",
+    "link": "https://www.baidu.com/s?wd=80%E5%B2%81%E7%BD%97%E5%AE%B6%E8%8B%B1%E8%87%AA%E6%9B%9D%E8%82%8C%E8%82%89%E6%B5%81%E5%A4%B1%E5%B7%B2%E7%AB%99%E4%B8%8D%E7%A8%B3",
+    "original_link": "",
+    "title": "80岁罗家英自曝肌肉流失已站不稳",
+    "body": "日前，80岁中国香港艺人罗家英受访透露身体状况大不如前，因肌肉流失双腿乏力致双脚站立摇晃。他表示已决定与癌共存不接受放化疗，若病情恶化不希望勉强接受侵入性抢救，只盼走得舒服潇洒。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/83b4baf439a1fc7667264abaa6e995f8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "6376013",
+    "simhash": 4611705604370268512
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "80岁罗家英自曝肌肉流失已站不稳",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "中国",
+        "香港"
+      ],
+      "why": [
+        "80岁罗家英自曝肌肉流失已站不稳 日前，80岁中国香港艺人罗家英受访透露身体状况大不如前，因肌肉流失双腿乏力致双脚站立摇晃",
+        "他表示已决定与癌共存不接受放化疗，若病情恶化不希望勉强接受侵入性抢救，只盼走得舒服潇洒"
+      ],
+      "how": [
+        "他表示已决定与癌共存不接受放化疗，若病情恶化不希望勉强接受侵入性抢救，只盼走得舒服潇洒"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "80岁罗家英自曝肌肉流失已站不稳",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=80%E5%B2%81%E7%BD%97%E5%AE%B6%E8%8B%B1%E8%87%AA%E6%9B%9D%E8%82%8C%E8%82%89%E6%B5%81%E5%A4%B1%E5%B7%B2%E7%AB%99%E4%B8%8D%E7%A8%B3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "80岁罗家英自曝肌肉流失",
+      "keywords": [
+        "中国",
+        "香港"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "80岁罗家英自曝肌肉流失已站不稳",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=80%E5%B2%81%E7%BD%97%E5%AE%B6%E8%8B%B1%E8%87%AA%E6%9B%9D%E8%82%8C%E8%82%89%E6%B5%81%E5%A4%B1%E5%B7%B2%E7%AB%99%E4%B8%8D%E7%A8%B3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3856344670d0"
+  }
+}

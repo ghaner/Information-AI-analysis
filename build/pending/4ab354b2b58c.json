@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "4ab354b2b58c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E6%97%A5%E6%9C%AC%E7%8E%A9%E6%96%87%E5%AD%97%E6%B8%B8%E6%88%8F%E8%87%AA%E6%AC%BA%E6%AC%BA%E4%BA%BA",
+    "link": "https://www.baidu.com/s?wd=%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E6%97%A5%E6%9C%AC%E7%8E%A9%E6%96%87%E5%AD%97%E6%B8%B8%E6%88%8F%E8%87%AA%E6%AC%BA%E6%AC%BA%E4%BA%BA",
+    "original_link": "",
+    "title": "评论员：日本玩文字游戏自欺欺人",
+    "body": "12月20日，评论员李亚强指出，日本1.4万吨级大型舰艇已超巡洋舰界限，日方称其为“驱逐舰”是玩文字游戏、自欺欺人，暴露其穷兵黩武野心。",
+    "image": "http://t14.baidu.com/it/u=1426498872,722310635&fm=225&app=113&f=JPEG?w=381&h=508&s=5602B00C5C1A36C81C0485CB0300B0B7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "929070",
+    "simhash": 11822231769352813200
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "评论员：日本玩文字游戏自欺欺人",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "评论员：日本玩文字游戏自欺欺人",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E6%97%A5%E6%9C%AC%E7%8E%A9%E6%96%87%E5%AD%97%E6%B8%B8%E6%88%8F%E8%87%AA%E6%AC%BA%E6%AC%BA%E4%BA%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "评论员：日本玩文字游戏自",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "评论员：日本玩文字游戏自欺欺人",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E6%97%A5%E6%9C%AC%E7%8E%A9%E6%96%87%E5%AD%97%E6%B8%B8%E6%88%8F%E8%87%AA%E6%AC%BA%E6%AC%BA%E4%BA%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4ab354b2b58c"
+  }
+}

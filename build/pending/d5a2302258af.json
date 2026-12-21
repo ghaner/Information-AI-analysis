@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d5a2302258af",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%96%B9%E8%8B%A5%E5%9C%A8%E6%A0%B8%E6%BD%9C%E8%89%87%E9%97%AE%E9%A2%98%E4%B8%8A%E8%B6%8A%E7%A6%81%E5%B0%86%E9%81%AD%E5%8F%8D%E5%99%AC",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%96%B9%E8%8B%A5%E5%9C%A8%E6%A0%B8%E6%BD%9C%E8%89%87%E9%97%AE%E9%A2%98%E4%B8%8A%E8%B6%8A%E7%A6%81%E5%B0%86%E9%81%AD%E5%8F%8D%E5%99%AC",
+    "original_link": "",
+    "title": "日方若在核潜艇问题上越禁将遭反噬",
+    "body": "12月18日，日本通过新版\"安保三文件\"研究引进核动力潜艇，引发中方及多国谴责与国内反对。钧正平警告，日方若执意越禁必遭反噬与毁灭。",
+    "image": "http://t15.baidu.com/it/u=1929984459,2526090801&fm=225&app=113&f=JPEG?w=381&h=508&s=D3C025AD004247EF1801BC5403001091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "4685295",
+    "simhash": 13207004549000360476
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日方若在核潜艇问题上越禁将遭反噬",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日方若在核潜艇问题上越禁将遭反噬 12月18日，日本通过新版\"安保三文件\"研究引进核动力潜艇，引发中方及多国谴责与国内反对"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日方若在核潜艇问题上越禁将遭反噬",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%96%B9%E8%8B%A5%E5%9C%A8%E6%A0%B8%E6%BD%9C%E8%89%87%E9%97%AE%E9%A2%98%E4%B8%8A%E8%B6%8A%E7%A6%81%E5%B0%86%E9%81%AD%E5%8F%8D%E5%99%AC"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日方若在核潜艇问题上越禁",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日方若在核潜艇问题上越禁将遭反噬",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%96%B9%E8%8B%A5%E5%9C%A8%E6%A0%B8%E6%BD%9C%E8%89%87%E9%97%AE%E9%A2%98%E4%B8%8A%E8%B6%8A%E7%A6%81%E5%B0%86%E9%81%AD%E5%8F%8D%E5%99%AC"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d5a2302258af"
+  }
+}

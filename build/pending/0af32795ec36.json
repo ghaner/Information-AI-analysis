@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "0af32795ec36",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__e471522dfbd4b87f3182876508463538fb7e449e",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__e471522dfbd4b87f3182876508463538fb7e449e/",
+    "original_link": "https://www.dailymail.com/news/article-16383533/William-Kate-Christmas-card-George-Charlotte-Louis-tree.html",
+    "title": "19. 路易斯帮威廉和凯特把圣诞树拖回家时笑容满面 - Daily Mail",
+    "body": "Louis beams as he helps William and Kate drag tree home for Christmas ( www.dailymail.com ) 12-20 #Daily Mail",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T21:32:56+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 4946728690687052670
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 路易斯帮威廉和凯特把圣诞树拖回家时笑容满面 - Daily Mail",
+      "when": "2026-12-20T21:32:56+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 路易斯帮威廉和凯特把圣诞树拖回家时笑容满面 - Daily Mail",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dailymail.com/news/article-16383533/William-Kate-Christmas-card-George-Charlotte-Louis-tree.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 路易斯帮威廉和凯",
+      "keywords": [
+        "William",
+        "Kate",
+        "home",
+        "Mail",
+        "for",
+        "Daily",
+        "helps",
+        "com",
+        "Louis",
+        "dailymail",
+        "and",
+        "www",
+        "beams",
+        "tree",
+        "Christmas",
+        "drag"
+      ],
+      "start_hint": "2026-12-20T21:32:56+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 路易斯帮威廉和凯特把圣诞树拖回家时笑容满面 - Daily Mail",
+        "happened_at": "2026-12-20T21:32:56+08:00",
+        "reported_at": "2026-12-20T21:32:56+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__e471522dfbd4b87f3182876508463538fb7e449e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0af32795ec36"
+  }
+}

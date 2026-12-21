@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "766776b4aa5b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__6a546a30f5375def4572a9329ddbce1f62c87ad8",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__6a546a30f5375def4572a9329ddbce1f62c87ad8/",
+    "original_link": "https://www.foxnews.com/outkick-sports/polar-bear-chases-group-people-building-paws-glass-door-wild-viral-video",
+    "title": "6. 北极熊追赶一群人冲进建筑物，并在疯狂走红的视频中拍打玻璃门 OutKick - Fox News",
+    "body": "Polar bear chases group of people into building and paws at glass door in wild viral video OutKick ( www.foxnews.com ) 08:11 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T08:11:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 948223977630419078
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 北极熊追赶一群人冲进建筑物，并在疯狂走红的视频中拍打玻璃门 OutKick - Fox News",
+      "when": "2026-12-21T08:11:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 北极熊追赶一群人冲进建筑物，并在疯狂走红的视频中拍打玻璃门 OutKick - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/outkick-sports/polar-bear-chases-group-people-building-paws-glass-door-wild-viral-video"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 北极熊追赶一群人冲",
+      "keywords": [
+        "com",
+        "viral",
+        "and",
+        "glass",
+        "video",
+        "foxnews",
+        "door",
+        "Fox",
+        "www",
+        "into",
+        "chases",
+        "Polar",
+        "building",
+        "paws",
+        "OutKick",
+        "bear",
+        "wild",
+        "group",
+        "News",
+        "people"
+      ],
+      "start_hint": "2026-12-21T08:11:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 北极熊追赶一群人冲进建筑物，并在疯狂走红的视频中拍打玻璃门 OutKick - Fox News",
+        "happened_at": "2026-12-21T08:11:27+08:00",
+        "reported_at": "2026-12-21T08:11:27+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__6a546a30f5375def4572a9329ddbce1f62c87ad8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "766776b4aa5b"
+  }
+}

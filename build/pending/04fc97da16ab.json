@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "04fc97da16ab",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B9%8C%E5%B0%86%E8%8E%B7%E6%AC%A7%E7%9B%9F%E8%B5%84%E9%87%91%E6%94%AF%E6%8C%81%E5%B9%B6%E5%AF%BB%E6%B1%82%E6%96%B0%E4%B8%80%E8%BD%AE%E6%8D%A2%E4%BF%98",
+    "link": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%B0%86%E8%8E%B7%E6%AC%A7%E7%9B%9F%E8%B5%84%E9%87%91%E6%94%AF%E6%8C%81%E5%B9%B6%E5%AF%BB%E6%B1%82%E6%96%B0%E4%B8%80%E8%BD%AE%E6%8D%A2%E4%BF%98",
+    "original_link": "",
+    "title": "乌将获欧盟资金支持并寻求新一轮换俘",
+    "body": "12月20日，泽连斯基宣布乌克兰将获欧盟98.5亿欧元资金支持，超80亿欧元用于国防，并寻求新年前与俄罗斯进行新一轮换俘。",
+    "image": "http://t9.baidu.com/it/u=1146247496,1873851769&fm=217&app=125&f=JPEG?w=800&h=534&s=63F836C44A0325471074CC230300204F",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "2806176",
+    "simhash": 6773414022152988318
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "乌将获欧盟资金支持并寻求新一轮换俘",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "乌将获欧盟资金支持并寻求新一轮换俘 12月20日，泽连斯基宣布乌克兰将获欧盟98.5亿欧元资金支持，超80亿欧元用于国防，并寻求新年前与俄罗斯进行新一轮换俘"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "乌将获欧盟资金支持并寻求新一轮换俘",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B9%8C%E5%B0%86%E8%8E%B7%E6%AC%A7%E7%9B%9F%E8%B5%84%E9%87%91%E6%94%AF%E6%8C%81%E5%B9%B6%E5%AF%BB%E6%B1%82%E6%96%B0%E4%B8%80%E8%BD%AE%E6%8D%A2%E4%BF%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "乌将获欧盟资金支持并寻求",
+      "keywords": [
+        "俄罗斯",
+        "乌克兰",
+        "欧盟"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "乌将获欧盟资金支持并寻求新一轮换俘",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%B0%86%E8%8E%B7%E6%AC%A7%E7%9B%9F%E8%B5%84%E9%87%91%E6%94%AF%E6%8C%81%E5%B9%B6%E5%AF%BB%E6%B1%82%E6%96%B0%E4%B8%80%E8%BD%AE%E6%8D%A2%E4%BF%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "04fc97da16ab"
+  }
+}

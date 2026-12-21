@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "2395caa455de",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%B0%E5%9B%BD%E5%AD%95%E5%A6%87%E8%A2%AB%E6%92%9E%E8%BA%AB%E4%BA%A1+%E7%B2%89%E4%B8%9D%E5%BF%83%E7%96%BC%E8%BD%A6%E4%B8%8A%E6%AD%8C%E6%89%8B",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%B0%E5%9B%BD%E5%AD%95%E5%A6%87%E8%A2%AB%E6%92%9E%E8%BA%AB%E4%BA%A1+%E7%B2%89%E4%B8%9D%E5%BF%83%E7%96%BC%E8%BD%A6%E4%B8%8A%E6%AD%8C%E6%89%8B",
+    "original_link": "",
+    "title": "泰国孕妇被撞身亡 粉丝心疼车上歌手",
+    "body": "当地时间12月19日，泰国呵叻府发生车祸，商务车撞摩托车致28岁孕妇身亡。涉事车辆属泰国知名歌手母亲，事后粉丝刷屏安慰歌手引发众怒。",
+    "image": "http://t14.baidu.com/it/u=2036430876,1950820493&fm=225&app=113&f=JPEG?w=381&h=677&s=5FEFB844821365D45B2865B003005091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "1708945",
+    "simhash": 4823528994618543133
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "泰国孕妇被撞身亡 粉丝心疼车上歌手",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "泰国孕妇被撞身亡 粉丝心疼车上歌手",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%B0%E5%9B%BD%E5%AD%95%E5%A6%87%E8%A2%AB%E6%92%9E%E8%BA%AB%E4%BA%A1+%E7%B2%89%E4%B8%9D%E5%BF%83%E7%96%BC%E8%BD%A6%E4%B8%8A%E6%AD%8C%E6%89%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "泰国孕妇被撞身亡 粉丝心",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "泰国孕妇被撞身亡 粉丝心疼车上歌手",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%B0%E5%9B%BD%E5%AD%95%E5%A6%87%E8%A2%AB%E6%92%9E%E8%BA%AB%E4%BA%A1+%E7%B2%89%E4%B8%9D%E5%BF%83%E7%96%BC%E8%BD%A6%E4%B8%8A%E6%AD%8C%E6%89%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2395caa455de"
+  }
+}

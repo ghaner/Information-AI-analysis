@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "765f85a6444a",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__18321e7efbb7d9c205cb18e8ec770cc027de966c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__18321e7efbb7d9c205cb18e8ec770cc027de966c/",
+    "original_link": "https://www.cnn.com/2026/12/20/australia/australia-christmas-cyberhack-woolworths-intl-hnk",
+    "title": "48. 重大网络攻击袭击大型连锁超市，圣诞节前噩梦来袭 - CNN",
+    "body": "Nightmare before Christmas as cyberhack hits major grocery chain ( www.cnn.com ) 12-20 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T18:00:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 4742360924734771234
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "48. 重大网络攻击袭击大型连锁超市，圣诞节前噩梦来袭 - CNN",
+      "when": "2026-12-20T18:00:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "48. 重大网络攻击袭击大型连锁超市，圣诞节前噩梦来袭 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/20/australia/australia-christmas-cyberhack-woolworths-intl-hnk"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "48. 重大网络攻击袭击",
+      "keywords": [
+        "hits",
+        "major",
+        "com",
+        "CNN",
+        "grocery",
+        "www",
+        "cnn",
+        "cyberhack",
+        "Christmas",
+        "before",
+        "Nightmare",
+        "chain"
+      ],
+      "start_hint": "2026-12-20T18:00:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "48. 重大网络攻击袭击大型连锁超市，圣诞节前噩梦来袭 - CNN",
+        "happened_at": "2026-12-20T18:00:21+08:00",
+        "reported_at": "2026-12-20T18:00:21+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__18321e7efbb7d9c205cb18e8ec770cc027de966c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "765f85a6444a"
+  }
+}

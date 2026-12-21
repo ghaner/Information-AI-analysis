@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "3b60d8489edc",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__00a5098581d33cb67e64ba4e2f74a0104abe574b",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__00a5098581d33cb67e64ba4e2f74a0104abe574b/",
+    "original_link": "https://www.theguardian.com/commentisfree/picture/2026/dec/20/nicola-jennings-plans-scrap-house-of-lords-andy-burnham-king-charles-cartoon",
+    "title": "16. Nicola Jennings谈废除上议院的计划——漫画 - The Guardian",
+    "body": "Nicola Jennings on plans to scrap the House of Lords – cartoon ( www.theguardian.com ) 00:35 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T00:35:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 15829298476879377718
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "16. Nicola Jennings谈废除上议院的计划——漫画 - The Guardian",
+      "when": "2026-12-21T00:35:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "16. Nicola Jennings谈废除上议院的计划——漫画 - The Guardian Nicola Jennings on plans to scrap the House of Lords – cartoon ( www.theguardian.com ) 00:35 #The Guardian"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "16. Nicola Jennings谈废除上议院的计划——漫画 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/commentisfree/picture/2026/dec/20/nicola-jennings-plans-scrap-house-of-lords-andy-burnham-king-charles-cartoon"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "16. Nicola J",
+      "keywords": [
+        "The",
+        "scrap",
+        "House",
+        "com",
+        "Jennings",
+        "Guardian",
+        "cartoon",
+        "www",
+        "Lords",
+        "plans",
+        "theguardian",
+        "the",
+        "Nicola"
+      ],
+      "start_hint": "2026-12-21T00:35:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "16. Nicola Jennings谈废除上议院的计划——漫画 - The Guardian",
+        "happened_at": "2026-12-21T00:35:00+08:00",
+        "reported_at": "2026-12-21T00:35:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__00a5098581d33cb67e64ba4e2f74a0104abe574b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b60d8489edc"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "314c3d4b6f9d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__83c7a0c3fd8f5594874d211aaba001a78a9cfda1",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__83c7a0c3fd8f5594874d211aaba001a78a9cfda1/",
+    "original_link": "https://www.cnn.com/2026/12/20/europe/serbia-factory-blast-russia-investigation-intl",
+    "title": "59. 据报道俄罗斯涉事，塞尔维亚寻求国际协助调查工厂爆炸 - CNN",
+    "body": "Serbia seeks international help investigating factory blast amid reports of Russian involvement ( www.cnn.com ) 12-20 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T18:49:42+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 14660156367685441539
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "59. 据报道俄罗斯涉事，塞尔维亚寻求国际协助调查工厂爆炸 - CNN",
+      "when": "2026-12-20T18:49:42+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "59. 据报道俄罗斯涉事，塞尔维亚寻求国际协助调查工厂爆炸 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/20/europe/serbia-factory-blast-russia-investigation-intl"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "59. 据报道俄罗斯涉事",
+      "keywords": [
+        "investigating",
+        "amid",
+        "involvement",
+        "factory",
+        "俄罗斯",
+        "help",
+        "com",
+        "CNN",
+        "blast",
+        "Serbia",
+        "Russian",
+        "international",
+        "www",
+        "seeks",
+        "cnn",
+        "reports"
+      ],
+      "start_hint": "2026-12-20T18:49:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "59. 据报道俄罗斯涉事，塞尔维亚寻求国际协助调查工厂爆炸 - CNN",
+        "happened_at": "2026-12-20T18:49:42+08:00",
+        "reported_at": "2026-12-20T18:49:42+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__83c7a0c3fd8f5594874d211aaba001a78a9cfda1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "314c3d4b6f9d"
+  }
+}

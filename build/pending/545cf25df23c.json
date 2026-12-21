@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "545cf25df23c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__912de71b158c6a3ed0346d59e44c0b3b54f68e83",
+    "link": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__912de71b158c6a3ed0346d59e44c0b3b54f68e83/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+    "title": "68. 乌克兰战争简报：罗马尼亚“毫不怀疑”俄罗斯应对黑海无人机袭击负责 - The Guardian",
+    "body": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea ( www.theguardian.com ) 12-20 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T10:38:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 5089630178399751474
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "68. 乌克兰战争简报：罗马尼亚“毫不怀疑”俄罗斯应对黑海无人机袭击负责 - The Guardian",
+      "when": "2026-12-20T10:38:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "68. 乌克兰战争简报：罗马尼亚“毫不怀疑”俄罗斯应对黑海无人机袭击负责 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "68. 乌克兰战争简报：",
+      "keywords": [
+        "for",
+        "The",
+        "com",
+        "attacks",
+        "theguardian",
+        "has",
+        "Russia",
+        "briefing",
+        "war",
+        "drone",
+        "Sea",
+        "俄罗斯",
+        "Guardian",
+        "www",
+        "doubt",
+        "Black",
+        "Romania",
+        "乌克兰",
+        "Ukraine",
+        "responsible"
+      ],
+      "start_hint": "2026-12-20T10:38:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "68. 乌克兰战争简报：罗马尼亚“毫不怀疑”俄罗斯应对黑海无人机袭击负责 - The Guardian",
+        "happened_at": "2026-12-20T10:38:00+08:00",
+        "reported_at": "2026-12-20T10:38:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/51/en_googlenews_2026_12_20__912de71b158c6a3ed0346d59e44c0b3b54f68e83/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "545cf25df23c"
+  }
+}

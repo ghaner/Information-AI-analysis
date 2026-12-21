@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "46a4c2c7437a",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%81%8B%E7%88%B12%E5%B9%B4%E8%BD%AC%E8%B4%A67%E4%B8%87+%E5%8D%B4%E4%B8%8D%E7%9F%A5%E5%A5%B3%E5%8F%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7",
+    "link": "https://www.baidu.com/s?wd=%E6%81%8B%E7%88%B12%E5%B9%B4%E8%BD%AC%E8%B4%A67%E4%B8%87+%E5%8D%B4%E4%B8%8D%E7%9F%A5%E5%A5%B3%E5%8F%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7",
+    "original_link": "",
+    "title": "恋爱2年转账7万 却不知女友长什么样",
+    "body": "近日，利川法院审结一起诈骗、重婚案。阿敏在已有登记婚姻未解除的情况下，和他人办婚礼共同生活，又隐瞒婚史网恋两年，先后骗取男友大伟7.71万元，对方始终没见过她。阿敏数罪并罚获刑三年，罚金两万元，还需退赔赃款。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c84d20a1086c3d572a5e844fb102475e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "4742236",
+    "simhash": 7109533514499296145
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "恋爱2年转账7万 却不知女友长什么样",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "恋爱2年转账7万 却不知女友长什么样",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%81%8B%E7%88%B12%E5%B9%B4%E8%BD%AC%E8%B4%A67%E4%B8%87+%E5%8D%B4%E4%B8%8D%E7%9F%A5%E5%A5%B3%E5%8F%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "恋爱2年转账7万 却不知",
+      "keywords": [],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "恋爱2年转账7万 却不知女友长什么样",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%81%8B%E7%88%B12%E5%B9%B4%E8%BD%AC%E8%B4%A67%E4%B8%87+%E5%8D%B4%E4%B8%8D%E7%9F%A5%E5%A5%B3%E5%8F%8B%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "46a4c2c7437a"
+  }
+}

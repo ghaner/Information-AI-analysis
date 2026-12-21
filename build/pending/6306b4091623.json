@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "6306b4091623",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%89%E6%98%9FHBM%E5%87%BA%E8%B4%A7%E9%87%8F%E6%9C%89%E6%9C%9B%E5%8F%8D%E8%B6%85SK%E6%B5%B7%E5%8A%9B%E5%A3%AB",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9FHBM%E5%87%BA%E8%B4%A7%E9%87%8F%E6%9C%89%E6%9C%9B%E5%8F%8D%E8%B6%85SK%E6%B5%B7%E5%8A%9B%E5%A3%AB",
+    "original_link": "",
+    "title": "三星HBM出货量有望反超SK海力士",
+    "body": "12月21日机构预计，三星电子明年HBM份额达40%，反超SK海力士的37%升至首位，双方排名互换，HBM4竞争加剧。",
+    "image": "http://gips2.baidu.com/it/u=4139684578,2491422813&fm=3041&app=3041&f=JPEG?w=690&h=447&s=3EA4D40582B09DC846B2CD840300708B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T13:59:15+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-21T13:59:15+08:00",
+    "hot_score": "1088409",
+    "simhash": 1135778812862439472
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "三星HBM出货量有望反超SK海力士",
+      "when": "2026-12-21T13:59:15+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "三星HBM出货量有望反超SK海力士",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9FHBM%E5%87%BA%E8%B4%A7%E9%87%8F%E6%9C%89%E6%9C%9B%E5%8F%8D%E8%B6%85SK%E6%B5%B7%E5%8A%9B%E5%A3%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "三星HBM出货量有望反超",
+      "keywords": [
+        "HBM4",
+        "HBM"
+      ],
+      "start_hint": "2026-12-21T13:59:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "三星HBM出货量有望反超SK海力士",
+        "happened_at": "2026-12-21T13:59:15+08:00",
+        "reported_at": "2026-12-21T13:59:15+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9FHBM%E5%87%BA%E8%B4%A7%E9%87%8F%E6%9C%89%E6%9C%9B%E5%8F%8D%E8%B6%85SK%E6%B5%B7%E5%8A%9B%E5%A3%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6306b4091623"
+  }
+}

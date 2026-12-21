@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "ac50139bd908",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__fe3ad712cc52e3d698d1ea1b226efff2cc57c761",
+    "link": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__fe3ad712cc52e3d698d1ea1b226efff2cc57c761/",
+    "original_link": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
+    "title": "52. WellSky 检测到“可疑活动”后，禁止客户访问部分医疗保健平台 - Business Insider",
+    "body": "WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity' ( www.businessinsider.com ) 00:58 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T00:58:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 4865959151570002932
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "52. WellSky 检测到“可疑活动”后，禁止客户访问部分医疗保健平台 - Business Insider",
+      "when": "2026-12-21T00:58:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. WellSky 检测到“可疑活动”后，禁止客户访问部分医疗保健平台 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "52. WellSky ",
+      "keywords": [
+        "activity",
+        "com",
+        "platforms",
+        "suspicious",
+        "locks",
+        "Business",
+        "some",
+        "www",
+        "WellSky",
+        "businessinsider",
+        "after",
+        "Insider",
+        "detecting",
+        "healthcare",
+        "out",
+        "customers"
+      ],
+      "start_hint": "2026-12-21T00:58:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. WellSky 检测到“可疑活动”后，禁止客户访问部分医疗保健平台 - Business Insider",
+        "happened_at": "2026-12-21T00:58:00+08:00",
+        "reported_at": "2026-12-21T00:58:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/51/en_googlenews_2026_12_20__fe3ad712cc52e3d698d1ea1b226efff2cc57c761/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ac50139bd908"
+  }
+}

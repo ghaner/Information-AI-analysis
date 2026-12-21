@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "e2370e407262",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/51/en_rss_2026_12_20__www-sciencealert-com---233324",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/51/en_rss_2026_12_20__www-sciencealert-com---233324/",
+    "original_link": "https://www.sciencealert.com/scientists-just-discovered-this-fish-is-as-old-as-montana-and-lives-well-over-100-years",
+    "title": "6. 科学家刚刚发现，这种鱼与蒙大拿州一样古老，而且寿命远超100年",
+    "body": "Scientists Just Discovered This Fish Is as Old as Montana, And Lives Well Over 100 Years ( www.sciencealert.com ) 12-20",
+    "image": "https://www.sciencealert.com/images/2026/12/BlueSucker.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-20T20:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-21T13:59:13+08:00",
+    "hot_score": "",
+    "simhash": 13907212311026312860
+  },
+  "analysis": {
+    "background": "6. 科学家刚刚发现，这种鱼与蒙大拿州一样古老，而且寿命远超100年 Scientists Just Discovered This Fish Is as Old as Montana, And Lives Well Over 100 Years ( www.sciencealert.com ) 12-20",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "6. 科学家刚刚发现，这种鱼与蒙大拿州一样古老，而且寿命远超100年",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-20T20:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "6. 科学家刚刚发现，这",
+      "keywords": [
+        "This",
+        "Montana",
+        "Lives",
+        "Scientists",
+        "com",
+        "Old",
+        "Well",
+        "Years"
+      ],
+      "start_hint": "2026-12-20T20:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 科学家刚刚发现，这种鱼与蒙大拿州一样古老，而且寿命远超100年",
+        "happened_at": "2026-12-20T20:00:00+08:00",
+        "reported_at": "2026-12-20T20:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/51/en_rss_2026_12_20__www-sciencealert-com---233324/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "e2370e407262"
+  }
+}
