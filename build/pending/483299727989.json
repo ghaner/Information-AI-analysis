@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "483299727989",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__42042f7324fd778075d16e28e8b80f152057637b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__42042f7324fd778075d16e28e8b80f152057637b/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/micron-revenue-more-quadrupled-where-141712525.html",
+    "title": "18. 美光营收增长逾四倍。股价接下来将走向何方 - Yahoo Finance",
+    "body": "Micron’s Revenue More Than Quadrupled. Here’s Where The Stock is Headed ( finance.yahoo.com ) 12-21 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T22:17:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 16232462408048065838
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 美光营收增长逾四倍。股价接下来将走向何方 - Yahoo Finance",
+      "when": "2026-12-21T22:17:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "股价接下来将走向何方 - Yahoo Finance Micron’s Revenue More Than Quadrupled. Here’s Where The Stock is Headed ( finance.yahoo.com ) 12-21 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 美光营收增长逾四倍。股价接下来将走向何方 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/micron-revenue-more-quadrupled-where-141712525.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 美光营收增长逾四",
+      "keywords": [
+        "Finance",
+        "Micron",
+        "Than",
+        "Yahoo",
+        "Here",
+        "Headed",
+        "More",
+        "Where",
+        "Stock",
+        "com",
+        "Quadrupled",
+        "yahoo",
+        "Revenue",
+        "The",
+        "finance"
+      ],
+      "start_hint": "2026-12-21T22:17:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 美光营收增长逾四倍。股价接下来将走向何方 - Yahoo Finance",
+        "happened_at": "2026-12-21T22:17:12+08:00",
+        "reported_at": "2026-12-21T22:17:12+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__42042f7324fd778075d16e28e8b80f152057637b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "483299727989"
+  }
+}

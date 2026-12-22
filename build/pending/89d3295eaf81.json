@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "89d3295eaf81",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__fc6b14b99938426386ce2f2641451e46ccad1818",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__fc6b14b99938426386ce2f2641451e46ccad1818/",
+    "original_link": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
+    "title": "71. 两只北极熊（可能是一只母熊和它的幼崽）在冰岛上岸，随后被警方击毙。 - CBS News",
+    "body": "2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police. ( www.cbsnews.com ) 12-21 #CBS News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T20:32:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 7349270605862229330
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "71. 两只北极熊（可能是一只母熊和它的幼崽）在冰岛上岸，随后被警方击毙。 - CBS News",
+      "when": "2026-12-21T20:32:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "71. 两只北极熊（可能是一只母熊和它的幼崽）在冰岛上岸，随后被警方击毙。 - CBS News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "71. 两只北极熊（可能",
+      "keywords": [
+        "and",
+        "CBS",
+        "polar",
+        "www",
+        "com",
+        "News",
+        "her",
+        "police",
+        "cbsnews",
+        "bears",
+        "ashore",
+        "likely",
+        "came",
+        "Iceland",
+        "mother",
+        "killed",
+        "were",
+        "cub",
+        "They"
+      ],
+      "start_hint": "2026-12-21T20:32:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "71. 两只北极熊（可能是一只母熊和它的幼崽）在冰岛上岸，随后被警方击毙。 - CBS News",
+        "happened_at": "2026-12-21T20:32:23+08:00",
+        "reported_at": "2026-12-21T20:32:23+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__fc6b14b99938426386ce2f2641451e46ccad1818/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "89d3295eaf81"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "f6a6841a2c62",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E5%AE%B6%E5%8E%9F%E5%AD%90%E8%83%BD%E5%85%AC%E5%8F%B8%E4%B8%8EIAEA%E4%BC%9A%E8%B0%88",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E5%AE%B6%E5%8E%9F%E5%AD%90%E8%83%BD%E5%85%AC%E5%8F%B8%E4%B8%8EIAEA%E4%BC%9A%E8%B0%88",
+    "original_link": "",
+    "title": "俄国家原子能公司与IAEA会谈",
+    "body": "当地时间12月21日，俄罗斯国家原子能公司与国际原子能机构在加里宁格勒会谈，重点讨论扎波罗热核电站安全。",
+    "image": "http://t15.baidu.com/it/u=1884835563,1270148466&fm=225&app=113&f=JPEG?w=800&h=450&s=23F357851C922AD08801E53B03005012",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "1227380",
+    "simhash": 6043080843578652504
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "俄国家原子能公司",
+        "俄罗斯国家原子能公司"
+      ],
+      "what": "俄国家原子能公司与IAEA会谈",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄国家原子能公司与IAEA会谈",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E5%AE%B6%E5%8E%9F%E5%AD%90%E8%83%BD%E5%85%AC%E5%8F%B8%E4%B8%8EIAEA%E4%BC%9A%E8%B0%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄国家原子能公司",
+      "keywords": [
+        "俄罗斯",
+        "俄国家原子能公司",
+        "俄罗斯国家原子能公司",
+        "IAEA"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄国家原子能公司与IAEA会谈",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E5%AE%B6%E5%8E%9F%E5%AD%90%E8%83%BD%E5%85%AC%E5%8F%B8%E4%B8%8EIAEA%E4%BC%9A%E8%B0%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f6a6841a2c62"
+  }
+}

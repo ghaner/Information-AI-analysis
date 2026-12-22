@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "7c66de159058",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__5e900bd3ebd51ddf2a0de2e00a85cfc8ab83ec5e",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__5e900bd3ebd51ddf2a0de2e00a85cfc8ab83ec5e/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
+    "title": "10. 波兰拘留四名涉嫌参与与俄罗斯有关的纵火阴谋的人 - Al Jazeera",
+    "body": "Poland detains four suspected of Russia-linked arson plots ( www.aljazeera.com ) 09:15 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T09:15:07+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 14195845435693896386
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 波兰拘留四名涉嫌参与与俄罗斯有关的纵火阴谋的人 - Al Jazeera",
+      "when": "2026-12-22T09:15:07+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 波兰拘留四名涉嫌参与与俄罗斯有关的纵火阴谋的人 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 波兰拘留四名涉嫌",
+      "keywords": [
+        "suspected",
+        "Jazeera",
+        "www",
+        "aljazeera",
+        "Russia",
+        "com",
+        "four",
+        "俄罗斯",
+        "plots",
+        "linked",
+        "detains",
+        "Poland",
+        "arson"
+      ],
+      "start_hint": "2026-12-22T09:15:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 波兰拘留四名涉嫌参与与俄罗斯有关的纵火阴谋的人 - Al Jazeera",
+        "happened_at": "2026-12-22T09:15:07+08:00",
+        "reported_at": "2026-12-22T09:15:07+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__5e900bd3ebd51ddf2a0de2e00a85cfc8ab83ec5e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7c66de159058"
+  }
+}

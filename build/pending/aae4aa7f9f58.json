@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "aae4aa7f9f58",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%80%81%E4%BA%BA%E9%A2%86%E5%88%B0%E9%A5%BA%E5%AD%90%E5%BC%80%E5%BF%83%E5%B1%95%E7%A4%BA%E8%87%AA%E5%88%B6%E5%85%94%E5%A4%B4%E6%8B%90%E6%9D%96",
+    "link": "https://www.baidu.com/s?wd=%E8%80%81%E4%BA%BA%E9%A2%86%E5%88%B0%E9%A5%BA%E5%AD%90%E5%BC%80%E5%BF%83%E5%B1%95%E7%A4%BA%E8%87%AA%E5%88%B6%E5%85%94%E5%A4%B4%E6%8B%90%E6%9D%96",
+    "original_link": "",
+    "title": "老人领到饺子开心展示自制兔头拐杖",
+    "body": "12月21日，在信阳市浉河区金牛山街道华森社区冬至包饺子现场，一位89岁的老人领到免费饺子后，开心展示自己手工雕琢的兔头拐杖。老人称，自己每年都会做一根不重样的拐杖，家里已经存了不少。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/58fc1b329bd09d6ec9a40f9beeab1c88",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "4356412",
+    "simhash": 8651540351533208247
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "老人领到饺子开心展示自制兔头拐杖",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "老人领到饺子开心展示自制兔头拐杖",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%80%81%E4%BA%BA%E9%A2%86%E5%88%B0%E9%A5%BA%E5%AD%90%E5%BC%80%E5%BF%83%E5%B1%95%E7%A4%BA%E8%87%AA%E5%88%B6%E5%85%94%E5%A4%B4%E6%8B%90%E6%9D%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "老人领到饺子开心展示自制",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "老人领到饺子开心展示自制兔头拐杖",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%80%81%E4%BA%BA%E9%A2%86%E5%88%B0%E9%A5%BA%E5%AD%90%E5%BC%80%E5%BF%83%E5%B1%95%E7%A4%BA%E8%87%AA%E5%88%B6%E5%85%94%E5%A4%B4%E6%8B%90%E6%9D%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aae4aa7f9f58"
+  }
+}

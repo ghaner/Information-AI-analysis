@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "b2615e4480f1",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E5%8E%9F%E6%9D%A5%E7%9C%9F%E6%9C%89%E5%85%BB%E7%94%9F%E4%BE%9D%E6%8D%AE",
+    "link": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E5%8E%9F%E6%9D%A5%E7%9C%9F%E6%9C%89%E5%85%BB%E7%94%9F%E4%BE%9D%E6%8D%AE",
+    "original_link": "",
+    "title": "冬至吃饺子原来真有养生依据",
+    "body": "12月22日冬至。老话说，“冬至不端饺子碗，冻掉耳朵没人管”，虽然夸张，但真有点道理！浙江省中医院中西医结合脑病科主任医师郑国庆介绍，饺子把主食和馅料包在一起，一口下去既有碳水，也有蛋白和蔬菜，营养均衡，比单吃饭菜更容易入口，热腾腾地吃下去，还能起到暖身的作用。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c6e1f17846713644c72f351794d3c503",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "3599524",
+    "simhash": 4905827394977293042
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "冬至吃饺子原来真有养生依据",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "冬至不端饺子碗，冻掉耳朵没人管",
+        "source": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E5%8E%9F%E6%9D%A5%E7%9C%9F%E6%9C%89%E5%85%BB%E7%94%9F%E4%BE%9D%E6%8D%AE"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "冬至吃饺子原来真有养生依据",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E5%8E%9F%E6%9D%A5%E7%9C%9F%E6%9C%89%E5%85%BB%E7%94%9F%E4%BE%9D%E6%8D%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "冬至吃饺子原来真有养生依",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "冬至吃饺子原来真有养生依据",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E5%8E%9F%E6%9D%A5%E7%9C%9F%E6%9C%89%E5%85%BB%E7%94%9F%E4%BE%9D%E6%8D%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b2615e4480f1"
+  }
+}

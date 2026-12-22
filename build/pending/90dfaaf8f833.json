@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "90dfaaf8f833",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8B%AC%E8%81%94%E4%BD%93%E5%9B%BD%E5%AE%B6%E5%85%83%E9%A6%96%E9%9D%9E%E6%AD%A3%E5%BC%8F%E4%BC%9A%E6%99%A4%E5%9C%A8%E4%BF%84%E4%B8%BE%E8%A1%8C",
+    "link": "https://www.baidu.com/s?wd=%E7%8B%AC%E8%81%94%E4%BD%93%E5%9B%BD%E5%AE%B6%E5%85%83%E9%A6%96%E9%9D%9E%E6%AD%A3%E5%BC%8F%E4%BC%9A%E6%99%A4%E5%9C%A8%E4%BF%84%E4%B8%BE%E8%A1%8C",
+    "original_link": "",
+    "title": "独联体国家元首非正式会晤在俄举行",
+    "body": "当地时间12月21日，独联体国家元首非正式会晤在圣彼得堡举行。俄总统普京指出成员国本币结算超90%，预计今年俄与独联体贸易额超1200亿美元。",
+    "image": "http://t9.baidu.com/it/u=3570209034,248395295&fm=3035&app=3035&f=JPEG?w=810&h=540&s=3A9663866672098C2248B12203008001",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "1683631",
+    "simhash": 8134705159106302096
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "独联体国家元首非正式会晤在俄举行",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "独联体国家元首非正式会晤在俄举行",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8B%AC%E8%81%94%E4%BD%93%E5%9B%BD%E5%AE%B6%E5%85%83%E9%A6%96%E9%9D%9E%E6%AD%A3%E5%BC%8F%E4%BC%9A%E6%99%A4%E5%9C%A8%E4%BF%84%E4%B8%BE%E8%A1%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "独联体国家元首非正式会晤",
+      "keywords": [
+        "普京"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "独联体国家元首非正式会晤在俄举行",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8B%AC%E8%81%94%E4%BD%93%E5%9B%BD%E5%AE%B6%E5%85%83%E9%A6%96%E9%9D%9E%E6%AD%A3%E5%BC%8F%E4%BC%9A%E6%99%A4%E5%9C%A8%E4%BF%84%E4%B8%BE%E8%A1%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "90dfaaf8f833"
+  }
+}

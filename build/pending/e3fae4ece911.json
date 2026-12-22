@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e3fae4ece911",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E5%B1%8F%E8%94%BD%E5%AE%89%E6%A3%80%E2%80%9D%E7%A5%9E%E5%99%A8%E7%83%AD%E5%8D%96+%E5%B9%B3%E5%8F%B0%E5%9B%9E%E5%BA%94",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B1%8F%E8%94%BD%E5%AE%89%E6%A3%80%E2%80%9D%E7%A5%9E%E5%99%A8%E7%83%AD%E5%8D%96+%E5%B9%B3%E5%8F%B0%E5%9B%9E%E5%BA%94",
+    "original_link": "",
+    "title": "“屏蔽安检”神器热卖 平台回应",
+    "body": "近日，有媒体调查发现，电商平台大量在售几十元起的“屏蔽安检”袋布等，买家秀出现规避安检、考试藏手机等反馈。平台称此类表述属高风险；律师指以逃避安检为卖点即违法。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/43dbf542608eb482b3c229331577ba2a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "3122886",
+    "simhash": 12107269869091576539
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“屏蔽安检”神器热卖 平台回应",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“屏蔽安检”神器热卖 平台回应",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E5%B1%8F%E8%94%BD%E5%AE%89%E6%A3%80%E2%80%9D%E7%A5%9E%E5%99%A8%E7%83%AD%E5%8D%96+%E5%B9%B3%E5%8F%B0%E5%9B%9E%E5%BA%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“屏蔽安检”神器热卖 平",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“屏蔽安检”神器热卖 平台回应",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B1%8F%E8%94%BD%E5%AE%89%E6%A3%80%E2%80%9D%E7%A5%9E%E5%99%A8%E7%83%AD%E5%8D%96+%E5%B9%B3%E5%8F%B0%E5%9B%9E%E5%BA%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e3fae4ece911"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "40437f72a637",
+    "source_id": "cls_1161",
+    "source_name": "财联社·盘前题材挖掘",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2568351",
+    "link": "https://www.cls.cn/detail/2568351",
+    "original_link": "",
+    "title": "今年以来大米价格已飙升超九成 农业板块行情将转向业绩兑现",
+    "body": "①周一，芝加哥期货交易所大米主力合约盘中触及每百磅19.88美元，年内涨幅扩大至98%，为自2008年9月以来的最高水平。 ②摩根大通警告，厄尔尼诺冲击存在2—3个季度的传导滞后，市场可能仍低估相关风险。",
+    "image": "https://image.cls.cn/img/vcg/VCG111691093350_e62968959e4143869e5dc5332a470b91_1797896357.jpeg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T08:37:54+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-22T14:53:35+08:00",
+    "hot_score": "",
+    "simhash": 18314386538094545085
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "今年以来大米价格已飙升超九成 农业板块行情将转向业绩兑现",
+      "when": "2026-12-22T08:37:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "今年以来大米价格已飙升超九成 农业板块行情将转向业绩兑现 ①周一，芝加哥期货交易所大米主力合约盘中触及每百磅19.88美元，年内涨幅扩大至98%，为自2008年9月以来的最高水平"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "今年以来大米价格已飙升超九成 农业板块行情将转向业绩兑现",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·盘前题材挖掘",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2568351"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "今年以来大米价格已飙升超",
+      "keywords": [],
+      "start_hint": "2026-12-22T08:37:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "今年以来大米价格已飙升超九成 农业板块行情将转向业绩兑现",
+        "happened_at": "2026-12-22T08:37:54+08:00",
+        "reported_at": "2026-12-22T08:37:54+08:00",
+        "source": "https://www.cls.cn/detail/2568351"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "40437f72a637"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "65c1e1d90dc4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__5f665556c1b02af2f88549e9d0692d833467629a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__5f665556c1b02af2f88549e9d0692d833467629a/",
+    "original_link": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+    "title": "72. 黄仁勋告诉英伟达员工：“由于我个人的失误，我让你们失望了” - NBC News",
+    "body": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’ ( www.nbcnews.com ) 03:45 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T03:45:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 3489532826823870315
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "72. 黄仁勋告诉英伟达员工：“由于我个人的失误，我让你们失望了” - NBC News",
+      "when": "2026-12-22T03:45:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "72. 黄仁勋告诉英伟达员工：“由于我个人的失误，我让你们失望了” - NBC News Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’ ( www.nbcnews.com ) 03:45 #NBC News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "由于我个人的失误，我让你们失望了",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__5f665556c1b02af2f88549e9d0692d833467629a/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "72. 黄仁勋告诉英伟达员工：“由于我个人的失误，我让你们失望了” - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "72. 黄仁勋告诉英伟达",
+      "keywords": [
+        "staff",
+        "nbcnews",
+        "let",
+        "you",
+        "tells",
+        "failings",
+        "Nvidia",
+        "www",
+        "down",
+        "Huang",
+        "due",
+        "com",
+        "News",
+        "NBC",
+        "personal",
+        "英伟达"
+      ],
+      "start_hint": "2026-12-22T03:45:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "72. 黄仁勋告诉英伟达员工：“由于我个人的失误，我让你们失望了” - NBC News",
+        "happened_at": "2026-12-22T03:45:02+08:00",
+        "reported_at": "2026-12-22T03:45:02+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__5f665556c1b02af2f88549e9d0692d833467629a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "65c1e1d90dc4"
+  }
+}

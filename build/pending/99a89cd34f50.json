@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "99a89cd34f50",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A5%BA%E5%AD%90%E5%BA%97%E5%86%AC%E8%87%B3%E6%8E%92%E9%98%9F%E8%B6%85%E4%B8%80%E4%B8%87%E6%A1%8C",
+    "link": "https://www.baidu.com/s?wd=%E9%A5%BA%E5%AD%90%E5%BA%97%E5%86%AC%E8%87%B3%E6%8E%92%E9%98%9F%E8%B6%85%E4%B8%80%E4%B8%87%E6%A1%8C",
+    "original_link": "",
+    "title": "饺子店冬至排队超一万桌",
+    "body": "冬至，北京一家饺子馆排队等位超1万桌。该店已有11223桌等位，网友调侃不如在家包。此前，该店去年冬至曾排队超15000桌，系常年冬至排队王。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6b251417499a9c5e043c332e499474a0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "6951830",
+    "simhash": 7868088186162534427
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "饺子店冬至排队超一万桌",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "饺子店冬至排队超一万桌",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A5%BA%E5%AD%90%E5%BA%97%E5%86%AC%E8%87%B3%E6%8E%92%E9%98%9F%E8%B6%85%E4%B8%80%E4%B8%87%E6%A1%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "饺子店冬至排队超一万桌",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "饺子店冬至排队超一万桌",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A5%BA%E5%AD%90%E5%BA%97%E5%86%AC%E8%87%B3%E6%8E%92%E9%98%9F%E8%B6%85%E4%B8%80%E4%B8%87%E6%A1%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "99a89cd34f50"
+  }
+}

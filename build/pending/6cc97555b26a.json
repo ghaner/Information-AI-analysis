@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "6cc97555b26a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__3a35a2eeb3376609ba42ac985be9a8b217e426db",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__3a35a2eeb3376609ba42ac985be9a8b217e426db/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know",
+    "title": "72. 伊朗“专家”在“定点暗杀”中身亡：我们了解什么？ - Al Jazeera",
+    "body": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know? ( www.aljazeera.com ) 12-21 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T20:14:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 8430970100523553750
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "72. 伊朗“专家”在“定点暗杀”中身亡：我们了解什么？ - Al Jazeera",
+      "when": "2026-12-21T20:14:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "72. 伊朗“专家”在“定点暗杀”中身亡：我们了解什么？ - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "72. 伊朗“专家”在“",
+      "keywords": [
+        "know",
+        "Jazeera",
+        "targeted",
+        "www",
+        "aljazeera",
+        "assassination",
+        "expert",
+        "com",
+        "伊朗",
+        "Iranian",
+        "What",
+        "killed"
+      ],
+      "start_hint": "2026-12-21T20:14:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "72. 伊朗“专家”在“定点暗杀”中身亡：我们了解什么？ - Al Jazeera",
+        "happened_at": "2026-12-21T20:14:03+08:00",
+        "reported_at": "2026-12-21T20:14:03+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__3a35a2eeb3376609ba42ac985be9a8b217e426db/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6cc97555b26a"
+  }
+}

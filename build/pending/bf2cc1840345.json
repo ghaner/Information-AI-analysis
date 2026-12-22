@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "bf2cc1840345",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%8E%E5%87%AF%E5%B0%94%E5%8F%91%E5%A3%B0%E6%98%8E%EF%BC%9A%E6%88%91%E7%9A%84%E5%BD%92%E5%8C%96%E5%85%AC%E5%BC%80%E5%90%88%E6%B3%95",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%87%AF%E5%B0%94%E5%8F%91%E5%A3%B0%E6%98%8E%EF%BC%9A%E6%88%91%E7%9A%84%E5%BD%92%E5%8C%96%E5%85%AC%E5%BC%80%E5%90%88%E6%B3%95",
+    "original_link": "",
+    "title": "李凯尔发声明：我的归化公开合法",
+    "body": "12月22日，中国男篮归化球员李凯尔在社媒发布声明辟谣，他表示自己的归化是公开、合法且经过严格审批，并由中国篮协正式对外官宣。此前，国家体育总局发布公告，中国篮协两名工作人员张密和纪泓序涉嫌违纪违法被调查。有媒体人称，此次调查还涉及归化球员李凯尔。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6a038f5e205105db1326d0dea6eb4667",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "6569568",
+    "simhash": 11731060058504279387
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "李凯尔发声明：我的归化公开合法",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "李凯尔发声明：我的归化公开合法 12月22日，中国男篮归化球员李凯尔在社媒发布声明辟谣，他表示自己的归化是公开、合法且经过严格审批，并由中国篮协正式对外官宣"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "李凯尔发声明：我的归化公开合法",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%8E%E5%87%AF%E5%B0%94%E5%8F%91%E5%A3%B0%E6%98%8E%EF%BC%9A%E6%88%91%E7%9A%84%E5%BD%92%E5%8C%96%E5%85%AC%E5%BC%80%E5%90%88%E6%B3%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "李凯尔发声明：我的归化公",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "李凯尔发声明：我的归化公开合法",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%87%AF%E5%B0%94%E5%8F%91%E5%A3%B0%E6%98%8E%EF%BC%9A%E6%88%91%E7%9A%84%E5%BD%92%E5%8C%96%E5%85%AC%E5%BC%80%E5%90%88%E6%B3%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bf2cc1840345"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "b03b70383c61",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E2%80%9C%E6%98%8E%E6%97%A5%E4%B9%8B%E8%BD%A6%E2%80%9D%E5%B9%BF%E5%B7%9E%E9%A6%96%E7%A7%80",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E2%80%9C%E6%98%8E%E6%97%A5%E4%B9%8B%E8%BD%A6%E2%80%9D%E5%B9%BF%E5%B7%9E%E9%A6%96%E7%A7%80",
+    "original_link": "",
+    "title": "特斯拉“明日之车”广州首秀",
+    "body": "12月19日至27日，特斯拉Cybercab在广州首秀。该车是全球首款专为无人驾驶打造的量产车型，取消了方向盘与踏板。此次为静态展示，短期内不会在国内上市。",
+    "image": "http://gips0.baidu.com/it/u=2545567925,1816204965&fm=3041&app=3041&f=JPEG?w=690&h=388&s=CD422FC2481338D40451B41B03001040",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "2167176",
+    "simhash": 11404500254489137314
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特斯拉“明日之车”广州首秀",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特斯拉“明日之车”广州首秀",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E2%80%9C%E6%98%8E%E6%97%A5%E4%B9%8B%E8%BD%A6%E2%80%9D%E5%B9%BF%E5%B7%9E%E9%A6%96%E7%A7%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特斯拉“明日之车”广州首",
+      "keywords": [
+        "Cybercab",
+        "特斯拉",
+        "广州"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特斯拉“明日之车”广州首秀",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E2%80%9C%E6%98%8E%E6%97%A5%E4%B9%8B%E8%BD%A6%E2%80%9D%E5%B9%BF%E5%B7%9E%E9%A6%96%E7%A7%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b03b70383c61"
+  }
+}

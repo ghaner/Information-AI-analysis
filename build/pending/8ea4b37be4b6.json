@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "8ea4b37be4b6",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B6%85%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA+%E4%B8%8D%E6%98%AF%E6%9A%96%E5%86%AC%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95",
+    "link": "https://www.baidu.com/s?wd=%E8%B6%85%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA+%E4%B8%8D%E6%98%AF%E6%9A%96%E5%86%AC%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95",
+    "original_link": "",
+    "title": "超强厄尔尼诺 不是暖冬那么简单",
+    "body": "日前，中央经济工作会议部署防范化解重大自然灾害风险，明确提出做好超强厄尔尼诺应对。专家研判本轮厄尔尼诺已达“极强”级别，预计将持续至2027年3月。其影响并非仅限于暖冬，而是会引发冷暖急转及极端天气，对农业、能源、航运等领域产生深远冲击，需科学预警并提前防范。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/dc262a869acccfd76bb1debe32131bca",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "5220177",
+    "simhash": 3819240846831321968
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "超强厄尔尼诺 不是暖冬那么简单",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "专家研判本轮厄尔尼诺已达“极强”级别，预计将持续至2027年3月"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "超强厄尔尼诺 不是暖冬那么简单",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B6%85%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA+%E4%B8%8D%E6%98%AF%E6%9A%96%E5%86%AC%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "超强厄尔尼诺 不是暖冬那",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "超强厄尔尼诺 不是暖冬那么简单",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B6%85%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA+%E4%B8%8D%E6%98%AF%E6%9A%96%E5%86%AC%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8ea4b37be4b6"
+  }
+}

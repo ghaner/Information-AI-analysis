@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "0d0faa723776",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%A1%E4%BB%80%E5%8D%A1%E7%BB%B4%EF%BC%9A%E6%9C%AA%E4%BB%8B%E5%85%A5%E5%BE%B7%E9%BB%91%E5%85%B0%E6%B1%BD%E8%BD%A6%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%A1%E4%BB%80%E5%8D%A1%E7%BB%B4%EF%BC%9A%E6%9C%AA%E4%BB%8B%E5%85%A5%E5%BE%B7%E9%BB%91%E5%85%B0%E6%B1%BD%E8%BD%A6%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6",
+    "original_link": "",
+    "title": "卡什卡维：未介入德黑兰汽车爆炸事件",
+    "body": "当地时间12月20日，伊朗德黑兰省发生汽车爆炸致2死。伊朗议会国家安全与外交政策委员会21日表示尚未介入，情况正评估中。初步调查疑似“定点暗杀”行动。",
+    "image": "http://t15.baidu.com/it/u=1946695911,648482817&fm=225&app=113&f=JPEG?w=800&h=450&s=F11B30D45440955D14E2C3900300B089",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "2325869",
+    "simhash": 3896465493486801793
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "会国家安全与外交政策委员会"
+      ],
+      "what": "卡什卡维：未介入德黑兰汽车爆炸事件",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "伊朗议会国家安全与外交政策委员会21日表示尚未介入，情况正评估中"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "卡什卡维：未介入德黑兰汽车爆炸事件",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%A1%E4%BB%80%E5%8D%A1%E7%BB%B4%EF%BC%9A%E6%9C%AA%E4%BB%8B%E5%85%A5%E5%BE%B7%E9%BB%91%E5%85%B0%E6%B1%BD%E8%BD%A6%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "会国家安全与外交政策委员会",
+      "keywords": [
+        "伊朗",
+        "家安全与外交政策委员会"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "卡什卡维：未介入德黑兰汽车爆炸事件",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%A1%E4%BB%80%E5%8D%A1%E7%BB%B4%EF%BC%9A%E6%9C%AA%E4%BB%8B%E5%85%A5%E5%BE%B7%E9%BB%91%E5%85%B0%E6%B1%BD%E8%BD%A6%E7%88%86%E7%82%B8%E4%BA%8B%E4%BB%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0d0faa723776"
+  }
+}

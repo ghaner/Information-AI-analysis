@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "1ff9e038b9bc",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=3%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BE%8E%E5%88%97%E5%85%A5%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B8%85%E5%8D%95",
+    "link": "https://www.baidu.com/s?wd=3%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BE%8E%E5%88%97%E5%85%A5%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B8%85%E5%8D%95",
+    "original_link": "",
+    "title": "3家日企被美列入出口管制清单",
+    "body": "当地时间12月18日，美国商务部将Ubitus等3家日企列入出口管制清单，指其涉嫌违规转运AI半导体及服务器，涉事企业将面临英伟达先进芯片禁购。",
+    "image": "http://t13.baidu.com/it/u=4293634380,3125638621&fm=225&app=113&f=JPEG?w=381&h=508&s=AF304D87EEF685ED1E3431920300C091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "3894342",
+    "simhash": 1512530640043594713
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3家日企被美列入出口管制清单",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "3家日企被美列入出口管制清单 当地时间12月18日，美国商务部将Ubitus等3家日企列入出口管制清单，指其涉嫌违规转运AI半导体及服务器，涉事企业将面临英伟达先进芯片禁购"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3家日企被美列入出口管制清单",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=3%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BE%8E%E5%88%97%E5%85%A5%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B8%85%E5%8D%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3家日企被美列入出口管制",
+      "keywords": [
+        "Ubitus",
+        "英伟达",
+        "美国"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3家日企被美列入出口管制清单",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=3%E5%AE%B6%E6%97%A5%E4%BC%81%E8%A2%AB%E7%BE%8E%E5%88%97%E5%85%A5%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B8%85%E5%8D%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1ff9e038b9bc"
+  }
+}

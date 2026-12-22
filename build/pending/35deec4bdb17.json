@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "35deec4bdb17",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__e4e3c86d066e71b7b670e22d2e73cbfd1627c840",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__e4e3c86d066e71b7b670e22d2e73cbfd1627c840/",
+    "original_link": "https://www.reuters.com/legal/transactional/us-lender-capital-one-buy-carscom-993-million-auto-finance-push-2026-12-21/",
+    "title": "32. 美国贷款机构 Capital One 将以 9.93 亿美元收购 Cars.com，进军汽车金融领域 - Reuters",
+    "body": "US lender Capital One to buy Cars.com in 993 million auto-finance push ( www.reuters.com ) 04:19 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T04:19:03+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 17079181000254125922
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 美国贷款机构 Capital One 将以 9.93 亿美元收购 Cars.com，进军汽车金融领域 - Reuters",
+      "when": "2026-12-22T04:19:03+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "32. 美国贷款机构 Capital One 将以 9.93 亿美元收购 Cars.com，进军汽车金融领域 - Reuters US lender Capital One to buy Cars.com in 993 million auto-finance push ( www.reuters.com ) 04:19 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 美国贷款机构 Capital One 将以 9.93 亿美元收购 Cars.com，进军汽车金融领域 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/transactional/us-lender-capital-one-buy-carscom-993-million-auto-finance-push-2026-12-21/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 美国贷款机构 C",
+      "keywords": [
+        "push",
+        "lender",
+        "www",
+        "reuters",
+        "buy",
+        "auto",
+        "com",
+        "One",
+        "million",
+        "Reuters",
+        "Capital",
+        "Cars",
+        "finance",
+        "美国"
+      ],
+      "start_hint": "2026-12-22T04:19:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 美国贷款机构 Capital One 将以 9.93 亿美元收购 Cars.com，进军汽车金融领域 - Reuters",
+        "happened_at": "2026-12-22T04:19:03+08:00",
+        "reported_at": "2026-12-22T04:19:03+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__e4e3c86d066e71b7b670e22d2e73cbfd1627c840/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "35deec4bdb17"
+  }
+}

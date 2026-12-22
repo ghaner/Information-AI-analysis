@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "16a512c36aaa",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__3b36c834aaef41d911ecb9b43152d712de14a695",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__3b36c834aaef41d911ecb9b43152d712de14a695/",
+    "original_link": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
+    "title": "82. 中国誓言采取措施应对美国限制人工智能芯片出口的法律 - BBC",
+    "body": "China vows measures against US laws to restrict AI chip exports ( www.bbc.com ) 12-21 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T23:54:41+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 5674036390974441362
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "82. 中国誓言采取措施应对美国限制人工智能芯片出口的法律 - BBC",
+      "when": "2026-12-21T23:54:41+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "82. 中国誓言采取措施应对美国限制人工智能芯片出口的法律 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/cqp88nw0nxyyo"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "82. 中国誓言采取措施",
+      "keywords": [
+        "bbc",
+        "measures",
+        "chip",
+        "www",
+        "BBC",
+        "com",
+        "restrict",
+        "against",
+        "vows",
+        "China",
+        "laws",
+        "exports",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-21T23:54:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "82. 中国誓言采取措施应对美国限制人工智能芯片出口的法律 - BBC",
+        "happened_at": "2026-12-21T23:54:41+08:00",
+        "reported_at": "2026-12-21T23:54:41+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__3b36c834aaef41d911ecb9b43152d712de14a695/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "16a512c36aaa"
+  }
+}

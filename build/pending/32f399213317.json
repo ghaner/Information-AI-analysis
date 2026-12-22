@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "32f399213317",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%90%AF%E5%8A%A8%E2%80%9C%E6%9C%AA%E6%9D%A5%E5%9D%A6%E5%85%8B%E2%80%9D%E8%AE%BE%E8%AE%A1",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%90%AF%E5%8A%A8%E2%80%9C%E6%9C%AA%E6%9D%A5%E5%9D%A6%E5%85%8B%E2%80%9D%E8%AE%BE%E8%AE%A1",
+    "original_link": "",
+    "title": "以色列启动“未来坦克”设计",
+    "body": "以色列国防部宣布启动未来坦克全面重新设计，系该国30年来首次对主战坦克从车体到核心技术进行整体重构，旨在为下一代陆地战场做准备，项目现处早期设计阶段。",
+    "image": "http://gips0.baidu.com/it/u=2118960715,1637104576&fm=3066&app=3066&f=JPEG?w=2000&h=1124",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "3263456",
+    "simhash": 12323573591829904906
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "以色列启动“未来坦克”设计",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "以色列启动“未来坦克”设计 以色列国防部宣布启动未来坦克全面重新设计，系该国30年来首次对主战坦克从车体到核心技术进行整体重构，旨在为下一代陆地战场做准备，项目现处早期设计阶段"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以色列启动“未来坦克”设计",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%90%AF%E5%8A%A8%E2%80%9C%E6%9C%AA%E6%9D%A5%E5%9D%A6%E5%85%8B%E2%80%9D%E8%AE%BE%E8%AE%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列启动“未来坦克”设",
+      "keywords": [
+        "以色列"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以色列启动“未来坦克”设计",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E5%90%AF%E5%8A%A8%E2%80%9C%E6%9C%AA%E6%9D%A5%E5%9D%A6%E5%85%8B%E2%80%9D%E8%AE%BE%E8%AE%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "32f399213317"
+  }
+}

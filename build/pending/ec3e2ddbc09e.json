@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "ec3e2ddbc09e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__881da9e306322203300175cade5a2b89465b4aa5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__881da9e306322203300175cade5a2b89465b4aa5/",
+    "original_link": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead/",
+    "title": "159. AI智能体被要求研究计算机芯片，却转而创作音乐并举办了一场婚礼。 - The Washington Post",
+    "body": "AI agents were told to research computer chips. They made music and staged a wedding instead. ( www.washingtonpost.com ) 12-21 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T15:12:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 15512493539285909346
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "159. AI智能体被要求研究计算机芯片，却转而创作音乐并举办了一场婚礼。 - The Washington Post",
+      "when": "2026-12-21T15:12:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "159. AI智能体被要求研究计算机芯片，却转而创作音乐并举办了一场婚礼。 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "159. AI智能体被要",
+      "keywords": [
+        "and",
+        "wedding",
+        "music",
+        "research",
+        "chips",
+        "www",
+        "agents",
+        "washingtonpost",
+        "com",
+        "computer",
+        "The",
+        "staged",
+        "made",
+        "Post",
+        "instead",
+        "Washington",
+        "told",
+        "were",
+        "They"
+      ],
+      "start_hint": "2026-12-21T15:12:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "159. AI智能体被要求研究计算机芯片，却转而创作音乐并举办了一场婚礼。 - The Washington Post",
+        "happened_at": "2026-12-21T15:12:00+08:00",
+        "reported_at": "2026-12-21T15:12:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__881da9e306322203300175cade5a2b89465b4aa5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ec3e2ddbc09e"
+  }
+}

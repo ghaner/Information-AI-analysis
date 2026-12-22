@@ -1,60 +1,54 @@
 {
-  "started_at": "2026-12-21T13:59:12+08:00",
+  "started_at": "2026-12-22T14:53:33+08:00",
   "mode": "ci",
   "sources": [
     {
       "id": "buzzing_livescience",
       "status": "OK",
       "raw": 300,
-      "fresh": 8
+      "fresh": 10
     },
     {
       "id": "buzzing_nature",
       "status": "OK",
       "raw": 300,
-      "fresh": 1
+      "fresh": 10
     },
     {
       "id": "buzzing_sciencealert",
       "status": "OK",
       "raw": 300,
-      "fresh": 11
+      "fresh": 10
     },
     {
       "id": "buzzing_finance",
       "status": "OK",
       "raw": 300,
-      "fresh": 85
+      "fresh": 173
     },
     {
       "id": "buzzing_news",
       "status": "OK",
       "raw": 300,
-      "fresh": 70
+      "fresh": 97
+    },
+    {
+      "id": "xuangutong_jingxuan",
+      "status": "OK(API)",
+      "raw": 4,
+      "fresh": 4
+    },
+    {
+      "id": "xuangutong_jihui",
+      "status": "OK(API)",
+      "raw": 10,
+      "fresh": 10
     },
     {
       "id": "cls_1161",
       "status": "OK",
       "raw": 20,
       "fresh": 6
-    },
-    {
-      "id": "baidu_finance",
-      "status": "OK",
-      "raw": 30,
-      "fresh": 30
-    },
-    {
-      "id": "baidu_internation",
-      "status": "OK",
-      "raw": 30,
-      "fresh": 30
-    },
-    {
-      "id": "baidu_realtime",
-      "status": "OK",
-      "raw": 51,
-      "fresh": 51
     },
     {
       "id": "cls_1141",
@@ -69,47 +63,53 @@
       "fresh": 2
     },
     {
-      "id": "xuangutong_jihui",
-      "status": "OK(API)",
-      "raw": 9,
-      "fresh": 9
-    },
-    {
-      "id": "cls_1135",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 1
-    },
-    {
-      "id": "cls_1139",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 1
-    },
-    {
       "id": "cls_1160",
       "status": "OK",
       "raw": 20,
       "fresh": 2
     },
     {
-      "id": "xuangutong_jingxuan",
-      "status": "OK(API)",
-      "raw": 4,
-      "fresh": 4
+      "id": "baidu_internation",
+      "status": "OK",
+      "raw": 30,
+      "fresh": 30
+    },
+    {
+      "id": "baidu_finance",
+      "status": "OK",
+      "raw": 30,
+      "fresh": 30
+    },
+    {
+      "id": "baidu_realtime",
+      "status": "OK",
+      "raw": 51,
+      "fresh": 51
+    },
+    {
+      "id": "cls_1139",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 2
+    },
+    {
+      "id": "cls_1135",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 2
     }
   ],
-  "fetched": 313,
-  "after_dedupe": 266,
-  "deduped": 47,
+  "fetched": 441,
+  "after_dedupe": 387,
+  "deduped": 54,
   "analysis_engines": {
-    "rule": 266
+    "rule": 387
   },
-  "events": 2340,
-  "touched": 225,
+  "events": 2470,
+  "touched": 311,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-21T14:02:27+08:00"
+  "finished_at": "2026-12-22T14:57:47+08:00"
 }

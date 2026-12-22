@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "3759f7a62b3f",
+    "source_id": "xuangutong_jihui",
+    "source_name": "选股通·机会",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://xuangutong.com.cn/article/1313843",
+    "link": "https://xuangutong.com.cn/article/1313843",
+    "original_link": "https://xuangutong.com.cn/article/1313843",
+    "title": "英伟达Rubin GPU基板进入样品验证，ABF载板量产节点明确",
+    "body": "三星电机ABF封装基板进入英伟达Rubin GPU样品验证，2027年下半年量产。ABF膜约占载板BOM成本三成，是FC-BGA核心绝缘材料，高端载板扩产周期长。今日重要性：✨",
+    "image": "https://image.xuangubao.com.cn//FsYUM-TtWGqE3jrEK9l4eH0BquRx",
+    "stocks": [
+      "深南电路",
+      "兴森科技"
+    ],
+    "plates": [
+      "PCB板"
+    ],
+    "published_at": "2026-12-22T07:13:58+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-22T14:53:35+08:00",
+    "hot_score": "",
+    "simhash": 5018172093989429889
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "英伟达Rubin GPU基板进入样品验证，ABF载板量产节点明确",
+      "when": "2026-12-22T07:13:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英伟达Rubin GPU基板进入样品验证，ABF载板量产节点明确",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "报道直接标注 A 股个股/板块",
+        "sectors": [
+          "PCB板"
+        ],
+        "stocks": [
+          "深南电路",
+          "兴森科技",
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "选股通·机会",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://xuangutong.com.cn/article/1313843"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英伟达Rubin GPU",
+      "keywords": [
+        "Rubin",
+        "BGA",
+        "BOM",
+        "GPU",
+        "ABF",
+        "英伟达",
+        "深南电路",
+        "兴森科技"
+      ],
+      "start_hint": "2026-12-22T07:13:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英伟达Rubin GPU基板进入样品验证，ABF载板量产节点明确",
+        "happened_at": "2026-12-22T07:13:58+08:00",
+        "reported_at": "2026-12-22T07:13:58+08:00",
+        "source": "https://xuangutong.com.cn/article/1313843"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3759f7a62b3f"
+  }
+}

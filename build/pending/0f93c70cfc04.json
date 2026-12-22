@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0f93c70cfc04",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A12%E6%9C%88%E9%9D%A2%E6%9D%BF%E4%BB%B7%E6%A0%BC%E9%A2%84%E4%BC%B0%E6%8C%81%E5%B9%B3",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A12%E6%9C%88%E9%9D%A2%E6%9D%BF%E4%BB%B7%E6%A0%BC%E9%A2%84%E4%BC%B0%E6%8C%81%E5%B9%B3",
+    "original_link": "",
+    "title": "机构：12月面板价格预估持平",
+    "body": "12月电视、显示器及笔电面板价格预估持平。因需求疲弱，中小尺寸较弱，75英寸以上面板备货意愿强有望率先涨价。",
+    "image": "http://t14.baidu.com/it/u=2132926970,142541551&fm=225&app=113&f=JPEG?w=658&h=370&s=503507740DDC5CC84CF515DE0300C0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "1864882",
+    "simhash": 11126189649062771729
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "机构：12月面板价格预估持平",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因需求疲弱，中小尺寸较弱，75英寸以上面板备货意愿强有望率先涨价"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "机构：12月面板价格预估持平",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A12%E6%9C%88%E9%9D%A2%E6%9D%BF%E4%BB%B7%E6%A0%BC%E9%A2%84%E4%BC%B0%E6%8C%81%E5%B9%B3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "机构：12月面板价格预估",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "机构：12月面板价格预估持平",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9A12%E6%9C%88%E9%9D%A2%E6%9D%BF%E4%BB%B7%E6%A0%BC%E9%A2%84%E4%BC%B0%E6%8C%81%E5%B9%B3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f93c70cfc04"
+  }
+}

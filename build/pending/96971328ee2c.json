@@ -1,0 +1,131 @@
+{
+  "article": {
+    "id": "96971328ee2c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__fd2c4bc0b4a88cca5af704314440f294801a2ee1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__fd2c4bc0b4a88cca5af704314440f294801a2ee1/",
+    "original_link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue",
+    "title": "109. 今日股市：道指上涨300点，标普500指数和纳斯达克指数有望连续第4个交易日上涨；Anthropic加入重要科技指数后股价大跌：实时更新 - MarketWatch",
+    "body": "Stock Market Today: Dow rises 300 points, S&P 500 and Nasdaq set to climb for 4th day; Anthropic slumps after joining key tech index: live updates ( www.marketwatch.com ) 00:13 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T00:13:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 13937010988340419436
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "加入重要科技"
+      ],
+      "what": "109. 今日股市：道指上涨300点，标普500指数和纳斯达克指数有望连续第4个交易日上涨；Anthropic加入重要科技指数后股价大跌：实时更新 - MarketWatch",
+      "when": "2026-12-22T00:13:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "109. 今日股市：道指上涨300点，标普500指数和纳斯达克指数有望连续第4个交易日上涨；Anthropic加入重要科技指数后股价大跌：实时更新 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "加入重要科技",
+      "keywords": [
+        "and",
+        "climb",
+        "Today",
+        "joining",
+        "加入重要科技",
+        "updates",
+        "MarketWatch",
+        "Dow",
+        "rises",
+        "www",
+        "com",
+        "Anthropic",
+        "Market",
+        "set",
+        "key",
+        "day",
+        "tech",
+        "live",
+        "Nasdaq",
+        "index",
+        "points",
+        "slumps",
+        "for",
+        "Stock",
+        "after",
+        "marketwatch"
+      ],
+      "start_hint": "2026-12-22T00:13:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "109. 今日股市：道指上涨300点，标普500指数和纳斯达克指数有望连续第4个交易日上涨；Anthropic加入重要科技指数后股价大跌：实时更新 - MarketWatch",
+        "happened_at": "2026-12-22T00:13:00+08:00",
+        "reported_at": "2026-12-22T00:13:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__fd2c4bc0b4a88cca5af704314440f294801a2ee1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "96971328ee2c"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "ba2a7764224f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__ae3fbef167731b772ec3cbf86f0397dbcfff81eb",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__ae3fbef167731b772ec3cbf86f0397dbcfff81eb/",
+    "original_link": "https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab",
+    "title": "110. Anglo American在发生泄漏事故后暂停其智利铜矿运营10天 - WSJ",
+    "body": "Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill ( www.wsj.com ) 12-21 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T15:49:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 14435395035388148200
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "110. Anglo American在发生泄漏事故后暂停其智利铜矿运营10天 - WSJ",
+      "when": "2026-12-21T15:49:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "110. Anglo American在发生泄漏事故后暂停其智利铜矿运营10天 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "110. Anglo A",
+      "keywords": [
+        "WSJ",
+        "Mine",
+        "www",
+        "Anglo",
+        "Days",
+        "Copper",
+        "Spill",
+        "for",
+        "Suspends",
+        "American",
+        "com",
+        "Chilean",
+        "Operations",
+        "After",
+        "wsj"
+      ],
+      "start_hint": "2026-12-21T15:49:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "110. Anglo American在发生泄漏事故后暂停其智利铜矿运营10天 - WSJ",
+        "happened_at": "2026-12-21T15:49:00+08:00",
+        "reported_at": "2026-12-21T15:49:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__ae3fbef167731b772ec3cbf86f0397dbcfff81eb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ba2a7764224f"
+  }
+}

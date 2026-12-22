@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "dd68b1eb751b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__73372495055700ece5f91a38f408ce01a096c69f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__73372495055700ece5f91a38f408ce01a096c69f/",
+    "original_link": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388",
+    "title": "91. 微软首席执行官警告称，人工智能“正在到处发现漏洞” - ABC News - 突发新闻、最新新闻和视频",
+    "body": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 12-21",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T23:31:13+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 12441577398670804110
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "91. 微软首席执行官警告称，人工智能“正在到处发现漏洞” - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2026-12-21T23:31:13+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "正在到处发现漏洞",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__73372495055700ece5f91a38f408ce01a096c69f/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "91. 微软首席执行官警告称，人工智能“正在到处发现漏洞” - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "91. 微软首席执行官警",
+      "keywords": [
+        "and",
+        "Latest",
+        "ABC",
+        "Videos",
+        "finding",
+        "CEO",
+        "everywhere",
+        "Breaking",
+        "com",
+        "abcnews",
+        "warns",
+        "News",
+        "vulnerabilities",
+        "Microsoft",
+        "微软"
+      ],
+      "start_hint": "2026-12-21T23:31:13+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "91. 微软首席执行官警告称，人工智能“正在到处发现漏洞” - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2026-12-21T23:31:13+08:00",
+        "reported_at": "2026-12-21T23:31:13+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__73372495055700ece5f91a38f408ce01a096c69f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dd68b1eb751b"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "79d0b908077d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%85%8B%E8%8E%B1+3000%E8%AE%B0%E4%B8%89%E5%88%86",
+    "link": "https://www.baidu.com/s?wd=%E5%85%8B%E8%8E%B1+3000%E8%AE%B0%E4%B8%89%E5%88%86",
+    "original_link": "",
+    "title": "克莱 3000记三分",
+    "body": "12月22日NBA常规赛，热火主场128-122战胜公牛。本场比赛，克莱·汤普森出战30分钟，10投5中、三分球8投4中、罚球4罚4中，得到18分1篮板2助攻4抢断2盖帽，正负值+2。根据统计，克莱就此达成了生涯3000记三分里程碑，成为库里、哈登后的历史第三人。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b96cf085f5aa776d6ec9d9e5bbe73d28",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "3397654",
+    "simhash": 13348962679812355658
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "克莱 3000记三分",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "克莱 3000记三分",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%85%8B%E8%8E%B1+3000%E8%AE%B0%E4%B8%89%E5%88%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "克莱 3000记三分",
+      "keywords": [
+        "NBA"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "克莱 3000记三分",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%85%8B%E8%8E%B1+3000%E8%AE%B0%E4%B8%89%E5%88%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "79d0b908077d"
+  }
+}

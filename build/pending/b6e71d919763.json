@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "b6e71d919763",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E5%B9%BF%E5%B7%9E%E6%98%AFRobotaxi%E5%95%86%E4%B8%9A%E5%8C%96%E7%AC%AC%E4%B8%80%E7%AB%99",
+    "link": "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E5%B9%BF%E5%B7%9E%E6%98%AFRobotaxi%E5%95%86%E4%B8%9A%E5%8C%96%E7%AC%AC%E4%B8%80%E7%AB%99",
+    "original_link": "",
+    "title": "何小鹏称广州是Robotaxi商业化第一站",
+    "body": "12月22日，小鹏Robotaxi服务“小鹏悠游”正式开放，广州成商业化首站。用户可通过小程序体验L4级自动驾驶，首批覆盖天河与黄埔部分区域。",
+    "image": "http://gips0.baidu.com/it/u=832070895,224769300&fm=3041&app=3041&f=JPEG?w=690&h=1393&s=1AA87C2309D8D9C81C75F4CA0000C0B2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "590698",
+    "simhash": 5226221683470427877
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "何小鹏称广州是Robotaxi商业化第一站",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "用户可通过小程序体验L4级自动驾驶，首批覆盖天河与黄埔部分区域"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "何小鹏称广州是Robotaxi商业化第一站",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E5%B9%BF%E5%B7%9E%E6%98%AFRobotaxi%E5%95%86%E4%B8%9A%E5%8C%96%E7%AC%AC%E4%B8%80%E7%AB%99"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "何小鹏称广州是Robot",
+      "keywords": [
+        "Robotaxi",
+        "广州"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "何小鹏称广州是Robotaxi商业化第一站",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E5%B9%BF%E5%B7%9E%E6%98%AFRobotaxi%E5%95%86%E4%B8%9A%E5%8C%96%E7%AC%AC%E4%B8%80%E7%AB%99"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b6e71d919763"
+  }
+}

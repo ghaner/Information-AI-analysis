@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "95fdce6fae99",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5%E5%AF%B9%E5%8D%8E%E7%A6%81%E4%BB%A4%E2%80%9D%E6%98%AF%E7%BA%B8%E8%80%81%E8%99%8E",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5%E5%AF%B9%E5%8D%8E%E7%A6%81%E4%BB%A4%E2%80%9D%E6%98%AF%E7%BA%B8%E8%80%81%E8%99%8E",
+    "original_link": "",
+    "title": "“史上最严对华禁令”是纸老虎",
+    "body": "日前，美国参议院通过打包法案，号称史上最严对华芯片禁令，但市场反应平淡。持续施压并未奏效，反而倒逼我国加速科技自主。美方内部及盟友存在分歧，禁令落地难度大，我国坚持自立自强，同时持续对外开放。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0a808324f57db3f26ee9e88928930c04",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "1839895",
+    "simhash": 3622030250282665746
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "反而倒逼我国加速科技"
+      ],
+      "what": "“史上最严对华禁令”是纸老虎",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "“史上最严对华禁令”是纸老虎 日前，美国参议院通过打包法案，号称史上最严对华芯片禁令，但市场反应平淡"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "史上最严对华禁令",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5%E5%AF%B9%E5%8D%8E%E7%A6%81%E4%BB%A4%E2%80%9D%E6%98%AF%E7%BA%B8%E8%80%81%E8%99%8E"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“史上最严对华禁令”是纸老虎",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5%E5%AF%B9%E5%8D%8E%E7%A6%81%E4%BB%A4%E2%80%9D%E6%98%AF%E7%BA%B8%E8%80%81%E8%99%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "反而倒逼我国加速科技",
+      "keywords": [
+        "反而倒逼我国加速科技",
+        "美国"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“史上最严对华禁令”是纸老虎",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5%E5%AF%B9%E5%8D%8E%E7%A6%81%E4%BB%A4%E2%80%9D%E6%98%AF%E7%BA%B8%E8%80%81%E8%99%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "95fdce6fae99"
+  }
+}

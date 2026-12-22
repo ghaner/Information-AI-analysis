@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "af970a725cf4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__1adf0094470104af553285dcfc31e50a661c5b7b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__1adf0094470104af553285dcfc31e50a661c5b7b/",
+    "original_link": "https://www.washingtonpost.com/education/2026/12/21/university-southern-california-owes-25m-after-falsifying-rankings-data/",
+    "title": "41. 南加州大学在大学排名数据上造假，如今必须支付2500万美元。 - The Washington Post",
+    "body": "USC fudged its data for college rankings. Now it must pay 25 million. ( www.washingtonpost.com ) 06:57 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T06:57:07+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 15800580991224549411
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "南加州大学在大学"
+      ],
+      "what": "41. 南加州大学在大学排名数据上造假，如今必须支付2500万美元。 - The Washington Post",
+      "when": "2026-12-22T06:57:07+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "41. 南加州大学在大学排名数据上造假，如今必须支付2500万美元。 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/education/2026/12/21/university-southern-california-owes-25m-after-falsifying-rankings-data/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "南加州大学在大学",
+      "keywords": [
+        "Post",
+        "must",
+        "www",
+        "washingtonpost",
+        "rankings",
+        "for",
+        "南加州大学在大学",
+        "Now",
+        "com",
+        "data",
+        "Washington",
+        "USC",
+        "million",
+        "college",
+        "pay",
+        "The",
+        "its",
+        "fudged"
+      ],
+      "start_hint": "2026-12-22T06:57:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "41. 南加州大学在大学排名数据上造假，如今必须支付2500万美元。 - The Washington Post",
+        "happened_at": "2026-12-22T06:57:07+08:00",
+        "reported_at": "2026-12-22T06:57:07+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__1adf0094470104af553285dcfc31e50a661c5b7b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "af970a725cf4"
+  }
+}

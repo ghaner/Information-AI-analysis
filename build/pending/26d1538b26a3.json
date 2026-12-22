@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "26d1538b26a3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__d05daf1817d54056cb5c79da22ab25e0a2310a61",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__d05daf1817d54056cb5c79da22ab25e0a2310a61/",
+    "original_link": "https://www.ft.com/content/3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd?syn-25a6b1a6=1",
+    "title": "70. 外交官遭强奸指控后，英国向沙特阿拉伯提出抗议 - Financial Times",
+    "body": "UK protests to Saudi Arabia after rape allegations against diplomats ( www.ft.com ) 12-21 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T20:46:19+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 113753898885448226
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "70. 外交官遭强奸指控后，英国向沙特阿拉伯提出抗议 - Financial Times",
+      "when": "2026-12-21T20:46:19+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "70. 外交官遭强奸指控后，英国向沙特阿拉伯提出抗议 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "70. 外交官遭强奸指控",
+      "keywords": [
+        "diplomats",
+        "英国",
+        "www",
+        "Saudi",
+        "Arabia",
+        "com",
+        "rape",
+        "after",
+        "protests",
+        "against",
+        "Financial",
+        "allegations",
+        "Times"
+      ],
+      "start_hint": "2026-12-21T20:46:19+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 外交官遭强奸指控后，英国向沙特阿拉伯提出抗议 - Financial Times",
+        "happened_at": "2026-12-21T20:46:19+08:00",
+        "reported_at": "2026-12-21T20:46:19+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__d05daf1817d54056cb5c79da22ab25e0a2310a61/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "26d1538b26a3"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "f2967e1fb623",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%89%E6%98%9F%E5%85%AC%E5%B8%83%E4%B8%8B%E5%8D%8A%E5%B9%B4%E7%BB%A9%E6%95%88%E5%A5%96%E9%87%91%E5%8F%91%E6%94%BE%E6%AF%94%E4%BE%8B",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E5%85%AC%E5%B8%83%E4%B8%8B%E5%8D%8A%E5%B9%B4%E7%BB%A9%E6%95%88%E5%A5%96%E9%87%91%E5%8F%91%E6%94%BE%E6%AF%94%E4%BE%8B",
+    "original_link": "",
+    "title": "三星公布下半年绩效奖金发放比例",
+    "body": "12月22日，三星电子公布下半年绩效奖金比例，半导体部门内存事业部最高获100%月基本工资，手机部门降至25%，奖金将于12月24日发放。",
+    "image": "http://t15.baidu.com/it/u=3358093498,2355137084&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F743F4A6C4D407E94C90300E0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "2321906",
+    "simhash": 11613321528564712083
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "三星公布下半年绩效奖金发放比例",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "三星公布下半年绩效奖金发放比例 12月22日，三星电子公布下半年绩效奖金比例，半导体部门内存事业部最高获100%月基本工资，手机部门降至25%，奖金将于12月24日发放"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "三星公布下半年绩效奖金发放比例",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E5%85%AC%E5%B8%83%E4%B8%8B%E5%8D%8A%E5%B9%B4%E7%BB%A9%E6%95%88%E5%A5%96%E9%87%91%E5%8F%91%E6%94%BE%E6%AF%94%E4%BE%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "三星公布下半年绩效奖金发",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "三星公布下半年绩效奖金发放比例",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E5%85%AC%E5%B8%83%E4%B8%8B%E5%8D%8A%E5%B9%B4%E7%BB%A9%E6%95%88%E5%A5%96%E9%87%91%E5%8F%91%E6%94%BE%E6%AF%94%E4%BE%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f2967e1fb623"
+  }
+}

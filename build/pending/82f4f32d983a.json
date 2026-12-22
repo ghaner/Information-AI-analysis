@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "82f4f32d983a",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__d37319ad25da877713017145b3d06dc5a40564a5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__d37319ad25da877713017145b3d06dc5a40564a5/",
+    "original_link": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
+    "title": "121. Anthropic 纳入 Nasdaq 100 首日或将下跌，指数驱动的支撑面临考验 - Reuters",
+    "body": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test ( www.reuters.com ) 12-21 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T19:27:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 16230988043059813027
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "121. Anthropic 纳入 Nasdaq 100 首日或将下跌，指数驱动的支撑面临考验 - Reuters",
+      "when": "2026-12-21T19:27:50+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "121. Anthropic 纳入 Nasdaq 100 首日或将下跌，指数驱动的支撑面临考验 - Reuters Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test ( www.reuters.com ) 12-21 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "121. Anthropic 纳入 Nasdaq 100 首日或将下跌，指数驱动的支撑面临考验 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "121. Anthrop",
+      "keywords": [
+        "day",
+        "fall",
+        "driven",
+        "www",
+        "reuters",
+        "put",
+        "Nasdaq",
+        "index",
+        "Anthropic",
+        "com",
+        "test",
+        "support",
+        "Reuters",
+        "poised",
+        "first"
+      ],
+      "start_hint": "2026-12-21T19:27:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "121. Anthropic 纳入 Nasdaq 100 首日或将下跌，指数驱动的支撑面临考验 - Reuters",
+        "happened_at": "2026-12-21T19:27:50+08:00",
+        "reported_at": "2026-12-21T19:27:50+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__d37319ad25da877713017145b3d06dc5a40564a5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "82f4f32d983a"
+  }
+}

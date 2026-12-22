@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "e60a8ef6e19b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%8C%BB%E9%99%A2%E8%88%B9%E8%AE%BF%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B%E5%8C%BB%E7%96%97%E6%9C%8D%E5%8A%A1",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%8C%BB%E9%99%A2%E8%88%B9%E8%AE%BF%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B%E5%8C%BB%E7%96%97%E6%9C%8D%E5%8A%A1",
+    "original_link": "",
+    "title": "中国海军医院船访肯尼亚提供医疗服务",
+    "body": "当地时间12月21日，中国海军“吉祥方舟”号医院船抵达肯尼亚蒙巴萨港，开始为期7天的友好访问并提供医疗服务。这是中国海军医院船第2次访问肯尼亚。",
+    "image": "http://t15.baidu.com/it/u=4276490139,2507443567&fm=225&app=113&f=JPEG?w=1120&h=630&s=85E4DB14067A758A5C78C142030070B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "2182580",
+    "simhash": 3796622627252618334
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国海军医院船访肯尼亚提供医疗服务",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国海军医院船访肯尼亚提供医疗服务",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%8C%BB%E9%99%A2%E8%88%B9%E8%AE%BF%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B%E5%8C%BB%E7%96%97%E6%9C%8D%E5%8A%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国海军医院船访肯尼亚提",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国海军医院船访肯尼亚提供医疗服务",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%8C%BB%E9%99%A2%E8%88%B9%E8%AE%BF%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B%E5%8C%BB%E7%96%97%E6%9C%8D%E5%8A%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e60a8ef6e19b"
+  }
+}

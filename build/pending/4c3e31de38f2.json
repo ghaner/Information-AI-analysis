@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "4c3e31de38f2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__0e9b509f7ce51b7b53a55926c8ba61e6d06e5491",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__0e9b509f7ce51b7b53a55926c8ba61e6d06e5491/",
+    "original_link": "https://apnews.com/article/israel-eisenkot-trump-gaza-december-21-2026-b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+    "title": "6. 以色列新任总理在赴美与特朗普会面前讨论加沙和平计划 - AP News",
+    "body": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump ( apnews.com ) 10:52 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T10:52:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 18445997126445120974
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 以色列新任总理在赴美与特朗普会面前讨论加沙和平计划 - AP News",
+      "when": "2026-12-22T10:52:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "6. 以色列新任总理在赴美与特朗普会面前讨论加沙和平计划 - AP News Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump ( apnews.com ) 10:52 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 以色列新任总理在赴美与特朗普会面前讨论加沙和平计划 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/israel-eisenkot-trump-gaza-december-21-2026-b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 以色列新任总理在赴",
+      "keywords": [
+        "apnews",
+        "minister",
+        "peace",
+        "特朗普",
+        "Trump",
+        "com",
+        "before",
+        "plan",
+        "News",
+        "discusses",
+        "new",
+        "Israel",
+        "Gaza",
+        "with",
+        "trip",
+        "prime",
+        "meeting",
+        "for",
+        "以色列"
+      ],
+      "start_hint": "2026-12-22T10:52:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 以色列新任总理在赴美与特朗普会面前讨论加沙和平计划 - AP News",
+        "happened_at": "2026-12-22T10:52:00+08:00",
+        "reported_at": "2026-12-22T10:52:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__0e9b509f7ce51b7b53a55926c8ba61e6d06e5491/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4c3e31de38f2"
+  }
+}

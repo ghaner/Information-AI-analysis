@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "2066591ae854",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__6a84f55c181c8f1a8e54190211388ad2c6a723ac",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__6a84f55c181c8f1a8e54190211388ad2c6a723ac/",
+    "original_link": "https://www.forbes.com/sites/saradorn/2026/12/21/spacex-shares-hit-trump-accounts/",
+    "title": "89. SpaceX股份存入特朗普账户 - Forbes",
+    "body": "SpaceX Shares Deposited Into Trump Accounts ( www.forbes.com ) 02:15 #Forbes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T02:15:23+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 401181586712298867
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "89. SpaceX股份存入特朗普账户 - Forbes",
+      "when": "2026-12-22T02:15:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "89. SpaceX股份存入特朗普账户 - Forbes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.forbes.com/sites/saradorn/2026/12/21/spacex-shares-hit-trump-accounts/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "89. SpaceX股份",
+      "keywords": [
+        "forbes",
+        "Trump",
+        "www",
+        "SpaceX",
+        "Deposited",
+        "Forbes",
+        "特朗普",
+        "Accounts",
+        "com",
+        "Shares",
+        "Into"
+      ],
+      "start_hint": "2026-12-22T02:15:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "89. SpaceX股份存入特朗普账户 - Forbes",
+        "happened_at": "2026-12-22T02:15:23+08:00",
+        "reported_at": "2026-12-22T02:15:23+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__6a84f55c181c8f1a8e54190211388ad2c6a723ac/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2066591ae854"
+  }
+}

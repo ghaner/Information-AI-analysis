@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "38bf5ffa8156",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BB%8E%E6%80%BB%E7%90%86%E8%90%A8%E6%8B%89%E5%A7%86%E8%B0%88%E8%B4%9D%E9%B2%81%E7%89%B9%E6%B8%AF%E5%8F%A3%E7%88%86%E7%82%B8%E6%A1%88",
+    "link": "https://www.baidu.com/s?wd=%E9%BB%8E%E6%80%BB%E7%90%86%E8%90%A8%E6%8B%89%E5%A7%86%E8%B0%88%E8%B4%9D%E9%B2%81%E7%89%B9%E6%B8%AF%E5%8F%A3%E7%88%86%E7%82%B8%E6%A1%88",
+    "original_link": "",
+    "title": "黎总理萨拉姆谈贝鲁特港口爆炸案",
+    "body": "当地时间12月21日，黎总理萨拉姆强调贝鲁特港口爆炸案追责不应有例外，法官对前总理迪亚卜等10人签发逮捕令，认定前总统奥恩涉刑事犯罪。",
+    "image": "http://t7.baidu.com/it/u=3872892532,489499581&fm=3035&app=3035&f=JPEG?w=1080&h=720&s=5EB717C55A76DADE50A83D01030080CA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "2644204",
+    "simhash": 15906664107205827768
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "黎总理萨拉姆谈贝鲁特港口爆炸案",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "黎总理萨拉姆谈贝鲁特港口爆炸案",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BB%8E%E6%80%BB%E7%90%86%E8%90%A8%E6%8B%89%E5%A7%86%E8%B0%88%E8%B4%9D%E9%B2%81%E7%89%B9%E6%B8%AF%E5%8F%A3%E7%88%86%E7%82%B8%E6%A1%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "黎总理萨拉姆谈贝鲁特港口",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "黎总理萨拉姆谈贝鲁特港口爆炸案",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BB%8E%E6%80%BB%E7%90%86%E8%90%A8%E6%8B%89%E5%A7%86%E8%B0%88%E8%B4%9D%E9%B2%81%E7%89%B9%E6%B8%AF%E5%8F%A3%E7%88%86%E7%82%B8%E6%A1%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "38bf5ffa8156"
+  }
+}

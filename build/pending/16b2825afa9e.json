@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "16b2825afa9e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__57a2eb468a5e653aebdc6db7bd48b2f3befc9d5d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__57a2eb468a5e653aebdc6db7bd48b2f3befc9d5d/",
+    "original_link": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868",
+    "title": "142. 诺华自身免疫疾病药物在后期试验中未达到关键目标 - WSJ",
+    "body": "Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial ( www.wsj.com ) 12-21 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T15:16:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 5720559323317307842
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "142. 诺华自身免疫疾病药物在后期试验中未达到关键目标 - WSJ",
+      "when": "2026-12-21T15:16:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "142. 诺华自身免疫疾病药物在后期试验中未达到关键目标 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "142. 诺华自身免疫疾",
+      "keywords": [
+        "WSJ",
+        "Stage",
+        "www",
+        "Autoimmune",
+        "Novartis",
+        "Disease",
+        "com",
+        "Trial",
+        "wsj",
+        "Goal",
+        "Key",
+        "Misses",
+        "Drug",
+        "Late"
+      ],
+      "start_hint": "2026-12-21T15:16:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "142. 诺华自身免疫疾病药物在后期试验中未达到关键目标 - WSJ",
+        "happened_at": "2026-12-21T15:16:00+08:00",
+        "reported_at": "2026-12-21T15:16:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__57a2eb468a5e653aebdc6db7bd48b2f3befc9d5d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "16b2825afa9e"
+  }
+}

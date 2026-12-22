@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "29cf9f8c8dbd",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E7%A7%91%E6%96%AF%E6%8F%90%E5%90%8D%E7%9A%84%E5%89%AF%E6%80%BB%E7%BB%9F%E7%B4%A2%E6%89%98%E6%9C%89%E5%8D%8E%E4%BA%BA%E8%A1%80%E7%BB%9F",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E7%A7%91%E6%96%AF%E6%8F%90%E5%90%8D%E7%9A%84%E5%89%AF%E6%80%BB%E7%BB%9F%E7%B4%A2%E6%89%98%E6%9C%89%E5%8D%8E%E4%BA%BA%E8%A1%80%E7%BB%9F",
+    "original_link": "",
+    "title": "马科斯提名的副总统索托有华人血统",
+    "body": "21日，菲律宾总统小马科斯提名参议员维森特·索托出任副总统。索托拥有华人血统，早年是知名喜剧演员、音乐人，从政近四十年，是该国任职最久参议员。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/40a2a0bbdedbbb22e21d623d1d4a03f5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "4211252",
+    "simhash": 12464058263256260770
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马科斯提名的副总统索托有华人血统",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马科斯提名的副总统索托有华人血统",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E7%A7%91%E6%96%AF%E6%8F%90%E5%90%8D%E7%9A%84%E5%89%AF%E6%80%BB%E7%BB%9F%E7%B4%A2%E6%89%98%E6%9C%89%E5%8D%8E%E4%BA%BA%E8%A1%80%E7%BB%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马科斯提名的副总统索托有",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马科斯提名的副总统索托有华人血统",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E7%A7%91%E6%96%AF%E6%8F%90%E5%90%8D%E7%9A%84%E5%89%AF%E6%80%BB%E7%BB%9F%E7%B4%A2%E6%89%98%E6%9C%89%E5%8D%8E%E4%BA%BA%E8%A1%80%E7%BB%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "29cf9f8c8dbd"
+  }
+}

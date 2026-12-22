@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "a2102fb7da2b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__db8840d9bd8bcdc38b0e33fc6444daa03b2efdb1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__db8840d9bd8bcdc38b0e33fc6444daa03b2efdb1/",
+    "original_link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+    "title": "150. 微软首席执行官警告称，防御网络攻击可能让企业背上“永久税负” - CNBC",
+    "body": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks ( www.cnbc.com ) 12-21 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T18:55:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 17773864652702099394
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "150. 微软首席执行官警告称，防御网络攻击可能让企业背上“永久税负” - CNBC",
+      "when": "2026-12-21T18:55:35+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "150. 微软首席执行官警告称，防御网络攻击可能让企业背上“永久税负” - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "150. 微软首席执行官",
+      "keywords": [
+        "permanent",
+        "www",
+        "impose",
+        "tax",
+        "CEO",
+        "defending",
+        "cyberattacks",
+        "com",
+        "businesses",
+        "warns",
+        "Microsoft",
+        "could",
+        "against",
+        "CNBC",
+        "微软",
+        "cnbc"
+      ],
+      "start_hint": "2026-12-21T18:55:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "150. 微软首席执行官警告称，防御网络攻击可能让企业背上“永久税负” - CNBC",
+        "happened_at": "2026-12-21T18:55:35+08:00",
+        "reported_at": "2026-12-21T18:55:35+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__db8840d9bd8bcdc38b0e33fc6444daa03b2efdb1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a2102fb7da2b"
+  }
+}

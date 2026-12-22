@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "7d7e21dba196",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__1e5de52783819a35f86589aef17235f184455284",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__1e5de52783819a35f86589aef17235f184455284/",
+    "original_link": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html",
+    "title": "46. 中国指责美国在回应新的芯片限制时“滥用出口管制” - Yahoo Finance",
+    "body": "China accuses US of 'abusing export controls' in response to new chip restrictions ( finance.yahoo.com ) 06:01 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T06:01:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 17485069605554900515
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 中国指责美国在回应新的芯片限制时“滥用出口管制” - Yahoo Finance",
+      "when": "2026-12-22T06:01:46+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "滥用出口管制",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__1e5de52783819a35f86589aef17235f184455284/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 中国指责美国在回应新的芯片限制时“滥用出口管制” - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 中国指责美国在回",
+      "keywords": [
+        "Finance",
+        "response",
+        "new",
+        "Yahoo",
+        "chip",
+        "accuses",
+        "abusing",
+        "restrictions",
+        "com",
+        "export",
+        "yahoo",
+        "controls",
+        "China",
+        "finance",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-22T06:01:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 中国指责美国在回应新的芯片限制时“滥用出口管制” - Yahoo Finance",
+        "happened_at": "2026-12-22T06:01:46+08:00",
+        "reported_at": "2026-12-22T06:01:46+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__1e5de52783819a35f86589aef17235f184455284/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7d7e21dba196"
+  }
+}

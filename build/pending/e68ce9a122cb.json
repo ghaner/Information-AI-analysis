@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e68ce9a122cb",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_21__www-sciencealert-com---234119",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_21__www-sciencealert-com---234119/",
+    "original_link": "https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why",
+    "title": "8. 1999年，太阳与地球之间发生了一件奇怪的事。我们或许终于知道了原因。",
+    "body": "Something Strange Happened Between The Sun And Earth in 1999. We May Finally Know Why. ( www.sciencealert.com ) 12-21",
+    "image": "https://www.sciencealert.com/images/2026/12/sun-smile-1200x675.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T14:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 1207094594151871006
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 1999年，太阳与地球之间发生了一件奇怪的事。我们或许终于知道了原因。",
+      "when": "2026-12-21T14:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "我们或许终于知道了原因"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 1999年，太阳与地球之间发生了一件奇怪的事。我们或许终于知道了原因。",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "ScienceAlert 中文",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 1999年，太阳与",
+      "keywords": [
+        "Between",
+        "Strange",
+        "Happened",
+        "www",
+        "Finally",
+        "Know",
+        "Why",
+        "And",
+        "sciencealert",
+        "Sun",
+        "May",
+        "com",
+        "Earth",
+        "Something",
+        "The"
+      ],
+      "start_hint": "2026-12-21T14:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 1999年，太阳与地球之间发生了一件奇怪的事。我们或许终于知道了原因。",
+        "happened_at": "2026-12-21T14:00:00+08:00",
+        "reported_at": "2026-12-21T14:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_21__www-sciencealert-com---234119/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e68ce9a122cb"
+  }
+}

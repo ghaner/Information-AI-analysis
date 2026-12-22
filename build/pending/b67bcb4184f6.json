@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "b67bcb4184f6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=DeepSeek+%E6%8C%89%E9%87%8F%E8%AE%A1%E8%B4%B9",
+    "link": "https://www.baidu.com/s?wd=DeepSeek+%E6%8C%89%E9%87%8F%E8%AE%A1%E8%B4%B9",
+    "original_link": "",
+    "title": "DeepSeek 按量计费",
+    "body": "DeepSeek将在网页和App端推出付费功能，网页和App端默认免费，用户用完免费额度后，可自行开启付费功能，并在免费和付费模式之间切换。收费标准参考DeepSeek API的价格，付费用户后续还可获得其他权益。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/661613ccedd044c0f653e5cfce4ccbfd",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "4211164",
+    "simhash": 8162369051482615768
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "DeepSeek 按量计费",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "DeepSeek 按量计费 DeepSeek将在网页和App端推出付费功能，网页和App端默认免费，用户用完免费额度后，可自行开启付费功能，并在免费和付费模式之间切换"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "DeepSeek 按量计费",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "DeepSeek"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=DeepSeek+%E6%8C%89%E9%87%8F%E8%AE%A1%E8%B4%B9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "DeepSeek 按量计",
+      "keywords": [
+        "DeepSeek",
+        "App",
+        "API"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "DeepSeek 按量计费",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=DeepSeek+%E6%8C%89%E9%87%8F%E8%AE%A1%E8%B4%B9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b67bcb4184f6"
+  }
+}

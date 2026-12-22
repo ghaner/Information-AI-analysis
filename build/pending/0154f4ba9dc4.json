@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "0154f4ba9dc4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__7ae551f206b7a508a5e89ba2282dd11416ebca83",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__7ae551f206b7a508a5e89ba2282dd11416ebca83/",
+    "original_link": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afds-measures/a-80270065",
+    "title": "12. 德国极右翼政党AfD已在萨克森-安哈尔特州夺权，但公民社会已开始反击 - DW.com",
+    "body": "Germany's far-right AfD has seized power in Saxony-Anhalt, but civil society is already fighting back ( www.dw.com ) 06:24 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T06:24:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 17488213630330065110
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12. 德国极右翼政党AfD已在萨克森-安哈尔特州夺权，但公民社会已开始反击 - DW.com",
+      "when": "2026-12-22T06:24:47+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. 德国极右翼政党AfD已在萨克森-安哈尔特州夺权，但公民社会已开始反击 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afds-measures/a-80270065"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12. 德国极右翼政党A",
+      "keywords": [
+        "already",
+        "but",
+        "back",
+        "Anhalt",
+        "www",
+        "fighting",
+        "has",
+        "com",
+        "society",
+        "AfD",
+        "power",
+        "far",
+        "德国",
+        "Germany",
+        "seized",
+        "Saxony",
+        "right",
+        "civil"
+      ],
+      "start_hint": "2026-12-22T06:24:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. 德国极右翼政党AfD已在萨克森-安哈尔特州夺权，但公民社会已开始反击 - DW.com",
+        "happened_at": "2026-12-22T06:24:47+08:00",
+        "reported_at": "2026-12-22T06:24:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__7ae551f206b7a508a5e89ba2282dd11416ebca83/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0154f4ba9dc4"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "08ede1724b09",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=5%E5%AE%B6%E5%95%A4%E9%85%92%E5%B7%A8%E5%A4%B4%E8%90%A5%E6%94%B6%E5%90%8C%E6%AF%94%E4%B8%8B%E6%BB%91",
+    "link": "https://www.baidu.com/s?wd=5%E5%AE%B6%E5%95%A4%E9%85%92%E5%B7%A8%E5%A4%B4%E8%90%A5%E6%94%B6%E5%90%8C%E6%AF%94%E4%B8%8B%E6%BB%91",
+    "original_link": "",
+    "title": "5家啤酒巨头营收同比下滑",
+    "body": "5家啤酒头部企业前三季度营收合计约602.6亿元，同比下降2.9%。行业高端化告别“普涨时代”，毛利增量已不足以覆盖销量下滑。",
+    "image": "http://t8.baidu.com/it/u=2338703896,1290492192&fm=3035&app=3035&f=JPEG?w=640&h=427&s=2F124F816C21271730A11D180300E050",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "1235233",
+    "simhash": 6624335485801091447
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5家啤酒巨头营收同比下滑",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5家啤酒巨头营收同比下滑",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=5%E5%AE%B6%E5%95%A4%E9%85%92%E5%B7%A8%E5%A4%B4%E8%90%A5%E6%94%B6%E5%90%8C%E6%AF%94%E4%B8%8B%E6%BB%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5家啤酒巨头营收同比下滑",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5家啤酒巨头营收同比下滑",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=5%E5%AE%B6%E5%95%A4%E9%85%92%E5%B7%A8%E5%A4%B4%E8%90%A5%E6%94%B6%E5%90%8C%E6%AF%94%E4%B8%8B%E6%BB%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "08ede1724b09"
+  }
+}

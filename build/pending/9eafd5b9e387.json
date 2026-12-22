@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "9eafd5b9e387",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__2044f34d20a60ca4c8d3712a8dfa626fd262990d",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__2044f34d20a60ca4c8d3712a8dfa626fd262990d/",
+    "original_link": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
+    "title": "100. 中国确认2015年以来首批MERS病例，已有1人死亡 - CNN",
+    "body": "China confirms first MERS cases since 2015, with one death ( www.cnn.com ) 12-21 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T06:39:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 17046512371628126209
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "100. 中国确认2015年以来首批MERS病例，已有1人死亡 - CNN",
+      "when": "2026-12-21T06:39:06+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "100. 中国确认2015年以来首批MERS病例，已有1人死亡 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/20/health/mers-china-initial-death"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "100. 中国确认201",
+      "keywords": [
+        "cnn",
+        "since",
+        "www",
+        "confirms",
+        "one",
+        "death",
+        "com",
+        "cases",
+        "MERS",
+        "CNN",
+        "China",
+        "first",
+        "with",
+        "中国"
+      ],
+      "start_hint": "2026-12-21T06:39:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "100. 中国确认2015年以来首批MERS病例，已有1人死亡 - CNN",
+        "happened_at": "2026-12-21T06:39:06+08:00",
+        "reported_at": "2026-12-21T06:39:06+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_21__2044f34d20a60ca4c8d3712a8dfa626fd262990d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9eafd5b9e387"
+  }
+}

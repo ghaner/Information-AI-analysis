@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "2e96d9d84aa8",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BC%81%E5%9B%BE%E6%8A%B9%E9%99%A4%E5%9C%A8%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%88%98%E4%BA%89%E7%BD%AA%E8%B4%A3",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BC%81%E5%9B%BE%E6%8A%B9%E9%99%A4%E5%9C%A8%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%88%98%E4%BA%89%E7%BD%AA%E8%B4%A3",
+    "original_link": "",
+    "title": "日本企图抹除在东南亚战争罪责",
+    "body": "近期，日本企图通过修建纪念设施、AI数据投毒及深化军事合作等手段，抹除其在东南亚的战争罪责并美化侵略历史。",
+    "image": "http://t14.baidu.com/it/u=2740054370,1199925222&fm=225&app=113&f=JPEG?w=381&h=508&s=B2FB7184C6E684FC1B24619A03005098",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "3426477",
+    "simhash": 415176776453718167
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本企图抹除在东南亚战争罪责",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "日本企图抹除在东南亚战争罪责 近期，日本企图通过修建纪念设施、AI数据投毒及深化军事合作等手段，抹除其在东南亚的战争罪责并美化侵略历史"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本企图抹除在东南亚战争罪责",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BC%81%E5%9B%BE%E6%8A%B9%E9%99%A4%E5%9C%A8%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%88%98%E4%BA%89%E7%BD%AA%E8%B4%A3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本企图抹除在东南亚战争",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本企图抹除在东南亚战争罪责",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%BC%81%E5%9B%BE%E6%8A%B9%E9%99%A4%E5%9C%A8%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%88%98%E4%BA%89%E7%BD%AA%E8%B4%A3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2e96d9d84aa8"
+  }
+}

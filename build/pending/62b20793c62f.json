@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "62b20793c62f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__ce4dc9b0f5deda1ce8b8e6488fed0f2091b38984",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__ce4dc9b0f5deda1ce8b8e6488fed0f2091b38984/",
+    "original_link": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+    "title": "29. 众议院通过法案收紧 AI 出口管制，此前举行了 Nvidia 听证会 - AP News",
+    "body": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings ( apnews.com ) 06:58 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T06:58:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 5886579266893407398
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "29. 众议院通过法案收紧 AI 出口管制，此前举行了 Nvidia 听证会 - AP News",
+      "when": "2026-12-22T06:58:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "29. 众议院通过法案收紧 AI 出口管制，此前举行了 Nvidia 听证会 - AP News House passes bill to tighten AI export controls in aftermath of Nvidia hearings ( apnews.com ) 06:58 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "29. 众议院通过法案收紧 AI 出口管制，此前举行了 Nvidia 听证会 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "29. 众议院通过法案收",
+      "keywords": [
+        "apnews",
+        "bill",
+        "Nvidia",
+        "hearings",
+        "com",
+        "aftermath",
+        "House",
+        "News",
+        "passes",
+        "export",
+        "controls",
+        "tighten"
+      ],
+      "start_hint": "2026-12-22T06:58:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "29. 众议院通过法案收紧 AI 出口管制，此前举行了 Nvidia 听证会 - AP News",
+        "happened_at": "2026-12-22T06:58:00+08:00",
+        "reported_at": "2026-12-22T06:58:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__ce4dc9b0f5deda1ce8b8e6488fed0f2091b38984/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "62b20793c62f"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "74ded508f225",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E7%AB%9E%E5%BE%97%E4%B8%8A%E6%B5%B7%E5%BE%90%E6%B1%87%E8%A5%BF%E5%B2%B8%E5%95%86%E5%8A%9E%E5%9C%B0%E5%9D%97",
+    "link": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E7%AB%9E%E5%BE%97%E4%B8%8A%E6%B5%B7%E5%BE%90%E6%B1%87%E8%A5%BF%E5%B2%B8%E5%95%86%E5%8A%9E%E5%9C%B0%E5%9D%97",
+    "original_link": "",
+    "title": "字节跳动竞得上海徐汇西岸商办地块",
+    "body": "12月21日，字节跳动以23.32亿元底价竞得上海徐汇西岸商办地块。该地块规划建面超10万平方米，将打造总部园区，标志着西岸传媒港“九宫格”开发收官。",
+    "image": "http://t14.baidu.com/it/u=1499997592,2404788220&fm=225&app=113&f=JPEG?w=381&h=508&s=7F840D8CC04F4AEC39890DD3030080B3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "2636861",
+    "simhash": 185858594821540876
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "字节跳动竞得上海徐汇西岸商办地块",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "该地块规划建面超10万平方米，将打造总部园区，标志着西岸传媒港“九宫格”开发收官"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "字节跳动竞得上海徐汇西岸商办地块",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E7%AB%9E%E5%BE%97%E4%B8%8A%E6%B5%B7%E5%BE%90%E6%B1%87%E8%A5%BF%E5%B2%B8%E5%95%86%E5%8A%9E%E5%9C%B0%E5%9D%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "字节跳动竞得上海徐汇西岸",
+      "keywords": [
+        "字节跳动",
+        "上海"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "字节跳动竞得上海徐汇西岸商办地块",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E7%AB%9E%E5%BE%97%E4%B8%8A%E6%B5%B7%E5%BE%90%E6%B1%87%E8%A5%BF%E5%B2%B8%E5%95%86%E5%8A%9E%E5%9C%B0%E5%9D%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "74ded508f225"
+  }
+}

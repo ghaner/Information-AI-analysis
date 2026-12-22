@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a20d03653ee3",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E6%80%92%E6%96%A5%E8%AE%AE%E5%91%98%EF%BC%9A%E8%AF%B7%E4%BD%A0%E8%87%AA%E9%87%8D",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E6%80%92%E6%96%A5%E8%AE%AE%E5%91%98%EF%BC%9A%E8%AF%B7%E4%BD%A0%E8%87%AA%E9%87%8D",
+    "original_link": "",
+    "title": "美国第一夫人怒斥议员：请你自重",
+    "body": "近日，美国第一夫人梅拉尼娅公开驳斥共和党众议员托马斯·梅西的言论，要求其举出证据、自重并道歉。此前，托马斯·梅西在播客采访中称，爱泼斯坦案卷未公开内容中可能藏有令第一夫人难堪的信息，但未提供任何证据。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ed558416da8d6da9187bb7e5e285a8ac",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "1088405",
+    "simhash": 17082454045442382594
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国第一夫人怒斥议员：请你自重",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国第一夫人怒斥议员：请你自重",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E6%80%92%E6%96%A5%E8%AE%AE%E5%91%98%EF%BC%9A%E8%AF%B7%E4%BD%A0%E8%87%AA%E9%87%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国第一夫人怒斥议员：请",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国第一夫人怒斥议员：请你自重",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E6%80%92%E6%96%A5%E8%AE%AE%E5%91%98%EF%BC%9A%E8%AF%B7%E4%BD%A0%E8%87%AA%E9%87%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a20d03653ee3"
+  }
+}

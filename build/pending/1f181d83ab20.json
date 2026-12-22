@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1f181d83ab20",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=A%E8%82%A1%E6%98%94%E6%97%A5%E5%9C%B0%E4%BA%A7%E4%B8%80%E5%93%A5+%E9%9D%A2%E4%B8%B4%E9%80%80%E5%B8%82%E9%A3%8E%E9%99%A9",
+    "link": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%98%94%E6%97%A5%E5%9C%B0%E4%BA%A7%E4%B8%80%E5%93%A5+%E9%9D%A2%E4%B8%B4%E9%80%80%E5%B8%82%E9%A3%8E%E9%99%A9",
+    "original_link": "",
+    "title": "A股昔日地产一哥 面临退市风险",
+    "body": "昔日地产一哥绿地控股，12月21日股价0.88元，已连续两日低于1元，存在面值退市风险，逾期债务超348亿。公司董高拟增持1500万至2000万元，目前经营正常，市值较巅峰蒸发超95%，今年前三季度亏损有所收窄。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/52eb59d11192af525af4c77ae1a84dbe",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "2797684",
+    "simhash": 14429730899154276402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "A股昔日地产一哥 面临退市风险",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "A股昔日地产一哥 面临退市风险",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=A%E8%82%A1%E6%98%94%E6%97%A5%E5%9C%B0%E4%BA%A7%E4%B8%80%E5%93%A5+%E9%9D%A2%E4%B8%B4%E9%80%80%E5%B8%82%E9%A3%8E%E9%99%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "A股昔日地产一哥 面临退",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "A股昔日地产一哥 面临退市风险",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%98%94%E6%97%A5%E5%9C%B0%E4%BA%A7%E4%B8%80%E5%93%A5+%E9%9D%A2%E4%B8%B4%E9%80%80%E5%B8%82%E9%A3%8E%E9%99%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1f181d83ab20"
+  }
+}

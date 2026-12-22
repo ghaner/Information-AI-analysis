@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "20f38beae34e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B5%E5%99%A8%E8%B5%B7%E7%81%AB%E5%85%88%E6%8B%94%E6%8F%92%E5%A4%B4%E8%BF%98%E6%98%AF%E5%85%88%E7%81%AD%E7%81%AB",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B5%E5%99%A8%E8%B5%B7%E7%81%AB%E5%85%88%E6%8B%94%E6%8F%92%E5%A4%B4%E8%BF%98%E6%98%AF%E5%85%88%E7%81%AD%E7%81%AB",
+    "original_link": "",
+    "title": "电器起火先拔插头还是先灭火",
+    "body": "电器起火时并非所有情况都适合直接拔插头。若仅轻微冒烟且插头电线完好，可干燥拔掉插头再覆盖降温；若火势已蔓延至插头电线，直接拔插头瞬间会产生电弧，甚至引发触电，应立即关闭家中总电源开关，切断电路后再灭火。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/829a44cfdb60b1eabc5e2d4e8ed06b9e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-22T14:53:37+08:00",
+    "hot_score": "3208065",
+    "simhash": 7389722546190715242
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "电器起火先拔插头还是先灭火",
+      "when": "2026-12-22T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "电器起火先拔插头还是先灭火",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B5%E5%99%A8%E8%B5%B7%E7%81%AB%E5%85%88%E6%8B%94%E6%8F%92%E5%A4%B4%E8%BF%98%E6%98%AF%E5%85%88%E7%81%AD%E7%81%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "电器起火先拔插头还是先灭",
+      "keywords": [],
+      "start_hint": "2026-12-22T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "电器起火先拔插头还是先灭火",
+        "happened_at": "2026-12-22T14:53:37+08:00",
+        "reported_at": "2026-12-22T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B5%E5%99%A8%E8%B5%B7%E7%81%AB%E5%85%88%E6%8B%94%E6%8F%92%E5%A4%B4%E8%BF%98%E6%98%AF%E5%85%88%E7%81%AD%E7%81%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "20f38beae34e"
+  }
+}

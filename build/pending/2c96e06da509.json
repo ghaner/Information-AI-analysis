@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "2c96e06da509",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__b4195500538901894c9bf3e7316fb44017f0261d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__b4195500538901894c9bf3e7316fb44017f0261d/",
+    "original_link": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
+    "title": "153. 美国股市创下2025年4月以来最佳三日表现后，全球股市上涨 - AP News",
+    "body": "World shares advance after US stocks rallied to their best 3-day stretch since April 2025 ( apnews.com ) 12-21 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-21T16:59:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-22T14:53:33+08:00",
+    "hot_score": "",
+    "simhash": 892008382380269997
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "153. 美国股市创下2025年4月以来最佳三日表现后，全球股市上涨 - AP News",
+      "when": "2026-12-21T16:59:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "153. 美国股市创下2025年4月以来最佳三日表现后，全球股市上涨 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "153. 美国股市创下2",
+      "keywords": [
+        "advance",
+        "day",
+        "shares",
+        "since",
+        "apnews",
+        "rallied",
+        "World",
+        "com",
+        "April",
+        "after",
+        "stocks",
+        "best",
+        "News",
+        "stretch",
+        "their",
+        "美国"
+      ],
+      "start_hint": "2026-12-21T16:59:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "153. 美国股市创下2025年4月以来最佳三日表现后，全球股市上涨 - AP News",
+        "happened_at": "2026-12-21T16:59:00+08:00",
+        "reported_at": "2026-12-21T16:59:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_21__b4195500538901894c9bf3e7316fb44017f0261d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2c96e06da509"
+  }
+}
