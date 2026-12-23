@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "60c48730462a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B9%9F%E9%97%A8%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%85%EF%BC%9A%E6%B2%99%E7%89%B9%E7%A9%BA%E8%A2%AD%E8%87%B418%E6%AD%BB",
+    "link": "https://www.baidu.com/s?wd=%E4%B9%9F%E9%97%A8%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%85%EF%BC%9A%E6%B2%99%E7%89%B9%E7%A9%BA%E8%A2%AD%E8%87%B418%E6%AD%BB",
+    "original_link": "",
+    "title": "也门胡塞武装：沙特空袭致18死",
+    "body": "当地时间12月22日凌晨，沙特空袭也门首都萨那，致至少18死34伤，多处营地与居民楼受损。胡塞武装随后宣布发动3次袭击回应，打击沙特境内多处目标。",
+    "image": "http://t13.baidu.com/it/u=1133077426,4046966338&fm=225&app=113&f=JPEG?w=1840&h=1035&s=F584F811165A7A7B0EA0548B0100A0E0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "2018809",
+    "simhash": 16088111423926440985
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "也门胡塞武装：沙特空袭致18死",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "也门胡塞武装：沙特空袭致18死 当地时间12月22日凌晨，沙特空袭也门首都萨那，致至少18死34伤，多处营地与居民楼受损"
+      ],
+      "how": [
+        "胡塞武装随后宣布发动3次袭击回应，打击沙特境内多处目标"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "也门胡塞武装：沙特空袭致18死",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B9%9F%E9%97%A8%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%85%EF%BC%9A%E6%B2%99%E7%89%B9%E7%A9%BA%E8%A2%AD%E8%87%B418%E6%AD%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "也门胡塞武装：沙特空袭致",
+      "keywords": [],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "也门胡塞武装：沙特空袭致18死",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B9%9F%E9%97%A8%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%85%EF%BC%9A%E6%B2%99%E7%89%B9%E7%A9%BA%E8%A2%AD%E8%87%B418%E6%AD%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "60c48730462a"
+  }
+}

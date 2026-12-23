@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "9b803a1d63df",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC",
+    "original_link": "",
+    "title": "女子不缴暖气费靠蹭邻居暖气过冬",
+    "body": "今年入冬后，杭州城东小区陈女士住中间楼层不开地暖，靠邻居家热量，室内维持17℃。专家称这不等于蹭地暖，新房楼板带隔热层一般仅提升4至5℃，老小区传热相对明显。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/22e35d81d014ee110f5a6622f38ab656",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "7523641",
+    "simhash": 4928802816578685150
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "女子不缴暖气费靠蹭邻居暖气过冬",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "女子不缴暖气费靠蹭邻居暖气过冬",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "女子不缴暖气费靠蹭邻居暖",
+      "keywords": [],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "女子不缴暖气费靠蹭邻居暖气过冬",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9b803a1d63df"
+  }
+}

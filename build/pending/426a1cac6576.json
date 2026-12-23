@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "426a1cac6576",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__76d374a69fead98b1f45e3c8d5874c1b4b56c056",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__76d374a69fead98b1f45e3c8d5874c1b4b56c056/",
+    "original_link": "https://www.reuters.com/business/environment/russias-frozen-far-east-its-business-usual-couriers-locals-2026-12-22/",
+    "title": "52. 在俄罗斯冰封的远东地区，快递员和当地人的生活一切如常 - Reuters",
+    "body": "In Russia's frozen far east, it's business as usual for couriers and locals ( www.reuters.com ) 12-22 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T21:11:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 5122419756685614330
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "52. 在俄罗斯冰封的远东地区，快递员和当地人的生活一切如常 - Reuters",
+      "when": "2026-12-22T21:11:43+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 在俄罗斯冰封的远东地区，快递员和当地人的生活一切如常 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/environment/russias-frozen-far-east-its-business-usual-couriers-locals-2026-12-22/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "52. 在俄罗斯冰封的远",
+      "keywords": [
+        "far",
+        "Reuters",
+        "east",
+        "frozen",
+        "business",
+        "and",
+        "locals",
+        "couriers",
+        "usual",
+        "www",
+        "com",
+        "Russia",
+        "for",
+        "reuters",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-22T21:11:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 在俄罗斯冰封的远东地区，快递员和当地人的生活一切如常 - Reuters",
+        "happened_at": "2026-12-22T21:11:43+08:00",
+        "reported_at": "2026-12-22T21:11:43+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__76d374a69fead98b1f45e3c8d5874c1b4b56c056/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "426a1cac6576"
+  }
+}

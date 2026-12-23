@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "550a472a5364",
+    "source_id": "cls_1141",
+    "source_name": "财联社·每日投资预警",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2569618",
+    "link": "https://www.cls.cn/detail/2569618",
+    "original_link": "",
+    "title": "12月23日投资避雷针：连续20个交易日收盘价低于1元 这只股票被终止上市",
+    "body": "①第三季度中国大陆地区PC出货量下降9%，预计2027年市场将进一步下滑14%； ②金科股份公司股票连续20个交易日收盘价均低于1元，收到终止上市事先告知书； ③美股三大指数集体收跌，存储、半导体板块跌幅居前。",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T08:07:38+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-23T14:22:42+08:00",
+    "hot_score": "",
+    "simhash": 2330196222135408642
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "金科股份公司"
+      ],
+      "what": "12月23日投资避雷针：连续20个交易日收盘价低于1元 这只股票被终止上市",
+      "when": "2026-12-23T08:07:38+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "12月23日投资避雷针：连续20个交易日收盘价低于1元 这只股票被终止上市 ①第三季度中国大陆地区PC出货量下降9%，预计2027年市场将进一步下滑14%； ②金科股份公司股票连续20个交易日收盘价均低于1元，收到终止上市事先告知书； ③美股三大指数集体收跌，存储、半导体板块跌幅居前"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12月23日投资避雷针：连续20个交易日收盘价低于1元 这只股票被终止上市",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·每日投资预警",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2569618"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金科股份公司",
+      "keywords": [
+        "金科股份公司",
+        "中国"
+      ],
+      "start_hint": "2026-12-23T08:07:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12月23日投资避雷针：连续20个交易日收盘价低于1元 这只股票被终止上市",
+        "happened_at": "2026-12-23T08:07:38+08:00",
+        "reported_at": "2026-12-23T08:07:38+08:00",
+        "source": "https://www.cls.cn/detail/2569618"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "550a472a5364"
+  }
+}

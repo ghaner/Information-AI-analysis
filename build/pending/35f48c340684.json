@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "35f48c340684",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%AE%E8%A1%8C%E4%B8%8E%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%94%BF%E5%BA%9C%E6%AD%A3%E9%9D%A2%E4%BA%A4%E9%94%8B",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%AE%E8%A1%8C%E4%B8%8E%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%94%BF%E5%BA%9C%E6%AD%A3%E9%9D%A2%E4%BA%A4%E9%94%8B",
+    "original_link": "",
+    "title": "韩国央行与李在明政府正面交锋",
+    "body": "12月21日，韩国央行工会表示若被纳入地方迁移名单将举行总罢工投票，反对李在明政府将总部迁出首尔，认为此举将损害其独立性。",
+    "image": "http://t8.baidu.com/it/u=3508056198,438665747&fm=3035&app=3035&f=JPEG?w=980&h=464&s=7E16268926E7C0FA1430E9D10300A0BB",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "3583427",
+    "simhash": 4239065548002600422
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "韩国央行与李在明政府",
+        "反对李在明政府"
+      ],
+      "what": "韩国央行与李在明政府正面交锋",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "韩国央行与李在明政府正面交锋 12月21日，韩国央行工会表示若被纳入地方迁移名单将举行总罢工投票，反对李在明政府将总部迁出首尔，认为此举将损害其独立性"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩国央行与李在明政府正面交锋",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%AE%E8%A1%8C%E4%B8%8E%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%94%BF%E5%BA%9C%E6%AD%A3%E9%9D%A2%E4%BA%A4%E9%94%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩国央行与李在明政府",
+      "keywords": [
+        "韩国央行与李在明政府",
+        "反对李在明政府",
+        "韩国",
+        "央行"
+      ],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩国央行与李在明政府正面交锋",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%AE%E8%A1%8C%E4%B8%8E%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%94%BF%E5%BA%9C%E6%AD%A3%E9%9D%A2%E4%BA%A4%E9%94%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "35f48c340684"
+  }
+}

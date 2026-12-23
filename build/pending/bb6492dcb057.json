@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "bb6492dcb057",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AC%A1%E6%9A%B4%E9%9C%B2%E5%8D%B1%E9%99%A9%E4%BE%B5%E7%95%A5%E6%84%8F%E5%9B%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AC%A1%E6%9A%B4%E9%9C%B2%E5%8D%B1%E9%99%A9%E4%BE%B5%E7%95%A5%E6%84%8F%E5%9B%BE",
+    "original_link": "",
+    "title": "朝鲜：日本再次暴露危险侵略意图",
+    "body": "朝鲜外务省发言人21日答记者问时表示，日本新军国主义势力变本加厉，其“军事大国化活动”引发地区严重担忧，日本危险的侵略意图再次暴露。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/64fad7b3258c243c8af0986744820b99",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "2474602",
+    "simhash": 5047243310344231776
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "朝鲜：日本再次暴露危险侵略意图",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "朝鲜：日本再次暴露危险侵略意图 朝鲜外务省发言人21日答记者问时表示，日本新军国主义势力变本加厉，其“军事大国化活动”引发地区严重担忧，日本危险的侵略意图再次暴露"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "军事大国化活动",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AC%A1%E6%9A%B4%E9%9C%B2%E5%8D%B1%E9%99%A9%E4%BE%B5%E7%95%A5%E6%84%8F%E5%9B%BE"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "朝鲜：日本再次暴露危险侵略意图",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AC%A1%E6%9A%B4%E9%9C%B2%E5%8D%B1%E9%99%A9%E4%BE%B5%E7%95%A5%E6%84%8F%E5%9B%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "朝鲜：日本再次暴露危险侵",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "朝鲜：日本再次暴露危险侵略意图",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AC%A1%E6%9A%B4%E9%9C%B2%E5%8D%B1%E9%99%A9%E4%BE%B5%E7%95%A5%E6%84%8F%E5%9B%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bb6492dcb057"
+  }
+}

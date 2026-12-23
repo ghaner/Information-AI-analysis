@@ -1,0 +1,113 @@
+{
+  "article": {
+    "id": "c9f37b8cb066",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A8%83%E5%93%88%E5%93%88%E7%A7%91%E6%8A%80%E6%9B%B4%E5%90%8D%E4%B8%BA%E5%AE%8F%E8%83%9C%E6%81%92%E6%9E%AB%E7%A7%91%E6%8A%80",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A8%83%E5%93%88%E5%93%88%E7%A7%91%E6%8A%80%E6%9B%B4%E5%90%8D%E4%B8%BA%E5%AE%8F%E8%83%9C%E6%81%92%E6%9E%AB%E7%A7%91%E6%8A%80",
+    "original_link": "",
+    "title": "杭州娃哈哈科技更名为宏胜恒枫科技",
+    "body": "12月21日，杭州娃哈哈科技有限公司更名为杭州宏胜恒枫科技有限公司，注册资本1500万，实控人为宗馥莉。",
+    "image": "http://t7.baidu.com/it/u=3952799679,2790240371&fm=3035&app=3035&f=JPEG?w=870&h=578&s=B72B980B42BA1F96CF655C8F0300F080",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "1384347",
+    "simhash": 13900817720058904990
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "杭州娃哈哈科技",
+        "更名为宏胜恒枫科技",
+        "杭州娃哈哈科技有限公司",
+        "更名为杭州宏胜恒枫科技",
+        "有限公司"
+      ],
+      "what": "杭州娃哈哈科技更名为宏胜恒枫科技",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "杭州娃哈哈科技更名为宏胜恒枫科技",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A8%83%E5%93%88%E5%93%88%E7%A7%91%E6%8A%80%E6%9B%B4%E5%90%8D%E4%B8%BA%E5%AE%8F%E8%83%9C%E6%81%92%E6%9E%AB%E7%A7%91%E6%8A%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "杭州娃哈哈科技",
+      "keywords": [
+        "名为杭州宏胜恒枫科技",
+        "有限公司",
+        "杭州娃哈哈科技",
+        "更名为宏胜恒枫科技"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "杭州娃哈哈科技更名为宏胜恒枫科技",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A8%83%E5%93%88%E5%93%88%E7%A7%91%E6%8A%80%E6%9B%B4%E5%90%8D%E4%B8%BA%E5%AE%8F%E8%83%9C%E6%81%92%E6%9E%AB%E7%A7%91%E6%8A%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c9f37b8cb066"
+  }
+}

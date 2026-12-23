@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "f78d49673db5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E9%80%81%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%B9%E6%AE%8A%E7%A4%BC%E7%89%A9",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E9%80%81%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%B9%E6%AE%8A%E7%A4%BC%E7%89%A9",
+    "original_link": "",
+    "title": "以色列新总理送特朗普特殊礼物",
+    "body": "当地时间12月22日，美国总统特朗普与以色列新任总理埃森科特在佛罗里达州举行首次面对面会谈。特朗普称在伊朗问题上“没有立即采取行动的计划”。埃森科特向其赠送特殊雕像，雕像原料系哈马斯火箭残片，底座取自其子在加沙地带阵亡地点的原石。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a2c7364fac6089da873d49a8752e8d20",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "3269505",
+    "simhash": 6031823750065738537
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "以色列新总理送特朗普特殊礼物",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "特朗普称在伊朗问题上“没有立即采取行动的计划”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "没有立即采取行动的计划",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E9%80%81%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%B9%E6%AE%8A%E7%A4%BC%E7%89%A9"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以色列新总理送特朗普特殊礼物",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E9%80%81%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%B9%E6%AE%8A%E7%A4%BC%E7%89%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列新总理送特朗普特殊",
+      "keywords": [
+        "伊朗",
+        "特朗普",
+        "以色列",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以色列新总理送特朗普特殊礼物",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E9%80%81%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%B9%E6%AE%8A%E7%A4%BC%E7%89%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f78d49673db5"
+  }
+}

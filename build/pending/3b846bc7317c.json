@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "3b846bc7317c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__b391c5be956b64dbe9a5f4c9998da90d86744fa7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__b391c5be956b64dbe9a5f4c9998da90d86744fa7/",
+    "original_link": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
+    "title": "109. 欧盟和荷兰在最新贸易争端中反对美国新的芯片限制措施 - AP News",
+    "body": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute ( apnews.com ) 12-22 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T18:59:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 5669002938244786090
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "109. 欧盟和荷兰在最新贸易争端中反对美国新的芯片限制措施 - AP News",
+      "when": "2026-12-22T18:59:43+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "109. 欧盟和荷兰在最新贸易争端中反对美国新的芯片限制措施 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "109. 欧盟和荷兰在最",
+      "keywords": [
+        "new",
+        "and",
+        "restrictions",
+        "欧盟",
+        "chip",
+        "Netherlands",
+        "latest",
+        "European",
+        "trade",
+        "News",
+        "dispute",
+        "push",
+        "com",
+        "back",
+        "Union",
+        "apnews",
+        "the",
+        "美国"
+      ],
+      "start_hint": "2026-12-22T18:59:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "109. 欧盟和荷兰在最新贸易争端中反对美国新的芯片限制措施 - AP News",
+        "happened_at": "2026-12-22T18:59:43+08:00",
+        "reported_at": "2026-12-22T18:59:43+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__b391c5be956b64dbe9a5f4c9998da90d86744fa7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3b846bc7317c"
+  }
+}

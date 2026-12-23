@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "b7ec737bb7b6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%8B%A6%E5%AF%BB%E7%9A%84%E2%80%9C%E5%9C%A3%E6%9D%AF%E2%80%9D%E6%88%90%E5%9E%8B",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%8B%A6%E5%AF%BB%E7%9A%84%E2%80%9C%E5%9C%A3%E6%9D%AF%E2%80%9D%E6%88%90%E5%9E%8B",
+    "original_link": "",
+    "title": "马斯克苦寻的“圣杯”成型",
+    "body": "美东时间周二下午，SpaceX成功捕获星舰飞船，首次实现飞船与助推器的“双回收”。长期以来，马斯克一直将实现火箭完全、快速重复使用视为该领域的“圣杯”。如今，该“圣杯”成型，马斯克称飞船和助推器都状况良好将再次投入飞行。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/58b79afdc5f3cfe173520e3d375203ea",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "4216797",
+    "simhash": 537462918142889246
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马斯克苦寻的“圣杯”成型",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "长期以来，马斯克一直将实现火箭完全、快速重复使用视为该领域的“圣杯”",
+        "如今，该“圣杯”成型，马斯克称飞船和助推器都状况良好将再次投入飞行"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马斯克苦寻的“圣杯”成型",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%8B%A6%E5%AF%BB%E7%9A%84%E2%80%9C%E5%9C%A3%E6%9D%AF%E2%80%9D%E6%88%90%E5%9E%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马斯克苦寻的“圣杯”成型",
+      "keywords": [
+        "马斯克",
+        "SpaceX"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马斯克苦寻的“圣杯”成型",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%8B%A6%E5%AF%BB%E7%9A%84%E2%80%9C%E5%9C%A3%E6%9D%AF%E2%80%9D%E6%88%90%E5%9E%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b7ec737bb7b6"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "2ac62499ebb5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E4%B8%BE%E8%A1%8C%E9%A6%96%E6%AC%A1%E4%BC%9A%E8%B0%88",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E4%B8%BE%E8%A1%8C%E9%A6%96%E6%AC%A1%E4%BC%9A%E8%B0%88",
+    "original_link": "",
+    "title": "特朗普与艾森科特举行首次会谈",
+    "body": "当地时间12月22日，特朗普在海湖庄园与以色列新总理艾森科特首次会晤‌，见面时两人紧紧握手。被问及如何评价这位新总理时，特朗普称其是个不错的人，也很强硬。双方预计将围绕伊朗、加沙地带和中东地区外交等展开讨论。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3d21d34531c4525730859f6ab20d598e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "2647390",
+    "simhash": 932344920778833936
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普与艾森科特举行首次会谈",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "双方预计将围绕伊朗、加沙地带和中东地区外交等展开讨论"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普与艾森科特举行首次会谈",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E4%B8%BE%E8%A1%8C%E9%A6%96%E6%AC%A1%E4%BC%9A%E8%B0%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普与艾森科特举行首次",
+      "keywords": [
+        "伊朗",
+        "特朗普",
+        "以色列",
+        "中东"
+      ],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普与艾森科特举行首次会谈",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E4%B8%BE%E8%A1%8C%E9%A6%96%E6%AC%A1%E4%BC%9A%E8%B0%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2ac62499ebb5"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "955cebf6e49c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__88ed03574fdca9eea49bcb26257b6d98e13952ad",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__88ed03574fdca9eea49bcb26257b6d98e13952ad/",
+    "original_link": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html",
+    "title": "56. 被困停机坪，遭遣返者制服警卫并跳出飞机 - The New York Times",
+    "body": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane ( www.nytimes.com ) 12-22 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T18:01:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 15494237830707180644
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 被困停机坪，遭遣返者制服警卫并跳出飞机 - The New York Times",
+      "when": "2026-12-22T18:01:52+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 被困停机坪，遭遣返者制服警卫并跳出飞机 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 被困停机坪，遭遣",
+      "keywords": [
+        "Tarmac",
+        "and",
+        "www",
+        "Plane",
+        "Out",
+        "nytimes",
+        "Jump",
+        "Times",
+        "Stranded",
+        "com",
+        "Guards",
+        "New",
+        "Deportees",
+        "York",
+        "Overpower",
+        "The"
+      ],
+      "start_hint": "2026-12-22T18:01:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 被困停机坪，遭遣返者制服警卫并跳出飞机 - The New York Times",
+        "happened_at": "2026-12-22T18:01:52+08:00",
+        "reported_at": "2026-12-22T18:01:52+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__88ed03574fdca9eea49bcb26257b6d98e13952ad/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "955cebf6e49c"
+  }
+}

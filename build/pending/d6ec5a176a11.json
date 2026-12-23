@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "d6ec5a176a11",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=NBA%E6%89%A9%E5%86%9B%EF%BC%9A%E7%AC%AC31%E6%94%AF%E7%90%83%E9%98%9F%E5%B0%86%E8%90%BD%E6%88%B7%E6%8B%89%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF",
+    "link": "https://www.baidu.com/s?wd=NBA%E6%89%A9%E5%86%9B%EF%BC%9A%E7%AC%AC31%E6%94%AF%E7%90%83%E9%98%9F%E5%B0%86%E8%90%BD%E6%88%B7%E6%8B%89%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF",
+    "original_link": "",
+    "title": "NBA扩军：第31支球队将落户拉斯维加斯",
+    "body": "当地时间12月22日，美职篮（NBA）宣布，董事会一致投票通过，联盟第31支球队将落户西部内华达州的沙漠“赌城”拉斯维加斯。据报道，这支NBA新球队计划于2029-2030赛季正式开始比赛。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b653bac46f27f33e317d9729534fe4a0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "3147035",
+    "simhash": 9444086824260733457
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "NBA扩军：第31支球队将落户拉斯维加斯",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "NBA扩军：第31支球队将落户拉斯维加斯 当地时间12月22日，美职篮（NBA）宣布，董事会一致投票通过，联盟第31支球队将落户西部内华达州的沙漠“赌城”拉斯维加斯",
+        "据报道，这支NBA新球队计划于2029-2030赛季正式开始比赛"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "NBA扩军：第31支球队将落户拉斯维加斯",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=NBA%E6%89%A9%E5%86%9B%EF%BC%9A%E7%AC%AC31%E6%94%AF%E7%90%83%E9%98%9F%E5%B0%86%E8%90%BD%E6%88%B7%E6%8B%89%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "NBA扩军：第31支球队",
+      "keywords": [
+        "NBA"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "NBA扩军：第31支球队将落户拉斯维加斯",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=NBA%E6%89%A9%E5%86%9B%EF%BC%9A%E7%AC%AC31%E6%94%AF%E7%90%83%E9%98%9F%E5%B0%86%E8%90%BD%E6%88%B7%E6%8B%89%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d6ec5a176a11"
+  }
+}

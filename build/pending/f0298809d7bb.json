@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "f0298809d7bb",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__0036bf9ecdee15bc8232e9ac670120def428c8e0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__0036bf9ecdee15bc8232e9ac670120def428c8e0/",
+    "original_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz?oc=5",
+    "title": "26. 纳斯达克下跌1%，结束连续四日涨势，芯片股因出口限制措施遭抛售 - CNBC",
+    "body": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure ( news.google.com ) 05:21 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T05:21:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 6549210977521586822
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 纳斯达克下跌1%，结束连续四日涨势，芯片股因出口限制措施遭抛售 - CNBC",
+      "when": "2026-12-23T05:21:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "26. 纳斯达克下跌1%，结束连续四日涨势，芯片股因出口限制措施遭抛售 - CNBC Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure ( news.google.com ) 05:21 #CNBC"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 纳斯达克下跌1%，结束连续四日涨势，芯片股因出口限制措施遭抛售 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 纳斯达克下跌1%",
+      "keywords": [
+        "sell",
+        "restrictions",
+        "off",
+        "measure",
+        "chips",
+        "google",
+        "export",
+        "com",
+        "Nasdaq",
+        "CNBC",
+        "rally",
+        "drops",
+        "news",
+        "day",
+        "end",
+        "four"
+      ],
+      "start_hint": "2026-12-23T05:21:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 纳斯达克下跌1%，结束连续四日涨势，芯片股因出口限制措施遭抛售 - CNBC",
+        "happened_at": "2026-12-23T05:21:00+08:00",
+        "reported_at": "2026-12-23T05:21:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__0036bf9ecdee15bc8232e9ac670120def428c8e0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f0298809d7bb"
+  }
+}

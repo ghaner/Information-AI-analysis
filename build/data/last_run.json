@@ -1,7 +1,31 @@
 {
-  "started_at": "2026-12-22T14:53:33+08:00",
+  "started_at": "2026-12-23T14:21:39+08:00",
   "mode": "ci",
   "sources": [
+    {
+      "id": "buzzing_nature",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 16
+    },
+    {
+      "id": "buzzing_finance",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 142
+    },
+    {
+      "id": "buzzing_sciencealert",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 7
+    },
+    {
+      "id": "buzzing_news",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 90
+    },
     {
       "id": "buzzing_livescience",
       "status": "OK",
@@ -9,70 +33,10 @@
       "fresh": 10
     },
     {
-      "id": "buzzing_nature",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 10
-    },
-    {
-      "id": "buzzing_sciencealert",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 10
-    },
-    {
-      "id": "buzzing_finance",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 173
-    },
-    {
-      "id": "buzzing_news",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 97
-    },
-    {
-      "id": "xuangutong_jingxuan",
-      "status": "OK(API)",
-      "raw": 4,
-      "fresh": 4
-    },
-    {
       "id": "xuangutong_jihui",
       "status": "OK(API)",
       "raw": 10,
       "fresh": 10
-    },
-    {
-      "id": "cls_1161",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 6
-    },
-    {
-      "id": "cls_1141",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 2
-    },
-    {
-      "id": "cls_1151",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 2
-    },
-    {
-      "id": "cls_1160",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 2
-    },
-    {
-      "id": "baidu_internation",
-      "status": "OK",
-      "raw": 30,
-      "fresh": 30
     },
     {
       "id": "baidu_finance",
@@ -87,29 +51,65 @@
       "fresh": 51
     },
     {
+      "id": "cls_1151",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 2
+    },
+    {
+      "id": "baidu_internation",
+      "status": "OK",
+      "raw": 30,
+      "fresh": 30
+    },
+    {
+      "id": "cls_1161",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 7
+    },
+    {
+      "id": "xuangutong_jingxuan",
+      "status": "OK(API)",
+      "raw": 4,
+      "fresh": 4
+    },
+    {
       "id": "cls_1139",
       "status": "OK",
       "raw": 20,
       "fresh": 2
     },
     {
-      "id": "cls_1135",
-      "status": "OK",
+      "id": "cls_1141",
+      "status": "OK(retry)",
       "raw": 20,
       "fresh": 2
+    },
+    {
+      "id": "cls_1160",
+      "status": "FAIL:URLError:<urlopen error _ssl.c:1001: The handshake operation timed out>;RETRY_FAIL:TimeoutError",
+      "raw": 0,
+      "fresh": 0
+    },
+    {
+      "id": "cls_1135",
+      "status": "OK(retry)",
+      "raw": 20,
+      "fresh": 3
     }
   ],
-  "fetched": 441,
-  "after_dedupe": 387,
-  "deduped": 54,
+  "fetched": 406,
+  "after_dedupe": 340,
+  "deduped": 66,
   "analysis_engines": {
-    "rule": 387
+    "rule": 340
   },
-  "events": 2470,
-  "touched": 311,
+  "events": 2573,
+  "touched": 281,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-22T14:57:47+08:00"
+  "finished_at": "2026-12-23T14:29:27+08:00"
 }

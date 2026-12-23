@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a7908363c45b",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E5%9C%A8%E5%B2%9B%E5%86%85%E7%88%86%E7%81%AB",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E5%9C%A8%E5%B2%9B%E5%86%85%E7%88%86%E7%81%AB",
+    "original_link": "",
+    "title": "国台办回应《两京十五日》在岛内爆火",
+    "body": "近期，大陆电视剧《两京十五日》在岛内再掀追剧热，带动岛内“历史热”升温。对此，国台办发言人张晗表示：我们乐见更多大陆优秀影视作品与台湾同胞见面，让两岸同胞增进了解、加深感情，我们欢迎更多台湾创作者参与大陆影视剧拍摄，让两岸同胞的共鸣以更紧密的协作形式延续。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4f56df440c90d3c2176cc0c257ed1a9a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "5024484",
+    "simhash": 10269634952941801608
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "国台办回应《两京十五日》在岛内爆火",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "台湾"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "对此，国台办发言人张晗表示：我们乐见更多大陆优秀影视作品与台湾同胞见面，让两岸同胞增进了解、加深感情，我们欢迎更多台湾创作者参与大陆影视剧拍摄，让两岸同胞的共鸣以更紧密的协作形式延续"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国台办回应《两京十五日》在岛内爆火",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "台湾"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E5%9C%A8%E5%B2%9B%E5%86%85%E7%88%86%E7%81%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国台办回应《两京十五日》",
+      "keywords": [
+        "台湾"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国台办回应《两京十五日》在岛内爆火",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E5%9C%A8%E5%B2%9B%E5%86%85%E7%88%86%E7%81%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a7908363c45b"
+  }
+}

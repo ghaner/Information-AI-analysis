@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "d3d2c9461e19",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E7%BA%B8%E6%8A%98%E5%87%BA%E4%BA%94%E4%BB%A3%E6%9C%BA",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E7%BA%B8%E6%8A%98%E5%87%BA%E4%BA%94%E4%BB%A3%E6%9C%BA",
+    "original_link": "",
+    "title": "一张纸折出五代机",
+    "body": "近期，网络流行用纸折叠五代机仿真纸飞机，引发公众对航空科普与折纸艺术的关注。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e21ce7b80073ab8f7445c47f8f9982d2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "5989739",
+    "simhash": 6656044950956703929
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "一张纸折出五代机",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "一张纸折出五代机",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E7%BA%B8%E6%8A%98%E5%87%BA%E4%BA%94%E4%BB%A3%E6%9C%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "一张纸折出五代机",
+      "keywords": [],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "一张纸折出五代机",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E7%BA%B8%E6%8A%98%E5%87%BA%E4%BA%94%E4%BB%A3%E6%9C%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d3d2c9461e19"
+  }
+}

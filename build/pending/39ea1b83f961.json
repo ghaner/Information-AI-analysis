@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "39ea1b83f961",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__cdf16b51bf20d1feccdef1f4210de7d2b72d7408",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__cdf16b51bf20d1feccdef1f4210de7d2b72d7408/",
+    "original_link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "title": "135. 众议院通过收紧AI出口管制法案后，ASML股价下跌约3% - CNBC",
+    "body": "ASML shares fall around 3% after House passes bill tightening AI export controls ( www.cnbc.com ) 12-22 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T15:49:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 4845933275180067538
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "135. 众议院通过收紧AI出口管制法案后，ASML股价下跌约3% - CNBC",
+      "when": "2026-12-22T15:49:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "135. 众议院通过收紧AI出口管制法案后，ASML股价下跌约3% - CNBC ASML shares fall around 3% after House passes bill tightening AI export controls ( www.cnbc.com ) 12-22 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "135. 众议院通过收紧AI出口管制法案后，ASML股价下跌约3% - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "135. 众议院通过收紧",
+      "keywords": [
+        "passes",
+        "ASML",
+        "www",
+        "cnbc",
+        "tightening",
+        "shares",
+        "export",
+        "com",
+        "around",
+        "CNBC",
+        "fall",
+        "House",
+        "after",
+        "bill",
+        "controls"
+      ],
+      "start_hint": "2026-12-22T15:49:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "135. 众议院通过收紧AI出口管制法案后，ASML股价下跌约3% - CNBC",
+        "happened_at": "2026-12-22T15:49:33+08:00",
+        "reported_at": "2026-12-22T15:49:33+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__cdf16b51bf20d1feccdef1f4210de7d2b72d7408/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "39ea1b83f961"
+  }
+}

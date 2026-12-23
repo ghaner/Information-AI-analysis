@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e6f32706a007",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%92%AF%E6%9B%BC%E5%9B%9E%E5%BA%944%E6%AF%940%E7%8E%8B%E6%99%93%E5%BD%A4",
+    "link": "https://www.baidu.com/s?wd=%E8%92%AF%E6%9B%BC%E5%9B%9E%E5%BA%944%E6%AF%940%E7%8E%8B%E6%99%93%E5%BD%A4",
+    "original_link": "",
+    "title": "蒯曼回应4比0王晓彤",
+    "body": "近日，2026全国乒乓球锦标赛，蒯曼4-0战胜王晓彤。赛后，蒯曼回应表示：跟晓彤平时训练非常多，她也在国际比赛中为我们付出了很多，一直在陪练，所以我们球都非常熟。第二、三局的关键分,自己更坚定一些。虽然看似是4-0，但每一分球都非常重要，最后能赢就是赢在那一两分。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6ff8adbdb3bddfe34a522cb582d0e500",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "3418877",
+    "simhash": 12331493836963783266
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "蒯曼回应4比0王晓彤",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "赛后，蒯曼回应表示：跟晓彤平时训练非常多，她也在国际比赛中为我们付出了很多，一直在陪练，所以我们球都非常熟"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "蒯曼回应4比0王晓彤",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%92%AF%E6%9B%BC%E5%9B%9E%E5%BA%944%E6%AF%940%E7%8E%8B%E6%99%93%E5%BD%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "蒯曼回应4比0王晓彤",
+      "keywords": [],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "蒯曼回应4比0王晓彤",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%92%AF%E6%9B%BC%E5%9B%9E%E5%BA%944%E6%AF%940%E7%8E%8B%E6%99%93%E5%BD%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e6f32706a007"
+  }
+}

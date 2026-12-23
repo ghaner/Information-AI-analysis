@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "ce11ce027fbf",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E7%81%AB%E9%94%85%E5%9F%BA%E5%9B%A0%E8%97%8F%E5%9C%A8%E8%BF%99%E4%BB%B6%E9%9D%92%E9%93%9C%E5%99%A8%E9%87%8C",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E7%81%AB%E9%94%85%E5%9F%BA%E5%9B%A0%E8%97%8F%E5%9C%A8%E8%BF%99%E4%BB%B6%E9%9D%92%E9%93%9C%E5%99%A8%E9%87%8C",
+    "original_link": "",
+    "title": "中国人的火锅基因藏在这件青铜器里",
+    "body": "近日，山西博物院文创团队推出基于馆藏西周青铜器“晋侯温鼎”的DIY冰箱贴套装。该文创复刻文物造型并附赠材料，供游客亲手模拟“煮火锅”体验，寓教于乐且深受欢迎。此前，晋侯温鼎出土于山西曲沃县，是3000年前晋国贵族自带加热功能的食器，堪称单人小火锅雏形。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/154384d350a95ffef338a0bf00bafe32",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "5896864",
+    "simhash": 15251129965508742074
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国人的火锅基因藏在这件青铜器里",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "中国人的火锅基因藏在这件青铜器里 近日，山西博物院文创团队推出基于馆藏西周青铜器“晋侯温鼎”的DIY冰箱贴套装",
+        "该文创复刻文物造型并附赠材料，供游客亲手模拟“煮火锅”体验，寓教于乐且深受欢迎"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国人的火锅基因藏在这件青铜器里",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E7%81%AB%E9%94%85%E5%9F%BA%E5%9B%A0%E8%97%8F%E5%9C%A8%E8%BF%99%E4%BB%B6%E9%9D%92%E9%93%9C%E5%99%A8%E9%87%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国人的火锅基因藏在这件",
+      "keywords": [
+        "DIY",
+        "中国"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国人的火锅基因藏在这件青铜器里",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E7%81%AB%E9%94%85%E5%9F%BA%E5%9B%A0%E8%97%8F%E5%9C%A8%E8%BF%99%E4%BB%B6%E9%9D%92%E9%93%9C%E5%99%A8%E9%87%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ce11ce027fbf"
+  }
+}

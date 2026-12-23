@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "f776bd44a6a7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__bf38574c44c583f87aabe7fd617b3f1cf4e998b1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__bf38574c44c583f87aabe7fd617b3f1cf4e998b1/",
+    "original_link": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+    "title": "1. 美国大范围芯片限制措施冲击市场情绪，股市受挫 - Reuters",
+    "body": "Stocks stumble as sweeping US chip curbs rattle sentiment ( www.reuters.com ) 11:53 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T11:53:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 14219658053127657459
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 美国大范围芯片限制措施冲击市场情绪，股市受挫 - Reuters",
+      "when": "2026-12-23T11:53:33+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "1. 美国大范围芯片限制措施冲击市场情绪，股市受挫 - Reuters Stocks stumble as sweeping US chip curbs rattle sentiment ( www.reuters.com ) 11:53 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 美国大范围芯片限制措施冲击市场情绪，股市受挫 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 美国大范围芯片限制",
+      "keywords": [
+        "curbs",
+        "Reuters",
+        "www",
+        "Stocks",
+        "chip",
+        "rattle",
+        "com",
+        "stumble",
+        "reuters",
+        "sentiment",
+        "sweeping",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T11:53:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 美国大范围芯片限制措施冲击市场情绪，股市受挫 - Reuters",
+        "happened_at": "2026-12-23T11:53:33+08:00",
+        "reported_at": "2026-12-23T11:53:33+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__bf38574c44c583f87aabe7fd617b3f1cf4e998b1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f776bd44a6a7"
+  }
+}

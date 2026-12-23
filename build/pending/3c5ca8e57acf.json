@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "3c5ca8e57acf",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__6fd435539b5cda51c36badc122976368cbd50e32",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__6fd435539b5cda51c36badc122976368cbd50e32/",
+    "original_link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+    "title": "121. SAP希望通过收购Pigment追赶人工智能领域，消息人士称交易价格为30亿美元 - CNBC",
+    "body": "SAP looks to catch up in AI with Pigment deal. Source puts price at 3 billion ( www.cnbc.com ) 12-22 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T15:30:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 9404667791219492674
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "121. SAP希望通过收购Pigment追赶人工智能领域，消息人士称交易价格为30亿美元 - CNBC",
+      "when": "2026-12-22T15:30:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "121. SAP希望通过收购Pigment追赶人工智能领域，消息人士称交易价格为30亿美元 - CNBC SAP looks to catch up in AI with Pigment deal. Source puts price at 3 billion ( www.cnbc.com ) 12-22 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "121. SAP希望通过收购Pigment追赶人工智能领域，消息人士称交易价格为30亿美元 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "121. SAP希望通过",
+      "keywords": [
+        "www",
+        "Source",
+        "Pigment",
+        "with",
+        "looks",
+        "puts",
+        "cnbc",
+        "com",
+        "catch",
+        "deal",
+        "SAP",
+        "CNBC",
+        "price",
+        "billion"
+      ],
+      "start_hint": "2026-12-22T15:30:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "121. SAP希望通过收购Pigment追赶人工智能领域，消息人士称交易价格为30亿美元 - CNBC",
+        "happened_at": "2026-12-22T15:30:01+08:00",
+        "reported_at": "2026-12-22T15:30:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__6fd435539b5cda51c36badc122976368cbd50e32/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3c5ca8e57acf"
+  }
+}

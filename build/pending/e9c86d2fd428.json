@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e9c86d2fd428",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%8E%E5%A4%A7%E9%9C%84%EF%BC%9A%E4%BD%8E%E4%BD%8D%E5%89%B2%E8%82%89%E9%AB%98%E7%82%B9%E8%BF%BD%E8%BF%9B%E5%8E%BB%E9%A3%8E%E9%99%A9%E5%A4%A7",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%A4%A7%E9%9C%84%EF%BC%9A%E4%BD%8E%E4%BD%8D%E5%89%B2%E8%82%89%E9%AB%98%E7%82%B9%E8%BF%BD%E8%BF%9B%E5%8E%BB%E9%A3%8E%E9%99%A9%E5%A4%A7",
+    "original_link": "",
+    "title": "李大霄：低位割肉高点追进去风险大",
+    "body": "12月22日，前券商首席经济学家李大霄回应“劝散户离场”建议。他指出散户在低位割肉后往往在高点追入导致风险更大，强调寒冬中应送温暖而非泼冷水。",
+    "image": "http://t15.baidu.com/it/u=1599191890,2001881814&fm=225&app=113&f=JPEG?w=381&h=508&s=0DB8FAB308D665FF8D81E43703009043",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "1703439",
+    "simhash": 3855622468554612584
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "李大霄：低位割肉高点追进去风险大",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "李大霄：低位割肉高点追进去风险大",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%8E%E5%A4%A7%E9%9C%84%EF%BC%9A%E4%BD%8E%E4%BD%8D%E5%89%B2%E8%82%89%E9%AB%98%E7%82%B9%E8%BF%BD%E8%BF%9B%E5%8E%BB%E9%A3%8E%E9%99%A9%E5%A4%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "李大霄：低位割肉高点追进",
+      "keywords": [],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "李大霄：低位割肉高点追进去风险大",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%A4%A7%E9%9C%84%EF%BC%9A%E4%BD%8E%E4%BD%8D%E5%89%B2%E8%82%89%E9%AB%98%E7%82%B9%E8%BF%BD%E8%BF%9B%E5%8E%BB%E9%A3%8E%E9%99%A9%E5%A4%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e9c86d2fd428"
+  }
+}

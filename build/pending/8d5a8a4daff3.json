@@ -1,0 +1,134 @@
+{
+  "article": {
+    "id": "8d5a8a4daff3",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__5e36ff32fe9c07bbd26806e17c36abcc632adfba",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__5e36ff32fe9c07bbd26806e17c36abcc632adfba/",
+    "original_link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data",
+    "title": "21. 股市新闻，2026年12月22日：道指收平，标普500指数和纳斯达克指数结束连续4个交易日上涨，国会通过AI芯片出口管制后芯片股承压 - MarketWatch",
+    "body": "Stock Market News, Dec. 22, 2026: Dow ends flat, S&P 500 and Nasdaq snap 4-day win streaks as chip stocks come under pressure after Congress passes AI chip export controls ( www.marketwatch.com ) 06:52 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T06:52:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 5288374039599009440
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 股市新闻，2026年12月22日：道指收平，标普500指数和纳斯达克指数结束连续4个交易日上涨，国会通过AI芯片出口管制后芯片股承压 - MarketWatch",
+      "when": "2026-12-23T06:52:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "21. 股市新闻，2026年12月22日：道指收平，标普500指数和纳斯达克指数结束连续4个交易日上涨，国会通过AI芯片出口管制后芯片股承压 - MarketWatch Stock Market News, Dec. 22, 2026: Dow ends flat, S&P 500 and Nasdaq snap 4-day win streaks as chip stocks come under pressure after Congress passes AI chip export controls ( www.marketwatch.com ) 06:52 #MarketWatch"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 股市新闻，2026年12月22日：道指收平，标普500指数和纳斯达克指数结束连续4个交易日上涨，国会通过AI芯片出口管制后芯片股承压 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 股市新闻，202",
+      "keywords": [
+        "stocks",
+        "snap",
+        "come",
+        "Dow",
+        "under",
+        "Market",
+        "passes",
+        "News",
+        "after",
+        "ends",
+        "Congress",
+        "streaks",
+        "chip",
+        "MarketWatch",
+        "pressure",
+        "com",
+        "controls",
+        "marketwatch",
+        "Stock",
+        "and",
+        "www",
+        "win",
+        "Dec",
+        "export",
+        "Nasdaq",
+        "day",
+        "flat"
+      ],
+      "start_hint": "2026-12-23T06:52:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 股市新闻，2026年12月22日：道指收平，标普500指数和纳斯达克指数结束连续4个交易日上涨，国会通过AI芯片出口管制后芯片股承压 - MarketWatch",
+        "happened_at": "2026-12-23T06:52:00+08:00",
+        "reported_at": "2026-12-23T06:52:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__5e36ff32fe9c07bbd26806e17c36abcc632adfba/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8d5a8a4daff3"
+  }
+}

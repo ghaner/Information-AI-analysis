@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "0b565afdd4c9",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BA%BA%E7%B1%BB%E9%A6%96%E6%AC%A1%E5%AE%8C%E6%95%B4%E5%9B%9E%E6%94%B6%E8%BD%A8%E9%81%93%E7%BA%A7%E7%81%AB%E7%AE%AD",
+    "link": "https://www.baidu.com/s?wd=%E4%BA%BA%E7%B1%BB%E9%A6%96%E6%AC%A1%E5%AE%8C%E6%95%B4%E5%9B%9E%E6%94%B6%E8%BD%A8%E9%81%93%E7%BA%A7%E7%81%AB%E7%AE%AD",
+    "original_link": "",
+    "title": "人类首次完整回收轨道级火箭",
+    "body": "北京时间12月23日凌晨3时45分，SpaceX星舰第16次试飞历时约22.5小时，成功实现“双捕获”，先后捕获超重型助推器和星舰飞船，系人类首次完整回收轨道级火箭，此次还将24颗星链卫星送入轨道。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f4dbc802fd44c05fad1bde57e00ee976",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "3790081",
+    "simhash": 10323117215655420171
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "人类首次完整回收轨道级火箭",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "人类首次完整回收轨道级火箭 北京时间12月23日凌晨3时45分，SpaceX星舰第16次试飞历时约22.5小时，成功实现“双捕获”，先后捕获超重型助推器和星舰飞船，系人类首次完整回收轨道级火箭，此次还将24颗星链卫星送入轨道"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "人类首次完整回收轨道级火箭",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BA%BA%E7%B1%BB%E9%A6%96%E6%AC%A1%E5%AE%8C%E6%95%B4%E5%9B%9E%E6%94%B6%E8%BD%A8%E9%81%93%E7%BA%A7%E7%81%AB%E7%AE%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "人类首次完整回收轨道级火",
+      "keywords": [
+        "SpaceX",
+        "北京"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "人类首次完整回收轨道级火箭",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BA%BA%E7%B1%BB%E9%A6%96%E6%AC%A1%E5%AE%8C%E6%95%B4%E5%9B%9E%E6%94%B6%E8%BD%A8%E9%81%93%E7%BA%A7%E7%81%AB%E7%AE%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0b565afdd4c9"
+  }
+}

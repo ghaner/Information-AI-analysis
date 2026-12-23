@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "4d534a20046c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%B1%E4%BB%A5%E8%89%B2%E5%88%97%E6%9B%B4%E6%8D%A2%E6%80%BB%E7%90%86%E8%A1%A8%E6%80%81",
+    "link": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%B1%E4%BB%A5%E8%89%B2%E5%88%97%E6%9B%B4%E6%8D%A2%E6%80%BB%E7%90%86%E8%A1%A8%E6%80%81",
+    "original_link": "",
+    "title": "伊朗就以色列更换总理表态",
+    "body": "近日，伊朗官员引用阿拉伯谚语“屠夫换了，但刀还在原地”，评价以色列政府换届后政策方针过去和将来都不会发生根本性改变。此前，伊朗发生汽车炸弹暗杀，遇害科学家主导伊朗化武项目。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d85ee8bbfc005714d2988c5ecb096065",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "2795564",
+    "simhash": 9264574938099239047
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "评价以色列政府"
+      ],
+      "what": "伊朗就以色列更换总理表态",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "伊朗就以色列更换总理表态 近日，伊朗官员引用阿拉伯谚语“屠夫换了，但刀还在原地”，评价以色列政府换届后政策方针过去和将来都不会发生根本性改变"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "屠夫换了，但刀还在原地",
+        "source": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%B1%E4%BB%A5%E8%89%B2%E5%88%97%E6%9B%B4%E6%8D%A2%E6%80%BB%E7%90%86%E8%A1%A8%E6%80%81"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "伊朗就以色列更换总理表态",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%B1%E4%BB%A5%E8%89%B2%E5%88%97%E6%9B%B4%E6%8D%A2%E6%80%BB%E7%90%86%E8%A1%A8%E6%80%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "评价以色列政府",
+      "keywords": [
+        "伊朗",
+        "评价以色列政府",
+        "以色列"
+      ],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "伊朗就以色列更换总理表态",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%B0%B1%E4%BB%A5%E8%89%B2%E5%88%97%E6%9B%B4%E6%8D%A2%E6%80%BB%E7%90%86%E8%A1%A8%E6%80%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4d534a20046c"
+  }
+}

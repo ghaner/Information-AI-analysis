@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "0434e04cc6eb",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E5%86%B3%E5%AE%9A%E6%B3%A8%E8%B5%84%E5%90%8E+%E8%BF%BD%E8%A7%85%E5%AE%89%E5%85%A8%E4%BA%86%E5%90%97",
+    "link": "https://www.baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E5%86%B3%E5%AE%9A%E6%B3%A8%E8%B5%84%E5%90%8E+%E8%BF%BD%E8%A7%85%E5%AE%89%E5%85%A8%E4%BA%86%E5%90%97",
+    "original_link": "",
+    "title": "刘强东决定注资后 追觅安全了吗",
+    "body": "12月22日，京东宣布决定向陷资金困境的追觅科技注资，助其恢复经营。此前，追觅因创始人耗资约50亿回购老股及激进跨界扩张致资金链趋紧。分析指出，注资难迅速解困，追觅仍面临约49.51亿元股权冻结等密集司法债务压力，且主业出货量大降、退出CES 2027，后续治理调整待交易细节落地。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/623d5ba21785d8d47bf786f5e7e963d0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "2647069",
+    "simhash": 6026055239742806406
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "定向陷资金困境的追觅科技"
+      ],
+      "what": "刘强东决定注资后 追觅安全了吗",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此前，追觅因创始人耗资约50亿回购老股及激进跨界扩张致资金链趋紧"
+      ],
+      "how": [
+        "刘强东决定注资后 追觅安全了吗 12月22日，京东宣布决定向陷资金困境的追觅科技注资，助其恢复经营"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "刘强东决定注资后 追觅安全了吗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E5%86%B3%E5%AE%9A%E6%B3%A8%E8%B5%84%E5%90%8E+%E8%BF%BD%E8%A7%85%E5%AE%89%E5%85%A8%E4%BA%86%E5%90%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "定向陷资金困境的追觅科技",
+      "keywords": [
+        "陷资金困境的追觅科技",
+        "CES"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "刘强东决定注资后 追觅安全了吗",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E5%86%B3%E5%AE%9A%E6%B3%A8%E8%B5%84%E5%90%8E+%E8%BF%BD%E8%A7%85%E5%AE%89%E5%85%A8%E4%BA%86%E5%90%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0434e04cc6eb"
+  }
+}

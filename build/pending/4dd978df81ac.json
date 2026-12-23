@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "4dd978df81ac",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%98%8E%E5%B9%B4%E7%9F%B3%E6%B2%B9%E6%94%B6%E5%85%A5%E6%88%96%E5%B0%86%E5%BD%92%E9%9B%B6",
+    "link": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%98%8E%E5%B9%B4%E7%9F%B3%E6%B2%B9%E6%94%B6%E5%85%A5%E6%88%96%E5%B0%86%E5%BD%92%E9%9B%B6",
+    "original_link": "",
+    "title": "伊朗明年石油收入或将归零",
+    "body": "美国中情局预测伊朗12月底石油收入将归零，创47年来首次。受海上封锁影响，其原油出口停摆，导致GDP大幅萎缩且通胀飙升，战时经济面临枯竭考验。",
+    "image": "http://t13.baidu.com/it/u=406629390,3693875813&fm=225&app=113&f=JPEG?w=1120&h=630&s=0C8044974854F9EBD8B0C5C10300B0A2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "929780",
+    "simhash": 10966340894809632876
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "伊朗明年石油收入或将归零",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "受海上封锁影响，其原油出口停摆，导致GDP大幅萎缩且通胀飙升，战时经济面临枯竭考验"
+      ],
+      "how": [
+        "伊朗明年石油收入或将归零 美国中情局预测伊朗12月底石油收入将归零，创47年来首次"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "伊朗明年石油收入或将归零",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "石油石化"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%98%8E%E5%B9%B4%E7%9F%B3%E6%B2%B9%E6%94%B6%E5%85%A5%E6%88%96%E5%B0%86%E5%BD%92%E9%9B%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "伊朗明年石油收入或将归零",
+      "keywords": [
+        "伊朗",
+        "GDP",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "伊朗明年石油收入或将归零",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%98%8E%E5%B9%B4%E7%9F%B3%E6%B2%B9%E6%94%B6%E5%85%A5%E6%88%96%E5%B0%86%E5%BD%92%E9%9B%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4dd978df81ac"
+  }
+}

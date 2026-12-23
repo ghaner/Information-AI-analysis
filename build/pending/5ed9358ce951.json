@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "5ed9358ce951",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__4a84f8c99a90ef7eb0a66b24a1a49b6e970c0fa6",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__4a84f8c99a90ef7eb0a66b24a1a49b6e970c0fa6/",
+    "original_link": "https://www.reuters.com/world/beirut-blast-indictment-accuses-more-than-50-former-officials-murder-2026-12-22/",
+    "title": "17. 贝鲁特爆炸案起诉书指控前总理迪亚卜及50多名官员犯有谋杀罪 - Reuters",
+    "body": "Beirut blast indictment accuses former PM Diab, over 50 officials of murder ( www.reuters.com ) 04:29 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T04:29:19+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 14056423425468422003
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 贝鲁特爆炸案起诉书指控前总理迪亚卜及50多名官员犯有谋杀罪 - Reuters",
+      "when": "2026-12-23T04:29:19+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 贝鲁特爆炸案起诉书指控前总理迪亚卜及50多名官员犯有谋杀罪 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/beirut-blast-indictment-accuses-more-than-50-former-officials-murder-2026-12-22/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 贝鲁特爆炸案起诉",
+      "keywords": [
+        "former",
+        "Diab",
+        "accuses",
+        "Reuters",
+        "www",
+        "reuters",
+        "officials",
+        "com",
+        "murder",
+        "over",
+        "indictment",
+        "blast",
+        "Beirut"
+      ],
+      "start_hint": "2026-12-23T04:29:19+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 贝鲁特爆炸案起诉书指控前总理迪亚卜及50多名官员犯有谋杀罪 - Reuters",
+        "happened_at": "2026-12-23T04:29:19+08:00",
+        "reported_at": "2026-12-23T04:29:19+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__4a84f8c99a90ef7eb0a66b24a1a49b6e970c0fa6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5ed9358ce951"
+  }
+}

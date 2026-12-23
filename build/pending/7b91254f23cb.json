@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "7b91254f23cb",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E4%BA%BA%E6%9C%80%E7%88%B1%E8%81%8A%E7%9A%84%E4%B8%8D%E5%86%8D%E6%98%AF%E5%A4%A9%E6%B0%94%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E4%BA%BA%E6%9C%80%E7%88%B1%E8%81%8A%E7%9A%84%E4%B8%8D%E5%86%8D%E6%98%AF%E5%A4%A9%E6%B0%94%E4%BA%86",
+    "original_link": "",
+    "title": "英国人最爱聊的不再是天气了",
+    "body": "近期调查显示，因生活成本走高，83%英国受访者不再将天气作为头号闲聊话题，转谈账单。此前“脱欧”公投10年来推高民生压力，官方数据显示截至2026年5月物价累计上涨41.4%。受此影响，近期民调显示55%受访者支持重返欧盟。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/934ab72adb6b3ee02602dbb8781c0689",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "5130373",
+    "simhash": 11615368579511603600
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "英国人最爱聊的不再是天气了",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "英国人最爱聊的不再是天气了 近期调查显示，因生活成本走高，83%英国受访者不再将天气作为头号闲聊话题，转谈账单",
+        "受此影响，近期民调显示55%受访者支持重返欧盟"
+      ],
+      "how": [
+        "英国人最爱聊的不再是天气了 近期调查显示，因生活成本走高，83%英国受访者不再将天气作为头号闲聊话题，转谈账单"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英国人最爱聊的不再是天气了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E4%BA%BA%E6%9C%80%E7%88%B1%E8%81%8A%E7%9A%84%E4%B8%8D%E5%86%8D%E6%98%AF%E5%A4%A9%E6%B0%94%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英国人最爱聊的不再是天气",
+      "keywords": [
+        "英国",
+        "欧盟"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英国人最爱聊的不再是天气了",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E4%BA%BA%E6%9C%80%E7%88%B1%E8%81%8A%E7%9A%84%E4%B8%8D%E5%86%8D%E6%98%AF%E5%A4%A9%E6%B0%94%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7b91254f23cb"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "596b4d1ccca4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__9a265b449e40199821f5dd4c793beb634adcfcc7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__9a265b449e40199821f5dd4c793beb634adcfcc7/",
+    "original_link": "https://www.wsj.com/business/the-near-term-threat-thats-moved-from-plausible-to-probable-da788b88",
+    "title": "105. 近期威胁：从有可能变为很可能 - WSJ",
+    "body": "The Near-Term Threat That’s Moved From Plausible to Probable ( www.wsj.com ) 12-22 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T18:56:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 15708664950139900910
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "105. 近期威胁：从有可能变为很可能 - WSJ",
+      "when": "2026-12-22T18:56:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "105. 近期威胁：从有可能变为很可能 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/business/the-near-term-threat-thats-moved-from-plausible-to-probable-da788b88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "105. 近期威胁：从有",
+      "keywords": [
+        "Near",
+        "Term",
+        "www",
+        "wsj",
+        "WSJ",
+        "com",
+        "From",
+        "Probable",
+        "Threat",
+        "That",
+        "Moved",
+        "Plausible",
+        "The"
+      ],
+      "start_hint": "2026-12-22T18:56:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "105. 近期威胁：从有可能变为很可能 - WSJ",
+        "happened_at": "2026-12-22T18:56:00+08:00",
+        "reported_at": "2026-12-22T18:56:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_22__9a265b449e40199821f5dd4c793beb634adcfcc7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "596b4d1ccca4"
+  }
+}

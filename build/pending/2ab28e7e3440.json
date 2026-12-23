@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "2ab28e7e3440",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%98%9F%E8%88%B0%E2%80%9C%E4%B8%80%E5%A1%94%E5%8F%8C%E6%8D%95%E2%80%9D%E7%8E%B0%E5%9C%BA%E8%A7%86%E9%A2%91",
+    "link": "https://www.baidu.com/s?wd=%E6%98%9F%E8%88%B0%E2%80%9C%E4%B8%80%E5%A1%94%E5%8F%8C%E6%8D%95%E2%80%9D%E7%8E%B0%E5%9C%BA%E8%A7%86%E9%A2%91",
+    "original_link": "",
+    "title": "星舰“一塔双捕”现场视频",
+    "body": "美国太空探索技术公司重型运载火箭“星舰”的二级飞船，在发射后返回发射场，由发射塔机械臂捕获回收。此前，“超级重型”助推器也由发射塔机械臂成功捕获。来看现场视频！",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/58dc2a49aae4010b8f2804f4a4588d1b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "1207052",
+    "simhash": 2968014458605860903
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国太空探索技术公司"
+      ],
+      "what": "星舰“一塔双捕”现场视频",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "星舰“一塔双捕”现场视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%98%9F%E8%88%B0%E2%80%9C%E4%B8%80%E5%A1%94%E5%8F%8C%E6%8D%95%E2%80%9D%E7%8E%B0%E5%9C%BA%E8%A7%86%E9%A2%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国太空探索技术公司",
+      "keywords": [
+        "美国太空探索技术公司",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "星舰“一塔双捕”现场视频",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%98%9F%E8%88%B0%E2%80%9C%E4%B8%80%E5%A1%94%E5%8F%8C%E6%8D%95%E2%80%9D%E7%8E%B0%E5%9C%BA%E8%A7%86%E9%A2%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2ab28e7e3440"
+  }
+}

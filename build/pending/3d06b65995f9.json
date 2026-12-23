@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "3d06b65995f9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__7bb3bc2cf041e9bcc21c2f03f7c30a7e1890ab28",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__7bb3bc2cf041e9bcc21c2f03f7c30a7e1890ab28/",
+    "original_link": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+    "title": "75. 伊拉克谴责美国袭击，称其造成3名伊朗人和一名民兵组织高级指挥官死亡 - NBC News",
+    "body": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander ( www.nbcnews.com ) 12-22 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T17:10:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 7397539313358358183
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "名伊朗人和一名民兵组织"
+      ],
+      "what": "75. 伊拉克谴责美国袭击，称其造成3名伊朗人和一名民兵组织高级指挥官死亡 - NBC News",
+      "when": "2026-12-22T17:10:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "75. 伊拉克谴责美国袭击，称其造成3名伊朗人和一名民兵组织高级指挥官死亡 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "名伊朗人和一名民兵组织",
+      "keywords": [
+        "伊朗人和一名民兵组织",
+        "and",
+        "www",
+        "伊朗",
+        "strike",
+        "condemns",
+        "NBC",
+        "commander",
+        "com",
+        "that",
+        "News",
+        "Iranians",
+        "senior",
+        "killed",
+        "Iraq",
+        "nbcnews",
+        "militia",
+        "美国"
+      ],
+      "start_hint": "2026-12-22T17:10:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "75. 伊拉克谴责美国袭击，称其造成3名伊朗人和一名民兵组织高级指挥官死亡 - NBC News",
+        "happened_at": "2026-12-22T17:10:00+08:00",
+        "reported_at": "2026-12-22T17:10:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__7bb3bc2cf041e9bcc21c2f03f7c30a7e1890ab28/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3d06b65995f9"
+  }
+}

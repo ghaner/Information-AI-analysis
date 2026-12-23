@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "e36609887f2c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__eccb9ec6ddc85a6709691301668ce33fc7b62802",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__eccb9ec6ddc85a6709691301668ce33fc7b62802/",
+    "original_link": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
+    "title": "10. “像一部烂电影”：被特朗普驱逐到中非共和国的拉美人对自身困境感到愤怒 - France 24",
+    "body": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight ( www.france24.com ) 12-22 #France 24",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T11:39:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 13255037358786167474
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. “像一部烂电影”：被特朗普驱逐到中非共和国的拉美人对自身困境感到愤怒 - France 24",
+      "when": "2026-12-22T11:39:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "像一部烂电影",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__eccb9ec6ddc85a6709691301668ce33fc7b62802/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. “像一部烂电影”：被特朗普驱逐到中非共和国的拉美人对自身困境感到愤怒 - France 24",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. “像一部烂电影”",
+      "keywords": [
+        "Latin",
+        "deported",
+        "plight",
+        "Like",
+        "Americans",
+        "rage",
+        "www",
+        "france24",
+        "CAR",
+        "特朗普",
+        "com",
+        "France",
+        "Trump",
+        "bad",
+        "film",
+        "the"
+      ],
+      "start_hint": "2026-12-22T11:39:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. “像一部烂电影”：被特朗普驱逐到中非共和国的拉美人对自身困境感到愤怒 - France 24",
+        "happened_at": "2026-12-22T11:39:40+08:00",
+        "reported_at": "2026-12-22T11:39:40+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__eccb9ec6ddc85a6709691301668ce33fc7b62802/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e36609887f2c"
+  }
+}

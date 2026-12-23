@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c44f11304be4",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E5%A7%90%E5%A6%B9%E9%AA%97%E5%A9%9A%E8%80%81%E4%BA%BA%E5%8F%8C%E5%8F%8C%E8%8E%B7%E5%88%91",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E5%A7%90%E5%A6%B9%E9%AA%97%E5%A9%9A%E8%80%81%E4%BA%BA%E5%8F%8C%E5%8F%8C%E8%8E%B7%E5%88%91",
+    "original_link": "",
+    "title": "英国姐妹骗婚老人双双获刑",
+    "body": "近日，英国一对姐妹因实施婚恋诈骗，骗取一名八旬老人超20万英镑被法院判刑。",
+    "image": "http://t7.baidu.com/it/u=2023339254,3611027513&fm=190&app=125&f=JPEG?w=554&h=434&s=48EA8B55DE23720B467D54F50300D030",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:41+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:41+08:00",
+    "hot_score": "1401083",
+    "simhash": 292738212565246042
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "英国姐妹骗婚老人双双获刑",
+      "when": "2026-12-23T14:21:41+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "英国姐妹骗婚老人双双获刑 近日，英国一对姐妹因实施婚恋诈骗，骗取一名八旬老人超20万英镑被法院判刑"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "英国姐妹骗婚老人双双获刑",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E5%A7%90%E5%A6%B9%E9%AA%97%E5%A9%9A%E8%80%81%E4%BA%BA%E5%8F%8C%E5%8F%8C%E8%8E%B7%E5%88%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "英国姐妹骗婚老人双双获刑",
+      "keywords": [
+        "英国"
+      ],
+      "start_hint": "2026-12-23T14:21:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "英国姐妹骗婚老人双双获刑",
+        "happened_at": "2026-12-23T14:21:41+08:00",
+        "reported_at": "2026-12-23T14:21:41+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E5%A7%90%E5%A6%B9%E9%AA%97%E5%A9%9A%E8%80%81%E4%BA%BA%E5%8F%8C%E5%8F%8C%E8%8E%B7%E5%88%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c44f11304be4"
+  }
+}

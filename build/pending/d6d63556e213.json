@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d6d63556e213",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%90%AC%E5%8F%96%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A+%E4%B9%A0%E4%B8%BB%E5%B8%AD%E7%89%B5%E6%8C%82%E6%B8%AF%E6%BE%B3%E5%8F%91%E5%B1%95",
+    "link": "https://www.baidu.com/s?wd=%E5%90%AC%E5%8F%96%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A+%E4%B9%A0%E4%B8%BB%E5%B8%AD%E7%89%B5%E6%8C%82%E6%B8%AF%E6%BE%B3%E5%8F%91%E5%B1%95",
+    "original_link": "",
+    "title": "听取述职报告 习主席牵挂港澳发展",
+    "body": "12月21日，习近平主席分别会见来京述职的香港、澳门特别行政区行政长官李家超、岑浩辉。习近平主席听取述职报告时，突出强调了“全面准确贯彻‘一国两制’方针”。在新时代治国理政的宏大视野里，港澳的长期繁荣稳定是关乎民族复兴伟业的重大命题，承载全体中华儿女的共同期盼，饱含习近平主席对港澳的牵挂。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "7904840",
+    "simhash": 675694516774119499
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "听取述职报告 习主席牵挂港澳发展",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "全面准确贯彻‘一国两制’方针",
+        "source": "https://www.baidu.com/s?wd=%E5%90%AC%E5%8F%96%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A+%E4%B9%A0%E4%B8%BB%E5%B8%AD%E7%89%B5%E6%8C%82%E6%B8%AF%E6%BE%B3%E5%8F%91%E5%B1%95"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "听取述职报告 习主席牵挂港澳发展",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%90%AC%E5%8F%96%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A+%E4%B9%A0%E4%B8%BB%E5%B8%AD%E7%89%B5%E6%8C%82%E6%B8%AF%E6%BE%B3%E5%8F%91%E5%B1%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "听取述职报告 习主席牵挂",
+      "keywords": [
+        "香港"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "听取述职报告 习主席牵挂港澳发展",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%90%AC%E5%8F%96%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A+%E4%B9%A0%E4%B8%BB%E5%B8%AD%E7%89%B5%E6%8C%82%E6%B8%AF%E6%BE%B3%E5%8F%91%E5%B1%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d6d63556e213"
+  }
+}

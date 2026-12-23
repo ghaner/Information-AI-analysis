@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "7b8ffc0700c1",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93",
+    "original_link": "",
+    "title": "追觅部分产品在京东近半价清仓",
+    "body": "12月22日，京东宣布向追觅科技注资，并上线“追觅年终清仓”页面。京东以折扣价回收追觅国内库存，部分产品补贴后价格接近五折，旨在帮助其消化库存并缓解资金压力。",
+    "image": "http://gips2.baidu.com/it/u=4169750023,1070355570&fm=3041&app=3041&f=JPEG?w=690&h=417&s=94E6CAB68172A59A8C9EB3A10300F00B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:21:40+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-23T14:21:40+08:00",
+    "hot_score": "2318684",
+    "simhash": 3911851689505789015
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "京东宣布向追觅科技"
+      ],
+      "what": "追觅部分产品在京东近半价清仓",
+      "when": "2026-12-23T14:21:40+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "追觅部分产品在京东近半价清仓 12月22日，京东宣布向追觅科技注资，并上线“追觅年终清仓”页面"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "追觅年终清仓",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "追觅部分产品在京东近半价清仓",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "京东宣布向追觅科技",
+      "keywords": [
+        "京东宣布向追觅科技"
+      ],
+      "start_hint": "2026-12-23T14:21:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "追觅部分产品在京东近半价清仓",
+        "happened_at": "2026-12-23T14:21:40+08:00",
+        "reported_at": "2026-12-23T14:21:40+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7b8ffc0700c1"
+  }
+}

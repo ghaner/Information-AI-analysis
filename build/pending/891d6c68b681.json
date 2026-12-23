@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "891d6c68b681",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__6943509b307a6c7b24e69c8f64fd5fcaa6848309",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__6943509b307a6c7b24e69c8f64fd5fcaa6848309/",
+    "original_link": "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/",
+    "title": "81. 联合国安理会在僵局后推荐内部人士担任看守领导人 - Reuters",
+    "body": "UN Security Council recommends insider for caretaker leader after deadlock ( www.reuters.com ) 12-22 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-22T06:16:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-23T14:21:39+08:00",
+    "hot_score": "",
+    "simhash": 10553969816131751614
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "81. 联合国安理会在僵局后推荐内部人士担任看守领导人 - Reuters",
+      "when": "2026-12-22T06:16:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "81. 联合国安理会在僵局后推荐内部人士担任看守领导人 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "81. 联合国安理会在僵",
+      "keywords": [
+        "Council",
+        "Reuters",
+        "Security",
+        "caretaker",
+        "联合国",
+        "www",
+        "leader",
+        "com",
+        "recommends",
+        "deadlock",
+        "insider",
+        "for",
+        "after",
+        "reuters"
+      ],
+      "start_hint": "2026-12-22T06:16:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "81. 联合国安理会在僵局后推荐内部人士担任看守领导人 - Reuters",
+        "happened_at": "2026-12-22T06:16:27+08:00",
+        "reported_at": "2026-12-22T06:16:27+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_22__6943509b307a6c7b24e69c8f64fd5fcaa6848309/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "891d6c68b681"
+  }
+}
