@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "ef8bf8e650c1",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA",
+    "link": "https://www.baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA",
+    "original_link": "",
+    "title": "拉面说清空线上店铺",
+    "body": "近日，曾年销6亿元的速食品牌“拉面说”清空线上店铺，近500万粉丝的淘宝主店已无在售商品。其运营主体上海锐舒电子商务有限公司被执行约75.56万元，2026年11月公司及创始人姚启迪被法院限制高消费。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c19adfbb6ee3fc86fcbca3a1591b193c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "3278423",
+    "simhash": 16551359527412121171
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "上海锐舒电子商务有限公司"
+      ],
+      "what": "拉面说清空线上店铺",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "拉面说清空线上店铺",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上海锐舒电子商务有限公司",
+      "keywords": [
+        "锐舒电子商务有限公司",
+        "上海"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "拉面说清空线上店铺",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ef8bf8e650c1"
+  }
+}

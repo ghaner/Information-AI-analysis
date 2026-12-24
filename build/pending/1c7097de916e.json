@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "1c7097de916e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__d8ee733f8651dd1ba2a9da674868bc998fa782a0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__d8ee733f8651dd1ba2a9da674868bc998fa782a0/",
+    "original_link": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+    "title": "105. 独家：消息人士称，在围绕美国芯片法案的对峙中，中国考虑扩大稀土出口限制 - Reuters",
+    "body": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say ( www.reuters.com ) 12-23 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T17:26:22+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 15290985728119032560
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "105. 独家：消息人士称，在围绕美国芯片法案的对峙中，中国考虑扩大稀土出口限制 - Reuters",
+      "when": "2026-12-23T17:26:22+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "105. 独家：消息人士称，在围绕美国芯片法案的对峙中，中国考虑扩大稀土出口限制 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "105. 独家：消息人士",
+      "keywords": [
+        "weighs",
+        "www",
+        "reuters",
+        "Reuters",
+        "earth",
+        "showdown",
+        "rare",
+        "EXCLUSIVE",
+        "export",
+        "curbs",
+        "chip",
+        "bill",
+        "China",
+        "broader",
+        "sources",
+        "over",
+        "say",
+        "com",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T17:26:22+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "105. 独家：消息人士称，在围绕美国芯片法案的对峙中，中国考虑扩大稀土出口限制 - Reuters",
+        "happened_at": "2026-12-23T17:26:22+08:00",
+        "reported_at": "2026-12-23T17:26:22+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__d8ee733f8651dd1ba2a9da674868bc998fa782a0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1c7097de916e"
+  }
+}

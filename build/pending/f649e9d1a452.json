@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "f649e9d1a452",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__60b23ae31d46822634db3dc01b394d7232c8a748",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__60b23ae31d46822634db3dc01b394d7232c8a748/",
+    "original_link": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+    "title": "52. 特朗普告诉艾森科特，若加大对哈马斯的军事行动力度，他将获得美国支持——美国政治实时报道 - The Guardian",
+    "body": "Trump tells Eisenkot he would have US support in escalating operations against Hamas – US politics live ( www.theguardian.com ) 12-23 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T20:09:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 14539554659345774510
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "52. 特朗普告诉艾森科特，若加大对哈马斯的军事行动力度，他将获得美国支持——美国政治实时报道 - The Guardian",
+      "when": "2026-12-23T20:09:50+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "52. 特朗普告诉艾森科特，若加大对哈马斯的军事行动力度，他将获得美国支持——美国政治实时报道 - The Guardian Trump tells Eisenkot he would have US support in escalating operations against Hamas – US politics live ( www.theguardian.com ) 12-23 #The Guardian"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 特朗普告诉艾森科特，若加大对哈马斯的军事行动力度，他将获得美国支持——美国政治实时报道 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "52. 特朗普告诉艾森科",
+      "keywords": [
+        "theguardian",
+        "www",
+        "Guardian",
+        "escalating",
+        "have",
+        "特朗普",
+        "would",
+        "operations",
+        "politics",
+        "tells",
+        "against",
+        "The",
+        "live",
+        "Hamas",
+        "Trump",
+        "support",
+        "com",
+        "Eisenkot",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T20:09:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 特朗普告诉艾森科特，若加大对哈马斯的军事行动力度，他将获得美国支持——美国政治实时报道 - The Guardian",
+        "happened_at": "2026-12-23T20:09:50+08:00",
+        "reported_at": "2026-12-23T20:09:50+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__60b23ae31d46822634db3dc01b394d7232c8a748/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f649e9d1a452"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "0a60b3bd00a4",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%89%E5%85%BB%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BB%BA%E5%8E%82+%E6%83%B3%E5%AE%88%E4%BD%8F%E7%81%AB%E9%B8%A1%E9%9D%A2%E6%B1%9F%E5%B1%B1",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%89%E5%85%BB%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BB%BA%E5%8E%82+%E6%83%B3%E5%AE%88%E4%BD%8F%E7%81%AB%E9%B8%A1%E9%9D%A2%E6%B1%9F%E5%B1%B1",
+    "original_link": "",
+    "title": "三养在中国建厂 想守住火鸡面江山",
+    "body": "12月23日，韩国三养食品在浙江嘉兴的在华首座工厂正式投产，主要生产供应中国的火鸡面，面饼本地生产，核心酱包仍由韩国供应，以缩短原先一至两个月的进口供货周期。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f484725b3b8a1562e492eccf6a7b69da",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "3748240",
+    "simhash": 17204095765188791784
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "三养在中国建厂 想守住火鸡面江山",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "中国",
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "三养在中国建厂 想守住火鸡面江山",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%89%E5%85%BB%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BB%BA%E5%8E%82+%E6%83%B3%E5%AE%88%E4%BD%8F%E7%81%AB%E9%B8%A1%E9%9D%A2%E6%B1%9F%E5%B1%B1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "三养在中国建厂 想守住火",
+      "keywords": [
+        "韩国",
+        "中国"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "三养在中国建厂 想守住火鸡面江山",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%89%E5%85%BB%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BB%BA%E5%8E%82+%E6%83%B3%E5%AE%88%E4%BD%8F%E7%81%AB%E9%B8%A1%E9%9D%A2%E6%B1%9F%E5%B1%B1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0a60b3bd00a4"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "a34ab2aab135",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BB%91%E9%BE%99%E6%B1%9F%E8%A5%BF%E5%8C%97%E9%83%A8%E7%8E%B0%E9%9B%B6%E4%B8%8B40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94",
+    "link": "https://www.baidu.com/s?wd=%E9%BB%91%E9%BE%99%E6%B1%9F%E8%A5%BF%E5%8C%97%E9%83%A8%E7%8E%B0%E9%9B%B6%E4%B8%8B40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94",
+    "original_link": "",
+    "title": "黑龙江西北部现零下40℃极寒天气",
+    "body": "12月23日到24日早晨，黑龙江多地出现降雪、降温，西北部局地最低气温降至-40℃以下。24、25日，寒潮继续影响黑龙江，大部气温还会下跌，24日晚最低气温普遍低至-25℃以下，需注意防寒保暖。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2f292524f69f73b998293bee0f56c355",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "3228453",
+    "simhash": 15524204203394209496
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "黑龙江西北部现零下40℃极寒天气",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "黑龙江西北部现零下40℃极寒天气",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BB%91%E9%BE%99%E6%B1%9F%E8%A5%BF%E5%8C%97%E9%83%A8%E7%8E%B0%E9%9B%B6%E4%B8%8B40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "黑龙江西北部现零下40℃",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "黑龙江西北部现零下40℃极寒天气",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BB%91%E9%BE%99%E6%B1%9F%E8%A5%BF%E5%8C%97%E9%83%A8%E7%8E%B0%E9%9B%B6%E4%B8%8B40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a34ab2aab135"
+  }
+}

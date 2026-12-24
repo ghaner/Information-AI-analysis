@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "1e86aad0d7a0",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%A9%BF%E5%8D%AB%E8%A1%A3%E6%97%B6%E6%8A%8A%E7%9C%BC%E7%9A%AE%E5%92%8C%E6%8B%89%E9%93%BE%E5%8D%A1%E4%B8%80%E8%B5%B7",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%A9%BF%E5%8D%AB%E8%A1%A3%E6%97%B6%E6%8A%8A%E7%9C%BC%E7%9A%AE%E5%92%8C%E6%8B%89%E9%93%BE%E5%8D%A1%E4%B8%80%E8%B5%B7",
+    "original_link": "",
+    "title": "女子穿卫衣时把眼皮和拉链卡一起",
+    "body": "近日，在武汉市第一医院，一名女子因早上慌忙上班穿卫衣，拉拉链时不慎将眼皮卡住被送医。急诊及眼科医生尝试后均无法安全松解，医生当即拨打119求助。随后消防员启用专业器械，协同医护人员成功将拉链与眼皮分离。患者损伤较轻，道谢后离院。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/81f74c28aa76a1760406a5122971cf43",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "6759818",
+    "simhash": 12791889528808039936
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "女子穿卫衣时把眼皮和拉链卡一起",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "女子穿卫衣时把眼皮和拉链卡一起 近日，在武汉市第一医院，一名女子因早上慌忙上班穿卫衣，拉拉链时不慎将眼皮卡住被送医"
+      ],
+      "how": [
+        "女子穿卫衣时把眼皮和拉链卡一起 近日，在武汉市第一医院，一名女子因早上慌忙上班穿卫衣，拉拉链时不慎将眼皮卡住被送医",
+        "随后消防员启用专业器械，协同医护人员成功将拉链与眼皮分离"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "女子穿卫衣时把眼皮和拉链卡一起",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%A9%BF%E5%8D%AB%E8%A1%A3%E6%97%B6%E6%8A%8A%E7%9C%BC%E7%9A%AE%E5%92%8C%E6%8B%89%E9%93%BE%E5%8D%A1%E4%B8%80%E8%B5%B7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "女子穿卫衣时把眼皮和拉链",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "女子穿卫衣时把眼皮和拉链卡一起",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%A9%BF%E5%8D%AB%E8%A1%A3%E6%97%B6%E6%8A%8A%E7%9C%BC%E7%9A%AE%E5%92%8C%E6%8B%89%E9%93%BE%E5%8D%A1%E4%B8%80%E8%B5%B7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1e86aad0d7a0"
+  }
+}

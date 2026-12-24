@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "fa3e8783c46d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BB%99%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%9C%E2%80%9C%E4%B8%8A%E9%94%81%E2%80%9D+%E7%BE%8E%E5%9B%BD%E9%94%81%E4%B8%8D%E4%BD%8F%E4%BC%98%E5%8A%BF",
+    "link": "https://www.baidu.com/s?wd=%E7%BB%99%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%9C%E2%80%9C%E4%B8%8A%E9%94%81%E2%80%9D+%E7%BE%8E%E5%9B%BD%E9%94%81%E4%B8%8D%E4%BD%8F%E4%BC%98%E5%8A%BF",
+    "original_link": "",
+    "title": "给科技合作“上锁” 美国锁不住优势",
+    "body": "美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》，试图以国内立法给全球科技合作套上枷锁。人民日报钟声文章指出，美方泛化“国家安全”概念强行切割产供链，损人害己且破坏国际经贸秩序。中方强烈敦促美方停止错误做法，如美方一意孤行，中方必将坚决采取措施予以反制。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/395d9e96e8363aea6fd6b2363850cd72",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "457626",
+    "simhash": 15989423542915247984
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "试图以国内立法给全球科技"
+      ],
+      "what": "给科技合作“上锁” 美国锁不住优势",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "给科技合作“上锁” 美国锁不住优势 美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》，试图以国内立法给全球科技合作套上枷锁",
+        "中方强烈敦促美方停止错误做法，如美方一意孤行，中方必将坚决采取措施予以反制"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "给科技合作“上锁” 美国锁不住优势",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BB%99%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%9C%E2%80%9C%E4%B8%8A%E9%94%81%E2%80%9D+%E7%BE%8E%E5%9B%BD%E9%94%81%E4%B8%8D%E4%BD%8F%E4%BC%98%E5%8A%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "试图以国内立法给全球科技",
+      "keywords": [
+        "以国内立法给全球科技",
+        "美国"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "给科技合作“上锁” 美国锁不住优势",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BB%99%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%9C%E2%80%9C%E4%B8%8A%E9%94%81%E2%80%9D+%E7%BE%8E%E5%9B%BD%E9%94%81%E4%B8%8D%E4%BD%8F%E4%BC%98%E5%8A%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa3e8783c46d"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e34a0d2a0029",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A9%86%E5%A9%86%E7%94%A84000%E5%A4%9A%E5%85%83%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E5%B9%B2%E9%85%B8%E8%8F%9C",
+    "link": "https://www.baidu.com/s?wd=%E5%A9%86%E5%A9%86%E7%94%A84000%E5%A4%9A%E5%85%83%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E5%B9%B2%E9%85%B8%E8%8F%9C",
+    "original_link": "",
+    "title": "婆婆用4000多元洗衣机烘干酸菜",
+    "body": "近日，湖南一女子吐槽婆婆不顾劝阻，用4000多元的洗衣机烘干酸菜。结果菜叶粘满筒壁干得抠不掉，洗了三遍仍洗不净，下水也堵了。女子称家里三个洗衣机偏偏挑了最贵的，咨询拆洗需400多元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/28d6d1216b8763c260593974903cee47",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "6285577",
+    "simhash": 13969772439345420221
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "婆婆用4000多元洗衣机烘干酸菜",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "婆婆用4000多元洗衣机烘干酸菜",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A9%86%E5%A9%86%E7%94%A84000%E5%A4%9A%E5%85%83%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E5%B9%B2%E9%85%B8%E8%8F%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "婆婆用4000多元洗衣机",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "婆婆用4000多元洗衣机烘干酸菜",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A9%86%E5%A9%86%E7%94%A84000%E5%A4%9A%E5%85%83%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E5%B9%B2%E9%85%B8%E8%8F%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e34a0d2a0029"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "7f5a40e04dea",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E2%80%9C%E9%BE%99%E8%99%BE%E2%80%9DQClaw%E5%B7%B2%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5",
+    "link": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E2%80%9C%E9%BE%99%E8%99%BE%E2%80%9DQClaw%E5%B7%B2%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5",
+    "original_link": "",
+    "title": "腾讯“龙虾”QClaw已停止运营",
+    "body": "12月24日0点，腾讯本地AI助手QClaw（俗称腾讯版龙虾）正式停止运营；原定向WorkBuddy的数据同步迁移通道已经截止，客户端仅保留本地备份下载入口，留给用户导出配置、对话记录、Agent人格等数据的时间截止至2027年3月24日零点，期满后除依法留存信息外，平台将清除全部用户数据。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/210a8200b46852515618acfe9269237a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "4525896",
+    "simhash": 4972402580189309004
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "腾讯“龙虾”QClaw已停止运营",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "腾讯“龙虾”QClaw已停止运营 12月24日0点，腾讯本地AI助手QClaw（俗称腾讯版龙虾）正式停止运营；原定向WorkBuddy的数据同步迁移通道已经截止，客户端仅保留本地备份下载入口，留给用户导出配置、对话记录、Agent人格等数据的时间截止至2027年3月24日零点，期满后除依法留存信息外，平台将清除全部用户数据"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "腾讯“龙虾”QClaw已停止运营",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E2%80%9C%E9%BE%99%E8%99%BE%E2%80%9DQClaw%E5%B7%B2%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "腾讯“龙虾”QClaw已",
+      "keywords": [
+        "QClaw",
+        "腾讯",
+        "Agent",
+        "WorkBuddy"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "腾讯“龙虾”QClaw已停止运营",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E2%80%9C%E9%BE%99%E8%99%BE%E2%80%9DQClaw%E5%B7%B2%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7f5a40e04dea"
+  }
+}

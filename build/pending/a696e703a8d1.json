@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "a696e703a8d1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%90%89%E9%9A%86%E5%9D%A1%E7%BB%8F%E8%B4%B8%E7%A3%8B%E5%95%86%E8%81%94%E5%90%88%E5%AE%89%E6%8E%92%E5%BB%B6%E6%9C%9F",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%90%89%E9%9A%86%E5%9D%A1%E7%BB%8F%E8%B4%B8%E7%A3%8B%E5%95%86%E8%81%94%E5%90%88%E5%AE%89%E6%8E%92%E5%BB%B6%E6%9C%9F",
+    "original_link": "",
+    "title": "中美吉隆坡经贸磋商联合安排延期",
+    "body": "近日，中美经贸团队达成共识，同意将《中美吉隆坡经贸磋商联合安排》由2027年1月10日延长至7月10日。此前两国元首于2025年10月釜山会晤确认该安排。双方将适时公布相关公告，继续通过磋商机制保持沟通，推动双边经贸稳定发展。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "4060346",
+    "simhash": 9226097195219431640
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中美吉隆坡经贸磋商联合安排延期",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中美吉隆坡经贸磋商联合安排延期 近日，中美经贸团队达成共识，同意将《中美吉隆坡经贸磋商联合安排》由2027年1月10日延长至7月10日",
+        "双方将适时公布相关公告，继续通过磋商机制保持沟通，推动双边经贸稳定发展"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中美吉隆坡经贸磋商联合安排延期",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%90%89%E9%9A%86%E5%9D%A1%E7%BB%8F%E8%B4%B8%E7%A3%8B%E5%95%86%E8%81%94%E5%90%88%E5%AE%89%E6%8E%92%E5%BB%B6%E6%9C%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中美吉隆坡经贸磋商联合安",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中美吉隆坡经贸磋商联合安排延期",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%90%89%E9%9A%86%E5%9D%A1%E7%BB%8F%E8%B4%B8%E7%A3%8B%E5%95%86%E8%81%94%E5%90%88%E5%AE%89%E6%8E%92%E5%BB%B6%E6%9C%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a696e703a8d1"
+  }
+}

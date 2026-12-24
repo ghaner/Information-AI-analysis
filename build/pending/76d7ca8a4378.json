@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "76d7ca8a4378",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E8%80%81%E6%9D%BF%E7%AD%893%E4%BA%BA%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8E%A7%E5%88%B6",
+    "link": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E8%80%81%E6%9D%BF%E7%AD%893%E4%BA%BA%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8E%A7%E5%88%B6",
+    "original_link": "",
+    "title": "山西爆炸化工厂老板等3人被警方控制",
+    "body": "12月24日，记者从山西新绛县官方人士处获悉，发生爆炸的德鑫化工厂老板等3人被警方控制，正接受调查。此前，新绛县应急管理局通报，23日22时10分左右，新绛德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。目前现场救援有序进行，事故原因正调查中。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cb0a11532aa5078a373e728b547da957",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "5620246",
+    "simhash": 18293987201683511721
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "新绛德鑫化工有限公司"
+      ],
+      "what": "山西爆炸化工厂老板等3人被警方控制",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "山西爆炸化工厂老板等3人被警方控制 12月24日，记者从山西新绛县官方人士处获悉，发生爆炸的德鑫化工厂老板等3人被警方控制，正接受调查",
+        "目前现场救援有序进行，事故原因正调查中"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "山西爆炸化工厂老板等3人被警方控制",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E8%80%81%E6%9D%BF%E7%AD%893%E4%BA%BA%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8E%A7%E5%88%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "新绛德鑫化工有限公司",
+      "keywords": [
+        "新绛德鑫化工有限公司"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "山西爆炸化工厂老板等3人被警方控制",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E8%80%81%E6%9D%BF%E7%AD%893%E4%BA%BA%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8E%A7%E5%88%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "76d7ca8a4378"
+  }
+}

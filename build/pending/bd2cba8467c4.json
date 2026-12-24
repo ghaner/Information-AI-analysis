@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "bd2cba8467c4",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%85%BE%E8%AE%AFQClaw%E4%BB%8A%E6%97%A5%E8%B5%B7%E6%AD%A3%E5%BC%8F%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5",
+    "link": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AFQClaw%E4%BB%8A%E6%97%A5%E8%B5%B7%E6%AD%A3%E5%BC%8F%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5",
+    "original_link": "",
+    "title": "腾讯QClaw今日起正式停止运营",
+    "body": "12月24日，腾讯微信办公AI助手QClaw正式停运，上线不足一年。因业务调整，用户可迁移数据至WorkBuddy获补贴，或于明年3月前备份数据并退款。",
+    "image": "http://t14.baidu.com/it/u=874118134,1536208151&fm=225&app=113&f=JPEG?w=1080&h=1920&s=64F738C60BF6B6CC00474E9303005088",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "749604",
+    "simhash": 9907318596272259028
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "腾讯QClaw今日起正式停止运营",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因业务调整，用户可迁移数据至WorkBuddy获补贴，或于明年3月前备份数据并退款"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "腾讯QClaw今日起正式停止运营",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AFQClaw%E4%BB%8A%E6%97%A5%E8%B5%B7%E6%AD%A3%E5%BC%8F%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "腾讯QClaw今日起正式",
+      "keywords": [
+        "QClaw",
+        "腾讯",
+        "WorkBuddy"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "腾讯QClaw今日起正式停止运营",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AFQClaw%E4%BB%8A%E6%97%A5%E8%B5%B7%E6%AD%A3%E5%BC%8F%E5%81%9C%E6%AD%A2%E8%BF%90%E8%90%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bd2cba8467c4"
+  }
+}

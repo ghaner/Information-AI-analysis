@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "c039a0fd0ad3",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%8F%AC%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E9%A9%BB%E5%8A%A0%E5%A4%A7%E4%BD%BF",
+    "link": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%8F%AC%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E9%A9%BB%E5%8A%A0%E5%A4%A7%E4%BD%BF",
+    "original_link": "",
+    "title": "加拿大召见俄罗斯驻加大使",
+    "body": "12月23日，因俄罗斯无人机袭击致加拿大驻基辅使馆建筑受损，加方召见俄驻加大使。加外长阿南德强调针对外交使团的威胁不可接受，确认所有工作人员安全无恙。",
+    "image": "http://t7.baidu.com/it/u=742388829,3623227819&fm=3035&app=3035&f=JPEG?w=900&h=600&s=2536529004C833514D0C47A503007000",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "1556126",
+    "simhash": 3072656213994987724
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "加拿大召见俄罗斯驻加大使",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "加拿大召见俄罗斯驻加大使 12月23日，因俄罗斯无人机袭击致加拿大驻基辅使馆建筑受损，加方召见俄驻加大使",
+        "加外长阿南德强调针对外交使团的威胁不可接受，确认所有工作人员安全无恙"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "加拿大召见俄罗斯驻加大使",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%8F%AC%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E9%A9%BB%E5%8A%A0%E5%A4%A7%E4%BD%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "加拿大召见俄罗斯驻加大使",
+      "keywords": [
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "加拿大召见俄罗斯驻加大使",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%8F%AC%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E9%A9%BB%E5%8A%A0%E5%A4%A7%E4%BD%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c039a0fd0ad3"
+  }
+}

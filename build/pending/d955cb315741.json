@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "d955cb315741",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__8dada9dbdd53034b5f81147a2daaa1c7ec3aa4fc",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__8dada9dbdd53034b5f81147a2daaa1c7ec3aa4fc/",
+    "original_link": "https://www.hollywoodreporter.com/tv/tv-news/spain-to-boycott-eurovision-2027-over-israel-1236783056/",
+    "title": "38. 西班牙加入爱尔兰和荷兰，抵制欧洲歌唱大赛 - The Hollywood Reporter",
+    "body": "Spain Joins Ireland, Netherlands in Eurovision Boycott ( www.hollywoodreporter.com ) 12-23 #The Hollywood Reporter",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T22:30:15+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 14097416429014930174
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. 西班牙加入爱尔兰和荷兰，抵制欧洲歌唱大赛 - The Hollywood Reporter",
+      "when": "2026-12-23T22:30:15+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. 西班牙加入爱尔兰和荷兰，抵制欧洲歌唱大赛 - The Hollywood Reporter",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.hollywoodreporter.com/tv/tv-news/spain-to-boycott-eurovision-2027-over-israel-1236783056/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. 西班牙加入爱尔兰",
+      "keywords": [
+        "www",
+        "Eurovision",
+        "Spain",
+        "Boycott",
+        "Hollywood",
+        "Ireland",
+        "Reporter",
+        "Netherlands",
+        "hollywoodreporter",
+        "The",
+        "com",
+        "Joins",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-23T22:30:15+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. 西班牙加入爱尔兰和荷兰，抵制欧洲歌唱大赛 - The Hollywood Reporter",
+        "happened_at": "2026-12-23T22:30:15+08:00",
+        "reported_at": "2026-12-23T22:30:15+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__8dada9dbdd53034b5f81147a2daaa1c7ec3aa4fc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d955cb315741"
+  }
+}

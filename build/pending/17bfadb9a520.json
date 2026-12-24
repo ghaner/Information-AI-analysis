@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "17bfadb9a520",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%84%BF%E7%A7%91%E5%8C%BB%E7%94%9F%E6%80%A7%E4%BE%B570%E4%BD%99%E4%BA%BA%E8%8E%B7%E5%88%9112%E5%B9%B4",
+    "link": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%84%BF%E7%A7%91%E5%8C%BB%E7%94%9F%E6%80%A7%E4%BE%B570%E4%BD%99%E4%BA%BA%E8%8E%B7%E5%88%9112%E5%B9%B4",
+    "original_link": "",
+    "title": "德国儿科医生性侵70余人获刑12年",
+    "body": "德国46岁前儿科医生施特芬因在12年间性侵70余名儿童，被波茨坦地区法院判处有期徒刑12年，终身禁业并面临刑满后保安监禁。",
+    "image": "http://t15.baidu.com/it/u=398548568,1976853459&fm=225&app=113&f=JPEG?w=381&h=508&s=EFB33FC70B6682CC30C1FF2C0300A044",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "1698193",
+    "simhash": 6091213071320418817
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "德国儿科医生性侵70余人获刑12年",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "德国儿科医生性侵70余人获刑12年 德国46岁前儿科医生施特芬因在12年间性侵70余名儿童，被波茨坦地区法院判处有期徒刑12年，终身禁业并面临刑满后保安监禁"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "德国儿科医生性侵70余人获刑12年",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%84%BF%E7%A7%91%E5%8C%BB%E7%94%9F%E6%80%A7%E4%BE%B570%E4%BD%99%E4%BA%BA%E8%8E%B7%E5%88%9112%E5%B9%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "德国儿科医生性侵70余人",
+      "keywords": [
+        "德国"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "德国儿科医生性侵70余人获刑12年",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%84%BF%E7%A7%91%E5%8C%BB%E7%94%9F%E6%80%A7%E4%BE%B570%E4%BD%99%E4%BA%BA%E8%8E%B7%E5%88%9112%E5%B9%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "17bfadb9a520"
+  }
+}

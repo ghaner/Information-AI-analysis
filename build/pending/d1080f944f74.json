@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "d1080f944f74",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__61db0dd5d08b70815259baacc4903be2c039f10b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__61db0dd5d08b70815259baacc4903be2c039f10b/",
+    "original_link": "https://apnews.com/article/psilocybin-fda-psychedelic-trump-compass-0dacb9435e033dd12be53dc57f7e5d71",
+    "title": "57. FDA 将于明年决定是否批准首款用于治疗抑郁症的迷幻药物 - AP News",
+    "body": "FDA will decide next year whether to approve the first psychedelic medicine for depression ( apnews.com ) 00:20 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T00:20:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 18112519695339562954
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. FDA 将于明年决定是否批准首款用于治疗抑郁症的迷幻药物 - AP News",
+      "when": "2026-12-24T00:20:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "57. FDA 将于明年决定是否批准首款用于治疗抑郁症的迷幻药物 - AP News FDA will decide next year whether to approve the first psychedelic medicine for depression ( apnews.com ) 00:20 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. FDA 将于明年决定是否批准首款用于治疗抑郁症的迷幻药物 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/psilocybin-fda-psychedelic-trump-compass-0dacb9435e033dd12be53dc57f7e5d71"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. FDA 将于明年",
+      "keywords": [
+        "decide",
+        "apnews",
+        "whether",
+        "com",
+        "for",
+        "will",
+        "psychedelic",
+        "depression",
+        "next",
+        "approve",
+        "News",
+        "year",
+        "the",
+        "FDA",
+        "medicine",
+        "first"
+      ],
+      "start_hint": "2026-12-24T00:20:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. FDA 将于明年决定是否批准首款用于治疗抑郁症的迷幻药物 - AP News",
+        "happened_at": "2026-12-24T00:20:00+08:00",
+        "reported_at": "2026-12-24T00:20:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__61db0dd5d08b70815259baacc4903be2c039f10b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d1080f944f74"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0950dc69626d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E9%87%8C%E7%BA%A6%E7%83%AD%E5%86%85%E5%8D%A22027%E5%B9%B4%E5%BC%80%E5%BE%81%E6%B8%B8%E5%AE%A2%E7%A8%8E",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E9%87%8C%E7%BA%A6%E7%83%AD%E5%86%85%E5%8D%A22027%E5%B9%B4%E5%BC%80%E5%BE%81%E6%B8%B8%E5%AE%A2%E7%A8%8E",
+    "original_link": "",
+    "title": "巴西里约热内卢2027年开征游客税",
+    "body": "12月23日，巴西里约热内卢市宣布将从2027年3月起征收游客税。在当地过夜的国际游客每晚需缴约23.8元人民币，头7天收取且第5晚起享折扣，12岁以下免费。该税由酒店等代收，用于支付海滩及旅游基础设施的清洁维护费，预计每年带来约9000万美元收入。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7b4afc4737c4824c0e301e9edfd7c0fc",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "2955682",
+    "simhash": 3934627019919289223
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "巴西里约热内卢2027年开征游客税",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "巴西里约热内卢2027年开征游客税 12月23日，巴西里约热内卢市宣布将从2027年3月起征收游客税"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴西里约热内卢2027年开征游客税",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E9%87%8C%E7%BA%A6%E7%83%AD%E5%86%85%E5%8D%A22027%E5%B9%B4%E5%BC%80%E5%BE%81%E6%B8%B8%E5%AE%A2%E7%A8%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴西里约热内卢2027年",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴西里约热内卢2027年开征游客税",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E9%87%8C%E7%BA%A6%E7%83%AD%E5%86%85%E5%8D%A22027%E5%B9%B4%E5%BC%80%E5%BE%81%E6%B8%B8%E5%AE%A2%E7%A8%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0950dc69626d"
+  }
+}

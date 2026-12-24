@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "e5c13c915aed",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%BB%84%E7%93%9C%E6%AF%94%E9%87%91%E6%9E%AA%E9%B1%BC%E8%B4%B5",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%BB%84%E7%93%9C%E6%AF%94%E9%87%91%E6%9E%AA%E9%B1%BC%E8%B4%B5",
+    "original_link": "",
+    "title": "日本黄瓜比金枪鱼贵",
+    "body": "12月24日消息，受厄尔尼诺影响，日本黄瓜价格出现史诗级上涨，零售价普遍达300日元/根，最高标价959日元。目前餐饮业者称黄瓜成本已超金枪鱼，卖黄瓜卷无利可图，正考虑停售，预计年底前价格难回落。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0411193a5ed90091b0b8dcd5c76756ed",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "4371880",
+    "simhash": 12317786943977389537
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本黄瓜比金枪鱼贵",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "日本黄瓜比金枪鱼贵 12月24日消息，受厄尔尼诺影响，日本黄瓜价格出现史诗级上涨，零售价普遍达300日元/根，最高标价959日元"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本黄瓜比金枪鱼贵",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%BB%84%E7%93%9C%E6%AF%94%E9%87%91%E6%9E%AA%E9%B1%BC%E8%B4%B5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本黄瓜比金枪鱼贵",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本黄瓜比金枪鱼贵",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%BB%84%E7%93%9C%E6%AF%94%E9%87%91%E6%9E%AA%E9%B1%BC%E8%B4%B5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e5c13c915aed"
+  }
+}

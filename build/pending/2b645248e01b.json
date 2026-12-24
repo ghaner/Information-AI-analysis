@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "2b645248e01b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E9%98%B2%E9%83%A8%E5%AE%A3%E5%B8%8324%E6%97%A5%E8%87%B326%E6%97%A5%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E9%98%B2%E9%83%A8%E5%AE%A3%E5%B8%8324%E6%97%A5%E8%87%B326%E6%97%A5%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB",
+    "original_link": "",
+    "title": "俄国防部宣布24日至26日临时停火",
+    "body": "当地时间12月24日凌晨，俄罗斯国防部通报称，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a85ea837733331c98b774b504fd50ade",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "891089",
+    "simhash": 10912362217244129242
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄国防部宣布24日至26日临时停火",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "俄国防部宣布24日至26日临时停火 当地时间12月24日凌晨，俄罗斯国防部通报称，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄国防部宣布24日至26日临时停火",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E9%98%B2%E9%83%A8%E5%AE%A3%E5%B8%8324%E6%97%A5%E8%87%B326%E6%97%A5%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄国防部宣布24日至26",
+      "keywords": [
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄国防部宣布24日至26日临时停火",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%9B%BD%E9%98%B2%E9%83%A8%E5%AE%A3%E5%B8%8324%E6%97%A5%E8%87%B326%E6%97%A5%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2b645248e01b"
+  }
+}

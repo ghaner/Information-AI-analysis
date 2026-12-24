@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "1e0df4aefd2d",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%AC%A7%E6%97%A5%E9%BD%90%E5%A3%B0%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%9B%BD%E6%81%B6%E6%B3%95",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%AC%A7%E6%97%A5%E9%BD%90%E5%A3%B0%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%9B%BD%E6%81%B6%E6%B3%95",
+    "original_link": "",
+    "title": "中欧日齐声反对美国恶法",
+    "body": "当地时间12月22日，《2026年出口管制现代化法案》摆上美国总统特朗普案头。中国、欧盟和日本罕见一致反对，引发美半导体板块大跌及业界担忧。",
+    "image": "http://t14.baidu.com/it/u=548774721,1299038694&fm=225&app=113&f=JPEG?w=381&h=508&s=BA716184C466B6FE94AC489303001096",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "3900361",
+    "simhash": 18362588502659805073
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中欧日齐声反对美国恶法",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中欧日齐声反对美国恶法",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "日本"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%AC%A7%E6%97%A5%E9%BD%90%E5%A3%B0%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%9B%BD%E6%81%B6%E6%B3%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中欧日齐声反对美国恶法",
+      "keywords": [
+        "特朗普",
+        "欧盟",
+        "日本",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中欧日齐声反对美国恶法",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%AC%A7%E6%97%A5%E9%BD%90%E5%A3%B0%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%9B%BD%E6%81%B6%E6%B3%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1e0df4aefd2d"
+  }
+}

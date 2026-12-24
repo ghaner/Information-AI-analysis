@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "a3e84d79f020",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__9928051808518e8574f36e7dda16466892631481",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__9928051808518e8574f36e7dda16466892631481/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+    "title": "115. 船只遇袭事件增多威胁供应，油价维持涨势 - Bloomberg.com",
+    "body": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies ( www.bloomberg.com ) 12-23 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T13:06:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 4946993831338014633
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "115. 船只遇袭事件增多威胁供应，油价维持涨势 - Bloomberg.com",
+      "when": "2026-12-23T13:06:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "115. 船只遇袭事件增多威胁供应，油价维持涨势 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "115. 船只遇袭事件增",
+      "keywords": [
+        "Attacks",
+        "bloomberg",
+        "www",
+        "Pick",
+        "Supplies",
+        "Surge",
+        "Holds",
+        "Vessel",
+        "Bloomberg",
+        "com",
+        "Oil",
+        "Endangers"
+      ],
+      "start_hint": "2026-12-23T13:06:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "115. 船只遇袭事件增多威胁供应，油价维持涨势 - Bloomberg.com",
+        "happened_at": "2026-12-23T13:06:00+08:00",
+        "reported_at": "2026-12-23T13:06:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__9928051808518e8574f36e7dda16466892631481/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a3e84d79f020"
+  }
+}

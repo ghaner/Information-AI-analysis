@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "21f711522117",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__6705ffde59e94b657590796a1c17d3506a19dfa1",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__6705ffde59e94b657590796a1c17d3506a19dfa1/",
+    "original_link": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/",
+    "title": "11. 三艘油轮在伊拉克巴士拉港外遭袭 - Reuters",
+    "body": "Three oil tankers attacked off Iraq's Basra port ( www.reuters.com ) 02:49 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T02:49:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 11697825847358950247
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 三艘油轮在伊拉克巴士拉港外遭袭 - Reuters",
+      "when": "2026-12-24T02:49:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 三艘油轮在伊拉克巴士拉港外遭袭 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 三艘油轮在伊拉克",
+      "keywords": [
+        "Basra",
+        "www",
+        "reuters",
+        "Reuters",
+        "attacked",
+        "Three",
+        "tankers",
+        "oil",
+        "Iraq",
+        "com",
+        "off",
+        "port"
+      ],
+      "start_hint": "2026-12-24T02:49:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 三艘油轮在伊拉克巴士拉港外遭袭 - Reuters",
+        "happened_at": "2026-12-24T02:49:10+08:00",
+        "reported_at": "2026-12-24T02:49:10+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__6705ffde59e94b657590796a1c17d3506a19dfa1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "21f711522117"
+  }
+}

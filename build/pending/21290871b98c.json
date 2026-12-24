@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "21290871b98c",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E4%B8%8D%E9%80%A0%E8%BD%A6%E4%BA%86+%E5%BC%80%E8%B5%B7%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%96%B0%E5%B7%A5%E5%8E%82",
+    "link": "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E4%B8%8D%E9%80%A0%E8%BD%A6%E4%BA%86+%E5%BC%80%E8%B5%B7%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%96%B0%E5%B7%A5%E5%8E%82",
+    "original_link": "",
+    "title": "贾跃亭不造车了 开起机器人新工厂",
+    "body": "法拉第未来近日宣布，其位于美国加州圣贝纳迪诺的机器人新工厂正式投入运营，已启动试生产，目标年产能1万台。12月14日，公司宣布计划出售整车业务退出造车，转向机器人产业链。按计划，其将于2027年一季度生产首台美国本土制造机器人。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/bb4b54798888d3bd3b4939581a6eafd7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "2650024",
+    "simhash": 14137325794139876484
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "贾跃亭不造车了 开起机器人新工厂",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "贾跃亭不造车了 开起机器人新工厂 法拉第未来近日宣布，其位于美国加州圣贝纳迪诺的机器人新工厂正式投入运营，已启动试生产，目标年产能1万台",
+        "12月14日，公司宣布计划出售整车业务退出造车，转向机器人产业链"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "贾跃亭不造车了 开起机器人新工厂",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E4%B8%8D%E9%80%A0%E8%BD%A6%E4%BA%86+%E5%BC%80%E8%B5%B7%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%96%B0%E5%B7%A5%E5%8E%82"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "贾跃亭不造车了 开起机器",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "贾跃亭不造车了 开起机器人新工厂",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B4%BE%E8%B7%83%E4%BA%AD%E4%B8%8D%E9%80%A0%E8%BD%A6%E4%BA%86+%E5%BC%80%E8%B5%B7%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%96%B0%E5%B7%A5%E5%8E%82"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "21290871b98c"
+  }
+}

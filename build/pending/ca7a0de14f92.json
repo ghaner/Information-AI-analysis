@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ca7a0de14f92",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%96%B9%E5%90%91%E7%9B%98%E5%8A%A0%E7%83%AD%E5%8A%9F%E8%83%BD%E8%BF%98%E5%BE%97%E4%BB%98%E8%B4%B9%E8%AE%A2%E9%98%85%E8%A7%A3%E9%94%81",
+    "link": "https://www.baidu.com/s?wd=%E6%96%B9%E5%90%91%E7%9B%98%E5%8A%A0%E7%83%AD%E5%8A%9F%E8%83%BD%E8%BF%98%E5%BE%97%E4%BB%98%E8%B4%B9%E8%AE%A2%E9%98%85%E8%A7%A3%E9%94%81",
+    "original_link": "",
+    "title": "方向盘加热功能还得付费订阅解锁",
+    "body": "近日，远航汽车车主发现方向盘加热需订阅解锁，每次试用仅限30分钟且锁车清零。远航汽车回应称，部分车型该功能采用订阅制收费，不续费无法使用。对此，法律专家指出，纯硬件功能单独收费涉嫌变相二次收费，呼吁监管理清基础标配与增值服务的划分标准。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/52d7483772fc5a980c318d4029fa4144",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "3114592",
+    "simhash": 9512150254994464398
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "方向盘加热功能还得付费订阅解锁",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "方向盘加热功能还得付费订阅解锁",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%96%B9%E5%90%91%E7%9B%98%E5%8A%A0%E7%83%AD%E5%8A%9F%E8%83%BD%E8%BF%98%E5%BE%97%E4%BB%98%E8%B4%B9%E8%AE%A2%E9%98%85%E8%A7%A3%E9%94%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "方向盘加热功能还得付费订",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "方向盘加热功能还得付费订阅解锁",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%96%B9%E5%90%91%E7%9B%98%E5%8A%A0%E7%83%AD%E5%8A%9F%E8%83%BD%E8%BF%98%E5%BE%97%E4%BB%98%E8%B4%B9%E8%AE%A2%E9%98%85%E8%A7%A3%E9%94%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ca7a0de14f92"
+  }
+}

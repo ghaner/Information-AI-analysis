@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "9c74bfd6977c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__982310cc7dec5c86997cf14a0ae459004ed4d86f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__982310cc7dec5c86997cf14a0ae459004ed4d86f/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
+    "title": "73. 美国消费者支出回升，核心PCE通胀上升0.2% - Bloomberg.com",
+    "body": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% ( www.bloomberg.com ) 12-23 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T22:19:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 16113952778132607560
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "73. 美国消费者支出回升，核心PCE通胀上升0.2% - Bloomberg.com",
+      "when": "2026-12-23T22:19:27+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 美国消费者支出回升，核心PCE通胀上升0.2% - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "73. 美国消费者支出回",
+      "keywords": [
+        "bloomberg",
+        "www",
+        "Picks",
+        "PCE",
+        "Spending",
+        "Core",
+        "Rises",
+        "Consumer",
+        "Bloomberg",
+        "Inflation",
+        "com",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T22:19:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 美国消费者支出回升，核心PCE通胀上升0.2% - Bloomberg.com",
+        "happened_at": "2026-12-23T22:19:27+08:00",
+        "reported_at": "2026-12-23T22:19:27+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__982310cc7dec5c86997cf14a0ae459004ed4d86f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9c74bfd6977c"
+  }
+}

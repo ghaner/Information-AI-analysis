@@ -1,18 +1,18 @@
 {
-  "started_at": "2026-12-23T14:21:39+08:00",
+  "started_at": "2026-12-24T14:31:01+08:00",
   "mode": "ci",
   "sources": [
+    {
+      "id": "buzzing_livescience",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 9
+    },
     {
       "id": "buzzing_nature",
       "status": "OK",
       "raw": 300,
-      "fresh": 16
-    },
-    {
-      "id": "buzzing_finance",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 142
+      "fresh": 37
     },
     {
       "id": "buzzing_sciencealert",
@@ -21,22 +21,28 @@
       "fresh": 7
     },
     {
+      "id": "buzzing_finance",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 117
+    },
+    {
       "id": "buzzing_news",
       "status": "OK",
       "raw": 300,
-      "fresh": 90
+      "fresh": 71
     },
     {
-      "id": "buzzing_livescience",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 10
-    },
-    {
-      "id": "xuangutong_jihui",
+      "id": "xuangutong_jingxuan",
       "status": "OK(API)",
-      "raw": 10,
-      "fresh": 10
+      "raw": 4,
+      "fresh": 4
+    },
+    {
+      "id": "baidu_internation",
+      "status": "OK",
+      "raw": 30,
+      "fresh": 30
     },
     {
       "id": "baidu_finance",
@@ -51,16 +57,16 @@
       "fresh": 51
     },
     {
-      "id": "cls_1151",
+      "id": "cls_1141",
       "status": "OK",
       "raw": 20,
       "fresh": 2
     },
     {
-      "id": "baidu_internation",
+      "id": "cls_1151",
       "status": "OK",
-      "raw": 30,
-      "fresh": 30
+      "raw": 20,
+      "fresh": 2
     },
     {
       "id": "cls_1161",
@@ -69,10 +75,10 @@
       "fresh": 7
     },
     {
-      "id": "xuangutong_jingxuan",
+      "id": "xuangutong_jihui",
       "status": "OK(API)",
-      "raw": 4,
-      "fresh": 4
+      "raw": 10,
+      "fresh": 10
     },
     {
       "id": "cls_1139",
@@ -81,35 +87,29 @@
       "fresh": 2
     },
     {
-      "id": "cls_1141",
-      "status": "OK(retry)",
-      "raw": 20,
-      "fresh": 2
-    },
-    {
       "id": "cls_1160",
-      "status": "FAIL:URLError:<urlopen error _ssl.c:1001: The handshake operation timed out>;RETRY_FAIL:TimeoutError",
-      "raw": 0,
-      "fresh": 0
+      "status": "OK",
+      "raw": 20,
+      "fresh": 3
     },
     {
       "id": "cls_1135",
-      "status": "OK(retry)",
+      "status": "OK",
       "raw": 20,
-      "fresh": 3
+      "fresh": 2
     }
   ],
-  "fetched": 406,
-  "after_dedupe": 340,
-  "deduped": 66,
+  "fetched": 384,
+  "after_dedupe": 328,
+  "deduped": 56,
   "analysis_engines": {
-    "rule": 340
+    "rule": 328
   },
-  "events": 2573,
-  "touched": 281,
+  "events": 2676,
+  "touched": 288,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-23T14:29:27+08:00"
+  "finished_at": "2026-12-24T14:35:38+08:00"
 }

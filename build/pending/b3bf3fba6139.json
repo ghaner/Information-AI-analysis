@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "b3bf3fba6139",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA+%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%A2%AB%E9%99%90%E9%AB%98",
+    "link": "https://www.baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA+%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%A2%AB%E9%99%90%E9%AB%98",
+    "original_link": "",
+    "title": "拉面说清空线上店铺 创始人被限高",
+    "body": "11月，网红品牌拉面说清空线上店铺，母公司上海锐舒电子商务有限公司涉20余起案件被限制高消费，创始人姚启迪同受限。",
+    "image": "http://t14.baidu.com/it/u=3838593042,1171807518&fm=225&app=113&f=JPEG?w=788&h=1051&s=1FBC7F87445ECDEB488310610300E078",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "2494295",
+    "simhash": 1531365170093622408
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "上海锐舒电子商务有限公司"
+      ],
+      "what": "拉面说清空线上店铺 创始人被限高",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "拉面说清空线上店铺 创始人被限高 11月，网红品牌拉面说清空线上店铺，母公司上海锐舒电子商务有限公司涉20余起案件被限制高消费，创始人姚启迪同受限"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "拉面说清空线上店铺 创始人被限高",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA+%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%A2%AB%E9%99%90%E9%AB%98"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上海锐舒电子商务有限公司",
+      "keywords": [
+        "锐舒电子商务有限公司",
+        "上海"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "拉面说清空线上店铺 创始人被限高",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%8B%89%E9%9D%A2%E8%AF%B4%E6%B8%85%E7%A9%BA%E7%BA%BF%E4%B8%8A%E5%BA%97%E9%93%BA+%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%A2%AB%E9%99%90%E9%AB%98"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b3bf3fba6139"
+  }
+}

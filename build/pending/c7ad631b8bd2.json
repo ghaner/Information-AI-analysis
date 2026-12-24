@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "c7ad631b8bd2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__362b0383edb5d8e617c3535f2c99e256bb7be6b5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__362b0383edb5d8e617c3535f2c99e256bb7be6b5/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation",
+    "title": "17. 特朗普对芯片限制措施表示怀疑之际，中国考虑采取报复措施 - Bloomberg.com",
+    "body": "Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation ( www.bloomberg.com ) 00:45 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T00:45:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 14313656428034939465
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 特朗普对芯片限制措施表示怀疑之际，中国考虑采取报复措施 - Bloomberg.com",
+      "when": "2026-12-24T00:45:49+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "17. 特朗普对芯片限制措施表示怀疑之际，中国考虑采取报复措施 - Bloomberg.com Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation ( www.bloomberg.com ) 00:45 #Bloomberg.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 特朗普对芯片限制措施表示怀疑之际，中国考虑采取报复措施 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 特朗普对芯片限制",
+      "keywords": [
+        "Over",
+        "bloomberg",
+        "www",
+        "Weighs",
+        "特朗普",
+        "com",
+        "Doubts",
+        "Chip",
+        "Retaliation",
+        "China",
+        "Bloomberg",
+        "Trump",
+        "Signals",
+        "Curbs",
+        "中国"
+      ],
+      "start_hint": "2026-12-24T00:45:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 特朗普对芯片限制措施表示怀疑之际，中国考虑采取报复措施 - Bloomberg.com",
+        "happened_at": "2026-12-24T00:45:49+08:00",
+        "reported_at": "2026-12-24T00:45:49+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__362b0383edb5d8e617c3535f2c99e256bb7be6b5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c7ad631b8bd2"
+  }
+}

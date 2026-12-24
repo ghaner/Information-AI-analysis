@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "a6b99ca4411c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__182cb57be78e21d19665ec963fb14af0cee9d6be",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__182cb57be78e21d19665ec963fb14af0cee9d6be/",
+    "original_link": "https://english.kyodonews.net/articles/-/95351",
+    "title": "57. 东京京成线列车车厢脱轨，5人受伤 - Japan Wire by Kyodo News",
+    "body": "Train carriages derail on Keisei line in Tokyo, 5 injured ( english.kyodonews.net ) 12-23 #Japan Wire by Kyodo News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:47:07+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 3200452165843345551
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 东京京成线列车车厢脱轨，5人受伤 - Japan Wire by Kyodo News",
+      "when": "2026-12-23T14:47:07+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "57. 东京京成线列车车厢脱轨，5人受伤 - Japan Wire by Kyodo News Train carriages derail on Keisei line in Tokyo, 5 injured ( english.kyodonews.net ) 12-23 #Japan Wire by Kyodo News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 东京京成线列车车厢脱轨，5人受伤 - Japan Wire by Kyodo News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://english.kyodonews.net/articles/-/95351"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 东京京成线列车车",
+      "keywords": [
+        "line",
+        "Tokyo",
+        "Japan",
+        "Train",
+        "carriages",
+        "derail",
+        "english",
+        "News",
+        "Wire",
+        "kyodonews",
+        "Keisei",
+        "injured",
+        "net",
+        "Kyodo"
+      ],
+      "start_hint": "2026-12-23T14:47:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 东京京成线列车车厢脱轨，5人受伤 - Japan Wire by Kyodo News",
+        "happened_at": "2026-12-23T14:47:07+08:00",
+        "reported_at": "2026-12-23T14:47:07+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__182cb57be78e21d19665ec963fb14af0cee9d6be/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a6b99ca4411c"
+  }
+}

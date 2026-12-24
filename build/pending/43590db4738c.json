@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "43590db4738c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E5%91%A8%E8%BE%B9%E6%9D%91%E6%B0%91%E6%88%BF%E5%B1%8B%E8%A2%AB%E7%A2%8E%E7%89%87%E5%87%BB%E7%A9%BF",
+    "link": "https://www.baidu.com/s?wd=%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E5%91%A8%E8%BE%B9%E6%9D%91%E6%B0%91%E6%88%BF%E5%B1%8B%E8%A2%AB%E7%A2%8E%E7%89%87%E5%87%BB%E7%A9%BF",
+    "original_link": "",
+    "title": "爆炸化工厂周边村民房屋被碎片击穿",
+    "body": "12月23日22时10分左右，山西省运城市新绛县德鑫化工有限公司发生爆炸，致村民房屋被击穿、周边车辆严重变形。新绛县应急管理局表示，事发时15人当班救出9人。目前6名失联工人中1人已找到受轻伤，仍有5人失联，救援正在进行中。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/afe7ac6b26a4a9b84e35d09943cb03c8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "6661548",
+    "simhash": 8990725322383317925
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "市新绛县德鑫化工有限公司"
+      ],
+      "what": "爆炸化工厂周边村民房屋被碎片击穿",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "目前6名失联工人中1人已找到受轻伤，仍有5人失联，救援正在进行中"
+      ],
+      "how": [
+        "新绛县应急管理局表示，事发时15人当班救出9人"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "爆炸化工厂周边村民房屋被碎片击穿",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E5%91%A8%E8%BE%B9%E6%9D%91%E6%B0%91%E6%88%BF%E5%B1%8B%E8%A2%AB%E7%A2%8E%E7%89%87%E5%87%BB%E7%A9%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "市新绛县德鑫化工有限公司",
+      "keywords": [
+        "绛县德鑫化工有限公司"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "爆炸化工厂周边村民房屋被碎片击穿",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E5%91%A8%E8%BE%B9%E6%9D%91%E6%B0%91%E6%88%BF%E5%B1%8B%E8%A2%AB%E7%A2%8E%E7%89%87%E5%87%BB%E7%A9%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "43590db4738c"
+  }
+}

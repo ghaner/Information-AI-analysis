@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "dcd51b0e6cb7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__acc7a83d640e0314ed25063252a8314c87aa5e31",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__acc7a83d640e0314ed25063252a8314c87aa5e31/",
+    "original_link": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
+    "title": "118. 特朗普称暂无针对伊朗的立即计划后，油价下跌 - Reuters",
+    "body": "Oil prices fall after Trump says no immediate plan on Iran ( www.reuters.com ) 12-23 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T14:10:29+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 16488079149747816819
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "118. 特朗普称暂无针对伊朗的立即计划后，油价下跌 - Reuters",
+      "when": "2026-12-23T14:10:29+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "118. 特朗普称暂无针对伊朗的立即计划后，油价下跌 - Reuters Oil prices fall after Trump says no immediate plan on Iran ( www.reuters.com ) 12-23 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "118. 特朗普称暂无针对伊朗的立即计划后，油价下跌 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "118. 特朗普称暂无针",
+      "keywords": [
+        "immediate",
+        "www",
+        "reuters",
+        "Reuters",
+        "fall",
+        "特朗普",
+        "after",
+        "Iran",
+        "伊朗",
+        "Trump",
+        "prices",
+        "plan",
+        "says",
+        "com",
+        "Oil"
+      ],
+      "start_hint": "2026-12-23T14:10:29+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "118. 特朗普称暂无针对伊朗的立即计划后，油价下跌 - Reuters",
+        "happened_at": "2026-12-23T14:10:29+08:00",
+        "reported_at": "2026-12-23T14:10:29+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__acc7a83d640e0314ed25063252a8314c87aa5e31/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dcd51b0e6cb7"
+  }
+}

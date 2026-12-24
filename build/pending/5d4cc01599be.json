@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "5d4cc01599be",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%9E%E6%B5%A9%E6%97%97%E4%B8%8B%E6%98%93%E6%8B%89%E7%BD%90%E5%85%AC%E5%8F%B8%E8%BF%9E%E7%BB%AD2%E5%A4%A9%E4%B8%80%E5%AD%97%E6%B6%A8%E5%81%9C",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%9E%E6%B5%A9%E6%97%97%E4%B8%8B%E6%98%93%E6%8B%89%E7%BD%90%E5%85%AC%E5%8F%B8%E8%BF%9E%E7%BB%AD2%E5%A4%A9%E4%B8%80%E5%AD%97%E6%B6%A8%E5%81%9C",
+    "original_link": "",
+    "title": "俞浩旗下易拉罐公司连续2天一字涨停",
+    "body": "12月24日，追觅创始人俞浩实控的A股易拉罐公司嘉美包装连续两日一字涨停，报10.49元/股，总市值约115亿元，两日累涨约21%。嘉美包装表示，公司与追觅各自独立经营。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/127bca2102af99538af8592fb922e39b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "4216778",
+    "simhash": 333372205528252964
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "俞浩旗下易拉罐公司",
+        "股易拉罐公司"
+      ],
+      "what": "俞浩旗下易拉罐公司连续2天一字涨停",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "嘉美包装表示，公司与追觅各自独立经营"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俞浩旗下易拉罐公司连续2天一字涨停",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%9E%E6%B5%A9%E6%97%97%E4%B8%8B%E6%98%93%E6%8B%89%E7%BD%90%E5%85%AC%E5%8F%B8%E8%BF%9E%E7%BB%AD2%E5%A4%A9%E4%B8%80%E5%AD%97%E6%B6%A8%E5%81%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俞浩旗下易拉罐公司",
+      "keywords": [
+        "俞浩旗下易拉罐公司",
+        "股易拉罐公司"
+      ],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俞浩旗下易拉罐公司连续2天一字涨停",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%9E%E6%B5%A9%E6%97%97%E4%B8%8B%E6%98%93%E6%8B%89%E7%BD%90%E5%85%AC%E5%8F%B8%E8%BF%9E%E7%BB%AD2%E5%A4%A9%E4%B8%80%E5%AD%97%E6%B6%A8%E5%81%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5d4cc01599be"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "6571d7ecd8d4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E5%9B%9E%E5%BA%94%E7%9B%B4%E6%92%AD%E6%80%92%E6%96%A5%E5%91%98%E5%B7%A5%E4%B8%8D%E4%BD%9C%E4%B8%BA%E5%B9%B6%E5%BC%80%E9%99%A4",
+    "link": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E5%9B%9E%E5%BA%94%E7%9B%B4%E6%92%AD%E6%80%92%E6%96%A5%E5%91%98%E5%B7%A5%E4%B8%8D%E4%BD%9C%E4%B8%BA%E5%B9%B6%E5%BC%80%E9%99%A4",
+    "original_link": "",
+    "title": "张雪回应直播怒斥员工不作为并开除",
+    "body": "近日，张雪机车创始人张雪在售后直播中，因车主机车返厂14天未修好且未上报，怒斥责任技师不作为并决定开除。有人觉得过重，他回应称售后拖的不是工期，是车主时间和品牌口碑，并定下超期必须上报、超时按天补贴。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6bd4eaef22de10afd60eab26953de675",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "4854467",
+    "simhash": 8140698887192584293
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "张雪回应直播怒斥员工不作为并开除",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "张雪回应直播怒斥员工不作为并开除 近日，张雪机车创始人张雪在售后直播中，因车主机车返厂14天未修好且未上报，怒斥责任技师不作为并决定开除"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "张雪回应直播怒斥员工不作为并开除",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E5%9B%9E%E5%BA%94%E7%9B%B4%E6%92%AD%E6%80%92%E6%96%A5%E5%91%98%E5%B7%A5%E4%B8%8D%E4%BD%9C%E4%B8%BA%E5%B9%B6%E5%BC%80%E9%99%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "张雪回应直播怒斥员工不作",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "张雪回应直播怒斥员工不作为并开除",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E5%9B%9E%E5%BA%94%E7%9B%B4%E6%92%AD%E6%80%92%E6%96%A5%E5%91%98%E5%B7%A5%E4%B8%8D%E4%BD%9C%E4%B8%BA%E5%B9%B6%E5%BC%80%E9%99%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6571d7ecd8d4"
+  }
+}

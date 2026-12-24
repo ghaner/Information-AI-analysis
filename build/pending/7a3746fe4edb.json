@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "7a3746fe4edb",
+    "source_id": "buzzing_livescience",
+    "source_name": "Live Science 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/livescience/posts/2026/52/en_rss_2026_12_23__hFCXzXZ23wJMbP9V9YfADS",
+    "link": "https://i.buzzing.cc/livescience/posts/2026/52/en_rss_2026_12_23__hFCXzXZ23wJMbP9V9YfADS/",
+    "original_link": "https://www.livescience.com/space/saturn/scientists-discover-precursor-to-building-blocks-of-life-on-saturns-giant-moon-titan",
+    "title": "7. 科学家在土星最大卫星泰坦上发现生命构成物质的前体",
+    "body": "Scientists discover precursor to building blocks of life on Saturn's giant moon Titan ( www.livescience.com ) 12-23",
+    "image": "https://cdn.mos.cms.futurecdn.net/aEzoCUmHJbHbHqxfQyXu86-1920-80.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T18:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 4581610892406260466
+  },
+  "analysis": {
+    "background": "7. 科学家在土星最大卫星泰坦上发现生命构成物质的前体 Scientists discover precursor to building blocks of life on Saturn's giant moon Titan ( www.livescience.com ) 12-23",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "7. 科学家在土星最大卫星泰坦上发现生命构成物质的前体",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-23T18:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "7. 科学家在土星最大卫",
+      "keywords": [
+        "www",
+        "Saturn",
+        "Titan",
+        "building",
+        "livescience",
+        "precursor",
+        "blocks",
+        "giant"
+      ],
+      "start_hint": "2026-12-23T18:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 科学家在土星最大卫星泰坦上发现生命构成物质的前体",
+        "happened_at": "2026-12-23T18:00:00+08:00",
+        "reported_at": "2026-12-23T18:00:00+08:00",
+        "source": "https://i.buzzing.cc/livescience/posts/2026/52/en_rss_2026_12_23__hFCXzXZ23wJMbP9V9YfADS/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "7a3746fe4edb"
+  }
+}

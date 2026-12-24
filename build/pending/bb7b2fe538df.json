@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "bb7b2fe538df",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%80%E6%B8%94%E8%88%B9%E5%9C%A8%E8%BE%BD%E5%AE%81%E9%94%A6%E5%B7%9E%E6%B5%B7%E5%9F%9F%E7%BF%BB%E6%89%A3+7%E4%BA%BA%E5%A4%B1%E8%81%94",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%80%E6%B8%94%E8%88%B9%E5%9C%A8%E8%BE%BD%E5%AE%81%E9%94%A6%E5%B7%9E%E6%B5%B7%E5%9F%9F%E7%BF%BB%E6%89%A3+7%E4%BA%BA%E5%A4%B1%E8%81%94",
+    "original_link": "",
+    "title": "一渔船在辽宁锦州海域翻扣 7人失联",
+    "body": "12月24日，盘锦市大洼区通报：12月23日21时40分许，渔船“辽盘渔35355”在辽宁锦州海域翻扣，船上10人全部落水，3人获救且生命体征正常，7人失联。搜救仍在进行，善后及事故原因调查正在有序推进。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7079819e3a20186c6f9b93ec3e116965",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "6086599",
+    "simhash": 7803482292259298019
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "一渔船在辽宁锦州海域翻扣 7人失联",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "搜救仍在进行，善后及事故原因调查正在有序推进"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "辽盘渔35355",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%80%E6%B8%94%E8%88%B9%E5%9C%A8%E8%BE%BD%E5%AE%81%E9%94%A6%E5%B7%9E%E6%B5%B7%E5%9F%9F%E7%BF%BB%E6%89%A3+7%E4%BA%BA%E5%A4%B1%E8%81%94"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "一渔船在辽宁锦州海域翻扣 7人失联",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%80%E6%B8%94%E8%88%B9%E5%9C%A8%E8%BE%BD%E5%AE%81%E9%94%A6%E5%B7%9E%E6%B5%B7%E5%9F%9F%E7%BF%BB%E6%89%A3+7%E4%BA%BA%E5%A4%B1%E8%81%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "一渔船在辽宁锦州海域翻扣",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "一渔船在辽宁锦州海域翻扣 7人失联",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%80%E6%B8%94%E8%88%B9%E5%9C%A8%E8%BE%BD%E5%AE%81%E9%94%A6%E5%B7%9E%E6%B5%B7%E5%9F%9F%E7%BF%BB%E6%89%A3+7%E4%BA%BA%E5%A4%B1%E8%81%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bb7b2fe538df"
+  }
+}

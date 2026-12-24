@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "c70f2f1e0dbc",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__cb8529f90c9aa61af25566ca8d1627dc4f8a2802",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__cb8529f90c9aa61af25566ca8d1627dc4f8a2802/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+    "title": "63. 据报道，中国正考虑在美国限制AI芯片出口后禁止稀土出口 - The Guardian",
+    "body": "China reportedly considering rare earth export ban after US curbs on AI chips ( www.theguardian.com ) 12-23 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T18:42:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 5891965664110213806
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "63. 据报道，中国正考虑在美国限制AI芯片出口后禁止稀土出口 - The Guardian",
+      "when": "2026-12-23T18:42:00+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "63. 据报道，中国正考虑在美国限制AI芯片出口后禁止稀土出口 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "63. 据报道，中国正考",
+      "keywords": [
+        "theguardian",
+        "www",
+        "earth",
+        "considering",
+        "Guardian",
+        "rare",
+        "after",
+        "export",
+        "curbs",
+        "ban",
+        "China",
+        "reportedly",
+        "The",
+        "chips",
+        "com",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-23T18:42:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "63. 据报道，中国正考虑在美国限制AI芯片出口后禁止稀土出口 - The Guardian",
+        "happened_at": "2026-12-23T18:42:00+08:00",
+        "reported_at": "2026-12-23T18:42:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_23__cb8529f90c9aa61af25566ca8d1627dc4f8a2802/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c70f2f1e0dbc"
+  }
+}

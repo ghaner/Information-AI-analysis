@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "fa9253ddf534",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__74c4ce8e51934ec335a1febbbe0d1425f5e02cbe",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__74c4ce8e51934ec335a1febbbe0d1425f5e02cbe/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+    "title": "22. 抗议活动期间，贝鲁特圣诞树起火 - The Washington Post",
+    "body": "Beirut’s Christmas tree goes up in flames during protests ( www.washingtonpost.com ) 00:46 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T00:46:22+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 14944126178077422330
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "22. 抗议活动期间，贝鲁特圣诞树起火 - The Washington Post",
+      "when": "2026-12-24T00:46:22+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "22. 抗议活动期间，贝鲁特圣诞树起火 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "22. 抗议活动期间，贝",
+      "keywords": [
+        "Christmas",
+        "Beirut",
+        "www",
+        "Post",
+        "flames",
+        "The",
+        "protests",
+        "Washington",
+        "tree",
+        "washingtonpost",
+        "during",
+        "goes",
+        "com"
+      ],
+      "start_hint": "2026-12-24T00:46:22+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "22. 抗议活动期间，贝鲁特圣诞树起火 - The Washington Post",
+        "happened_at": "2026-12-24T00:46:22+08:00",
+        "reported_at": "2026-12-24T00:46:22+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__74c4ce8e51934ec335a1febbbe0d1425f5e02cbe/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa9253ddf534"
+  }
+}

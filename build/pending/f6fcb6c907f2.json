@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "f6fcb6c907f2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__270a8fbad0b7c99e26ad84c058e6e32f9c710303",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__270a8fbad0b7c99e26ad84c058e6e32f9c710303/",
+    "original_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGVMVGtnaTZXLVIxVmNwMnYtTUt0RWFBRUk4UjRxdkkwZG1QM1pkekNHWGtEM2podGFaYURDb2d2VUJFcXJnV1lYMW5BRlU2UXZReWUyVEczY2U3R0RXTGh3MXUyeWtXZlBlUm9lN1pONHpxVHBYM3BYV0hQS09SWlpKR19PQ09abFVDeGRVdWw5S00wSUxKNF93YlFJRENteENBZkk4bjhDSnVINmc?oc=5",
+    "title": "45. 官员称，塞尔维亚致命爆炸由俄罗斯无人机引发 - The Seattle Times",
+    "body": "Deadly Serbia explosion caused by Russian drones, officials say ( news.google.com ) 12-23 #The Seattle Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T09:35:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 13310200155248731554
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "45. 官员称，塞尔维亚致命爆炸由俄罗斯无人机引发 - The Seattle Times",
+      "when": "2026-12-23T09:35:02+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "45. 官员称，塞尔维亚致命爆炸由俄罗斯无人机引发 - The Seattle Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGVMVGtnaTZXLVIxVmNwMnYtTUt0RWFBRUk4UjRxdkkwZG1QM1pkekNHWGtEM2podGFaYURDb2d2VUJFcXJnV1lYMW5BRlU2UXZReWUyVEczY2U3R0RXTGh3MXUyeWtXZlBlUm9lN1pONHpxVHBYM3BYV0hQS09SWlpKR19PQ09abFVDeGRVdWw5S00wSUxKNF93YlFJRENteENBZkk4bjhDSnVINmc?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "45. 官员称，塞尔维亚",
+      "keywords": [
+        "Seattle",
+        "Deadly",
+        "officials",
+        "drones",
+        "Times",
+        "The",
+        "caused",
+        "俄罗斯",
+        "Russian",
+        "Serbia",
+        "google",
+        "news",
+        "say",
+        "com",
+        "explosion"
+      ],
+      "start_hint": "2026-12-23T09:35:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "45. 官员称，塞尔维亚致命爆炸由俄罗斯无人机引发 - The Seattle Times",
+        "happened_at": "2026-12-23T09:35:02+08:00",
+        "reported_at": "2026-12-23T09:35:02+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__270a8fbad0b7c99e26ad84c058e6e32f9c710303/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f6fcb6c907f2"
+  }
+}

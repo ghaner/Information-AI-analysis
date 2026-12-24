@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "f43816fd658e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__ecbb83b5e6262b6f12efe3cc5ec9516a10d92cdd",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__ecbb83b5e6262b6f12efe3cc5ec9516a10d92cdd/",
+    "original_link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "title": "58. 数十年来，他一直在疏通墨西哥城的下水道。没人愿意接替他。 - The New York Times",
+    "body": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him. ( www.nytimes.com ) 12-23 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-23T13:00:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-24T14:31:01+08:00",
+    "hot_score": "",
+    "simhash": 8828365610426266890
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "58. 数十年来，他一直在疏通墨西哥城的下水道。没人愿意接替他。 - The New York Times",
+      "when": "2026-12-23T13:00:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "58. 数十年来，他一直在疏通墨西哥城的下水道。没人愿意接替他。 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "58. 数十年来，他一直",
+      "keywords": [
+        "Mexico",
+        "Replace",
+        "www",
+        "New",
+        "Sewers",
+        "Decades",
+        "For",
+        "Wants",
+        "nytimes",
+        "One",
+        "York",
+        "Times",
+        "The",
+        "Him",
+        "Unclogged",
+        "com",
+        "City"
+      ],
+      "start_hint": "2026-12-23T13:00:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "58. 数十年来，他一直在疏通墨西哥城的下水道。没人愿意接替他。 - The New York Times",
+        "happened_at": "2026-12-23T13:00:21+08:00",
+        "reported_at": "2026-12-23T13:00:21+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_23__ecbb83b5e6262b6f12efe3cc5ec9516a10d92cdd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f43816fd658e"
+  }
+}

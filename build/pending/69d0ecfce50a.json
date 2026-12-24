@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "69d0ecfce50a",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%82%A3%E5%B0%BF%E6%AF%92%E7%97%87+46%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%BC%9F%E5%BC%9F%E6%8D%90%E8%82%BE",
+    "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%82%A3%E5%B0%BF%E6%AF%92%E7%97%87+46%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%BC%9F%E5%BC%9F%E6%8D%90%E8%82%BE",
+    "original_link": "",
+    "title": "女子患尿毒症 46岁未婚弟弟捐肾",
+    "body": "近日，一名46岁未婚弟弟得知姐姐患尿毒症急需肾移植后，从内蒙古赶赴杭州，将一颗肾捐给姐姐。弟弟在内蒙古红十字会做了9年救援工作，他表示“平时救别人多，这回能救你，值了”。目前手术成功，姐姐恢复顺利。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/934e8c4a9cb1f0f1adaa05e8b1b7b788",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T14:31:03+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-24T14:31:03+08:00",
+    "hot_score": "6570679",
+    "simhash": 15897119629800749301
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "女子患尿毒症 46岁未婚弟弟捐肾",
+      "when": "2026-12-24T14:31:03+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "女子患尿毒症 46岁未婚弟弟捐肾 近日，一名46岁未婚弟弟得知姐姐患尿毒症急需肾移植后，从内蒙古赶赴杭州，将一颗肾捐给姐姐",
+        "弟弟在内蒙古红十字会做了9年救援工作，他表示“平时救别人多，这回能救你，值了”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "平时救别人多，这回能救你，值了",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%82%A3%E5%B0%BF%E6%AF%92%E7%97%87+46%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%BC%9F%E5%BC%9F%E6%8D%90%E8%82%BE"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "女子患尿毒症 46岁未婚弟弟捐肾",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%82%A3%E5%B0%BF%E6%AF%92%E7%97%87+46%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%BC%9F%E5%BC%9F%E6%8D%90%E8%82%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "女子患尿毒症 46岁未婚",
+      "keywords": [],
+      "start_hint": "2026-12-24T14:31:03+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "女子患尿毒症 46岁未婚弟弟捐肾",
+        "happened_at": "2026-12-24T14:31:03+08:00",
+        "reported_at": "2026-12-24T14:31:03+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%82%A3%E5%B0%BF%E6%AF%92%E7%97%87+46%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%BC%9F%E5%BC%9F%E6%8D%90%E8%82%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "69d0ecfce50a"
+  }
+}
