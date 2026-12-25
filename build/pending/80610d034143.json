@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "80610d034143",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A6%96%E5%B0%94%E4%B9%8B%E5%86%AC",
+    "link": "https://www.baidu.com/s?wd=%E9%A6%96%E5%B0%94%E4%B9%8B%E5%86%AC",
+    "original_link": "",
+    "title": "首尔之冬",
+    "body": "12月23日，约5000名韩国大学生及市民在首尔新村延世路集会，抗议执政党共同民主党主导弹劾大法院院长曹喜大，当晚32所大学学生会联名发表谴责宣言。事件起因于12月10日韩国国会通过曹喜大弹劾案，引发干预司法独立争议。受此风波及股市震荡等影响，12月21日民调显示总统李在明支持率降至29.3%。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c56d4545f80b92310111257b35af5aaa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4217409",
+    "simhash": 1774776457837412704
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "名韩国大学"
+      ],
+      "what": "首尔之冬",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "事件起因于12月10日韩国国会通过曹喜大弹劾案，引发干预司法独立争议",
+        "受此风波及股市震荡等影响，12月21日民调显示总统李在明支持率降至29.3%"
+      ],
+      "how": [
+        "事件起因于12月10日韩国国会通过曹喜大弹劾案，引发干预司法独立争议"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "首尔之冬",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A6%96%E5%B0%94%E4%B9%8B%E5%86%AC"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "名韩国大学",
+      "keywords": [
+        "名韩国大学",
+        "韩国"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "首尔之冬",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A6%96%E5%B0%94%E4%B9%8B%E5%86%AC"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "80610d034143"
+  }
+}

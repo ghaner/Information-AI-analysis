@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "ad977e1436b7",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%91%E4%B8%80%E5%8D%8A%E6%9D%91%E9%95%87%E9%93%B6%E8%A1%8C%E5%B7%B2%22%E6%B6%88%E5%A4%B1%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%91%E4%B8%80%E5%8D%8A%E6%9D%91%E9%95%87%E9%93%B6%E8%A1%8C%E5%B7%B2%22%E6%B6%88%E5%A4%B1%E2%80%9D",
+    "original_link": "",
+    "title": "近一半村镇银行已\"消失”",
+    "body": "日前监管部门批复浙江临安中信村镇银行解散，6家股份行发起的69家村镇银行全部退出。目前国内村镇银行降至84余家，较2021年高峰少760余家，今年以来三百六十余家获批合并或解散。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/acaa84f1f5146242af581ffe995c7f9e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "2174454",
+    "simhash": 13236974309354922836
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "近一半村镇银行",
+        "批复浙江临安中信村镇银行",
+        "家村镇银行",
+        "目前国内村镇银行"
+      ],
+      "what": "近一半村镇银行已\"消失”",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "近一半村镇银行已\"消失”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%91%E4%B8%80%E5%8D%8A%E6%9D%91%E9%95%87%E9%93%B6%E8%A1%8C%E5%B7%B2%22%E6%B6%88%E5%A4%B1%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "近一半村镇银行",
+      "keywords": [
+        "目前国内村镇银行",
+        "家村镇银行",
+        "近一半村镇银行",
+        "浙江临安中信村镇银行"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "近一半村镇银行已\"消失”",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%91%E4%B8%80%E5%8D%8A%E6%9D%91%E9%95%87%E9%93%B6%E8%A1%8C%E5%B7%B2%22%E6%B6%88%E5%A4%B1%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ad977e1436b7"
+  }
+}

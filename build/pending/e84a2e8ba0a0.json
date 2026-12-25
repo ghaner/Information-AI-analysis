@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "e84a2e8ba0a0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__5314b47b04728b3b6a3c136e37bb7597f4fe28ea",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__5314b47b04728b3b6a3c136e37bb7597f4fe28ea/",
+    "original_link": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+    "title": "50. 饱受战争之苦的乌克兰圣诞停火开始生效，西方呼吁延长停火 - Reuters",
+    "body": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire ( www.reuters.com ) 12-24 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T20:23:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 4820181611698081270
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "50. 饱受战争之苦的乌克兰圣诞停火开始生效，西方呼吁延长停火 - Reuters",
+      "when": "2026-12-24T20:23:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "50. 饱受战争之苦的乌克兰圣诞停火开始生效，西方呼吁延长停火 - Reuters Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire ( www.reuters.com ) 12-24 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "50. 饱受战争之苦的乌克兰圣诞停火开始生效，西方呼吁延长停火 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "50. 饱受战争之苦的乌",
+      "keywords": [
+        "for",
+        "weary",
+        "Ukraine",
+        "hold",
+        "com",
+        "www",
+        "ceasefire",
+        "war",
+        "reuters",
+        "longer",
+        "Christmas",
+        "West",
+        "Reuters",
+        "calls",
+        "truce",
+        "takes",
+        "乌克兰"
+      ],
+      "start_hint": "2026-12-24T20:23:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50. 饱受战争之苦的乌克兰圣诞停火开始生效，西方呼吁延长停火 - Reuters",
+        "happened_at": "2026-12-24T20:23:49+08:00",
+        "reported_at": "2026-12-24T20:23:49+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__5314b47b04728b3b6a3c136e37bb7597f4fe28ea/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e84a2e8ba0a0"
+  }
+}

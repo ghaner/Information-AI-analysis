@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "a7bacc7c0e8b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BD%AC%E8%9E%8D%E5%88%B8%E6%A0%87%E7%9A%84%E6%9D%BF%E5%9D%97%E5%87%80%E6%B5%81%E5%87%BA%E8%B6%85347%E4%BA%BF",
+    "link": "https://www.baidu.com/s?wd=%E8%BD%AC%E8%9E%8D%E5%88%B8%E6%A0%87%E7%9A%84%E6%9D%BF%E5%9D%97%E5%87%80%E6%B5%81%E5%87%BA%E8%B6%85347%E4%BA%BF",
+    "original_link": "",
+    "title": "转融券标的板块净流出超347亿",
+    "body": "12月25日，主力资金净流出414.46亿，转融券标的板块净流出347.28亿。N羲禾净买入22.61亿居首，瑞芯微净卖出7.43亿居首。",
+    "image": "http://t14.baidu.com/it/u=2884787635,1496783084&fm=225&app=113&f=JPEG?w=1080&h=1920&s=496123C26B7896CE10ED6C03030070C2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "1697615",
+    "simhash": 219005743113296005
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "转融券标的板块净流出超347亿",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "转融券标的板块净流出超347亿",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BD%AC%E8%9E%8D%E5%88%B8%E6%A0%87%E7%9A%84%E6%9D%BF%E5%9D%97%E5%87%80%E6%B5%81%E5%87%BA%E8%B6%85347%E4%BA%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "转融券标的板块净流出超3",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "转融券标的板块净流出超347亿",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BD%AC%E8%9E%8D%E5%88%B8%E6%A0%87%E7%9A%84%E6%9D%BF%E5%9D%97%E5%87%80%E6%B5%81%E5%87%BA%E8%B6%85347%E4%BA%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a7bacc7c0e8b"
+  }
+}

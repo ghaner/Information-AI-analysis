@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "0251e22c50f1",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a/",
+    "original_link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "title": "16. 事实证明，关于 OpenAI 的智能体失控并创造了一个女儿的那个故事，有点扯淡 - Futurism",
+    "body": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna ( futurism.com ) 01:54 #Futurism",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T01:54:17+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 8624871518298538324
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "16. 事实证明，关于 OpenAI 的智能体失控并创造了一个女儿的那个故事，有点扯淡 - Futurism",
+      "when": "2026-12-25T01:54:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "16. 事实证明，关于 OpenAI 的智能体失控并创造了一个女儿的那个故事，有点扯淡 - Futurism",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "16. 事实证明，关于 ",
+      "keywords": [
+        "Was",
+        "Futurism",
+        "Agents",
+        "Going",
+        "OpenAI",
+        "Daughter",
+        "About",
+        "Bologna",
+        "Story",
+        "That",
+        "Kind",
+        "com",
+        "futurism",
+        "Turns",
+        "Creating",
+        "Rogue",
+        "Out",
+        "and"
+      ],
+      "start_hint": "2026-12-25T01:54:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "16. 事实证明，关于 OpenAI 的智能体失控并创造了一个女儿的那个故事，有点扯淡 - Futurism",
+        "happened_at": "2026-12-25T01:54:17+08:00",
+        "reported_at": "2026-12-25T01:54:17+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0251e22c50f1"
+  }
+}

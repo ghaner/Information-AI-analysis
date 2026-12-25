@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "3a66a79e1f87",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E4%B9%8C%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E9%A6%96%E6%97%A5%E5%8F%8C%E6%96%B9%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E8%A7%84",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E4%B9%8C%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E9%A6%96%E6%97%A5%E5%8F%8C%E6%96%B9%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E8%A7%84",
+    "original_link": "",
+    "title": "俄乌临时停火首日双方互指对方违规",
+    "body": "当地时间12月24日俄乌实施圣诞停火，双方互指违规。乌方记录俄方超百次违规，俄方通报记录乌方346次违规。",
+    "image": "http://t15.baidu.com/it/u=330537865,630203152&fm=225&app=113&f=JPEG?w=800&h=450&s=69B0CC5D4493D3784CA9E5160100C0D3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4052245",
+    "simhash": 285420845691417745
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄乌临时停火首日双方互指对方违规",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄乌临时停火首日双方互指对方违规",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E4%B9%8C%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E9%A6%96%E6%97%A5%E5%8F%8C%E6%96%B9%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E8%A7%84"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄乌临时停火首日双方互指",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄乌临时停火首日双方互指对方违规",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E4%B9%8C%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E9%A6%96%E6%97%A5%E5%8F%8C%E6%96%B9%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E8%A7%84"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3a66a79e1f87"
+  }
+}

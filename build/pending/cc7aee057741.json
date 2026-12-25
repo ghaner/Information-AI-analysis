@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "cc7aee057741",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E2%80%9C%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E2%80%9D%E5%BB%B6%E6%9C%9F%E8%AE%A9%E4%B8%96%E7%95%8C%E6%9D%BE%E5%8F%A3%E6%B0%94",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E2%80%9C%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E2%80%9D%E5%BB%B6%E6%9C%9F%E8%AE%A9%E4%B8%96%E7%95%8C%E6%9D%BE%E5%8F%A3%E6%B0%94",
+    "original_link": "",
+    "title": "中美“关税休战”延期让世界松口气",
+    "body": "12月24日，中美双方宣布将“关税休战”安排延长6个月，至2027年7月10日。中方称此举为双边经贸合作和世界经济注入确定性，消息公布后亚洲股市普遍走高。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2bcd3bfb8b707160c11a36d2d56f4484",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "774142",
+    "simhash": 5363412702104881165
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中美“关税休战”延期让世界松口气",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中美“关税休战”延期让世界松口气 12月24日，中美双方宣布将“关税休战”安排延长6个月，至2027年7月10日"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中美“关税休战”延期让世界松口气",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E2%80%9C%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E2%80%9D%E5%BB%B6%E6%9C%9F%E8%AE%A9%E4%B8%96%E7%95%8C%E6%9D%BE%E5%8F%A3%E6%B0%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中美“关税休战”延期让世",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中美“关税休战”延期让世界松口气",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E2%80%9C%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E2%80%9D%E5%BB%B6%E6%9C%9F%E8%AE%A9%E4%B8%96%E7%95%8C%E6%9D%BE%E5%8F%A3%E6%B0%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cc7aee057741"
+  }
+}

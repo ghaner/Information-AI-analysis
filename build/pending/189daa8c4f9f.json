@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "189daa8c4f9f",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__9392fa60eb7ac77ff0ac3a1050b1f237bb8cc388",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__9392fa60eb7ac77ff0ac3a1050b1f237bb8cc388/",
+    "original_link": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4",
+    "title": "4. 特朗普质疑塞尔维亚爆炸事件背后疑似俄罗斯的破坏行为 - AP News",
+    "body": "Trump questions suspected Russian sabotage behind Serbia blasts ( apnews.com ) 09:28 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T09:28:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 17900998073067728124
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 特朗普质疑塞尔维亚爆炸事件背后疑似俄罗斯的破坏行为 - AP News",
+      "when": "2026-12-25T09:28:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 特朗普质疑塞尔维亚爆炸事件背后疑似俄罗斯的破坏行为 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 特朗普质疑塞尔维亚",
+      "keywords": [
+        "blasts",
+        "apnews",
+        "Serbia",
+        "questions",
+        "News",
+        "suspected",
+        "俄罗斯",
+        "com",
+        "特朗普",
+        "behind",
+        "Russian",
+        "sabotage",
+        "Trump"
+      ],
+      "start_hint": "2026-12-25T09:28:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 特朗普质疑塞尔维亚爆炸事件背后疑似俄罗斯的破坏行为 - AP News",
+        "happened_at": "2026-12-25T09:28:00+08:00",
+        "reported_at": "2026-12-25T09:28:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__9392fa60eb7ac77ff0ac3a1050b1f237bb8cc388/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "189daa8c4f9f"
+  }
+}

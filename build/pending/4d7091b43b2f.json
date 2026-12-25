@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "4d7091b43b2f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9C%B0%E9%93%81AI%E4%BC%AA%E4%BA%BA%E5%B9%BF%E5%91%8A+%E5%AE%9E%E5%9C%A8%E6%98%AF%E7%9C%8B%E5%90%90%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E5%9C%B0%E9%93%81AI%E4%BC%AA%E4%BA%BA%E5%B9%BF%E5%91%8A+%E5%AE%9E%E5%9C%A8%E6%98%AF%E7%9C%8B%E5%90%90%E4%BA%86",
+    "original_link": "",
+    "title": "地铁AI伪人广告 实在是看吐了",
+    "body": "近日，地铁、电梯等公共场所充斥大量“一眼AI”的伪人广告，引发打工人反感。此举虽降低了制作费用，却抹除了创意与故事，导致广告失去“人味”。作者认为，这种虚假的AI广告削弱了审美可能，加深了对人类生存环境的异化，剥夺了人们在通勤路上短暂的休息与审美体验。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4ba3b67f1712b96cbbf9c3c456323bf2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4472534",
+    "simhash": 5817785581001826904
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "地铁AI伪人广告 实在是看吐了",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "地铁AI伪人广告 实在是看吐了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9C%B0%E9%93%81AI%E4%BC%AA%E4%BA%BA%E5%B9%BF%E5%91%8A+%E5%AE%9E%E5%9C%A8%E6%98%AF%E7%9C%8B%E5%90%90%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "地铁AI伪人广告 实在是",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "地铁AI伪人广告 实在是看吐了",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9C%B0%E9%93%81AI%E4%BC%AA%E4%BA%BA%E5%B9%BF%E5%91%8A+%E5%AE%9E%E5%9C%A8%E6%98%AF%E7%9C%8B%E5%90%90%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4d7091b43b2f"
+  }
+}

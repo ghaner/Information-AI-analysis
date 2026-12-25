@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "2386b545e06c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B8%8E%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B0%B8%E4%B9%85%E5%92%8C%E5%B9%B3",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B8%8E%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B0%B8%E4%B9%85%E5%92%8C%E5%B9%B3",
+    "original_link": "",
+    "title": "普京：希望与乌克兰永久和平",
+    "body": "当地时间12月24日，俄总统普京表示希望与乌实现永久和平，称停火协议总体遵守。他强调缔结协议需确认乌当局合法性，解决领土需乌方举行公投。",
+    "image": "http://t7.baidu.com/it/u=3470119547,2345167342&fm=217&app=125&f=JPEG?w=799&h=424&s=9E2A6F8748B1589ECF0C75730300F07B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "1048953",
+    "simhash": 17752702180162923290
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京：希望与乌克兰永久和平",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "普京：希望与乌克兰永久和平 当地时间12月24日，俄总统普京表示希望与乌实现永久和平，称停火协议总体遵守"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京：希望与乌克兰永久和平",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B8%8E%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B0%B8%E4%B9%85%E5%92%8C%E5%B9%B3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京：希望与乌克兰永久和",
+      "keywords": [
+        "普京",
+        "乌克兰"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京：希望与乌克兰永久和平",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B8%8E%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B0%B8%E4%B9%85%E5%92%8C%E5%B9%B3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2386b545e06c"
+  }
+}

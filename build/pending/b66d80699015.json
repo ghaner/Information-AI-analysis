@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "b66d80699015",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6",
+    "original_link": "",
+    "title": "俄罗斯宣布对日反制",
+    "body": "24日，俄罗斯外交部宣布，为回应日方对俄制裁，无限期禁止15名日企日籍高管和1名日企英国籍高管入境。起因是日本以俄在乌特别军事行动为由持续对俄制裁。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1dafa78d133268bfdf2618e2aa6aba27",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "2488356",
+    "simhash": 5882876642685427776
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄罗斯宣布对日反制",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "日本",
+        "俄罗斯",
+        "英国"
+      ],
+      "why": [
+        "起因是日本以俄在乌特别军事行动为由持续对俄制裁"
+      ],
+      "how": [
+        "俄罗斯宣布对日反制 24日，俄罗斯外交部宣布，为回应日方对俄制裁，无限期禁止15名日企日籍高管和1名日企英国籍高管入境"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄罗斯宣布对日反制",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本",
+        "俄罗斯",
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄罗斯宣布对日反制",
+      "keywords": [
+        "英国",
+        "俄罗斯",
+        "日本"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄罗斯宣布对日反制",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b66d80699015"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "a3f0de5c7782",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A",
+    "link": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A",
+    "original_link": "",
+    "title": "京东2026年终奖公告",
+    "body": "12月25日，京东集团发布2026年终奖发放计划通知。因2027年春节提前，年终奖相应提前发放，O序列2月3日到账，P序列2月25日到账。薪酬结构升级，今年升级为20薪的部门内，绩效A+将获得12倍月薪年终奖；采销同事将达到全年平均26薪，上不封顶。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/19cbe5ed6a071c75376ffd85f3c01269",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4687095",
+    "simhash": 3196172099375214512
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "京东集团"
+      ],
+      "what": "京东2026年终奖公告",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因2027年春节提前，年终奖相应提前发放，O序列2月3日到账，P序列2月25日到账"
+      ],
+      "how": [
+        "京东2026年终奖公告 12月25日，京东集团发布2026年终奖发放计划通知",
+        "薪酬结构升级，今年升级为20薪的部门内，绩效A+将获得12倍月薪年终奖；采销同事将达到全年平均26薪，上不封顶"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "京东2026年终奖公告",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "京东集团",
+      "keywords": [
+        "京东集团"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "京东2026年终奖公告",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a3f0de5c7782"
+  }
+}

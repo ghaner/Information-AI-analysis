@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "8dbd624c4441",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__7761036ab2e9a544cfbe7df600e4931e7787b116",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__7761036ab2e9a544cfbe7df600e4931e7787b116/",
+    "original_link": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+    "title": "24. 在新一届以色列政府执政下，加沙死亡人数上升，联合国警告冬季状况严峻 - NBC News",
+    "body": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions ( www.nbcnews.com ) 12-24 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T22:40:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 46180370576918050
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "在新一届以色列政府"
+      ],
+      "what": "24. 在新一届以色列政府执政下，加沙死亡人数上升，联合国警告冬季状况严峻 - NBC News",
+      "when": "2026-12-24T22:40:44+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 在新一届以色列政府执政下，加沙死亡人数上升，联合国警告冬季状况严峻 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "在新一届以色列政府",
+      "keywords": [
+        "new",
+        "government",
+        "在新一届以色列政府",
+        "com",
+        "www",
+        "conditions",
+        "rise",
+        "winter",
+        "under",
+        "warns",
+        "联合国",
+        "nbcnews",
+        "dire",
+        "News",
+        "NBC",
+        "Gaza",
+        "Israeli",
+        "以色列",
+        "deaths"
+      ],
+      "start_hint": "2026-12-24T22:40:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 在新一届以色列政府执政下，加沙死亡人数上升，联合国警告冬季状况严峻 - NBC News",
+        "happened_at": "2026-12-24T22:40:44+08:00",
+        "reported_at": "2026-12-24T22:40:44+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__7761036ab2e9a544cfbe7df600e4931e7787b116/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8dbd624c4441"
+  }
+}

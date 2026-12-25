@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c5bd28516b75",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E4%BC%9A%E8%A7%81%E4%BF%84%E5%95%86%E7%95%8C%E4%BB%A3%E8%A1%A8+%E4%BC%81%E4%B8%9A%E5%AE%B6%E5%8F%AA%E7%95%99%E8%83%8C%E5%BD%B1",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E4%BC%9A%E8%A7%81%E4%BF%84%E5%95%86%E7%95%8C%E4%BB%A3%E8%A1%A8+%E4%BC%81%E4%B8%9A%E5%AE%B6%E5%8F%AA%E7%95%99%E8%83%8C%E5%BD%B1",
+    "original_link": "",
+    "title": "普京会见俄商界代表 企业家只留背影",
+    "body": "克里姆林宫发布视频显示，普京感谢自愿捐款数千亿卢布支援国家的俄商界代表。视频中代表全程不露面不发言仅留背影，俄媒称此举为防遭西方制裁。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/62320c1dfa9be32865ba7c5278e608f0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4369515",
+    "simhash": 16434618570910761147
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京会见俄商界代表 企业家只留背影",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京会见俄商界代表 企业家只留背影",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E4%BC%9A%E8%A7%81%E4%BF%84%E5%95%86%E7%95%8C%E4%BB%A3%E8%A1%A8+%E4%BC%81%E4%B8%9A%E5%AE%B6%E5%8F%AA%E7%95%99%E8%83%8C%E5%BD%B1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京会见俄商界代表 企业",
+      "keywords": [
+        "普京"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京会见俄商界代表 企业家只留背影",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E4%BC%9A%E8%A7%81%E4%BF%84%E5%95%86%E7%95%8C%E4%BB%A3%E8%A1%A8+%E4%BC%81%E4%B8%9A%E5%AE%B6%E5%8F%AA%E7%95%99%E8%83%8C%E5%BD%B1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c5bd28516b75"
+  }
+}

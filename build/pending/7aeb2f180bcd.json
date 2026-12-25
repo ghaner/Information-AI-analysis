@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "7aeb2f180bcd",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__cbd3215ef9284040d7991d6cb44b452b979c195f",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__cbd3215ef9284040d7991d6cb44b452b979c195f/",
+    "original_link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069341/",
+    "title": "11. 泽连斯基在平安夜表示：俄罗斯无法夺走我们的圣诞节 - Українська правда",
+    "body": "Zelenskyy on Christmas Eve: Russia can't steal our Christmas ( www.pravda.com.ua ) 00:21 #Українська правда",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T00:21:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 5108512070612229996
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 泽连斯基在平安夜表示：俄罗斯无法夺走我们的圣诞节 - Українська правда",
+      "when": "2026-12-25T00:21:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "11. 泽连斯基在平安夜表示：俄罗斯无法夺走我们的圣诞节 - Українська правда Zelenskyy on Christmas Eve: Russia can't steal our Christmas ( www.pravda.com.ua ) 00:21 #Українська правда"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 泽连斯基在平安夜表示：俄罗斯无法夺走我们的圣诞节 - Українська правда",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pravda.com.ua/eng/news/2026/12/24/8069341/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 泽连斯基在平安夜",
+      "keywords": [
+        "Eve",
+        "pravda",
+        "our",
+        "俄罗斯",
+        "com",
+        "www",
+        "can",
+        "steal",
+        "Zelenskyy",
+        "Russia",
+        "Christmas"
+      ],
+      "start_hint": "2026-12-25T00:21:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 泽连斯基在平安夜表示：俄罗斯无法夺走我们的圣诞节 - Українська правда",
+        "happened_at": "2026-12-25T00:21:00+08:00",
+        "reported_at": "2026-12-25T00:21:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__cbd3215ef9284040d7991d6cb44b452b979c195f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7aeb2f180bcd"
+  }
+}

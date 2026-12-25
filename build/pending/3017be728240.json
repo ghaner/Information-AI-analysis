@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "3017be728240",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__847b519a35148ead58de653fde9c73a003ef20bf",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__847b519a35148ead58de653fde9c73a003ef20bf/",
+    "original_link": "https://www.afp.com/en/bethlehem-celebrates-christmas-hopes-post-war-turnaround",
+    "title": "33. 伯利恒庆祝圣诞节，期待战后局势好转 - AFP.com",
+    "body": "Bethlehem celebrates Christmas with hopes for post-war turnaround ( www.afp.com ) 12-24 #AFP.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T20:07:41+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 5675786375961713262
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "33. 伯利恒庆祝圣诞节，期待战后局势好转 - AFP.com",
+      "when": "2026-12-24T20:07:41+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "33. 伯利恒庆祝圣诞节，期待战后局势好转 - AFP.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.afp.com/en/bethlehem-celebrates-christmas-hopes-post-war-turnaround"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "33. 伯利恒庆祝圣诞节",
+      "keywords": [
+        "for",
+        "AFP",
+        "Bethlehem",
+        "com",
+        "hopes",
+        "www",
+        "war",
+        "with",
+        "afp",
+        "celebrates",
+        "turnaround",
+        "post",
+        "Christmas"
+      ],
+      "start_hint": "2026-12-24T20:07:41+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "33. 伯利恒庆祝圣诞节，期待战后局势好转 - AFP.com",
+        "happened_at": "2026-12-24T20:07:41+08:00",
+        "reported_at": "2026-12-24T20:07:41+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__847b519a35148ead58de653fde9c73a003ef20bf/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3017be728240"
+  }
+}

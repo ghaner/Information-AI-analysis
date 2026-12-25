@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "ad290aa9639b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__29484bdb313bd8af2fb985fc3307241cdd064511",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__29484bdb313bd8af2fb985fc3307241cdd064511/",
+    "original_link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    "title": "23. 消息人士称，阿联酋“间谍酋长”放弃特朗普家族拟议加密货币银行49%的股份 - CNBC",
+    "body": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says ( www.cnbc.com ) 05:23 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T05:23:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 14312483198027128924
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "朗普家族拟议加密货币银行"
+      ],
+      "what": "23. 消息人士称，阿联酋“间谍酋长”放弃特朗普家族拟议加密货币银行49%的股份 - CNBC",
+      "when": "2026-12-25T05:23:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "23. 消息人士称，阿联酋“间谍酋长”放弃特朗普家族拟议加密货币银行49%的股份 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "朗普家族拟议加密货币银行",
+      "keywords": [
+        "家族拟议加密货币银行",
+        "bank",
+        "says",
+        "cnbc",
+        "UAE",
+        "gives",
+        "crypto",
+        "source",
+        "CNBC",
+        "com",
+        "特朗普",
+        "www",
+        "family",
+        "stake",
+        "proposed",
+        "Spy",
+        "Sheikh",
+        "Trump"
+      ],
+      "start_hint": "2026-12-25T05:23:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "23. 消息人士称，阿联酋“间谍酋长”放弃特朗普家族拟议加密货币银行49%的股份 - CNBC",
+        "happened_at": "2026-12-25T05:23:37+08:00",
+        "reported_at": "2026-12-25T05:23:37+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__29484bdb313bd8af2fb985fc3307241cdd064511/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ad290aa9639b"
+  }
+}

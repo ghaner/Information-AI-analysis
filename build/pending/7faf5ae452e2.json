@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "7faf5ae452e2",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%E6%98%8E%E7%A1%AE%E6%98%8E%E5%B9%B4%E5%8D%81%E5%A4%A7%E9%87%8D%E7%82%B9%E5%B7%A5%E4%BD%9C",
+    "link": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%E6%98%8E%E7%A1%AE%E6%98%8E%E5%B9%B4%E5%8D%81%E5%A4%A7%E9%87%8D%E7%82%B9%E5%B7%A5%E4%BD%9C",
+    "original_link": "",
+    "title": "财政部明确明年十大重点工作",
+    "body": "12月24日至25日，全国财政工作会议在北京召开。会议要求2027年重点抓好十方面工作，包括加强财政宏观调控支持扩大内需、抓实化解地方政府隐性债务、兜牢兜实“三保”底线，以及更加注重投资于人，着力保障和改善民生等。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/166abeb1b526ed07af1427f14c07da09",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "2011825",
+    "simhash": 9605154396381191664
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "抓实化解地方政府"
+      ],
+      "what": "财政部明确明年十大重点工作",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "财政部明确明年十大重点工作",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%E6%98%8E%E7%A1%AE%E6%98%8E%E5%B9%B4%E5%8D%81%E5%A4%A7%E9%87%8D%E7%82%B9%E5%B7%A5%E4%BD%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "抓实化解地方政府",
+      "keywords": [
+        "抓实化解地方政府",
+        "北京"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "财政部明确明年十大重点工作",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%E6%98%8E%E7%A1%AE%E6%98%8E%E5%B9%B4%E5%8D%81%E5%A4%A7%E9%87%8D%E7%82%B9%E5%B7%A5%E4%BD%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7faf5ae452e2"
+  }
+}

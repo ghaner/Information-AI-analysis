@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "e52e79d4da62",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89Cybercab%E9%A6%96%E4%BD%8D%E4%B8%AA%E4%BA%BA%E4%B9%B0%E5%AE%B6%E4%BD%93%E9%AA%8C",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89Cybercab%E9%A6%96%E4%BD%8D%E4%B8%AA%E4%BA%BA%E4%B9%B0%E5%AE%B6%E4%BD%93%E9%AA%8C",
+    "original_link": "",
+    "title": "特斯拉Cybercab首位个人买家体验",
+    "body": "北京时间12月25日，据外媒报道，特斯拉已向首位私人车主交付无方向盘的Cybercab。该车仅能使用超级充电桩，导致车主家里4个普通家用充电桩无法使用，需由工作人员代充。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a64699ff7f7a85a966aaa77d9e0c501c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "2799559",
+    "simhash": 2947909167320555669
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特斯拉Cybercab首位个人买家体验",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特斯拉Cybercab首位个人买家体验",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89Cybercab%E9%A6%96%E4%BD%8D%E4%B8%AA%E4%BA%BA%E4%B9%B0%E5%AE%B6%E4%BD%93%E9%AA%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特斯拉Cybercab首",
+      "keywords": [
+        "Cybercab",
+        "特斯拉",
+        "北京"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特斯拉Cybercab首位个人买家体验",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89Cybercab%E9%A6%96%E4%BD%8D%E4%B8%AA%E4%BA%BA%E4%B9%B0%E5%AE%B6%E4%BD%93%E9%AA%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e52e79d4da62"
+  }
+}

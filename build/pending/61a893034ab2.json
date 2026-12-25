@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "61a893034ab2",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%96%B0%E7%96%86%E4%BA%94%E8%83%9E%E8%83%8E%E6%97%B6%E9%9A%9477%E5%A4%A9%E9%87%8D%E8%BF%94%E6%AD%A6%E6%B1%89",
+    "link": "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E4%BA%94%E8%83%9E%E8%83%8E%E6%97%B6%E9%9A%9477%E5%A4%A9%E9%87%8D%E8%BF%94%E6%AD%A6%E6%B1%89",
+    "original_link": "",
+    "title": "新疆五胞胎时隔77天重返武汉",
+    "body": "12月25日上午，在武汉出生的新疆和田五胞胎一家乘火车抵达武昌站，距10月9日返乡已77天。此行是回武汉大学中南医院评估生长发育，老大尤努斯还将接受眼部治疗。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ac9aa436d79dc6d5f8e1eefea6d341f6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "3706726",
+    "simhash": 12980641782054240661
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "此行是回武汉大学"
+      ],
+      "what": "新疆五胞胎时隔77天重返武汉",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此行是回武汉大学中南医院评估生长发育，老大尤努斯还将接受眼部治疗"
+      ],
+      "how": [
+        "此行是回武汉大学中南医院评估生长发育，老大尤努斯还将接受眼部治疗"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "新疆五胞胎时隔77天重返武汉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E4%BA%94%E8%83%9E%E8%83%8E%E6%97%B6%E9%9A%9477%E5%A4%A9%E9%87%8D%E8%BF%94%E6%AD%A6%E6%B1%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "此行是回武汉大学",
+      "keywords": [
+        "此行是回武汉大学"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "新疆五胞胎时隔77天重返武汉",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E4%BA%94%E8%83%9E%E8%83%8E%E6%97%B6%E9%9A%9477%E5%A4%A9%E9%87%8D%E8%BF%94%E6%AD%A6%E6%B1%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "61a893034ab2"
+  }
+}

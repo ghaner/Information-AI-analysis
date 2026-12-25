@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "e0a3b8711823",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8E%AB%E8%BF%AA%E5%9B%9E%E5%BF%86%E5%9C%A8%E7%BE%8E%E6%8E%A8%E5%B9%BF%E5%8D%B0%E5%BA%A6%E5%88%B6%E9%80%A0%E5%9C%B0%E6%AF%AF",
+    "link": "https://www.baidu.com/s?wd=%E8%8E%AB%E8%BF%AA%E5%9B%9E%E5%BF%86%E5%9C%A8%E7%BE%8E%E6%8E%A8%E5%B9%BF%E5%8D%B0%E5%BA%A6%E5%88%B6%E9%80%A0%E5%9C%B0%E6%AF%AF",
+    "original_link": "",
+    "title": "莫迪回忆在美推广印度制造地毯",
+    "body": "12月23日，印度总理莫迪在北方邦讲话，回忆在美推广印度制造地毯经历，称特朗普展示的拼接地毯在印度可做成一整块，借此彰显印度制造实力。",
+    "image": "http://t15.baidu.com/it/u=4034767925,4182665948&fm=225&app=113&f=JPEG?w=1120&h=630&s=B8083E7E8872421BD99D096F0300F06A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "420025",
+    "simhash": 15048949824852371553
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "莫迪回忆在美推广印度制造地毯",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "莫迪回忆在美推广印度制造地毯",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8E%AB%E8%BF%AA%E5%9B%9E%E5%BF%86%E5%9C%A8%E7%BE%8E%E6%8E%A8%E5%B9%BF%E5%8D%B0%E5%BA%A6%E5%88%B6%E9%80%A0%E5%9C%B0%E6%AF%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "莫迪回忆在美推广印度制造",
+      "keywords": [
+        "印度",
+        "特朗普"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "莫迪回忆在美推广印度制造地毯",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8E%AB%E8%BF%AA%E5%9B%9E%E5%BF%86%E5%9C%A8%E7%BE%8E%E6%8E%A8%E5%B9%BF%E5%8D%B0%E5%BA%A6%E5%88%B6%E9%80%A0%E5%9C%B0%E6%AF%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e0a3b8711823"
+  }
+}

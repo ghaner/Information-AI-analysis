@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c700618b87ab",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A2%AB%E7%BB%91%E6%9E%B61%E5%B9%B4%E5%A4%9A+6%E5%90%8D%E9%81%AD%E6%8C%9F%E6%8C%81%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%8E%B7%E6%95%91",
+    "link": "https://www.baidu.com/s?wd=%E8%A2%AB%E7%BB%91%E6%9E%B61%E5%B9%B4%E5%A4%9A+6%E5%90%8D%E9%81%AD%E6%8C%9F%E6%8C%81%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%8E%B7%E6%95%91",
+    "original_link": "",
+    "title": "被绑架1年多 6名遭挟持中国公民获救",
+    "body": "阿尔及利亚国防部近日发布通报，该国军方安全部门通过情报行动，于12月20日接收六名在马里北部被绑架的中国公民。六人遭隶属于 “伊斯兰国” 的武装恐怖团伙挟持已逾一年，营救及人员交接的详细过程暂未对外公开。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d1ddd19f8260e0a880c192a12b35c1ae",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "3278567",
+    "simhash": 10128982326310576710
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "被绑架1年多 6名遭挟持中国公民获救",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "被绑架1年多 6名遭挟持中国公民获救 阿尔及利亚国防部近日发布通报，该国军方安全部门通过情报行动，于12月20日接收六名在马里北部被绑架的中国公民"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "被绑架1年多 6名遭挟持中国公民获救",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A2%AB%E7%BB%91%E6%9E%B61%E5%B9%B4%E5%A4%9A+6%E5%90%8D%E9%81%AD%E6%8C%9F%E6%8C%81%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%8E%B7%E6%95%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "被绑架1年多 6名遭挟持",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "被绑架1年多 6名遭挟持中国公民获救",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A2%AB%E7%BB%91%E6%9E%B61%E5%B9%B4%E5%A4%9A+6%E5%90%8D%E9%81%AD%E6%8C%9F%E6%8C%81%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%8E%B7%E6%95%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c700618b87ab"
+  }
+}

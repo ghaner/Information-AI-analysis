@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "cb7bf7dbb353",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__225344f0e28a29e085296f1554e394a18aa2afd7",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__225344f0e28a29e085296f1554e394a18aa2afd7/",
+    "original_link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq",
+    "title": "46. 从“股东”沦为普通邻居？伊朗为何对伊拉克发起猛烈抨击 - Al Jazeera",
+    "body": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq ( www.aljazeera.com ) 12-24 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T21:57:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 8191308486458393555
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "46. 从“股东”沦为普通邻居？伊朗为何对伊拉克发起猛烈抨击 - Al Jazeera",
+      "when": "2026-12-24T21:57:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "46. 从“股东”沦为普通邻居？伊朗为何对伊拉克发起猛烈抨击 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "46. 从“股东”沦为普",
+      "keywords": [
+        "伊朗",
+        "aljazeera",
+        "Why",
+        "neighbour",
+        "Jazeera",
+        "Iraq",
+        "mere",
+        "shareholder",
+        "com",
+        "lashing",
+        "www",
+        "Iran",
+        "out",
+        "From"
+      ],
+      "start_hint": "2026-12-24T21:57:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "46. 从“股东”沦为普通邻居？伊朗为何对伊拉克发起猛烈抨击 - Al Jazeera",
+        "happened_at": "2026-12-24T21:57:21+08:00",
+        "reported_at": "2026-12-24T21:57:21+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_24__225344f0e28a29e085296f1554e394a18aa2afd7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cb7bf7dbb353"
+  }
+}

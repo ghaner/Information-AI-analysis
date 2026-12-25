@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "9c750b5587ea",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87",
+    "original_link": "",
+    "title": "今年最火小生意两个月赚了上千万",
+    "body": "10月，义乌商人阿杰的捏捏工厂接到海外商超订单。此前，今年3月黄油条捏捏在海外走红，订单暴增致使工厂两月赚上千万。随后因价格战，阿杰于6月转型研发脆皮捏捏，通过改进包装解决运损难题，上月流水达500万元，获商超长线订单。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/03d9f37531172e52877a76ebc573c7de",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4843118",
+    "simhash": 8483323677853972322
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "今年最火小生意两个月赚了上千万",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "随后因价格战，阿杰于6月转型研发脆皮捏捏，通过改进包装解决运损难题，上月流水达500万元，获商超长线订单"
+      ],
+      "how": [
+        "随后因价格战，阿杰于6月转型研发脆皮捏捏，通过改进包装解决运损难题，上月流水达500万元，获商超长线订单"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "今年最火小生意两个月赚了上千万",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "今年最火小生意两个月赚了",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "今年最火小生意两个月赚了上千万",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9c750b5587ea"
+  }
+}

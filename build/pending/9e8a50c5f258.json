@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "9e8a50c5f258",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__9a41ae778fc2cd7d709dcbf808c8fbc7ef2becf1",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__9a41ae778fc2cd7d709dcbf808c8fbc7ef2becf1/",
+    "original_link": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+    "title": "33. 据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+    "body": "Trump says he'll sign sweeping AI chips export bill: Report ( finance.yahoo.com ) 02:33 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T02:33:42+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 15051947691566582318
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "33. 据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+      "when": "2026-12-25T02:33:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "33. 据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance Trump says he'll sign sweeping AI chips export bill: Report ( finance.yahoo.com ) 02:33 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "33. 据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "33. 据报道，特朗普称",
+      "keywords": [
+        "export",
+        "Finance",
+        "sweeping",
+        "bill",
+        "yahoo",
+        "sign",
+        "Yahoo",
+        "chips",
+        "Report",
+        "com",
+        "特朗普",
+        "says",
+        "finance",
+        "Trump"
+      ],
+      "start_hint": "2026-12-25T02:33:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "33. 据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+        "happened_at": "2026-12-25T02:33:42+08:00",
+        "reported_at": "2026-12-25T02:33:42+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__9a41ae778fc2cd7d709dcbf808c8fbc7ef2becf1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9e8a50c5f258"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7766b7b59d9f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E5%9C%A8%E5%AE%B6%E6%94%BE%E5%87%A0%E4%B8%AA%E9%98%B2%E7%83%9F%E9%9D%A2%E7%BD%A9",
+    "link": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E5%9C%A8%E5%AE%B6%E6%94%BE%E5%87%A0%E4%B8%AA%E9%98%B2%E7%83%9F%E9%9D%A2%E7%BD%A9",
+    "original_link": "",
+    "title": "鼓励在家放几个防烟面罩",
+    "body": "12月24日，国家消防救援局新闻发言人王天瑞在发布会上指出火场“两大误区”，强调吸入两口有毒烟气可能丧命。他鼓励家庭常备防烟面罩以争取逃生时间，并演示“开、拔、套、拉”使用方法。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b150df72e998abd1766e556b62a19fb8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "5335897",
+    "simhash": 2464133605469733349
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "鼓励在家放几个防烟面罩",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "开、拔、套、拉",
+        "source": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E5%9C%A8%E5%AE%B6%E6%94%BE%E5%87%A0%E4%B8%AA%E9%98%B2%E7%83%9F%E9%9D%A2%E7%BD%A9"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "鼓励在家放几个防烟面罩",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E5%9C%A8%E5%AE%B6%E6%94%BE%E5%87%A0%E4%B8%AA%E9%98%B2%E7%83%9F%E9%9D%A2%E7%BD%A9"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "鼓励在家放几个防烟面罩",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "鼓励在家放几个防烟面罩",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E5%9C%A8%E5%AE%B6%E6%94%BE%E5%87%A0%E4%B8%AA%E9%98%B2%E7%83%9F%E9%9D%A2%E7%BD%A9"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7766b7b59d9f"
+  }
+}

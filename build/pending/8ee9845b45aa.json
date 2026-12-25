@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "8ee9845b45aa",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E8%87%AA%E9%97%AD%E7%97%87%E7%94%B7%E7%94%9F%E5%88%9A%E7%A1%AE%E8%AF%8A%E6%97%B6%E6%9C%89%E8%87%AA%E6%AE%8B%E5%80%BE%E5%90%91",
+    "link": "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E8%87%AA%E9%97%AD%E7%97%87%E7%94%B7%E7%94%9F%E5%88%9A%E7%A1%AE%E8%AF%8A%E6%97%B6%E6%9C%89%E8%87%AA%E6%AE%8B%E5%80%BE%E5%90%91",
+    "original_link": "",
+    "title": "网红自闭症男生刚确诊时有自残倾向",
+    "body": "近日，网红自闭症男生家属透露，其刚确诊时曾每天自残打头几百上千下，且无生活技能。经过训练，该男生如今情绪较稳定，生活技能进步很大，大概达到轻度水平。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a0ae4ec41679f787773c449406862a44",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4357459",
+    "simhash": 10545241248280510516
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "网红自闭症男生刚确诊时有自残倾向",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "网红自闭症男生刚确诊时有自残倾向",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E8%87%AA%E9%97%AD%E7%97%87%E7%94%B7%E7%94%9F%E5%88%9A%E7%A1%AE%E8%AF%8A%E6%97%B6%E6%9C%89%E8%87%AA%E6%AE%8B%E5%80%BE%E5%90%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "网红自闭症男生刚确诊时有",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "网红自闭症男生刚确诊时有自残倾向",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E8%87%AA%E9%97%AD%E7%97%87%E7%94%B7%E7%94%9F%E5%88%9A%E7%A1%AE%E8%AF%8A%E6%97%B6%E6%9C%89%E8%87%AA%E6%AE%8B%E5%80%BE%E5%90%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8ee9845b45aa"
+  }
+}

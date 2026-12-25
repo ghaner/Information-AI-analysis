@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "afbcbbcab125",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__c785cb16a52689180376101fb00b178bcb05108c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__c785cb16a52689180376101fb00b178bcb05108c/",
+    "original_link": "https://fortune.com/2026/12/24/michael-burry-byd-stock-warren-buffett-berkshire/",
+    "title": "86. 沃伦·巴菲特的伯克希尔在比亚迪上估计赚了70亿美元。现在迈克尔·伯里也持有该股票 - Fortune",
+    "body": "Warren Buffett's Berkshire made an estimated 7 billion on BYD. Now Michael Burry owns the stock too ( fortune.com ) 12-24 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-24T16:39:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 18255585555987168752
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "86. 沃伦·巴菲特的伯克希尔在比亚迪上估计赚了70亿美元。现在迈克尔·伯里也持有该股票 - Fortune",
+      "when": "2026-12-24T16:39:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "86. 沃伦·巴菲特的伯克希尔在比亚迪上估计赚了70亿美元。现在迈克尔·伯里也持有该股票 - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/24/michael-burry-byd-stock-warren-buffett-berkshire/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "86. 沃伦·巴菲特的伯",
+      "keywords": [
+        "Burry",
+        "Fortune",
+        "estimated",
+        "巴菲特",
+        "Warren",
+        "made",
+        "fortune",
+        "owns",
+        "stock",
+        "too",
+        "Michael",
+        "Now",
+        "com",
+        "BYD",
+        "billion",
+        "the",
+        "Buffett",
+        "Berkshire"
+      ],
+      "start_hint": "2026-12-24T16:39:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "86. 沃伦·巴菲特的伯克希尔在比亚迪上估计赚了70亿美元。现在迈克尔·伯里也持有该股票 - Fortune",
+        "happened_at": "2026-12-24T16:39:00+08:00",
+        "reported_at": "2026-12-24T16:39:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__c785cb16a52689180376101fb00b178bcb05108c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "afbcbbcab125"
+  }
+}

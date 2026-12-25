@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "6103f07ec944",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E4%B8%8E%E4%B8%80%E5%9B%BD%E5%8F%91%E7%94%9F%E9%A2%86%E5%9C%9F%E4%BA%89%E7%AB%AF",
+    "link": "https://www.baidu.com/s?wd=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E4%B8%8E%E4%B8%80%E5%9B%BD%E5%8F%91%E7%94%9F%E9%A2%86%E5%9C%9F%E4%BA%89%E7%AB%AF",
+    "original_link": "",
+    "title": "菲律宾又与一国发生领土争端",
+    "body": "近日，菲律宾外交部发声明称马来西亚沙巴州部分领土是菲律宾“不可分割的一部分”。此前本月8日，7名携带军用武器的菲律宾人闯入马来西亚沙巴州海域被捕，其中2人为菲警方人员。菲方辩称系意外，马方不采信。17日，7人因非法入境和持枪等罪各获刑15年，5人另判鞭刑。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/86b52279ba4a92ca9dffd688272c19f5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "2180758",
+    "simhash": 9625524990781536831
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "菲律宾又与一国发生领土争端",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "17日，7人因非法入境和持枪等罪各获刑15年，5人另判鞭刑"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "不可分割的一部分",
+        "source": "https://www.baidu.com/s?wd=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E4%B8%8E%E4%B8%80%E5%9B%BD%E5%8F%91%E7%94%9F%E9%A2%86%E5%9C%9F%E4%BA%89%E7%AB%AF"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "菲律宾又与一国发生领土争端",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E4%B8%8E%E4%B8%80%E5%9B%BD%E5%8F%91%E7%94%9F%E9%A2%86%E5%9C%9F%E4%BA%89%E7%AB%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "菲律宾又与一国发生领土争",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "菲律宾又与一国发生领土争端",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E4%B8%8E%E4%B8%80%E5%9B%BD%E5%8F%91%E7%94%9F%E9%A2%86%E5%9C%9F%E4%BA%89%E7%AB%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6103f07ec944"
+  }
+}

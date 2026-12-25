@@ -1,0 +1,113 @@
+{
+  "article": {
+    "id": "bb422a53ee65",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%84%E5%AE%A3%E5%B8%83%E6%97%A0%E9%99%90%E6%9C%9F%E7%A6%81%E6%AD%A215%E5%90%8D%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%A5%E5%A2%83",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%84%E5%AE%A3%E5%B8%83%E6%97%A0%E9%99%90%E6%9C%9F%E7%A6%81%E6%AD%A215%E5%90%8D%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%A5%E5%A2%83",
+    "original_link": "",
+    "title": "俄宣布无限期禁止15名日本人入境",
+    "body": "24日，俄罗斯外交部宣布，作为对日本制裁的回应，无限期禁止15名日企日籍高管和1名日企英国籍高管入境。俄方强调，此举是因日本官方以俄在乌克兰实施特别军事行动为由，持续对俄实施制裁。公报详细列出16人名单，涉及无人机、网络安全等企业。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a287130f1cc683189cac3e4edb4f0d14",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "1368842",
+    "simhash": 16295731757446135808
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "俄宣布无限期禁止15名日本人入境",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "日本",
+        "俄罗斯",
+        "英国"
+      ],
+      "why": [
+        "俄方强调，此举是因日本官方以俄在乌克兰实施特别军事行动为由，持续对俄实施制裁"
+      ],
+      "how": [
+        "俄宣布无限期禁止15名日本人入境 24日，俄罗斯外交部宣布，作为对日本制裁的回应，无限期禁止15名日企日籍高管和1名日企英国籍高管入境"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "俄宣布无限期禁止15名日本人入境",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本",
+        "俄罗斯",
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%84%E5%AE%A3%E5%B8%83%E6%97%A0%E9%99%90%E6%9C%9F%E7%A6%81%E6%AD%A215%E5%90%8D%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%A5%E5%A2%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "俄宣布无限期禁止15名日",
+      "keywords": [
+        "英国",
+        "乌克兰",
+        "日本",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "俄宣布无限期禁止15名日本人入境",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%84%E5%AE%A3%E5%B8%83%E6%97%A0%E9%99%90%E6%9C%9F%E7%A6%81%E6%AD%A215%E5%90%8D%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%A5%E5%A2%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bb422a53ee65"
+  }
+}

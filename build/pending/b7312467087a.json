@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "b7312467087a",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=35%E5%B2%81%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%85%A5%E7%B3%96%E5%B0%BF%E7%97%85%E2%80%9C%E9%AB%98%E5%8D%B1%E5%90%8D%E5%8D%95%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=35%E5%B2%81%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%85%A5%E7%B3%96%E5%B0%BF%E7%97%85%E2%80%9C%E9%AB%98%E5%8D%B1%E5%90%8D%E5%8D%95%E2%80%9D",
+    "original_link": "",
+    "title": "35岁自动进入糖尿病“高危名单”",
+    "body": "2026年12月，最新版《国家基层糖尿病防治管理手册》正式发布，明确指出超35岁即被纳入2型糖尿病危险因素范围。手册建议普通高危人群每年至少测量1次空腹血糖，并列出5个需趁早改的伤胰岛习惯。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1038d292ce1da25550608fd1dbf6fc08",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "5030061",
+    "simhash": 13759924913976846262
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "35岁自动进入糖尿病“高危名单”",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "35岁自动进入糖尿病“高危名单” 2026年12月，最新版《国家基层糖尿病防治管理手册》正式发布，明确指出超35岁即被纳入2型糖尿病危险因素范围"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "35岁自动进入糖尿病“高危名单”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=35%E5%B2%81%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%85%A5%E7%B3%96%E5%B0%BF%E7%97%85%E2%80%9C%E9%AB%98%E5%8D%B1%E5%90%8D%E5%8D%95%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "35岁自动进入糖尿病“高",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "35岁自动进入糖尿病“高危名单”",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=35%E5%B2%81%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%85%A5%E7%B3%96%E5%B0%BF%E7%97%85%E2%80%9C%E9%AB%98%E5%8D%B1%E5%90%8D%E5%8D%95%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b7312467087a"
+  }
+}

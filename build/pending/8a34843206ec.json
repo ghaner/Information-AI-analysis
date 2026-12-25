@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "8a34843206ec",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%87%95%E9%83%8A%E7%AD%89%E6%9D%A5%E4%BA%86%E5%9C%B0%E9%93%81",
+    "link": "https://www.baidu.com/s?wd=%E7%87%95%E9%83%8A%E7%AD%89%E6%9D%A5%E4%BA%86%E5%9C%B0%E9%93%81",
+    "original_link": "",
+    "title": "燕郊等来了地铁",
+    "body": "12月22日，北京地铁22号线宣布将于26日开通，燕郊房产中介密集营销但线下成交冷清。此前，2017年燕郊限购及北京放宽限购致需求回流，当地楼市步入下行。数据显示，11月燕郊二手房成交不到300套，挂牌量超2.4万套，去化周期超60个月，当年3万多元/平的房子现跌至1万元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cea0b035e45a4bea17ed67be4bb5273a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "3120517",
+    "simhash": 11797438615318232646
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "燕郊等来了地铁",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "燕郊等来了地铁 12月22日，北京地铁22号线宣布将于26日开通，燕郊房产中介密集营销但线下成交冷清"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "燕郊等来了地铁",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%87%95%E9%83%8A%E7%AD%89%E6%9D%A5%E4%BA%86%E5%9C%B0%E9%93%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "燕郊等来了地铁",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "燕郊等来了地铁",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%87%95%E9%83%8A%E7%AD%89%E6%9D%A5%E4%BA%86%E5%9C%B0%E9%93%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8a34843206ec"
+  }
+}

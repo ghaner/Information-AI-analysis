@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "fdaf2a70e151",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88",
+    "original_link": "",
+    "title": "“北京有、首尔无”说明了什么",
+    "body": "23日，韩国《朝鲜日报》发文反思首尔缺乏北京式的AI产业集群，指出韩国AI产业链各环节“各自为战”，硬件类企业占比近96%而应用类仅约3%。韩业界担忧产业链割裂，呼吁加强整合。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4369981",
+    "simhash": 6960989325692255391
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“北京有、首尔无”说明了什么",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "北京",
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "北京有、首尔无",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“北京有、首尔无”说明了什么",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京",
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“北京有、首尔无”说明了",
+      "keywords": [
+        "韩国",
+        "北京"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“北京有、首尔无”说明了什么",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8C%97%E4%BA%AC%E6%9C%89%E3%80%81%E9%A6%96%E5%B0%94%E6%97%A0%E2%80%9D%E8%AF%B4%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fdaf2a70e151"
+  }
+}

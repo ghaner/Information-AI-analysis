@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "c947cde9d84a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E7%A7%91%E5%A4%A9%E6%88%90%E6%96%B0%E8%AE%BE%E5%85%89%E5%AD%A6%E5%AD%90%E5%85%AC%E5%8F%B8",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E7%A7%91%E5%A4%A9%E6%88%90%E6%96%B0%E8%AE%BE%E5%85%89%E5%AD%A6%E5%AD%90%E5%85%AC%E5%8F%B8",
+    "original_link": "",
+    "title": "国科天成新设光学子公司",
+    "body": "国科天成全资设立上海朗柯光学有限公司，经营范围包含半导体器件专用设备销售、绘图及计算测量仪器销售、机械零件与零部件销售等业务。",
+    "image": "http://t15.baidu.com/it/u=1800299885,2789515564&fm=225&app=113&f=JPEG?w=1080&h=1920&s=4F6CAB46DED81BEF5BAD353B030050D2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "1051012",
+    "simhash": 9675086667979997761
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "国科天成新设光学子公司",
+        "设立上海朗柯光学有限公司"
+      ],
+      "what": "国科天成新设光学子公司",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国科天成新设光学子公司",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E7%A7%91%E5%A4%A9%E6%88%90%E6%96%B0%E8%AE%BE%E5%85%89%E5%AD%A6%E5%AD%90%E5%85%AC%E5%8F%B8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国科天成新设光学子公司",
+      "keywords": [
+        "科天成新设光学子公司",
+        "上海朗柯光学有限公司",
+        "上海"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国科天成新设光学子公司",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E7%A7%91%E5%A4%A9%E6%88%90%E6%96%B0%E8%AE%BE%E5%85%89%E5%AD%A6%E5%AD%90%E5%85%AC%E5%8F%B8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c947cde9d84a"
+  }
+}

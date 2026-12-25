@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "b1dbbc1336cf",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E5%85%AC%E7%A7%AF%E9%87%91%E5%81%9C%E7%BC%B48%E4%B8%AA%E6%9C%88",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E5%85%AC%E7%A7%AF%E9%87%91%E5%81%9C%E7%BC%B48%E4%B8%AA%E6%9C%88",
+    "original_link": "",
+    "title": "美特斯邦威被曝欠薪公积金停缴8个月",
+    "body": "美特斯邦威被曝拖欠超150名员工工资，公积金停缴8个月。公司计划于2027年6月起逐步恢复发薪。受经营困境影响，其股价跌破1元面值，面临退市风险。",
+    "image": "http://t15.baidu.com/it/u=4036143814,1517750657&fm=225&app=113&f=JPEG?w=1080&h=1920&s=4F907F8D52EEC8EE1A05C06203007070",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "1217883",
+    "simhash": 3884471008204438272
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美特斯邦威被曝欠薪公积金停缴8个月",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "受经营困境影响，其股价跌破1元面值，面临退市风险"
+      ],
+      "how": [
+        "公司计划于2027年6月起逐步恢复发薪"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美特斯邦威被曝欠薪公积金停缴8个月",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E5%85%AC%E7%A7%AF%E9%87%91%E5%81%9C%E7%BC%B48%E4%B8%AA%E6%9C%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美特斯邦威被曝欠薪公积金",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美特斯邦威被曝欠薪公积金停缴8个月",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E5%85%AC%E7%A7%AF%E9%87%91%E5%81%9C%E7%BC%B48%E4%B8%AA%E6%9C%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b1dbbc1336cf"
+  }
+}

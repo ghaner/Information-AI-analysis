@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "7997ce97284f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__dbfcaab286e0999de28dc9ab131d8d72da2f2e5b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__dbfcaab286e0999de28dc9ab131d8d72da2f2e5b/",
+    "original_link": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+    "title": "21. 特朗普将签署限制中国获取AI芯片的法案；北京警告将采取反制措施 - Reuters",
+    "body": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures ( www.reuters.com ) 05:50 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T05:50:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-25T14:39:30+08:00",
+    "hot_score": "",
+    "simhash": 9400794220183836463
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 特朗普将签署限制中国获取AI芯片的法案；北京警告将采取反制措施 - Reuters",
+      "when": "2026-12-25T05:50:57+08:00",
+      "where": [
+        "中国",
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "21. 特朗普将签署限制中国获取AI芯片的法案；北京警告将采取反制措施 - Reuters Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures ( www.reuters.com ) 05:50 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 特朗普将签署限制中国获取AI芯片的法案；北京警告将采取反制措施 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 特朗普将签署限制",
+      "keywords": [
+        "access",
+        "bill",
+        "sign",
+        "chips",
+        "countermeasures",
+        "com",
+        "特朗普",
+        "www",
+        "warns",
+        "reuters",
+        "Reuters",
+        "China",
+        "Beijing",
+        "restricting",
+        "Trump",
+        "中国",
+        "北京"
+      ],
+      "start_hint": "2026-12-25T05:50:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 特朗普将签署限制中国获取AI芯片的法案；北京警告将采取反制措施 - Reuters",
+        "happened_at": "2026-12-25T05:50:57+08:00",
+        "reported_at": "2026-12-25T05:50:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_24__dbfcaab286e0999de28dc9ab131d8d72da2f2e5b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7997ce97284f"
+  }
+}

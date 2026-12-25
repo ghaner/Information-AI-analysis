@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "6193c7d93c03",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%81%E7%A3%8A%E5%8D%B8%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%BF+%E7%BD%91%E6%98%93%E6%9C%89%E9%81%93%E5%9B%9E%E5%BA%94",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%81%E7%A3%8A%E5%8D%B8%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%BF+%E7%BD%91%E6%98%93%E6%9C%89%E9%81%93%E5%9B%9E%E5%BA%94",
+    "original_link": "",
+    "title": "丁磊卸任董事长 网易有道回应",
+    "body": "12月25日，网易有道回应“丁磊卸任北京网易有道董事长”称，系常规工商变更，由CEO周枫接任，以使治理权责与经营角色一致。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f78acaa0d7a64488a4abdd585d3d7774",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "2316565",
+    "simhash": 6413163287133179962
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "丁磊卸任董事长 网易有道回应",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "丁磊卸任北京网易有道董事长",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%81%E7%A3%8A%E5%8D%B8%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%BF+%E7%BD%91%E6%98%93%E6%9C%89%E9%81%93%E5%9B%9E%E5%BA%94"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "丁磊卸任董事长 网易有道回应",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%81%E7%A3%8A%E5%8D%B8%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%BF+%E7%BD%91%E6%98%93%E6%9C%89%E9%81%93%E5%9B%9E%E5%BA%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "丁磊卸任董事长 网易有道",
+      "keywords": [
+        "CEO",
+        "北京"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "丁磊卸任董事长 网易有道回应",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%81%E7%A3%8A%E5%8D%B8%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%BF+%E7%BD%91%E6%98%93%E6%9C%89%E9%81%93%E5%9B%9E%E5%BA%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6193c7d93c03"
+  }
+}

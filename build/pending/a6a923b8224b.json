@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "a6a923b8224b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E6%94%AF%E6%8C%81%E8%B0%88%E5%88%A4%E4%BB%A5%E5%AF%BB%E6%B1%82%E8%A7%A3%E5%86%B3%E4%B8%AD%E4%B8%9C%E5%8D%B1%E6%9C%BA%E6%96%B9%E6%A1%88",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E6%94%AF%E6%8C%81%E8%B0%88%E5%88%A4%E4%BB%A5%E5%AF%BB%E6%B1%82%E8%A7%A3%E5%86%B3%E4%B8%AD%E4%B8%9C%E5%8D%B1%E6%9C%BA%E6%96%B9%E6%A1%88",
+    "original_link": "",
+    "title": "法国支持谈判以寻求解决中东危机方案",
+    "body": "12月24日，法国总统马克龙与伊朗总统通话，支持谈判寻求中东危机持久方案，强调恢复霍尔木兹海峡航行自由，并谴责伊朗对法敌对行为。",
+    "image": "http://t13.baidu.com/it/u=1390742861,2884665566&fm=225&app=113&f=JPEG?w=658&h=370&s=503587741D5C4DCC0CD431DA030010BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "915340",
+    "simhash": 5365519170485160104
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "法国支持谈判以寻求解决中东危机方案",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "法国",
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "法国支持谈判以寻求解决中东危机方案",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国",
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E6%94%AF%E6%8C%81%E8%B0%88%E5%88%A4%E4%BB%A5%E5%AF%BB%E6%B1%82%E8%A7%A3%E5%86%B3%E4%B8%AD%E4%B8%9C%E5%8D%B1%E6%9C%BA%E6%96%B9%E6%A1%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "法国支持谈判以寻求解决中",
+      "keywords": [
+        "伊朗",
+        "法国",
+        "中东"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "法国支持谈判以寻求解决中东危机方案",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E6%94%AF%E6%8C%81%E8%B0%88%E5%88%A4%E4%BB%A5%E5%AF%BB%E6%B1%82%E8%A7%A3%E5%86%B3%E4%B8%AD%E4%B8%9C%E5%8D%B1%E6%9C%BA%E6%96%B9%E6%A1%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a6a923b8224b"
+  }
+}

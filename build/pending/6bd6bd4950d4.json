@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "6bd6bd4950d4",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B4%A5%E5%B7%B4%E5%B8%83%E9%9F%A6%E6%88%96%E6%8E%A8%E8%BF%9F%E9%94%82%E7%B2%BE%E7%9F%BF%E5%87%BA%E5%8F%A3%E7%A6%81%E4%BB%A4",
+    "link": "https://www.baidu.com/s?wd=%E6%B4%A5%E5%B7%B4%E5%B8%83%E9%9F%A6%E6%88%96%E6%8E%A8%E8%BF%9F%E9%94%82%E7%B2%BE%E7%9F%BF%E5%87%BA%E5%8F%A3%E7%A6%81%E4%BB%A4",
+    "original_link": "",
+    "title": "津巴布韦或推迟锂精矿出口禁令",
+    "body": "12月25日，津巴布韦矿业协会表示，该国可能推迟原定于2027年1月1日实施的锂精矿出口禁令，并继续向仍在建设加工厂的生产商发放出口配额。",
+    "image": "http://t8.baidu.com/it/u=1725339309,4012900978&fm=3035&app=3035&f=JPEG?w=600&h=468&s=18DFA1448600055D6917FD1A0300D09A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "924821",
+    "simhash": 12012478834492114452
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "津巴布韦或推迟锂精矿出口禁令",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "津巴布韦或推迟锂精矿出口禁令 12月25日，津巴布韦矿业协会表示，该国可能推迟原定于2027年1月1日实施的锂精矿出口禁令，并继续向仍在建设加工厂的生产商发放出口配额"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "津巴布韦或推迟锂精矿出口禁令",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B4%A5%E5%B7%B4%E5%B8%83%E9%9F%A6%E6%88%96%E6%8E%A8%E8%BF%9F%E9%94%82%E7%B2%BE%E7%9F%BF%E5%87%BA%E5%8F%A3%E7%A6%81%E4%BB%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "津巴布韦或推迟锂精矿出口",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "津巴布韦或推迟锂精矿出口禁令",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B4%A5%E5%B7%B4%E5%B8%83%E9%9F%A6%E6%88%96%E6%8E%A8%E8%BF%9F%E9%94%82%E7%B2%BE%E7%9F%BF%E5%87%BA%E5%8F%A3%E7%A6%81%E4%BB%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6bd6bd4950d4"
+  }
+}

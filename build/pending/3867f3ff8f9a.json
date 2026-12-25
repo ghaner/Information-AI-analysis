@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "3867f3ff8f9a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%AE%B8%E7%BB%A7%E7%94%B5%E6%B0%94%E3%80%81%E4%B8%AD%E5%9B%BD%E5%8D%97%E6%96%B9%E7%94%B5%E7%BD%91%E7%AD%89%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8",
+    "link": "https://www.baidu.com/s?wd=%E8%AE%B8%E7%BB%A7%E7%94%B5%E6%B0%94%E3%80%81%E4%B8%AD%E5%9B%BD%E5%8D%97%E6%96%B9%E7%94%B5%E7%BD%91%E7%AD%89%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8",
+    "original_link": "",
+    "title": "许继电气、中国南方电网等成立新公司",
+    "body": "12月22日，广东南数智网科技在佛山成立，注册资本3亿。由南网数字电网集团与许继电气等持股，主营智能输配电业务。",
+    "image": "http://t13.baidu.com/it/u=356129401,4094798374&fm=225&app=113&f=JPEG?w=1080&h=1920&s=05F07B8617638EEC58E5F50B030070C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "603490",
+    "simhash": 2498654192979296550
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "中国南方电网等成立新公司",
+        "广东南数智网科技",
+        "由南网数字电网集团"
+      ],
+      "what": "许继电气、中国南方电网等成立新公司",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "许继电气、中国南方电网等成立新公司",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%AE%B8%E7%BB%A7%E7%94%B5%E6%B0%94%E3%80%81%E4%B8%AD%E5%9B%BD%E5%8D%97%E6%96%B9%E7%94%B5%E7%BD%91%E7%AD%89%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国南方电网等成立新公司",
+      "keywords": [
+        "南方电网等成立新公司",
+        "广东南数智网科技",
+        "由南网数字电网集团",
+        "中国"
+      ],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "许继电气、中国南方电网等成立新公司",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%AE%B8%E7%BB%A7%E7%94%B5%E6%B0%94%E3%80%81%E4%B8%AD%E5%9B%BD%E5%8D%97%E6%96%B9%E7%94%B5%E7%BD%91%E7%AD%89%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3867f3ff8f9a"
+  }
+}

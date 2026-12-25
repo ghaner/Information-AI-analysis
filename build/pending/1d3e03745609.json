@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1d3e03745609",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AF%E5%BE%B7%E9%95%8700%E5%90%8E%E6%8A%A4%E5%A3%AB%E4%B8%BA%E6%89%B6%E8%80%81%E4%BA%BA%E8%87%AA%E5%B7%B1%E6%91%94%E5%80%92",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AF%E5%BE%B7%E9%95%8700%E5%90%8E%E6%8A%A4%E5%A3%AB%E4%B8%BA%E6%89%B6%E8%80%81%E4%BA%BA%E8%87%AA%E5%B7%B1%E6%91%94%E5%80%92",
+    "original_link": "",
+    "title": "景德镇00后护士为扶老人自己摔倒",
+    "body": "",
+    "image": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:39:33+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-25T14:39:33+08:00",
+    "hot_score": "4263026",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "景德镇00后护士为扶老人自己摔倒",
+      "when": "2026-12-25T14:39:33+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "景德镇00后护士为扶老人自己摔倒",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AF%E5%BE%B7%E9%95%8700%E5%90%8E%E6%8A%A4%E5%A3%AB%E4%B8%BA%E6%89%B6%E8%80%81%E4%BA%BA%E8%87%AA%E5%B7%B1%E6%91%94%E5%80%92"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "景德镇00后护士为扶老人",
+      "keywords": [],
+      "start_hint": "2026-12-25T14:39:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "景德镇00后护士为扶老人自己摔倒",
+        "happened_at": "2026-12-25T14:39:33+08:00",
+        "reported_at": "2026-12-25T14:39:33+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AF%E5%BE%B7%E9%95%8700%E5%90%8E%E6%8A%A4%E5%A3%AB%E4%B8%BA%E6%89%B6%E8%80%81%E4%BA%BA%E8%87%AA%E5%B7%B1%E6%91%94%E5%80%92"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1d3e03745609"
+  }
+}
