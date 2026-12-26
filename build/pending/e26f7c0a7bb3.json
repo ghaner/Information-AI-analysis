@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "e26f7c0a7bb3",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E7%A7%B0%E5%AE%8C%E5%85%A8%E6%B2%A1%E6%9C%89%E7%AB%9E%E9%80%89%E6%80%BB%E7%BB%9F%E7%9A%84%E6%89%93%E7%AE%97",
+    "link": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E7%A7%B0%E5%AE%8C%E5%85%A8%E6%B2%A1%E6%9C%89%E7%AB%9E%E9%80%89%E6%80%BB%E7%BB%9F%E7%9A%84%E6%89%93%E7%AE%97",
+    "original_link": "",
+    "title": "内塔尼亚胡称完全没有竞选总统的打算",
+    "body": "当地时间12月24日，以色列前总理内塔尼亚胡发表声明，明确表示无意竞选以色列总统。此前其所属利库德集团曾推动其先担任两年总理再转任总统的方案。",
+    "image": "http://t14.baidu.com/it/u=3611864901,4122339610&fm=225&app=113&f=JPEG?w=720&h=405&s=EA53368C56EC8CEE4AA7A7930300409F",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "3738848",
+    "simhash": 1316528836533944489
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "此前其所属利库德集团"
+      ],
+      "what": "内塔尼亚胡称完全没有竞选总统的打算",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "内塔尼亚胡称完全没有竞选总统的打算 当地时间12月24日，以色列前总理内塔尼亚胡发表声明，明确表示无意竞选以色列总统"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "内塔尼亚胡称完全没有竞选总统的打算",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E7%A7%B0%E5%AE%8C%E5%85%A8%E6%B2%A1%E6%9C%89%E7%AB%9E%E9%80%89%E6%80%BB%E7%BB%9F%E7%9A%84%E6%89%93%E7%AE%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "此前其所属利库德集团",
+      "keywords": [
+        "以色列",
+        "此前其所属利库德集团"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "内塔尼亚胡称完全没有竞选总统的打算",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E7%A7%B0%E5%AE%8C%E5%85%A8%E6%B2%A1%E6%9C%89%E7%AB%9E%E9%80%89%E6%80%BB%E7%BB%9F%E7%9A%84%E6%89%93%E7%AE%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e26f7c0a7bb3"
+  }
+}

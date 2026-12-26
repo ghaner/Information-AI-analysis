@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "f57ab6406116",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__05c722ec9c727e03577a249bde20b07c7939a18f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__05c722ec9c727e03577a249bde20b07c7939a18f/",
+    "original_link": "https://kstp.com/kstp-news/top-news/delta-flight-bound-for-anchorage-returns-to-msp-following-engine-issue/",
+    "title": "29. 达美航空一架飞往安克雷奇的航班因发动机故障返航至明尼阿波利斯—圣保罗国际机场 - 5 EYEWITNESS NEWS",
+    "body": "Delta flight bound for Anchorage returns to MSP following engine issue ( kstp.com ) 12-25 #5 EYEWITNESS NEWS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T10:43:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 4643009070750023718
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "29. 达美航空一架飞往安克雷奇的航班因发动机故障返航至明尼阿波利斯—圣保罗国际机场 - 5 EYEWITNESS NEWS",
+      "when": "2026-12-25T10:43:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "29. 达美航空一架飞往安克雷奇的航班因发动机故障返航至明尼阿波利斯—圣保罗国际机场 - 5 EYEWITNESS NEWS Delta flight bound for Anchorage returns to MSP following engine issue ( kstp.com ) 12-25 #5 EYEWITNESS NEWS"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "29. 达美航空一架飞往安克雷奇的航班因发动机故障返航至明尼阿波利斯—圣保罗国际机场 - 5 EYEWITNESS NEWS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://kstp.com/kstp-news/top-news/delta-flight-bound-for-anchorage-returns-to-msp-following-engine-issue/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "29. 达美航空一架飞往",
+      "keywords": [
+        "for",
+        "EYEWITNESS",
+        "com",
+        "Anchorage",
+        "flight",
+        "returns",
+        "MSP",
+        "issue",
+        "bound",
+        "Delta",
+        "kstp",
+        "following",
+        "engine",
+        "NEWS"
+      ],
+      "start_hint": "2026-12-25T10:43:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "29. 达美航空一架飞往安克雷奇的航班因发动机故障返航至明尼阿波利斯—圣保罗国际机场 - 5 EYEWITNESS NEWS",
+        "happened_at": "2026-12-25T10:43:36+08:00",
+        "reported_at": "2026-12-25T10:43:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__05c722ec9c727e03577a249bde20b07c7939a18f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f57ab6406116"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "2cb311844572",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__cb749278770d6fd59896df76d479a838966a5d9f",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__cb749278770d6fd59896df76d479a838966a5d9f/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+    "title": "26. 尼日利亚圣诞慈善活动发生踩踏事件，造成19人死亡 - Al Jazeera",
+    "body": "Stampede at Nigeria Christmas charity event kills 19 ( www.aljazeera.com ) 02:00 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T02:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 6314160069114090434
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 尼日利亚圣诞慈善活动发生踩踏事件，造成19人死亡 - Al Jazeera",
+      "when": "2026-12-26T02:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 尼日利亚圣诞慈善活动发生踩踏事件，造成19人死亡 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 尼日利亚圣诞慈善",
+      "keywords": [
+        "Stampede",
+        "charity",
+        "Christmas",
+        "com",
+        "kills",
+        "Nigeria",
+        "Jazeera",
+        "event",
+        "www",
+        "aljazeera"
+      ],
+      "start_hint": "2026-12-26T02:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 尼日利亚圣诞慈善活动发生踩踏事件，造成19人死亡 - Al Jazeera",
+        "happened_at": "2026-12-26T02:00:00+08:00",
+        "reported_at": "2026-12-26T02:00:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__cb749278770d6fd59896df76d479a838966a5d9f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2cb311844572"
+  }
+}

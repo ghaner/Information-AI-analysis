@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "5d8c50134be2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__e4790290876898780576933232a7c805187cba36",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__e4790290876898780576933232a7c805187cba36/",
+    "original_link": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+    "title": "44. 法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+    "body": "Meta is spending ‘somewhere north of 100 million’ a year to license news content for AI, court filing shows ( www.businessinsider.com ) 12-25 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T19:23:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 4689165291492205222
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+      "when": "2026-12-25T19:23:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "超过 1 亿美元",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__e4790290876898780576933232a7c805187cba36/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 法庭文件显示，M",
+      "keywords": [
+        "spending",
+        "for",
+        "Insider",
+        "com",
+        "news",
+        "Business",
+        "year",
+        "north",
+        "court",
+        "businessinsider",
+        "www",
+        "Meta",
+        "million",
+        "content",
+        "filing",
+        "license",
+        "shows",
+        "somewhere"
+      ],
+      "start_hint": "2026-12-25T19:23:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+        "happened_at": "2026-12-25T19:23:00+08:00",
+        "reported_at": "2026-12-25T19:23:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__e4790290876898780576933232a7c805187cba36/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5d8c50134be2"
+  }
+}

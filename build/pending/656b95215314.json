@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "656b95215314",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__e4acd6c90fb248031b56275e601aa605eb75aaec",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__e4acd6c90fb248031b56275e601aa605eb75aaec/",
+    "original_link": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
+    "title": "34. 尼日利亚圣诞食品发放消息不实引发人群踩踏，造成19人死亡 - Reuters",
+    "body": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout ( www.reuters.com ) 12-25 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T21:51:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 4815798983969361786
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "34. 尼日利亚圣诞食品发放消息不实引发人群踩踏，造成19人死亡 - Reuters",
+      "when": "2026-12-25T21:51:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "34. 尼日利亚圣诞食品发放消息不实引发人群踩踏，造成19人死亡 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "34. 尼日利亚圣诞食品",
+      "keywords": [
+        "Christmas",
+        "handout",
+        "Reuters",
+        "food",
+        "com",
+        "kills",
+        "false",
+        "Nigeria",
+        "report",
+        "reuters",
+        "crush",
+        "Crowd",
+        "www",
+        "after"
+      ],
+      "start_hint": "2026-12-25T21:51:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "34. 尼日利亚圣诞食品发放消息不实引发人群踩踏，造成19人死亡 - Reuters",
+        "happened_at": "2026-12-25T21:51:27+08:00",
+        "reported_at": "2026-12-25T21:51:27+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__e4acd6c90fb248031b56275e601aa605eb75aaec/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "656b95215314"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "9eed56fdb319",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%99%E7%89%B9%E4%B8%9C%E9%83%A8%E6%B5%B7%E5%9F%9F%E4%B8%80%E6%B2%B9%E8%BD%AE%E9%81%AD%E8%A2%AD%E5%B9%B6%E5%BC%95%E5%8F%91%E7%81%AB%E7%81%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%99%E7%89%B9%E4%B8%9C%E9%83%A8%E6%B5%B7%E5%9F%9F%E4%B8%80%E6%B2%B9%E8%BD%AE%E9%81%AD%E8%A2%AD%E5%B9%B6%E5%BC%95%E5%8F%91%E7%81%AB%E7%81%BE",
+    "original_link": "",
+    "title": "沙特东部海域一油轮遭袭并引发火灾",
+    "body": "12月25日，沙特朱拜勒港附近一油轮遭不明炮火击中起火。英国海上贸易行动办公室通报火势已扑灭，船员安全，无环境影响，正展开调查。",
+    "image": "http://t13.baidu.com/it/u=699918193,3752141663&fm=225&app=113&f=JPEG?w=658&h=370&s=E5AA92569A016B7E061B1F930300B088",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "1690510",
+    "simhash": 9679865513362922578
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "沙特东部海域一油轮遭袭并引发火灾",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "沙特东部海域一油轮遭袭并引发火灾",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%99%E7%89%B9%E4%B8%9C%E9%83%A8%E6%B5%B7%E5%9F%9F%E4%B8%80%E6%B2%B9%E8%BD%AE%E9%81%AD%E8%A2%AD%E5%B9%B6%E5%BC%95%E5%8F%91%E7%81%AB%E7%81%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "沙特东部海域一油轮遭袭并",
+      "keywords": [
+        "英国"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "沙特东部海域一油轮遭袭并引发火灾",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%99%E7%89%B9%E4%B8%9C%E9%83%A8%E6%B5%B7%E5%9F%9F%E4%B8%80%E6%B2%B9%E8%BD%AE%E9%81%AD%E8%A2%AD%E5%B9%B6%E5%BC%95%E5%8F%91%E7%81%AB%E7%81%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9eed56fdb319"
+  }
+}

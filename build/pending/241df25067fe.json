@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "241df25067fe",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__29559cab503efae516ae5deb20c45ff53c08c2de",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__29559cab503efae516ae5deb20c45ff53c08c2de/",
+    "original_link": "https://www.barrons.com/news/el-nino-rains-push-paraguay-river-to-record-high-as-storm-deaths-mount-ffe2f151",
+    "title": "10. 厄尔尼诺降雨推高巴拉圭河水位至历史新高，风暴死亡人数不断上升 - Barron's",
+    "body": "El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount ( www.barrons.com ) 01:29 #Barron's",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T01:29:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 14066114524328497760
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. 厄尔尼诺降雨推高巴拉圭河水位至历史新高，风暴死亡人数不断上升 - Barron's",
+      "when": "2026-12-26T01:29:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. 厄尔尼诺降雨推高巴拉圭河水位至历史新高，风暴死亡人数不断上升 - Barron's",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.barrons.com/news/el-nino-rains-push-paraguay-river-to-record-high-as-storm-deaths-mount-ffe2f151"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. 厄尔尼诺降雨推高",
+      "keywords": [
+        "Record",
+        "barrons",
+        "com",
+        "Mount",
+        "River",
+        "Nino",
+        "Barron",
+        "High",
+        "Storm",
+        "Rains",
+        "Push",
+        "Deaths",
+        "www",
+        "Paraguay"
+      ],
+      "start_hint": "2026-12-26T01:29:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. 厄尔尼诺降雨推高巴拉圭河水位至历史新高，风暴死亡人数不断上升 - Barron's",
+        "happened_at": "2026-12-26T01:29:00+08:00",
+        "reported_at": "2026-12-26T01:29:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__29559cab503efae516ae5deb20c45ff53c08c2de/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "241df25067fe"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "b88ceed563f5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%B7%B4%E9%BB%8E%E7%8B%AC%E8%A1%8C1%E5%B0%8F%E6%97%B6%E9%81%AD%E5%A4%9A%E6%AC%A1%E6%90%AD%E8%AE%AA",
+    "link": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%B7%B4%E9%BB%8E%E7%8B%AC%E8%A1%8C1%E5%B0%8F%E6%97%B6%E9%81%AD%E5%A4%9A%E6%AC%A1%E6%90%AD%E8%AE%AA",
+    "original_link": "",
+    "title": "德国女子巴黎独行1小时遭多次搭讪",
+    "body": "一名德国女子在巴黎从北站步行前往圣心大教堂，独行一小时内多次遭路人搭讪与言语骚扰，期间甚至有人试图向其兜售毒品。",
+    "image": "http://t15.baidu.com/it/u=2422314545,3098034358&fm=225&app=113&f=JPEG?w=1120&h=630&s=41EB2FAAD2063CEEB7BC8CA10300F002",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "903484",
+    "simhash": 14319612622874984631
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "德国女子巴黎独行1小时遭多次搭讪",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "德国女子巴黎独行1小时遭多次搭讪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%B7%B4%E9%BB%8E%E7%8B%AC%E8%A1%8C1%E5%B0%8F%E6%97%B6%E9%81%AD%E5%A4%9A%E6%AC%A1%E6%90%AD%E8%AE%AA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "德国女子巴黎独行1小时遭",
+      "keywords": [
+        "德国"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "德国女子巴黎独行1小时遭多次搭讪",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%B7%B4%E9%BB%8E%E7%8B%AC%E8%A1%8C1%E5%B0%8F%E6%97%B6%E9%81%AD%E5%A4%9A%E6%AC%A1%E6%90%AD%E8%AE%AA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b88ceed563f5"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "6387297eebc6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__d264e8bbd24c43b86838bc8cbc3c99259695b671",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__d264e8bbd24c43b86838bc8cbc3c99259695b671/",
+    "original_link": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1",
+    "title": "60. 特朗普称将签署一项限制中国获取美国先进计算芯片的法案 - AP News",
+    "body": "Trump says he will sign a bill curbing China’s access to advanced US computing chips ( apnews.com ) 12-25 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T16:08:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 3959040722655135630
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. 特朗普称将签署一项限制中国获取美国先进计算芯片的法案 - AP News",
+      "when": "2026-12-25T16:08:00+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "60. 特朗普称将签署一项限制中国获取美国先进计算芯片的法案 - AP News Trump says he will sign a bill curbing China’s access to advanced US computing chips ( apnews.com ) 12-25 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 特朗普称将签署一项限制中国获取美国先进计算芯片的法案 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. 特朗普称将签署一",
+      "keywords": [
+        "advanced",
+        "curbing",
+        "computing",
+        "Trump",
+        "特朗普",
+        "chips",
+        "News",
+        "says",
+        "will",
+        "com",
+        "sign",
+        "bill",
+        "apnews",
+        "access",
+        "China",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-25T16:08:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 特朗普称将签署一项限制中国获取美国先进计算芯片的法案 - AP News",
+        "happened_at": "2026-12-25T16:08:00+08:00",
+        "reported_at": "2026-12-25T16:08:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__d264e8bbd24c43b86838bc8cbc3c99259695b671/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6387297eebc6"
+  }
+}

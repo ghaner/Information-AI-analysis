@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "c983d2da7f16",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%8F%91%E5%95%86%E5%8F%91%E7%AB%9E%E5%BE%97%E9%97%B5%E8%A1%8C%E4%BA%A7%E4%B8%9A%E5%9C%B0%E5%9D%97",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%8F%91%E5%95%86%E5%8F%91%E7%AB%9E%E5%BE%97%E9%97%B5%E8%A1%8C%E4%BA%A7%E4%B8%9A%E5%9C%B0%E5%9D%97",
+    "original_link": "",
+    "title": "中国航发商发竞得闵行产业地块",
+    "body": "12月24日，中国航发商发竞得上海闵行区一宗产业地块，项目总投资23.7亿元。该地块将建成集运行支持技术研发于一体的综合性基地，助力大飞机国家战略。",
+    "image": "http://t8.baidu.com/it/u=4139101445,2751217332&fm=190&app=125&f=JPEG?w=800&h=851&s=F59E4132E912E3CC45E8047F0300D063",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:11+08:00",
+    "hot_score": "1852318",
+    "simhash": 3032926462676090548
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国航发商发竞得闵行产业地块",
+      "when": "2026-12-26T14:23:11+08:00",
+      "where": [
+        "中国",
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "该地块将建成集运行支持技术研发于一体的综合性基地，助力大飞机国家战略"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国航发商发竞得闵行产业地块",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%8F%91%E5%95%86%E5%8F%91%E7%AB%9E%E5%BE%97%E9%97%B5%E8%A1%8C%E4%BA%A7%E4%B8%9A%E5%9C%B0%E5%9D%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国航发商发竞得闵行产业",
+      "keywords": [
+        "中国",
+        "上海"
+      ],
+      "start_hint": "2026-12-26T14:23:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国航发商发竞得闵行产业地块",
+        "happened_at": "2026-12-26T14:23:11+08:00",
+        "reported_at": "2026-12-26T14:23:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%8F%91%E5%95%86%E5%8F%91%E7%AB%9E%E5%BE%97%E9%97%B5%E8%A1%8C%E4%BA%A7%E4%B8%9A%E5%9C%B0%E5%9D%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c983d2da7f16"
+  }
+}

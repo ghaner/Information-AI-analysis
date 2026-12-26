@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "21fb8f982684",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96",
+    "link": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96",
+    "original_link": "",
+    "title": "演员周连生去世",
+    "body": "据中国评剧院消息，中国评剧院演员，评剧小生名家周连生同志，于2026年12月24日在京逝世，终年80岁。此前，他14岁投身评剧事业专工小生，代表作有《刘伶醉酒》等，曾多次荣获省市级汇演一等奖。退休后他仍坚守教学岗位，为评剧传承倾注心血。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ee9f17244fde983a13d9448fd9211eac",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "7524507",
+    "simhash": 495674561682112265
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "演员周连生去世",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "演员周连生去世",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "演员周连生去世",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "演员周连生去世",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "21fb8f982684"
+  }
+}

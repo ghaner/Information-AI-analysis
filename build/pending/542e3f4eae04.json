@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "542e3f4eae04",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=SpaceX%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%8C%89%E4%B8%8B%E5%BF%AB%E8%BF%9B%E9%94%AE",
+    "link": "https://www.baidu.com/s?wd=SpaceX%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%8C%89%E4%B8%8B%E5%BF%AB%E8%BF%9B%E9%94%AE",
+    "original_link": "",
+    "title": "SpaceX大模型训练按下快进键",
+    "body": "当地时间12月25日，SpaceX宣布依托自研软件，使用22万块GB300芯片，将3.6万亿参数模型训练时间从6个多月缩短至约20天，处理约130万亿token。",
+    "image": "http://gips2.baidu.com/it/u=990481187,1683476387&fm=3041&app=3041&f=JPEG?w=690&h=386&s=1306BE4D04D33A7A50013C01030090DA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:11+08:00",
+    "hot_score": "600852",
+    "simhash": 5088320931478134044
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "SpaceX大模型训练按下快进键",
+      "when": "2026-12-26T14:23:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "SpaceX大模型训练按下快进键 当地时间12月25日，SpaceX宣布依托自研软件，使用22万块GB300芯片，将3.6万亿参数模型训练时间从6个多月缩短至约20天，处理约130万亿token"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "SpaceX大模型训练按下快进键",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=SpaceX%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%8C%89%E4%B8%8B%E5%BF%AB%E8%BF%9B%E9%94%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "SpaceX大模型训练按",
+      "keywords": [
+        "GB300",
+        "token",
+        "SpaceX"
+      ],
+      "start_hint": "2026-12-26T14:23:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "SpaceX大模型训练按下快进键",
+        "happened_at": "2026-12-26T14:23:11+08:00",
+        "reported_at": "2026-12-26T14:23:11+08:00",
+        "source": "https://www.baidu.com/s?wd=SpaceX%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%8C%89%E4%B8%8B%E5%BF%AB%E8%BF%9B%E9%94%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "542e3f4eae04"
+  }
+}

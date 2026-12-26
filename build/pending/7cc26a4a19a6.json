@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "7cc26a4a19a6",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__88730ec671a265a0d4829f5fcc666e851fe3c369",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__88730ec671a265a0d4829f5fcc666e851fe3c369/",
+    "original_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+    "title": "74. 韩国称疑似人工智能黑客攻击泄露了86万名旅客的数据 - Reuters",
+    "body": "South Korea says suspected AI hack exposes data of 860,000 travellers ( news.google.com ) 12-25 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T14:37:13+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 13274134146540063195
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "74. 韩国称疑似人工智能黑客攻击泄露了86万名旅客的数据 - Reuters",
+      "when": "2026-12-25T14:37:13+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "74. 韩国称疑似人工智能黑客攻击泄露了86万名旅客的数据 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "74. 韩国称疑似人工智",
+      "keywords": [
+        "韩国",
+        "suspected",
+        "hack",
+        "com",
+        "data",
+        "Reuters",
+        "says",
+        "news",
+        "travellers",
+        "exposes",
+        "Korea",
+        "South",
+        "google"
+      ],
+      "start_hint": "2026-12-25T14:37:13+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "74. 韩国称疑似人工智能黑客攻击泄露了86万名旅客的数据 - Reuters",
+        "happened_at": "2026-12-25T14:37:13+08:00",
+        "reported_at": "2026-12-25T14:37:13+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__88730ec671a265a0d4829f5fcc666e851fe3c369/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7cc26a4a19a6"
+  }
+}

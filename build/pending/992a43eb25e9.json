@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "992a43eb25e9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__d5b5aa4164e94d94a658b83b80f442210c984e4c",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__d5b5aa4164e94d94a658b83b80f442210c984e4c/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert",
+    "title": "6. 圣诞节当天巴西酷热难耐，里约热内卢发布最高级别高温警报 - Al Jazeera",
+    "body": "Brazil swelters on Christmas Day as Rio hits its highest heat alert ( www.aljazeera.com ) 07:15 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T07:15:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 14204784104987316815
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 圣诞节当天巴西酷热难耐，里约热内卢发布最高级别高温警报 - Al Jazeera",
+      "when": "2026-12-26T07:15:48+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 圣诞节当天巴西酷热难耐，里约热内卢发布最高级别高温警报 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 圣诞节当天巴西酷热",
+      "keywords": [
+        "its",
+        "Christmas",
+        "alert",
+        "com",
+        "swelters",
+        "Brazil",
+        "heat",
+        "Jazeera",
+        "Day",
+        "highest",
+        "Rio",
+        "www",
+        "hits",
+        "aljazeera"
+      ],
+      "start_hint": "2026-12-26T07:15:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 圣诞节当天巴西酷热难耐，里约热内卢发布最高级别高温警报 - Al Jazeera",
+        "happened_at": "2026-12-26T07:15:48+08:00",
+        "reported_at": "2026-12-26T07:15:48+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__d5b5aa4164e94d94a658b83b80f442210c984e4c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "992a43eb25e9"
+  }
+}

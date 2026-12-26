@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "0388dd03cdb5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__61f3e6c65c0f89cedf2171f1dd0231316a481342",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__61f3e6c65c0f89cedf2171f1dd0231316a481342/",
+    "original_link": "https://apnews.com/article/bangladesh-sheikh-hasina-return-exile-india-5cd12d293e8804191896e0fa318c16e8",
+    "title": "1. 随着孟加拉国局势日趋紧张，被罢黜的领导人哈西娜将于周一回国 - AP News",
+    "body": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country ( apnews.com ) 10:38 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T10:38:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 12262558377685808318
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 随着孟加拉国局势日趋紧张，被罢黜的领导人哈西娜将于周一回国 - AP News",
+      "when": "2026-12-26T10:38:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "1. 随着孟加拉国局势日趋紧张，被罢黜的领导人哈西娜将于周一回国 - AP News Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country ( apnews.com ) 10:38 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 随着孟加拉国局势日趋紧张，被罢黜的领导人哈西娜将于周一回国 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/bangladesh-sheikh-hasina-return-exile-india-5cd12d293e8804191896e0fa318c16e8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 随着孟加拉国局势日",
+      "keywords": [
+        "tensions",
+        "return",
+        "com",
+        "home",
+        "News",
+        "the",
+        "rise",
+        "Monday",
+        "country",
+        "Bangladesh",
+        "apnews",
+        "Hasina",
+        "ousted",
+        "leader"
+      ],
+      "start_hint": "2026-12-26T10:38:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 随着孟加拉国局势日趋紧张，被罢黜的领导人哈西娜将于周一回国 - AP News",
+        "happened_at": "2026-12-26T10:38:00+08:00",
+        "reported_at": "2026-12-26T10:38:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__61f3e6c65c0f89cedf2171f1dd0231316a481342/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0388dd03cdb5"
+  }
+}

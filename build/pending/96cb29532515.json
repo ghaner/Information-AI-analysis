@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "96cb29532515",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__55b17c1ad6d540d11a9b89b9b22ec7e5fea0f047",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__55b17c1ad6d540d11a9b89b9b22ec7e5fea0f047/",
+    "original_link": "https://www.independent.co.uk/news/world/americas/ground-stops-us-airports-weather-delays-updates-b3108228.html",
+    "title": "43. 美国恶劣天气引发圣诞夜出行混乱，达美航空一架飞机在明尼苏达州冲出跑道 - The Independent",
+    "body": "Delta plane slides off runway in Minnesota as severe weather across US causes Christmas Eve travel chaos ( www.independent.co.uk ) 12-25 #The Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T20:44:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 17439849826153052846
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "43. 美国恶劣天气引发圣诞夜出行混乱，达美航空一架飞机在明尼苏达州冲出跑道 - The Independent",
+      "when": "2026-12-25T20:44:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "43. 美国恶劣天气引发圣诞夜出行混乱，达美航空一架飞机在明尼苏达州冲出跑道 - The Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.independent.co.uk/news/world/americas/ground-stops-us-airports-weather-delays-updates-b3108228.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "43. 美国恶劣天气引发",
+      "keywords": [
+        "off",
+        "causes",
+        "plane",
+        "Christmas",
+        "across",
+        "Eve",
+        "runway",
+        "Minnesota",
+        "www",
+        "Delta",
+        "independent",
+        "slides",
+        "chaos",
+        "travel",
+        "weather",
+        "The",
+        "severe",
+        "Independent",
+        "美国"
+      ],
+      "start_hint": "2026-12-25T20:44:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "43. 美国恶劣天气引发圣诞夜出行混乱，达美航空一架飞机在明尼苏达州冲出跑道 - The Independent",
+        "happened_at": "2026-12-25T20:44:00+08:00",
+        "reported_at": "2026-12-25T20:44:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_25__55b17c1ad6d540d11a9b89b9b22ec7e5fea0f047/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "96cb29532515"
+  }
+}

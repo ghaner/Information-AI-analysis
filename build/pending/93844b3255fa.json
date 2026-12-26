@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "93844b3255fa",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__b1e7b08ff991d05f0ddde2eacaae70dca1498ea8",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__b1e7b08ff991d05f0ddde2eacaae70dca1498ea8/",
+    "original_link": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
+    "title": "20. 日本防卫大臣承认沟通失误，陆军死亡丑闻持续扩大 - ABC News - 突发新闻、最新新闻和视频",
+    "body": "Japan defense minister admits communication failures as army death scandal widens - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 12-25",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T23:54:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 7944852175728927910
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "20. 日本防卫大臣承认沟通失误，陆军死亡丑闻持续扩大 - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2026-12-25T23:54:58+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "20. 日本防卫大臣承认沟通失误，陆军死亡丑闻持续扩大 - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "20. 日本防卫大臣承认",
+      "keywords": [
+        "minister",
+        "death",
+        "Japan",
+        "Videos",
+        "ABC",
+        "日本",
+        "News",
+        "and",
+        "failures",
+        "defense",
+        "army",
+        "Breaking",
+        "scandal",
+        "com",
+        "admits",
+        "communication",
+        "Latest",
+        "widens",
+        "abcnews"
+      ],
+      "start_hint": "2026-12-25T23:54:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "20. 日本防卫大臣承认沟通失误，陆军死亡丑闻持续扩大 - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2026-12-25T23:54:58+08:00",
+        "reported_at": "2026-12-25T23:54:58+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__b1e7b08ff991d05f0ddde2eacaae70dca1498ea8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "93844b3255fa"
+  }
+}

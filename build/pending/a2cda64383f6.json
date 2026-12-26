@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "a2cda64383f6",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA",
+    "link": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA",
+    "original_link": "",
+    "title": "妈妈被孩子当众说丑崩溃流泪",
+    "body": "12月25日，四川一妹妹当同学面说妈妈丑，致妈妈难过落泪。姐姐得知后心疼安慰妈妈，并哭着教育妹妹：“妈妈每天照顾我们才没时间打扮自己，你就这样报答妈妈吗？”随后妹妹意识到错误主动道歉，在姐姐陪伴下写下道歉信，并从自己小金库里拿出100元。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/03539f63077ca1996e3bcdf3b306b2bc",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "5997285",
+    "simhash": 1232597067813261700
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "妈妈被孩子当众说丑崩溃流泪",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "妈妈每天照顾我们才没时间打扮自己，你就这样报答妈妈吗？",
+        "source": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "妈妈被孩子当众说丑崩溃流泪",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "妈妈被孩子当众说丑崩溃流",
+      "keywords": [],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "妈妈被孩子当众说丑崩溃流泪",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a2cda64383f6"
+  }
+}

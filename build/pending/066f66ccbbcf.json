@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "066f66ccbbcf",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E3%80%8A%E8%88%9E%E8%B9%88%E6%96%B0%E9%A3%8E%E6%9A%B4%E3%80%8B%E8%88%9E%E8%80%85%E5%BC%A0%E5%8D%8E%E5%8E%BB%E4%B8%96",
+    "link": "https://www.baidu.com/s?wd=%E3%80%8A%E8%88%9E%E8%B9%88%E6%96%B0%E9%A3%8E%E6%9A%B4%E3%80%8B%E8%88%9E%E8%80%85%E5%BC%A0%E5%8D%8E%E5%8E%BB%E4%B8%96",
+    "original_link": "",
+    "title": "《舞蹈新风暴》舞者张华去世",
+    "body": "12月25日晚，《舞蹈新风暴》节目官方发文悼念：舞者张华，一路走好。评论区网友表示：愿你在天堂没有病痛，能尽情地跳舞！何炅曾说“我的心都要碎了”。据悉，张华擅长古典舞、现代舞，曾获广东省第七、八届岭南舞蹈大赛双人舞表演银奖。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/02bb50a1131109e0b66bad683d1996cd",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "3800115",
+    "simhash": 8527845435367434857
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "《舞蹈新风暴》舞者张华去世",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "评论区网友表示：愿你在天堂没有病痛，能尽情地跳舞"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "我的心都要碎了",
+        "source": "https://www.baidu.com/s?wd=%E3%80%8A%E8%88%9E%E8%B9%88%E6%96%B0%E9%A3%8E%E6%9A%B4%E3%80%8B%E8%88%9E%E8%80%85%E5%BC%A0%E5%8D%8E%E5%8E%BB%E4%B8%96"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "《舞蹈新风暴》舞者张华去世",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E3%80%8A%E8%88%9E%E8%B9%88%E6%96%B0%E9%A3%8E%E6%9A%B4%E3%80%8B%E8%88%9E%E8%80%85%E5%BC%A0%E5%8D%8E%E5%8E%BB%E4%B8%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "《舞蹈新风暴》舞者张华去",
+      "keywords": [],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "《舞蹈新风暴》舞者张华去世",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E3%80%8A%E8%88%9E%E8%B9%88%E6%96%B0%E9%A3%8E%E6%9A%B4%E3%80%8B%E8%88%9E%E8%80%85%E5%BC%A0%E5%8D%8E%E5%8E%BB%E4%B8%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "066f66ccbbcf"
+  }
+}

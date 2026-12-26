@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "bd9fd84abd50",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%AB%98%E5%B8%82%E4%B8%8E%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E6%AF%94%E6%89%8B%E6%8E%8C%E5%A4%A7%E5%B0%8F%E8%A1%A8%E6%83%85%E5%A4%B1%E6%8E%A7",
+    "link": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E4%B8%8E%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E6%AF%94%E6%89%8B%E6%8E%8C%E5%A4%A7%E5%B0%8F%E8%A1%A8%E6%83%85%E5%A4%B1%E6%8E%A7",
+    "original_link": "",
+    "title": "高市与相扑冠军比手掌大小表情失控",
+    "body": "当地时间12月25日，日本首相高市早苗在首相官邸接见相扑冠军大之里。现场高市与其比手掌大小时表情夸张，引发日本网友吐槽。网友批评“这不是首相该做的”并呼吁其辞职。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/aeef53868240c40ff30349aa9ab74344",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "4526384",
+    "simhash": 14186146140362970049
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "高市与相扑冠军比手掌大小表情失控",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "这不是首相该做的",
+        "source": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E4%B8%8E%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E6%AF%94%E6%89%8B%E6%8E%8C%E5%A4%A7%E5%B0%8F%E8%A1%A8%E6%83%85%E5%A4%B1%E6%8E%A7"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "高市与相扑冠军比手掌大小表情失控",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E4%B8%8E%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E6%AF%94%E6%89%8B%E6%8E%8C%E5%A4%A7%E5%B0%8F%E8%A1%A8%E6%83%85%E5%A4%B1%E6%8E%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "高市与相扑冠军比手掌大小",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "高市与相扑冠军比手掌大小表情失控",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E4%B8%8E%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E6%AF%94%E6%89%8B%E6%8E%8C%E5%A4%A7%E5%B0%8F%E8%A1%A8%E6%83%85%E5%A4%B1%E6%8E%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bd9fd84abd50"
+  }
+}

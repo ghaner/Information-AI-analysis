@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "8daa82cac715",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234651",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234651/",
+    "original_link": "https://www.sciencealert.com/ancient-builders-mixed-blood-into-their-mortar-now-were-learning-why",
+    "title": "5. 古代建造者将血液掺入砂浆。如今我们终于明白了原因。",
+    "body": "Ancient Builders Mixed Blood Into Their Mortar. Now We're Learning Why. ( www.sciencealert.com ) 12-25",
+    "image": "https://www.sciencealert.com/images/2026/12/bucket-o-blood-1200x675.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T23:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 9477258714272490482
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 古代建造者将血液掺入砂浆。如今我们终于明白了原因。",
+      "when": "2026-12-25T23:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "如今我们终于明白了原因"
+      ],
+      "how": [
+        "5. 古代建造者将血液掺入砂浆"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 古代建造者将血液掺入砂浆。如今我们终于明白了原因。",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "ScienceAlert 中文",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.sciencealert.com/ancient-builders-mixed-blood-into-their-mortar-now-were-learning-why"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 古代建造者将血液掺",
+      "keywords": [
+        "Now",
+        "Mortar",
+        "Builders",
+        "com",
+        "Blood",
+        "Why",
+        "Learning",
+        "Mixed",
+        "Into",
+        "www",
+        "sciencealert",
+        "Ancient",
+        "Their"
+      ],
+      "start_hint": "2026-12-25T23:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 古代建造者将血液掺入砂浆。如今我们终于明白了原因。",
+        "happened_at": "2026-12-25T23:00:00+08:00",
+        "reported_at": "2026-12-25T23:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234651/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8daa82cac715"
+  }
+}

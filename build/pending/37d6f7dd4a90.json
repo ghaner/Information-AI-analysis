@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "37d6f7dd4a90",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8E%A8%E5%B8%88%E7%A7%80%E6%8A%9B%E5%88%80%E7%BB%9D%E6%B4%BB%E7%88%86%E7%81%AB%EF%BC%9A%E8%B5%B0%E7%BA%A2%E6%97%B6%E5%BD%BB%E5%A4%9C%E9%9A%BE%E7%9C%A0",
+    "link": "https://www.baidu.com/s?wd=%E5%8E%A8%E5%B8%88%E7%A7%80%E6%8A%9B%E5%88%80%E7%BB%9D%E6%B4%BB%E7%88%86%E7%81%AB%EF%BC%9A%E8%B5%B0%E7%BA%A2%E6%97%B6%E5%BD%BB%E5%A4%9C%E9%9A%BE%E7%9C%A0",
+    "original_link": "",
+    "title": "厨师秀抛刀绝活爆火：走红时彻夜难眠",
+    "body": "近期，厨师余东东凭借一条一镜到底展示抛刀耍刀、切蓑衣土豆的短视频走红网络。余东东称，他的作品99%是一镜到底完成，并非合成拼接。爆火时，他高兴得一晚上没睡着。他表示，发视频的初衷其实就是想让自己开心，也让大家开心。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/545e756d3071315f6b26be6b349e336a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "5511128",
+    "simhash": 10667346107174600990
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "厨师秀抛刀绝活爆火：走红时彻夜难眠",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "他表示，发视频的初衷其实就是想让自己开心，也让大家开心"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "厨师秀抛刀绝活爆火：走红时彻夜难眠",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8E%A8%E5%B8%88%E7%A7%80%E6%8A%9B%E5%88%80%E7%BB%9D%E6%B4%BB%E7%88%86%E7%81%AB%EF%BC%9A%E8%B5%B0%E7%BA%A2%E6%97%B6%E5%BD%BB%E5%A4%9C%E9%9A%BE%E7%9C%A0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "厨师秀抛刀绝活爆火：走红",
+      "keywords": [],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "厨师秀抛刀绝活爆火：走红时彻夜难眠",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8E%A8%E5%B8%88%E7%A7%80%E6%8A%9B%E5%88%80%E7%BB%9D%E6%B4%BB%E7%88%86%E7%81%AB%EF%BC%9A%E8%B5%B0%E7%BA%A2%E6%97%B6%E5%BD%BB%E5%A4%9C%E9%9A%BE%E7%9C%A0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "37d6f7dd4a90"
+  }
+}

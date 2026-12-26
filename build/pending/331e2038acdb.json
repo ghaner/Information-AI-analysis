@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "331e2038acdb",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__f42be913a87bc126bfb8877f1974340ad414be91",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__f42be913a87bc126bfb8877f1974340ad414be91/",
+    "original_link": "https://www3.nhk.or.jp/nhkworld/news/20261225de97261/",
+    "title": "67. 尼泊尔宣布另有540多名洪灾失踪者遇难 NHK WORLD-JAPAN News - NHKニュース",
+    "body": "Nepal declares over 540 more missing flood victims dead NHK WORLD-JAPAN News ( www3.nhk.or.jp ) 12-25 #NHKニュース",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T07:25:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 14701431559471400154
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "67. 尼泊尔宣布另有540多名洪灾失踪者遇难 NHK WORLD-JAPAN News - NHKニュース",
+      "when": "2026-12-25T07:25:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "67. 尼泊尔宣布另有540多名洪灾失踪者遇难 NHK WORLD-JAPAN News - NHKニュース Nepal declares over 540 more missing flood victims dead NHK WORLD-JAPAN News ( www3.nhk.or.jp ) 12-25 #NHKニュース"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "67. 尼泊尔宣布另有540多名洪灾失踪者遇难 NHK WORLD-JAPAN News - NHKニュース",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www3.nhk.or.jp/nhkworld/news/20261225de97261/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "67. 尼泊尔宣布另有5",
+      "keywords": [
+        "WORLD",
+        "nhk",
+        "News",
+        "over",
+        "victims",
+        "Nepal",
+        "NHK",
+        "more",
+        "JAPAN",
+        "declares",
+        "missing",
+        "www3",
+        "flood",
+        "dead"
+      ],
+      "start_hint": "2026-12-25T07:25:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "67. 尼泊尔宣布另有540多名洪灾失踪者遇难 NHK WORLD-JAPAN News - NHKニュース",
+        "happened_at": "2026-12-25T07:25:24+08:00",
+        "reported_at": "2026-12-25T07:25:24+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__f42be913a87bc126bfb8877f1974340ad414be91/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "331e2038acdb"
+  }
+}

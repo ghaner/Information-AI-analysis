@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "839a80882312",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%8D%A0%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%8D%A0%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A",
+    "original_link": "",
+    "title": "中国人形机器人出货量占全球九成以上",
+    "body": "12月26日，中国电子信息产业发展研究院发布报告指出，我国人形机器人出货量占全球九成以上，上半年出货量超4万台，预计全年产量将突破10万台。",
+    "image": "http://t15.baidu.com/it/u=427922375,3432018818&fm=225&app=113&f=JPEG?w=1080&h=1920&s=05505F869E540DEFCB85A513030050C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:11+08:00",
+    "hot_score": "3433577",
+    "simhash": 13835421410332541110
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国人形机器人出货量占全球九成以上",
+      "when": "2026-12-26T14:23:11+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中国人形机器人出货量占全球九成以上 12月26日，中国电子信息产业发展研究院发布报告指出，我国人形机器人出货量占全球九成以上，上半年出货量超4万台，预计全年产量将突破10万台"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国人形机器人出货量占全球九成以上",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%8D%A0%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国人形机器人出货量占全",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-26T14:23:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国人形机器人出货量占全球九成以上",
+        "happened_at": "2026-12-26T14:23:11+08:00",
+        "reported_at": "2026-12-26T14:23:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E5%8D%A0%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "839a80882312"
+  }
+}

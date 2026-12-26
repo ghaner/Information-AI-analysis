@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "b999fd232ce6",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BC%A0%E4%B9%8B%E8%87%BB%E7%BB%8F%E7%BA%AA%E4%BA%BA%E5%BF%98%E8%AE%B0%E6%8A%A5%E5%90%8D%E6%BE%B3%E7%BD%91%E8%B5%84%E6%A0%BC%E8%B5%9B",
+    "link": "https://www.baidu.com/s?wd=%E5%BC%A0%E4%B9%8B%E8%87%BB%E7%BB%8F%E7%BA%AA%E4%BA%BA%E5%BF%98%E8%AE%B0%E6%8A%A5%E5%90%8D%E6%BE%B3%E7%BD%91%E8%B5%84%E6%A0%BC%E8%B5%9B",
+    "original_link": "",
+    "title": "张之臻经纪人忘记报名澳网资格赛",
+    "body": "近日，正在深圳参加世界网球洲际对抗赛的张之臻在发布会上回应无缘澳网资格赛一事。此前，因其外方经纪人忘记报名，张之臻刷消息才得知自己落选。他表示此事虽遗憾但能接受，因早年间自己报名也会忘，经纪人接手三年仅失误这一次。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/cf8b734d1ea35190b7370a0a678a21ea",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "3433781",
+    "simhash": 4745091516691825250
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "张之臻经纪人忘记报名澳网资格赛",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "深圳"
+      ],
+      "why": [
+        "此前，因其外方经纪人忘记报名，张之臻刷消息才得知自己落选",
+        "他表示此事虽遗憾但能接受，因早年间自己报名也会忘，经纪人接手三年仅失误这一次"
+      ],
+      "how": [
+        "他表示此事虽遗憾但能接受，因早年间自己报名也会忘，经纪人接手三年仅失误这一次"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "张之臻经纪人忘记报名澳网资格赛",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BC%A0%E4%B9%8B%E8%87%BB%E7%BB%8F%E7%BA%AA%E4%BA%BA%E5%BF%98%E8%AE%B0%E6%8A%A5%E5%90%8D%E6%BE%B3%E7%BD%91%E8%B5%84%E6%A0%BC%E8%B5%9B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "张之臻经纪人忘记报名澳网",
+      "keywords": [
+        "深圳"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "张之臻经纪人忘记报名澳网资格赛",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BC%A0%E4%B9%8B%E8%87%BB%E7%BB%8F%E7%BA%AA%E4%BA%BA%E5%BF%98%E8%AE%B0%E6%8A%A5%E5%90%8D%E6%BE%B3%E7%BD%91%E8%B5%84%E6%A0%BC%E8%B5%9B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b999fd232ce6"
+  }
+}

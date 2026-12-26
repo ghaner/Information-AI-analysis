@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "367293c199db",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E8%88%AA%E4%BA%A4%E6%89%80%EF%BC%9A%E6%9C%AC%E5%91%A8%E8%BF%90%E8%BE%93%E5%B8%82%E5%9C%BA%E7%A8%B3%E4%B8%AD%E5%90%91%E5%A5%BD",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E8%88%AA%E4%BA%A4%E6%89%80%EF%BC%9A%E6%9C%AC%E5%91%A8%E8%BF%90%E8%BE%93%E5%B8%82%E5%9C%BA%E7%A8%B3%E4%B8%AD%E5%90%91%E5%A5%BD",
+    "original_link": "",
+    "title": "上海航交所：本周运输市场稳中向好",
+    "body": "12月25日，上海航交所数据显示，本周中国出口集装箱运输市场稳中向好，多数远洋航线运价上行，综合运价指数达3881.20点，较上期上涨1.8%。",
+    "image": "http://t13.baidu.com/it/u=1747845129,931396540&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F740F4A4D4D107EF4C90300E0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:11+08:00",
+    "hot_score": "753296",
+    "simhash": 6666772487755313376
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "上海航交所：本周运输市场稳中向好",
+      "when": "2026-12-26T14:23:11+08:00",
+      "where": [
+        "中国",
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "上海航交所：本周运输市场稳中向好",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E8%88%AA%E4%BA%A4%E6%89%80%EF%BC%9A%E6%9C%AC%E5%91%A8%E8%BF%90%E8%BE%93%E5%B8%82%E5%9C%BA%E7%A8%B3%E4%B8%AD%E5%90%91%E5%A5%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上海航交所：本周运输市场",
+      "keywords": [
+        "中国",
+        "上海"
+      ],
+      "start_hint": "2026-12-26T14:23:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "上海航交所：本周运输市场稳中向好",
+        "happened_at": "2026-12-26T14:23:11+08:00",
+        "reported_at": "2026-12-26T14:23:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E8%88%AA%E4%BA%A4%E6%89%80%EF%BC%9A%E6%9C%AC%E5%91%A8%E8%BF%90%E8%BE%93%E5%B8%82%E5%9C%BA%E7%A8%B3%E4%B8%AD%E5%90%91%E5%A5%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "367293c199db"
+  }
+}

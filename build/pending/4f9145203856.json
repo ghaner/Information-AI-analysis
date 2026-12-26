@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "4f9145203856",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+    "link": "https://www.baidu.com/s?wd=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+    "original_link": "",
+    "title": "TES官宣369离队",
+    "body": "12月26日，滔搏电子竞技俱乐部（TES）宣布上单选手369（白家浩）离队。此前，369于2018年冬加入TES，离开两年后于2023年冬天回归。今年世界赛前他曾在暂别后归队随队出征。TES感谢其两度携手、六载并肩的付出，并送上祝福期待后会有期。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/73e5b5e26f961a610de4f6d6c4aff1e2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "6084094",
+    "simhash": 4739285345747102329
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "TES官宣369离队",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "TES官宣369离队 12月26日，滔搏电子竞技俱乐部（TES）宣布上单选手369（白家浩）离队"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "TES官宣369离队",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "TES官宣369离队",
+      "keywords": [
+        "TES"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "TES官宣369离队",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4f9145203856"
+  }
+}

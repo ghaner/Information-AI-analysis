@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "f67c6fd72e75",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__70a6df3242e77ead7ef0dc7760e75911b231e904",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__70a6df3242e77ead7ef0dc7760e75911b231e904/",
+    "original_link": "https://www.jpost.com/israel-news/defense-news/article-919373",
+    "title": "14. 以色列国防军和辛贝特摧毁哈马斯武器生产设施，在加沙空袭中击毙10月7日恐怖分子 - The Jerusalem Post",
+    "body": "IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes ( www.jpost.com ) 03:28 #The Jerusalem Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T03:28:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 4833860804315018402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 以色列国防军和辛贝特摧毁哈马斯武器生产设施，在加沙空袭中击毙10月7日恐怖分子 - The Jerusalem Post",
+      "when": "2026-12-26T03:28:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 以色列国防军和辛贝特摧毁哈马斯武器生产设施，在加沙空袭中击毙10月7日恐怖分子 - The Jerusalem Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.jpost.com/israel-news/defense-news/article-919373"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 以色列国防军和辛",
+      "keywords": [
+        "Post",
+        "weapon",
+        "terrorists",
+        "Hamas",
+        "Shin",
+        "Gaza",
+        "destroy",
+        "com",
+        "kill",
+        "以色列",
+        "strikes",
+        "facilities",
+        "production",
+        "Bet",
+        "Jerusalem",
+        "jpost",
+        "The",
+        "Oct",
+        "IDF",
+        "www"
+      ],
+      "start_hint": "2026-12-26T03:28:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 以色列国防军和辛贝特摧毁哈马斯武器生产设施，在加沙空袭中击毙10月7日恐怖分子 - The Jerusalem Post",
+        "happened_at": "2026-12-26T03:28:31+08:00",
+        "reported_at": "2026-12-26T03:28:31+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__70a6df3242e77ead7ef0dc7760e75911b231e904/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f67c6fd72e75"
+  }
+}

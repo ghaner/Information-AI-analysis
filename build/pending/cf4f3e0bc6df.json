@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "cf4f3e0bc6df",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5",
+    "original_link": "",
+    "title": "两名财经大V被查",
+    "body": "广东证监局近日连续查处两名财经自媒体大V。微信公众号“贩财局”运营者范某兴、抖音账号“财经刘掌柜”运营者刘某艺，均因无证券投资咨询从业资格却仍提供有偿荐股服务，被出具警示函。两人通过公开平台引流、私域变现的手法被逐一曝光。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d8137bdb82de5523f7dbf6b0ee574737",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:11+08:00",
+    "hot_score": "3744047",
+    "simhash": 10881244293736499860
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "两名财经大V被查",
+      "when": "2026-12-26T14:23:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "微信公众号“贩财局”运营者范某兴、抖音账号“财经刘掌柜”运营者刘某艺，均因无证券投资咨询从业资格却仍提供有偿荐股服务，被出具警示函"
+      ],
+      "how": [
+        "两人通过公开平台引流、私域变现的手法被逐一曝光"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "两名财经大V被查",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "两名财经大V被查",
+      "keywords": [],
+      "start_hint": "2026-12-26T14:23:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "两名财经大V被查",
+        "happened_at": "2026-12-26T14:23:11+08:00",
+        "reported_at": "2026-12-26T14:23:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cf4f3e0bc6df"
+  }
+}

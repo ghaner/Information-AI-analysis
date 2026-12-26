@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "7e906806a879",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E8%AD%A6%E5%AF%9F%E5%9C%A8%E8%80%81%E5%A6%87%E6%98%8F%E5%80%92%E5%90%8E%E8%87%AA%E6%8B%8D",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E8%AD%A6%E5%AF%9F%E5%9C%A8%E8%80%81%E5%A6%87%E6%98%8F%E5%80%92%E5%90%8E%E8%87%AA%E6%8B%8D",
+    "original_link": "",
+    "title": "以色列警察在老妇昏倒后自拍",
+    "body": "当地时间12月24日，以色列议员提比曝光照片，显示两名警察在巴勒斯坦老妇遭搜家昏倒后微笑自拍。以警方承认并下令调查。",
+    "image": "http://t14.baidu.com/it/u=297010232,4071018322&fm=225&app=113&f=JPEG?w=1080&h=1920&s=6F2205C60E6280DC1E0DDD370300D082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "3267135",
+    "simhash": 1592374977984824984
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "以色列警察在老妇昏倒后自拍",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以色列警察在老妇昏倒后自拍",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E8%AD%A6%E5%AF%9F%E5%9C%A8%E8%80%81%E5%A6%87%E6%98%8F%E5%80%92%E5%90%8E%E8%87%AA%E6%8B%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以色列警察在老妇昏倒后自",
+      "keywords": [
+        "以色列",
+        "巴勒斯坦"
+      ],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以色列警察在老妇昏倒后自拍",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E8%AD%A6%E5%AF%9F%E5%9C%A8%E8%80%81%E5%A6%87%E6%98%8F%E5%80%92%E5%90%8E%E8%87%AA%E6%8B%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7e906806a879"
+  }
+}

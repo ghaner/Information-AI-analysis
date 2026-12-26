@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "a3cafccc8b38",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234729",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234729/",
+    "original_link": "https://www.sciencealert.com/eating-blueberries-daily-for-3-months-boosted-blood-flow-in-the-brain-clinical-trial-shows",
+    "title": "4. 临床试验显示，每天食用蓝莓持续3个月可促进脑部血流",
+    "body": "Eating Blueberries Daily For 3 Months Boosted Blood Flow in The Brain, Clinical Trial Shows ( www.sciencealert.com ) 02:00",
+    "image": "https://www.sciencealert.com/images/2026/12/blueberries-in-punnet.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T02:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 9475656658302961338
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 临床试验显示，每天食用蓝莓持续3个月可促进脑部血流",
+      "when": "2026-12-26T02:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 临床试验显示，每天食用蓝莓持续3个月可促进脑部血流",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "ScienceAlert 中文",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.sciencealert.com/eating-blueberries-daily-for-3-months-boosted-blood-flow-in-the-brain-clinical-trial-shows"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 临床试验显示，每天",
+      "keywords": [
+        "Shows",
+        "com",
+        "Trial",
+        "For",
+        "Blood",
+        "Boosted",
+        "Brain",
+        "Eating",
+        "Daily",
+        "Clinical",
+        "Months",
+        "Flow",
+        "Blueberries",
+        "sciencealert",
+        "The",
+        "www"
+      ],
+      "start_hint": "2026-12-26T02:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 临床试验显示，每天食用蓝莓持续3个月可促进脑部血流",
+        "happened_at": "2026-12-26T02:00:00+08:00",
+        "reported_at": "2026-12-26T02:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234729/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a3cafccc8b38"
+  }
+}

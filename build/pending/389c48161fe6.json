@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "389c48161fe6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%A7%B02027%E5%B9%B4%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E5%B0%86%E9%80%A0%E6%9B%B4%E5%A5%BD%E7%9A%84%E8%BD%A6",
+    "link": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%A7%B02027%E5%B9%B4%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E5%B0%86%E9%80%A0%E6%9B%B4%E5%A5%BD%E7%9A%84%E8%BD%A6",
+    "original_link": "",
+    "title": "雷军称2027年小米汽车将造更好的车",
+    "body": "12月25日，雷军总结小米汽车2026年，称2027年将造更好的车。他透露交付量将破百万辆，SU7等三款车拿下细分市场销量第一。",
+    "image": "http://gips2.baidu.com/it/u=2107835,1888576113&fm=3041&app=3041&f=JPEG?w=600&h=394&s=9F9DA9448E61251731D6E58A0300509B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:11+08:00",
+    "hot_score": "2331513",
+    "simhash": 11953348897663188917
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "雷军称2027年小米汽车将造更好的车",
+      "when": "2026-12-26T14:23:11+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "雷军称2027年小米汽车将造更好的车 12月25日，雷军总结小米汽车2026年，称2027年将造更好的车",
+        "他透露交付量将破百万辆，SU7等三款车拿下细分市场销量第一"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "雷军称2027年小米汽车将造更好的车",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%A7%B02027%E5%B9%B4%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E5%B0%86%E9%80%A0%E6%9B%B4%E5%A5%BD%E7%9A%84%E8%BD%A6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "雷军称2027年小米汽车",
+      "keywords": [
+        "SU7",
+        "小米"
+      ],
+      "start_hint": "2026-12-26T14:23:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "雷军称2027年小米汽车将造更好的车",
+        "happened_at": "2026-12-26T14:23:11+08:00",
+        "reported_at": "2026-12-26T14:23:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%A7%B02027%E5%B9%B4%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E5%B0%86%E9%80%A0%E6%9B%B4%E5%A5%BD%E7%9A%84%E8%BD%A6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "389c48161fe6"
+  }
+}

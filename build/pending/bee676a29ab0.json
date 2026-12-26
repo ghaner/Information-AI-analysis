@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "bee676a29ab0",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__581a84cc36981f4e0dad9c9db77e79568fe21381",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__581a84cc36981f4e0dad9c9db77e79568fe21381/",
+    "original_link": "https://www.kyivpost.com/post/93922",
+    "title": "60. 乌克兰袭击造成严重破坏后，俄罗斯临时恢复克里米亚大桥通车 - Kyiv Post",
+    "body": "Russia Reopens Crimean Bridge to Cars Under Temporary Scheme After Crippling Ukrainian Strikes ( www.kyivpost.com ) 12-25 #Kyiv Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T16:54:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 15984513736026248147
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. 乌克兰袭击造成严重破坏后，俄罗斯临时恢复克里米亚大桥通车 - Kyiv Post",
+      "when": "2026-12-25T16:54:37+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 乌克兰袭击造成严重破坏后，俄罗斯临时恢复克里米亚大桥通车 - Kyiv Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.kyivpost.com/post/93922"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. 乌克兰袭击造成严",
+      "keywords": [
+        "俄罗斯",
+        "kyivpost",
+        "Post",
+        "Ukrainian",
+        "Cars",
+        "Crippling",
+        "Strikes",
+        "Crimean",
+        "乌克兰",
+        "Scheme",
+        "Russia",
+        "com",
+        "After",
+        "Reopens",
+        "Bridge",
+        "Under",
+        "Kyiv",
+        "Temporary",
+        "www"
+      ],
+      "start_hint": "2026-12-25T16:54:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 乌克兰袭击造成严重破坏后，俄罗斯临时恢复克里米亚大桥通车 - Kyiv Post",
+        "happened_at": "2026-12-25T16:54:37+08:00",
+        "reported_at": "2026-12-25T16:54:37+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__581a84cc36981f4e0dad9c9db77e79568fe21381/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bee676a29ab0"
+  }
+}

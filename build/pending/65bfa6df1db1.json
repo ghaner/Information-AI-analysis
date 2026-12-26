@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "65bfa6df1db1",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E",
+    "link": "https://www.baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E",
+    "original_link": "",
+    "title": "哪张脸代表东方美",
+    "body": "最近在海外社交媒体上，一场关于“哪张脸代表东方美”的讨论火了。网友们各贴明星照片“斗图”，讨论很快从“谁代表了东方美”上升到“谁有权定义东方美”的层次。这场讨论最有价值的地方，不在于争出哪一张脸胜出，而在于它让更多人意识到，美从来不是单选题，更不该由某一种文化单方面盖章。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5752ea9662afd634f347502dfb2b319e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "4684352",
+    "simhash": 13458171485013344326
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "哪张脸代表东方美",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "哪张脸代表东方美",
+        "source": "https://www.baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E"
+      },
+      {
+        "text": "谁代表了东方美",
+        "source": "https://www.baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E"
+      },
+      {
+        "text": "谁有权定义东方美",
+        "source": "https://www.baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "哪张脸代表东方美",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "哪张脸代表东方美",
+      "keywords": [],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "哪张脸代表东方美",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "65bfa6df1db1"
+  }
+}

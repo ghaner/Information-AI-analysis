@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "c3152070ae66",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__bdbf6b6941e777c451abdc1896415f1d5738593d",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__bdbf6b6941e777c451abdc1896415f1d5738593d/",
+    "original_link": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
+    "title": "48. 教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
+    "body": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity ( apnews.com ) 12-25 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T18:20:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 1632081971463299326
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "48. 教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
+      "when": "2026-12-25T18:20:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "48. 教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "48. 教宗良十四世在圣",
+      "keywords": [
+        "for",
+        "challenges",
+        "highlights",
+        "Leo",
+        "Christmas",
+        "News",
+        "com",
+        "dignity",
+        "Pope",
+        "appeal",
+        "apnews",
+        "XIV",
+        "human"
+      ],
+      "start_hint": "2026-12-25T18:20:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "48. 教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
+        "happened_at": "2026-12-25T18:20:00+08:00",
+        "reported_at": "2026-12-25T18:20:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__bdbf6b6941e777c451abdc1896415f1d5738593d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3152070ae66"
+  }
+}

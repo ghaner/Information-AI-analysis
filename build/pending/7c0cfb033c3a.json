@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "7c0cfb033c3a",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234824",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234824/",
+    "original_link": "https://www.sciencealert.com/physicists-find-hints-of-a-new-form-of-radioactivity-hiding-in-decades-old-experiments",
+    "title": "6. 物理学家在数十年前的实验中发现一种新型放射性的迹象",
+    "body": "Physicists Find Hints of a New Form of Radioactivity Hiding in Decades-Old Experiments ( www.sciencealert.com ) 12-25",
+    "image": "https://www.sciencealert.com/images/2026/12/gargamelle-1200x675.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T20:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 14305987592842899176
+  },
+  "analysis": {
+    "background": "6. 物理学家在数十年前的实验中发现一种新型放射性的迹象 Physicists Find Hints of a New Form of Radioactivity Hiding in Decades-Old Experiments ( www.sciencealert.com ) 12-25",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "6. 物理学家在数十年前的实验中发现一种新型放射性的迹象",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-25T20:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "6. 物理学家在数十年前",
+      "keywords": [
+        "Form",
+        "Radioactivity",
+        "com",
+        "Find",
+        "Hiding",
+        "New",
+        "Physicists",
+        "sciencealert"
+      ],
+      "start_hint": "2026-12-25T20:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 物理学家在数十年前的实验中发现一种新型放射性的迹象",
+        "happened_at": "2026-12-25T20:00:00+08:00",
+        "reported_at": "2026-12-25T20:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_25__www-sciencealert-com---234824/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "7c0cfb033c3a"
+  }
+}

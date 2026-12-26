@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "b3caa9ab712d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%83%E5%B0%94%E7%8E%9B%E4%B8%80%E8%BE%B9%E5%85%B3%E5%BA%97%E4%B8%80%E8%BE%B9%E5%BC%80%E5%BA%97",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%83%E5%B0%94%E7%8E%9B%E4%B8%80%E8%BE%B9%E5%85%B3%E5%BA%97%E4%B8%80%E8%BE%B9%E5%BC%80%E5%BA%97",
+    "original_link": "",
+    "title": "沃尔玛一边关店一边开店",
+    "body": "12月25日，沃尔玛新一代门店北京首店及社区店华东首店在苏州开业。此前，沃尔玛陆续关闭多地传统大卖场，大润发等也同步收缩老店、开张新店。专家分析，受消费习惯改变等影响，超市向小型化发展成必然趋势，未来竞争核心将转向自有品牌和差异化。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/85de84499a53770f04dd00bb1734f6aa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:11+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:11+08:00",
+    "hot_score": "1683184",
+    "simhash": 8064057405866455411
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "沃尔玛一边关店一边开店",
+      "when": "2026-12-26T14:23:11+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "专家分析，受消费习惯改变等影响，超市向小型化发展成必然趋势，未来竞争核心将转向自有品牌和差异化"
+      ],
+      "how": [
+        "专家分析，受消费习惯改变等影响，超市向小型化发展成必然趋势，未来竞争核心将转向自有品牌和差异化"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "沃尔玛一边关店一边开店",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%83%E5%B0%94%E7%8E%9B%E4%B8%80%E8%BE%B9%E5%85%B3%E5%BA%97%E4%B8%80%E8%BE%B9%E5%BC%80%E5%BA%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "沃尔玛一边关店一边开店",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-26T14:23:11+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "沃尔玛一边关店一边开店",
+        "happened_at": "2026-12-26T14:23:11+08:00",
+        "reported_at": "2026-12-26T14:23:11+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%83%E5%B0%94%E7%8E%9B%E4%B8%80%E8%BE%B9%E5%85%B3%E5%BA%97%E4%B8%80%E8%BE%B9%E5%BC%80%E5%BA%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b3caa9ab712d"
+  }
+}

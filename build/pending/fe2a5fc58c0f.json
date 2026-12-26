@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "fe2a5fc58c0f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E7%99%BD%E9%B9%BF%E5%8E%9F%E7%BD%91%E7%BA%A2%E5%AD%A4%E7%8B%AC%E6%A0%91%E8%A2%AB%E8%BF%9E%E6%A0%B9%E6%8B%94%E8%B5%B0",
+    "link": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E7%99%BD%E9%B9%BF%E5%8E%9F%E7%BD%91%E7%BA%A2%E5%AD%A4%E7%8B%AC%E6%A0%91%E8%A2%AB%E8%BF%9E%E6%A0%B9%E6%8B%94%E8%B5%B0",
+    "original_link": "",
+    "title": "西安白鹿原网红孤独树被连根拔走",
+    "body": "12月25日，西安长安魏寨街道白庙村村民回应称，白鹿原网红“孤独树”近日被连根拔走，原因不明。麦田主人反映，目前仍有人开车进地里转圈。此前，该树因可同框拍摄秦岭走红，游客常踩踏麦田致麦子受损曾引发热议。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/4a390fe1ab47da1c593f81689caea264",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T14:23:12+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-26T14:23:12+08:00",
+    "hot_score": "5416104",
+    "simhash": 11664849285492867230
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "西安白鹿原网红孤独树被连根拔走",
+      "when": "2026-12-26T14:23:12+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "西安白鹿原网红孤独树被连根拔走 12月25日，西安长安魏寨街道白庙村村民回应称，白鹿原网红“孤独树”近日被连根拔走，原因不明",
+        "此前，该树因可同框拍摄秦岭走红，游客常踩踏麦田致麦子受损曾引发热议"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "西安白鹿原网红孤独树被连根拔走",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E7%99%BD%E9%B9%BF%E5%8E%9F%E7%BD%91%E7%BA%A2%E5%AD%A4%E7%8B%AC%E6%A0%91%E8%A2%AB%E8%BF%9E%E6%A0%B9%E6%8B%94%E8%B5%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "西安白鹿原网红孤独树被连",
+      "keywords": [],
+      "start_hint": "2026-12-26T14:23:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "西安白鹿原网红孤独树被连根拔走",
+        "happened_at": "2026-12-26T14:23:12+08:00",
+        "reported_at": "2026-12-26T14:23:12+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E7%99%BD%E9%B9%BF%E5%8E%9F%E7%BD%91%E7%BA%A2%E5%AD%A4%E7%8B%AC%E6%A0%91%E8%A2%AB%E8%BF%9E%E6%A0%B9%E6%8B%94%E8%B5%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fe2a5fc58c0f"
+  }
+}

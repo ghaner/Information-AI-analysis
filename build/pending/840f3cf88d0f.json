@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "840f3cf88d0f",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__67883dd3a02174029acbaa3f4c47112dd7bc3a40",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__67883dd3a02174029acbaa3f4c47112dd7bc3a40/",
+    "original_link": "https://apnews.com/article/syria-idlib-christians-christmas-seized-properties-826c066930cc8fae0c7bce9e65f0dfd3",
+    "title": "15. 在叙利亚伊德利卜，一场圣诞弥撒标志着一个村庄在多年被迫失去家园后重获新生 - AP News",
+    "body": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession ( apnews.com ) 00:26 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T00:26:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 1221960483029114989
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "15. 在叙利亚伊德利卜，一场圣诞弥撒标志着一个村庄在多年被迫失去家园后重获新生 - AP News",
+      "when": "2026-12-26T00:26:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "15. 在叙利亚伊德利卜，一场圣诞弥撒标志着一个村庄在多年被迫失去家园后重获新生 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/syria-idlib-christians-christmas-seized-properties-826c066930cc8fae0c7bce9e65f0dfd3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "15. 在叙利亚伊德利卜",
+      "keywords": [
+        "mass",
+        "Christmas",
+        "News",
+        "years",
+        "com",
+        "signals",
+        "Syria",
+        "Idlib",
+        "dispossession",
+        "apnews",
+        "after",
+        "village",
+        "comeback"
+      ],
+      "start_hint": "2026-12-26T00:26:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "15. 在叙利亚伊德利卜，一场圣诞弥撒标志着一个村庄在多年被迫失去家园后重获新生 - AP News",
+        "happened_at": "2026-12-26T00:26:00+08:00",
+        "reported_at": "2026-12-26T00:26:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__67883dd3a02174029acbaa3f4c47112dd7bc3a40/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "840f3cf88d0f"
+  }
+}

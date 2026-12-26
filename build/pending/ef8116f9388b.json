@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "ef8116f9388b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__927dd739a45e6448b627c200ed3b54d0605a85b7",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__927dd739a45e6448b627c200ed3b54d0605a85b7/",
+    "original_link": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+    "title": "42. “为什么会是俄罗斯？”：特朗普质疑塞尔维亚致命爆炸事件的原因 - NBC News",
+    "body": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts ( www.nbcnews.com ) 12-25 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T21:59:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 9227124452182347442
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. “为什么会是俄罗斯？”：特朗普质疑塞尔维亚致命爆炸事件的原因 - NBC News",
+      "when": "2026-12-25T21:59:48+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "”：特朗普质疑塞尔维亚致命爆炸事件的原因 - NBC News ‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts ( www.nbcnews.com ) 12-25 #NBC News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "为什么会是俄罗斯？",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__927dd739a45e6448b627c200ed3b54d0605a85b7/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. “为什么会是俄罗斯？”：特朗普质疑塞尔维亚致命爆炸事件的原因 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. “为什么会是俄罗",
+      "keywords": [
+        "Trump",
+        "Russia",
+        "特朗普",
+        "俄罗斯",
+        "News",
+        "Why",
+        "cause",
+        "deadly",
+        "blasts",
+        "com",
+        "Serbia",
+        "www",
+        "nbcnews",
+        "would",
+        "NBC",
+        "questions"
+      ],
+      "start_hint": "2026-12-25T21:59:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. “为什么会是俄罗斯？”：特朗普质疑塞尔维亚致命爆炸事件的原因 - NBC News",
+        "happened_at": "2026-12-25T21:59:48+08:00",
+        "reported_at": "2026-12-25T21:59:48+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__927dd739a45e6448b627c200ed3b54d0605a85b7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ef8116f9388b"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "721a8ea504ce",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__3feaac41b077e900f26e3e67a05568942a72338f",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__3feaac41b077e900f26e3e67a05568942a72338f/",
+    "original_link": "https://www.bbc.com/news/articles/c9m2201g30l7o",
+    "title": "37. 国王在圣诞广播讲话中表示，科技绝不能掩盖人性的光辉 - BBC",
+    "body": "Technology must never eclipse light of humanity, King says in Christmas broadcast ( www.bbc.com ) 12-25 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T23:10:04+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 5022747705060050904
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "37. 国王在圣诞广播讲话中表示，科技绝不能掩盖人性的光辉 - BBC",
+      "when": "2026-12-25T23:10:04+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "37. 国王在圣诞广播讲话中表示，科技绝不能掩盖人性的光辉 - BBC Technology must never eclipse light of humanity, King says in Christmas broadcast ( www.bbc.com ) 12-25 #BBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 国王在圣诞广播讲话中表示，科技绝不能掩盖人性的光辉 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/c9m2201g30l7o"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "37. 国王在圣诞广播讲",
+      "keywords": [
+        "Technology",
+        "Christmas",
+        "com",
+        "BBC",
+        "says",
+        "must",
+        "light",
+        "humanity",
+        "King",
+        "eclipse",
+        "never",
+        "www",
+        "broadcast",
+        "bbc"
+      ],
+      "start_hint": "2026-12-25T23:10:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 国王在圣诞广播讲话中表示，科技绝不能掩盖人性的光辉 - BBC",
+        "happened_at": "2026-12-25T23:10:04+08:00",
+        "reported_at": "2026-12-25T23:10:04+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_25__3feaac41b077e900f26e3e67a05568942a72338f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "721a8ea504ce"
+  }
+}

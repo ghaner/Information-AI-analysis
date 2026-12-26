@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "fcd805fae5b4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__b820fa856e733b78ba240abcacad070ccfbb6574",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__b820fa856e733b78ba240abcacad070ccfbb6574/",
+    "original_link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+    "title": "11. 日本批准创纪录的国防预算草案，计划建造垂直发射系统潜艇 - Naval News",
+    "body": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans ( www.navalnews.com ) 12-25 #Naval News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-25T18:38:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-26T14:23:10+08:00",
+    "hot_score": "",
+    "simhash": 1005824099054069431
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 日本批准创纪录的国防预算草案，计划建造垂直发射系统潜艇 - Naval News",
+      "when": "2026-12-25T18:38:12+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "11. 日本批准创纪录的国防预算草案，计划建造垂直发射系统潜艇 - Naval News Japan Approves Record Draft Defense Budget with VLS Submarine Plans ( www.navalnews.com ) 12-25 #Naval News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 日本批准创纪录的国防预算草案，计划建造垂直发射系统潜艇 - Naval News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 日本批准创纪录的",
+      "keywords": [
+        "navalnews",
+        "Record",
+        "日本",
+        "com",
+        "News",
+        "with",
+        "Submarine",
+        "VLS",
+        "Japan",
+        "Draft",
+        "Plans",
+        "Naval",
+        "Defense",
+        "Budget",
+        "Approves",
+        "www"
+      ],
+      "start_hint": "2026-12-25T18:38:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 日本批准创纪录的国防预算草案，计划建造垂直发射系统潜艇 - Naval News",
+        "happened_at": "2026-12-25T18:38:12+08:00",
+        "reported_at": "2026-12-25T18:38:12+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__b820fa856e733b78ba240abcacad070ccfbb6574/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fcd805fae5b4"
+  }
+}
