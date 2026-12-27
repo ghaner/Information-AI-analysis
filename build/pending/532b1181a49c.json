@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "532b1181a49c",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%9B%E4%BB%B7381%E5%85%83%E7%9A%84%E7%BE%BD%E7%BB%92%E6%9C%8D%E8%83%96%E4%B8%9C%E6%9D%A5%E4%BB%85%E5%94%AE399%E5%85%83",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%9B%E4%BB%B7381%E5%85%83%E7%9A%84%E7%BE%BD%E7%BB%92%E6%9C%8D%E8%83%96%E4%B8%9C%E6%9D%A5%E4%BB%85%E5%94%AE399%E5%85%83",
+    "original_link": "",
+    "title": "进价381元的羽绒服胖东来仅售399元",
+    "body": "12月25日，记者在胖东来生活广场看到羽绒服售卖区人头攒动，排起长队。标签清晰标明进货价与售价，一款进价381.6元的羽绒服仅售399元，毛利率4.36%。此外，因季末出清调价，胖东来向近期已购买的顾客退还了200多元差价。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ea72a003a0f34e26d5717ad1db385366",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "4843301",
+    "simhash": 1080853397977780972
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "进价381元的羽绒服胖东来仅售399元",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此外，因季末出清调价，胖东来向近期已购买的顾客退还了200多元差价"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "进价381元的羽绒服胖东来仅售399元",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%9B%E4%BB%B7381%E5%85%83%E7%9A%84%E7%BE%BD%E7%BB%92%E6%9C%8D%E8%83%96%E4%B8%9C%E6%9D%A5%E4%BB%85%E5%94%AE399%E5%85%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "进价381元的羽绒服胖东",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "进价381元的羽绒服胖东来仅售399元",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%9B%E4%BB%B7381%E5%85%83%E7%9A%84%E7%BE%BD%E7%BB%92%E6%9C%8D%E8%83%96%E4%B8%9C%E6%9D%A5%E4%BB%85%E5%94%AE399%E5%85%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "532b1181a49c"
+  }
+}

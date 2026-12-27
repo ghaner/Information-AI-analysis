@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "2fd19a608c73",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E9%9B%B7%E8%AF%BA%E5%9B%A0%E8%B5%B7%E7%81%AB%E9%A3%8E%E9%99%A9%E8%A6%81%E6%B1%82%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E5%81%9C%E9%A9%B6",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E9%9B%B7%E8%AF%BA%E5%9B%A0%E8%B5%B7%E7%81%AB%E9%A3%8E%E9%99%A9%E8%A6%81%E6%B1%82%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E5%81%9C%E9%A9%B6",
+    "original_link": "",
+    "title": "法国雷诺因起火风险要求电动汽车停驶",
+    "body": "12月24日和25日，雷诺集团因起火风险要求1152辆阿尔派A390电动汽车停驶，其后部驱动电机逆变器存在缺陷易致过热。",
+    "image": "http://t15.baidu.com/it/u=2311565016,1473153886&fm=225&app=113&f=JPEG?w=1080&h=1920&s=AF3C7A86038A2FEF4BADA503030070C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "1081460",
+    "simhash": 1184626043762702307
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "雷诺集团"
+      ],
+      "what": "法国雷诺因起火风险要求电动汽车停驶",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "法国雷诺因起火风险要求电动汽车停驶 12月24日和25日，雷诺集团因起火风险要求1152辆阿尔派A390电动汽车停驶，其后部驱动电机逆变器存在缺陷易致过热"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "法国雷诺因起火风险要求电动汽车停驶",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E9%9B%B7%E8%AF%BA%E5%9B%A0%E8%B5%B7%E7%81%AB%E9%A3%8E%E9%99%A9%E8%A6%81%E6%B1%82%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E5%81%9C%E9%A9%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "雷诺集团",
+      "keywords": [
+        "雷诺集团",
+        "法国",
+        "A390"
+      ],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "法国雷诺因起火风险要求电动汽车停驶",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E9%9B%B7%E8%AF%BA%E5%9B%A0%E8%B5%B7%E7%81%AB%E9%A3%8E%E9%99%A9%E8%A6%81%E6%B1%82%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E5%81%9C%E9%A9%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2fd19a608c73"
+  }
+}

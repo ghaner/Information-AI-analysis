@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "4463c2a07df0",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A8%83%E5%93%88%E5%93%88%E5%91%98%E5%B7%A5%E7%A7%B0%E4%B8%8D%E5%90%8C%E6%84%8F%E2%80%9C%E4%BB%93%E4%BF%83%E5%A4%8D%E5%B7%A5%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%A8%83%E5%93%88%E5%93%88%E5%91%98%E5%B7%A5%E7%A7%B0%E4%B8%8D%E5%90%8C%E6%84%8F%E2%80%9C%E4%BB%93%E4%BF%83%E5%A4%8D%E5%B7%A5%E2%80%9D",
+    "original_link": "",
+    "title": "娃哈哈员工称不同意“仓促复工”",
+    "body": "12月26日，娃哈哈集团通知下沙基地12月28日复工，逾期未返岗按旷工处理，严重者或被解除劳动合同。此前，员工因降薪、停产等问题未解决，拒绝仓促复工，要求恢复正常工资待遇或给予合理补偿协商离职。公司负责人称将协调但未给方案。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0f527597d898e662f1cdea6a5bf1282a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "3897092",
+    "simhash": 3686586157856334081
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "娃哈哈集团"
+      ],
+      "what": "娃哈哈员工称不同意“仓促复工”",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此前，员工因降薪、停产等问题未解决，拒绝仓促复工，要求恢复正常工资待遇或给予合理补偿协商离职"
+      ],
+      "how": [
+        "公司负责人称将协调但未给方案"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "娃哈哈员工称不同意“仓促复工”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A8%83%E5%93%88%E5%93%88%E5%91%98%E5%B7%A5%E7%A7%B0%E4%B8%8D%E5%90%8C%E6%84%8F%E2%80%9C%E4%BB%93%E4%BF%83%E5%A4%8D%E5%B7%A5%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "娃哈哈集团",
+      "keywords": [
+        "娃哈哈集团"
+      ],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "娃哈哈员工称不同意“仓促复工”",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A8%83%E5%93%88%E5%93%88%E5%91%98%E5%B7%A5%E7%A7%B0%E4%B8%8D%E5%90%8C%E6%84%8F%E2%80%9C%E4%BB%93%E4%BF%83%E5%A4%8D%E5%B7%A5%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4463c2a07df0"
+  }
+}

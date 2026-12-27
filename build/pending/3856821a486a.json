@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "3856821a486a",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__f8d957418923fbcf080e875480accb981651479e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__f8d957418923fbcf080e875480accb981651479e/",
+    "original_link": "https://komonews.com/news/local/second-storm-knocks-out-power-across-western-washington-as-crews-restore-earlier-damage",
+    "title": "13. 第二场风暴导致华盛顿州西部大范围停电，抢修人员正在修复此前的受损设施 - KOMO",
+    "body": "Second storm knocks out power across western Washington as crews restore earlier damage ( komonews.com ) 03:14 #KOMO",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T03:14:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 17303851391939933168
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "13. 第二场风暴导致华盛顿州西部大范围停电，抢修人员正在修复此前的受损设施 - KOMO",
+      "when": "2026-12-27T03:14:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "13. 第二场风暴导致华盛顿州西部大范围停电，抢修人员正在修复此前的受损设施 - KOMO Second storm knocks out power across western Washington as crews restore earlier damage ( komonews.com ) 03:14 #KOMO"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 第二场风暴导致华盛顿州西部大范围停电，抢修人员正在修复此前的受损设施 - KOMO",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://komonews.com/news/local/second-storm-knocks-out-power-across-western-washington-as-crews-restore-earlier-damage"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "13. 第二场风暴导致华",
+      "keywords": [
+        "KOMO",
+        "crews",
+        "western",
+        "earlier",
+        "across",
+        "damage",
+        "Washington",
+        "com",
+        "power",
+        "Second",
+        "komonews",
+        "restore",
+        "out",
+        "storm",
+        "knocks"
+      ],
+      "start_hint": "2026-12-27T03:14:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 第二场风暴导致华盛顿州西部大范围停电，抢修人员正在修复此前的受损设施 - KOMO",
+        "happened_at": "2026-12-27T03:14:00+08:00",
+        "reported_at": "2026-12-27T03:14:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__f8d957418923fbcf080e875480accb981651479e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3856821a486a"
+  }
+}

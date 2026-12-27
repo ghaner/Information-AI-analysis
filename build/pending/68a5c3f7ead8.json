@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "68a5c3f7ead8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__9904b6d2d3148f2de8ea9ef37664f9da5763ecc3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__9904b6d2d3148f2de8ea9ef37664f9da5763ecc3/",
+    "original_link": "https://www.foxnews.com/deals/end-of-year-sales",
+    "title": "26. 零售商以大幅降价为2026年收尾——这些商品值得入手 - Fox News",
+    "body": "Retailers are closing out 2026 with big price cuts — here's what's worth buying ( www.foxnews.com ) 12-26 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T17:00:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 9620892439139403546
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "26. 零售商以大幅降价为2026年收尾——这些商品值得入手 - Fox News",
+      "when": "2026-12-26T17:00:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "26. 零售商以大幅降价为2026年收尾——这些商品值得入手 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/deals/end-of-year-sales"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "26. 零售商以大幅降价",
+      "keywords": [
+        "with",
+        "Fox",
+        "here",
+        "News",
+        "price",
+        "cuts",
+        "foxnews",
+        "com",
+        "closing",
+        "big",
+        "out",
+        "what",
+        "are",
+        "buying",
+        "www",
+        "worth",
+        "Retailers"
+      ],
+      "start_hint": "2026-12-26T17:00:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "26. 零售商以大幅降价为2026年收尾——这些商品值得入手 - Fox News",
+        "happened_at": "2026-12-26T17:00:24+08:00",
+        "reported_at": "2026-12-26T17:00:24+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__9904b6d2d3148f2de8ea9ef37664f9da5763ecc3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "68a5c3f7ead8"
+  }
+}

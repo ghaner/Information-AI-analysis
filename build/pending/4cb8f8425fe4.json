@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "4cb8f8425fe4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__a9ad1e0370e5b744d66ea49bbf9810292766271e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__a9ad1e0370e5b744d66ea49bbf9810292766271e/",
+    "original_link": "https://www.jpost.com/international/article-919386",
+    "title": "60. 阿联酋官员退出与特朗普有关联的加密货币公司投资 - The Jerusalem Post",
+    "body": "UAE official backs out of Trump-linked crypto firm investment ( www.jpost.com ) 12-26 #The Jerusalem Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T12:13:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 18077544264880953726
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "朗普有关联的加密货币公司"
+      ],
+      "what": "60. 阿联酋官员退出与特朗普有关联的加密货币公司投资 - The Jerusalem Post",
+      "when": "2026-12-26T12:13:43+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 阿联酋官员退出与特朗普有关联的加密货币公司投资 - The Jerusalem Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.jpost.com/international/article-919386"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "朗普有关联的加密货币公司",
+      "keywords": [
+        "jpost",
+        "UAE",
+        "firm",
+        "backs",
+        "linked",
+        "official",
+        "特朗普",
+        "com",
+        "有关联的加密货币公司",
+        "Jerusalem",
+        "out",
+        "Trump",
+        "The",
+        "Post",
+        "www",
+        "investment",
+        "crypto"
+      ],
+      "start_hint": "2026-12-26T12:13:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 阿联酋官员退出与特朗普有关联的加密货币公司投资 - The Jerusalem Post",
+        "happened_at": "2026-12-26T12:13:43+08:00",
+        "reported_at": "2026-12-26T12:13:43+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__a9ad1e0370e5b744d66ea49bbf9810292766271e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4cb8f8425fe4"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "84dee3b7b2ad",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__76df0cae05ffa5aa7883955448c69c6ca864211d",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__76df0cae05ffa5aa7883955448c69c6ca864211d/",
+    "original_link": "https://apnews.com/article/christmas-mideast-gaza-25-december-2026-3fca42eebe76f34017d905e028e1c84a",
+    "title": "77. 伊拉克一支受伊朗支持的民兵组织声称袭击了科威特的一处美国基地，以及其他中东新闻 - AP News",
+    "body": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news ( apnews.com ) 12-26 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T04:41:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 8390589757123407295
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "一支受伊朗支持的民兵组织"
+      ],
+      "what": "77. 伊拉克一支受伊朗支持的民兵组织声称袭击了科威特的一处美国基地，以及其他中东新闻 - AP News",
+      "when": "2026-12-26T04:41:00+08:00",
+      "where": [
+        "美国",
+        "中东"
+      ],
+      "why": [
+        "77. 伊拉克一支受伊朗支持的民兵组织声称袭击了科威特的一处美国基地，以及其他中东新闻 - AP News An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news ( apnews.com ) 12-26 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "77. 伊拉克一支受伊朗支持的民兵组织声称袭击了科威特的一处美国基地，以及其他中东新闻 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/christmas-mideast-gaza-25-december-2026-3fca42eebe76f34017d905e028e1c84a"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "一支受伊朗支持的民兵组织",
+      "keywords": [
+        "claims",
+        "targeted",
+        "Kuwait",
+        "base",
+        "News",
+        "backed",
+        "com",
+        "伊朗",
+        "other",
+        "Iraq",
+        "apnews",
+        "news",
+        "受伊朗支持的民兵组织",
+        "and",
+        "militia",
+        "Iran",
+        "Mideast",
+        "美国",
+        "中东"
+      ],
+      "start_hint": "2026-12-26T04:41:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "77. 伊拉克一支受伊朗支持的民兵组织声称袭击了科威特的一处美国基地，以及其他中东新闻 - AP News",
+        "happened_at": "2026-12-26T04:41:00+08:00",
+        "reported_at": "2026-12-26T04:41:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__76df0cae05ffa5aa7883955448c69c6ca864211d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "84dee3b7b2ad"
+  }
+}

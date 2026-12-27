@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "27eb96d123fe",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%8E%A5%E5%BE%85%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E7%BC%BA%E5%B8%AD%E5%9C%B0%E9%9C%87%E8%BF%BD%E6%82%BC%E4%BB%AA%E5%BC%8F",
+    "link": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%8E%A5%E5%BE%85%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E7%BC%BA%E5%B8%AD%E5%9C%B0%E9%9C%87%E8%BF%BD%E6%82%BC%E4%BB%AA%E5%BC%8F",
+    "original_link": "",
+    "title": "高市接待相扑冠军缺席地震追悼仪式",
+    "body": "当地时间12月25日，高市早苗会见相扑冠军并比对手掌大小，引发日本网民质疑其热衷作秀。此前，她已确认连续第二年缺席能登地震追悼仪式，遭舆论批评。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2896637247840c6f91936bb2464accba",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "1220372",
+    "simhash": 2406401559977656338
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "高市接待相扑冠军缺席地震追悼仪式",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "高市接待相扑冠军缺席地震追悼仪式",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%8E%A5%E5%BE%85%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E7%BC%BA%E5%B8%AD%E5%9C%B0%E9%9C%87%E8%BF%BD%E6%82%BC%E4%BB%AA%E5%BC%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "高市接待相扑冠军缺席地震",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "高市接待相扑冠军缺席地震追悼仪式",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%8E%A5%E5%BE%85%E7%9B%B8%E6%89%91%E5%86%A0%E5%86%9B%E7%BC%BA%E5%B8%AD%E5%9C%B0%E9%9C%87%E8%BF%BD%E6%82%BC%E4%BB%AA%E5%BC%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "27eb96d123fe"
+  }
+}

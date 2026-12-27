@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "e421ca2a6a08",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__f4530f7d48e5dd9ce850241261bee6c4359381cb",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__f4530f7d48e5dd9ce850241261bee6c4359381cb/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+    "title": "8. 乌克兰指控俄罗斯向基辅发电厂发射朝鲜导弹 - Al Jazeera",
+    "body": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant ( www.aljazeera.com ) 02:50 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T02:50:04+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 15394420141164909554
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8. 乌克兰指控俄罗斯向基辅发电厂发射朝鲜导弹 - Al Jazeera",
+      "when": "2026-12-27T02:50:04+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8. 乌克兰指控俄罗斯向基辅发电厂发射朝鲜导弹 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8. 乌克兰指控俄罗斯向",
+      "keywords": [
+        "Russia",
+        "North",
+        "乌克兰",
+        "俄罗斯",
+        "missiles",
+        "accuses",
+        "Jazeera",
+        "plant",
+        "com",
+        "power",
+        "Korean",
+        "aljazeera",
+        "firing",
+        "Kyiv",
+        "Ukraine",
+        "www"
+      ],
+      "start_hint": "2026-12-27T02:50:04+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8. 乌克兰指控俄罗斯向基辅发电厂发射朝鲜导弹 - Al Jazeera",
+        "happened_at": "2026-12-27T02:50:04+08:00",
+        "reported_at": "2026-12-27T02:50:04+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__f4530f7d48e5dd9ce850241261bee6c4359381cb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e421ca2a6a08"
+  }
+}

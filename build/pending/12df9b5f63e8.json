@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "12df9b5f63e8",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__221cc1d74cdaea9f5c2de195773d98089c07adef",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__221cc1d74cdaea9f5c2de195773d98089c07adef/",
+    "original_link": "https://www.timesofisrael.com/police-said-set-to-double-presence-at-tel-aviv-anti-government-rally-expecting-another-night-of-violence/",
+    "title": "31. 警方将在内塔尼亚胡特拉维夫反政府集会上增派警力，预计暴力事件将增多 - The Times of Israel",
+    "body": "Police doubling presence at Netanyahu’s Tel Aviv anti-government rally, expecting more violence ( www.timesofisrael.com ) 12-26 #The Times of Israel",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T19:35:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 9713326703311428912
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "内塔尼亚胡特拉维夫反政府"
+      ],
+      "what": "31. 警方将在内塔尼亚胡特拉维夫反政府集会上增派警力，预计暴力事件将增多 - The Times of Israel",
+      "when": "2026-12-26T19:35:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "31. 警方将在内塔尼亚胡特拉维夫反政府集会上增派警力，预计暴力事件将增多 - The Times of Israel Police doubling presence at Netanyahu’s Tel Aviv anti-government rally, expecting more violence ( www.timesofisrael.com ) 12-26 #The Times of Israel"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. 警方将在内塔尼亚胡特拉维夫反政府集会上增派警力，预计暴力事件将增多 - The Times of Israel",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.timesofisrael.com/police-said-set-to-double-presence-at-tel-aviv-anti-government-rally-expecting-another-night-of-violence/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "内塔尼亚胡特拉维夫反政府",
+      "keywords": [
+        "Tel",
+        "expecting",
+        "violence",
+        "Police",
+        "rally",
+        "presence",
+        "doubling",
+        "The",
+        "www",
+        "more",
+        "anti",
+        "timesofisrael",
+        "government",
+        "Aviv",
+        "Netanyahu",
+        "尼亚胡特拉维夫反政府",
+        "com",
+        "Times",
+        "Israel"
+      ],
+      "start_hint": "2026-12-26T19:35:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. 警方将在内塔尼亚胡特拉维夫反政府集会上增派警力，预计暴力事件将增多 - The Times of Israel",
+        "happened_at": "2026-12-26T19:35:14+08:00",
+        "reported_at": "2026-12-26T19:35:14+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__221cc1d74cdaea9f5c2de195773d98089c07adef/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "12df9b5f63e8"
+  }
+}

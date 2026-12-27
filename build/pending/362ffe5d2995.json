@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "362ffe5d2995",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%E6%96%B0%E6%8B%9B%E7%89%8C+%E8%93%9D%E5%BA%95%E7%99%BD%E5%AD%97",
+    "link": "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%E6%96%B0%E6%8B%9B%E7%89%8C+%E8%93%9D%E5%BA%95%E7%99%BD%E5%AD%97",
+    "original_link": "",
+    "title": "瑞幸咖啡新招牌 蓝底白字",
+    "body": "12月26日凌晨，瑞幸咖啡位于香港旺角的新分店招牌被工人用鲜红色胶帆布完全包起。此前，该店正在装修的蓝底白字直立灯箱招牌在社交平台疯传，因设计神似香港殡仪馆，被网友吐槽“殡仪风”且“不太吉利”。目前店铺装修仍未完成，招牌是否重新设计及开业时间暂未有进一步消息。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/161d739018d6eba7e95dbd7d162a9456",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "3979673",
+    "simhash": 10953150371666614282
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "瑞幸咖啡新招牌 蓝底白字",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "香港"
+      ],
+      "why": [
+        "此前，该店正在装修的蓝底白字直立灯箱招牌在社交平台疯传，因设计神似香港殡仪馆，被网友吐槽“殡仪风”且“不太吉利”"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "瑞幸咖啡新招牌 蓝底白字",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%E6%96%B0%E6%8B%9B%E7%89%8C+%E8%93%9D%E5%BA%95%E7%99%BD%E5%AD%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "瑞幸咖啡新招牌 蓝底白字",
+      "keywords": [
+        "香港"
+      ],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "瑞幸咖啡新招牌 蓝底白字",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%E6%96%B0%E6%8B%9B%E7%89%8C+%E8%93%9D%E5%BA%95%E7%99%BD%E5%AD%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "362ffe5d2995"
+  }
+}

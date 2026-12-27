@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1001e59c6cb6",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=AI%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB+%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80",
+    "link": "https://www.baidu.com/s?wd=AI%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB+%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80",
+    "original_link": "",
+    "title": "AI反复提醒男子就医 查出颅内出血",
+    "body": "12月8日，一网友发视频回忆称，夜宵后头晕怀疑木耳中毒去问AI，AI未细聊木耳反而反复提醒快去医院。该男子就医后查出颅内出血，转入中南大学湘雅二医院确诊为脑动静脉瘘破裂出血，经手术恢复良好。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/59d329322635ad1d621da355f050512b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "4842689",
+    "simhash": 308778198706082437
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "转入中南大学"
+      ],
+      "what": "AI反复提醒男子就医 查出颅内出血",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "AI反复提醒男子就医 查出颅内出血",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=AI%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB+%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "转入中南大学",
+      "keywords": [
+        "转入中南大学"
+      ],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "AI反复提醒男子就医 查出颅内出血",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=AI%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB+%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1001e59c6cb6"
+  }
+}

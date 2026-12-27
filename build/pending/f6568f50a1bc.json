@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "f6568f50a1bc",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5CEO%E8%B4%A8%E7%96%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5CEO%E8%B4%A8%E7%96%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96",
+    "original_link": "",
+    "title": "川崎重工CEO质疑人形机器人商业化",
+    "body": "12月27日，川崎重工CEO质疑人形机器人商业化逻辑，称其易陷“样样通、样样松”境地，指厂商误以为通用机器人优于专用设备。",
+    "image": "http://t9.baidu.com/it/u=744042205,2286346308&fm=217&app=125&f=JPEG?w=640&h=657&s=F8C3895442C63FED76B29EDD030010AD",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "277026",
+    "simhash": 20285198462133120
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "川崎重工CEO质疑人形机器人商业化",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "样样通、样样松",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5CEO%E8%B4%A8%E7%96%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "川崎重工CEO质疑人形机器人商业化",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5CEO%E8%B4%A8%E7%96%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "川崎重工CEO质疑人形机",
+      "keywords": [
+        "CEO"
+      ],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "川崎重工CEO质疑人形机器人商业化",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5CEO%E8%B4%A8%E7%96%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f6568f50a1bc"
+  }
+}

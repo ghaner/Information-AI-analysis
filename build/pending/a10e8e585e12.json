@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "a10e8e585e12",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__b9394972bca77a483671d6d68f4ade35b7f7270e",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__b9394972bca77a483671d6d68f4ade35b7f7270e/",
+    "original_link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "title": "57. Nexi 数据泄露暴露了约 42,000 笔交易的银行卡数据，其中包括部分 CVV - The Hacker News",
+    "body": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs ( thehackernews.com ) 12-26 #The Hacker News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T16:47:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 3160641622340740793
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "笔交易的银行"
+      ],
+      "what": "57. Nexi 数据泄露暴露了约 42,000 笔交易的银行卡数据，其中包括部分 CVV - The Hacker News",
+      "when": "2026-12-26T16:47:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. Nexi 数据泄露暴露了约 42,000 笔交易的银行卡数据，其中包括部分 CVV - The Hacker News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "笔交易的银行",
+      "keywords": [
+        "Data",
+        "Hacker",
+        "News",
+        "Breach",
+        "Card",
+        "Nexi",
+        "com",
+        "CVVs",
+        "thehackernews",
+        "Exposes",
+        "From",
+        "About",
+        "Some",
+        "笔交易的银行",
+        "The",
+        "CVV",
+        "Transactions",
+        "Including"
+      ],
+      "start_hint": "2026-12-26T16:47:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. Nexi 数据泄露暴露了约 42,000 笔交易的银行卡数据，其中包括部分 CVV - The Hacker News",
+        "happened_at": "2026-12-26T16:47:00+08:00",
+        "reported_at": "2026-12-26T16:47:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__b9394972bca77a483671d6d68f4ade35b7f7270e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a10e8e585e12"
+  }
+}

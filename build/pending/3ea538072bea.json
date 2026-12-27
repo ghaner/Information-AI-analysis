@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "3ea538072bea",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9AHBM%E9%9C%80%E6%B1%82%E4%B8%8D%E5%86%8D%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B5%96%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9AHBM%E9%9C%80%E6%B1%82%E4%B8%8D%E5%86%8D%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B5%96%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+    "original_link": "",
+    "title": "机构：HBM需求不再高度依赖英伟达",
+    "body": "Omdia预测，英伟达在HBM需求占比将从2025年的71%降至2027年的43%。HBM需求不再高度依赖英伟达，三星与SK海力士竞争加剧。",
+    "image": "http://t13.baidu.com/it/u=4124335570,4022491273&fm=225&app=113&f=JPEG?w=1080&h=1920&s=016563A26B7896CE02E5640B030070C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "461935",
+    "simhash": 6325843407784977840
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "机构：HBM需求不再高度依赖英伟达",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "机构：HBM需求不再高度依赖英伟达 Omdia预测，英伟达在HBM需求占比将从2025年的71%降至2027年的43%"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "机构：HBM需求不再高度依赖英伟达",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9AHBM%E9%9C%80%E6%B1%82%E4%B8%8D%E5%86%8D%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B5%96%E8%8B%B1%E4%BC%9F%E8%BE%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "机构：HBM需求不再高度",
+      "keywords": [
+        "英伟达",
+        "Omdia",
+        "HBM"
+      ],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "机构：HBM需求不再高度依赖英伟达",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%BA%E6%9E%84%EF%BC%9AHBM%E9%9C%80%E6%B1%82%E4%B8%8D%E5%86%8D%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B5%96%E8%8B%B1%E4%BC%9F%E8%BE%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3ea538072bea"
+  }
+}

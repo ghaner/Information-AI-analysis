@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "5ffc96d80b78",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A5%BF%E6%B9%96%E7%BB%93%E5%86%B0%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E8%A5%BF%E6%B9%96%E7%BB%93%E5%86%B0%E4%BA%86",
+    "original_link": "",
+    "title": "西湖结冰了",
+    "body": "27日，浙江杭州西湖孤山公园水面结冰，厚度近1厘米。因冰面上伴有残荷且阳光明媚，景色尤为美丽，吸引了不少杭州市民前来打卡观赏。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fdd6a8a7586e3afa3218d2f996c49370",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "5887472",
+    "simhash": 4904464073661022919
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "西湖结冰了",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因冰面上伴有残荷且阳光明媚，景色尤为美丽，吸引了不少杭州市民前来打卡观赏"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "西湖结冰了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A5%BF%E6%B9%96%E7%BB%93%E5%86%B0%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "西湖结冰了",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "西湖结冰了",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A5%BF%E6%B9%96%E7%BB%93%E5%86%B0%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5ffc96d80b78"
+  }
+}

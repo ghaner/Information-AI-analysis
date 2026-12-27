@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "64eeed4d8434",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD",
+    "link": "https://www.baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD",
+    "original_link": "",
+    "title": "孙怡 吴宜泽",
+    "body": "12月27日，“孙怡 吴宜泽”“曝孙怡吴宜泽恋情”“疑似孙怡吴宜泽的聊天记录”等多个相关词条，登上微博热搜，引发外界关注。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/db2dfcd6e214d4f70dabd1d8825f6d39",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "6751099",
+    "simhash": 13453115540379496805
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "孙怡 吴宜泽",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "孙怡 吴宜泽",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD"
+      },
+      {
+        "text": "曝孙怡吴宜泽恋情",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD"
+      },
+      {
+        "text": "疑似孙怡吴宜泽的聊天记录",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "孙怡 吴宜泽",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "孙怡 吴宜泽",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "孙怡 吴宜泽",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "64eeed4d8434"
+  }
+}

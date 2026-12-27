@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "fe66f8569de0",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%89%A7%E7%89%88%E3%80%8A%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E3%80%8B%E6%96%AF%E5%86%85%E6%99%AE%E5%A4%AA%E9%9D%A2%E5%96%84",
+    "link": "https://www.baidu.com/s?wd=%E5%89%A7%E7%89%88%E3%80%8A%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E3%80%8B%E6%96%AF%E5%86%85%E6%99%AE%E5%A4%AA%E9%9D%A2%E5%96%84",
+    "original_link": "",
+    "title": "剧版《哈利波特》斯内普太面善",
+    "body": "近日，剧版《哈利·波特》前两集上线，有观众认为新版本斯内普看起来格外面善。剧集对哈利入学前后的生活及分院过程刻画更细，但部分角色选角过于贴近电影版，让人有些出戏。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/95f47e4333f5ab370200f69541f85f31",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "3682028",
+    "simhash": 18081338874680823218
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "剧版《哈利波特》斯内普太面善",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "剧版《哈利波特》斯内普太面善",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%89%A7%E7%89%88%E3%80%8A%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E3%80%8B%E6%96%AF%E5%86%85%E6%99%AE%E5%A4%AA%E9%9D%A2%E5%96%84"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "剧版《哈利波特》斯内普太",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "剧版《哈利波特》斯内普太面善",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%89%A7%E7%89%88%E3%80%8A%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E3%80%8B%E6%96%AF%E5%86%85%E6%99%AE%E5%A4%AA%E9%9D%A2%E5%96%84"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fe66f8569de0"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "edad7cbd4c8c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D",
+    "original_link": "",
+    "title": "这种菜被称为“天然消炎药”",
+    "body": "据悉，药食两用的野菜蒲公英被称为“天然消炎药”。每100克新鲜蒲公英含钙216毫克，高于牛奶的107毫克，还含蒲公英甾醇等三萜类化合物，具有一定抗炎作用，也被称为“天然散结草”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9265e938d58b1007248f53986616ce8a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "6379606",
+    "simhash": 10036489791048629128
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "这种菜被称为“天然消炎药”",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "这种菜被称为“天然消炎药”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "这种菜被称为“天然消炎药",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "这种菜被称为“天然消炎药”",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "edad7cbd4c8c"
+  }
+}

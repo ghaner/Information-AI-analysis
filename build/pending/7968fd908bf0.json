@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "7968fd908bf0",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E7%A9%BA%E8%A2%AD%E8%AF%AF%E6%9D%80%E8%A2%AB%E4%BF%98%E6%9C%AC%E5%9B%BD%E5%A3%AB%E5%85%B5",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E7%A9%BA%E8%A2%AD%E8%AF%AF%E6%9D%80%E8%A2%AB%E4%BF%98%E6%9C%AC%E5%9B%BD%E5%A3%AB%E5%85%B5",
+    "original_link": "",
+    "title": "以军承认空袭误杀被俘本国士兵",
+    "body": "以色列国防军证实，18岁士兵塔米尔·尼姆罗迪于2023年10月被绑至加沙后，死于以军空袭。军方接受调查结论并称其为悲剧。",
+    "image": "http://t9.baidu.com/it/u=89615939,1686597830&fm=190&app=125&f=JPEG?w=690&h=518&s=522DB9446B952DDC1C2B84990300509B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "1999307",
+    "simhash": 7385665827643278861
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "以军承认空袭误杀被俘本国士兵",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "军方接受调查结论并称其为悲剧"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以军承认空袭误杀被俘本国士兵",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E7%A9%BA%E8%A2%AD%E8%AF%AF%E6%9D%80%E8%A2%AB%E4%BF%98%E6%9C%AC%E5%9B%BD%E5%A3%AB%E5%85%B5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以军承认空袭误杀被俘本国",
+      "keywords": [
+        "以色列"
+      ],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以军承认空袭误杀被俘本国士兵",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E6%89%BF%E8%AE%A4%E7%A9%BA%E8%A2%AD%E8%AF%AF%E6%9D%80%E8%A2%AB%E4%BF%98%E6%9C%AC%E5%9B%BD%E5%A3%AB%E5%85%B5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7968fd908bf0"
+  }
+}

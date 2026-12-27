@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "d83d1bc1807b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__9a6e5dd76c46605c8cff249785aaac400bff24f2",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__9a6e5dd76c46605c8cff249785aaac400bff24f2/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow",
+    "title": "74. 朝鲜领导人携女儿出席滑雪度假村开业仪式 - Al Jazeera",
+    "body": "North Korea’s leader attends opening of ski resort with daughter in tow ( www.aljazeera.com ) 12-26 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T13:34:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 400067921530868376
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "74. 朝鲜领导人携女儿出席滑雪度假村开业仪式 - Al Jazeera",
+      "when": "2026-12-26T13:34:44+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "74. 朝鲜领导人携女儿出席滑雪度假村开业仪式 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "74. 朝鲜领导人携女儿",
+      "keywords": [
+        "with",
+        "North",
+        "attends",
+        "Korea",
+        "daughter",
+        "Jazeera",
+        "com",
+        "ski",
+        "aljazeera",
+        "leader",
+        "tow",
+        "www",
+        "resort",
+        "opening"
+      ],
+      "start_hint": "2026-12-26T13:34:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "74. 朝鲜领导人携女儿出席滑雪度假村开业仪式 - Al Jazeera",
+        "happened_at": "2026-12-26T13:34:44+08:00",
+        "reported_at": "2026-12-26T13:34:44+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__9a6e5dd76c46605c8cff249785aaac400bff24f2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d83d1bc1807b"
+  }
+}

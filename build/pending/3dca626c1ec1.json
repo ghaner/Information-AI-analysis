@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "3dca626c1ec1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__4fed77044b12fe2ef8632a11aa6bd5fd1b51e4fa",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__4fed77044b12fe2ef8632a11aa6bd5fd1b51e4fa/",
+    "original_link": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/",
+    "title": "57. 刚果称埃博拉疫情死亡人数超过7000人 - Reuters",
+    "body": "Congo says Ebola outbreak death toll tops 7,000 ( www.reuters.com ) 12-26 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T17:34:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 11157148716749969394
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 刚果称埃博拉疫情死亡人数超过7000人 - Reuters",
+      "when": "2026-12-26T17:34:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 刚果称埃博拉疫情死亡人数超过7000人 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 刚果称埃博拉疫情",
+      "keywords": [
+        "death",
+        "outbreak",
+        "toll",
+        "reuters",
+        "com",
+        "Reuters",
+        "says",
+        "tops",
+        "Congo",
+        "www",
+        "Ebola"
+      ],
+      "start_hint": "2026-12-26T17:34:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 刚果称埃博拉疫情死亡人数超过7000人 - Reuters",
+        "happened_at": "2026-12-26T17:34:06+08:00",
+        "reported_at": "2026-12-26T17:34:06+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__4fed77044b12fe2ef8632a11aa6bd5fd1b51e4fa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3dca626c1ec1"
+  }
+}

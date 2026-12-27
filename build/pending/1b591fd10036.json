@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "1b591fd10036",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%8D%E5%BA%86%E5%B8%82%E5%BE%8B%E5%8D%8F%E5%85%AC%E4%BC%97%E5%8F%B7%E7%AB%9F%E9%93%BE%E6%8E%A5%E8%89%B2%E6%83%85%E7%BD%91%E7%AB%99",
+    "link": "https://www.baidu.com/s?wd=%E9%87%8D%E5%BA%86%E5%B8%82%E5%BE%8B%E5%8D%8F%E5%85%AC%E4%BC%97%E5%8F%B7%E7%AB%9F%E9%93%BE%E6%8E%A5%E8%89%B2%E6%83%85%E7%BD%91%E7%AB%99",
+    "original_link": "",
+    "title": "重庆市律协公众号竟链接色情网站",
+    "body": "12月27日，记者实测发现，重庆市律师协会微信公众号“投诉维权”一栏点击后竟跳转至露骨色情及网赌引流网站。此前，12月26日晚，热心群众胡先生因亲属委托律所出现纠纷，欲向该律协投诉时发现此情况。记者随后将情况反映至重庆市律协，工作人员表示马上处理此事。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/265970e4ecf1e1cd6c4dff4aab07ad81",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "4170975",
+    "simhash": 11908170199082876458
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "重庆市律协公众号竟链接色情网站",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此前，12月26日晚，热心群众胡先生因亲属委托律所出现纠纷，欲向该律协投诉时发现此情况"
+      ],
+      "how": [
+        "记者随后将情况反映至重庆市律协，工作人员表示马上处理此事"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "重庆市律协公众号竟链接色情网站",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%8D%E5%BA%86%E5%B8%82%E5%BE%8B%E5%8D%8F%E5%85%AC%E4%BC%97%E5%8F%B7%E7%AB%9F%E9%93%BE%E6%8E%A5%E8%89%B2%E6%83%85%E7%BD%91%E7%AB%99"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "重庆市律协公众号竟链接色",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "重庆市律协公众号竟链接色情网站",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%8D%E5%BA%86%E5%B8%82%E5%BE%8B%E5%8D%8F%E5%85%AC%E4%BC%97%E5%8F%B7%E7%AB%9F%E9%93%BE%E6%8E%A5%E8%89%B2%E6%83%85%E7%BD%91%E7%AB%99"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1b591fd10036"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "796e0f58bd8c",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__08c453088167a2e3bfb55e2dbe875cae56d2110b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__08c453088167a2e3bfb55e2dbe875cae56d2110b/",
+    "original_link": "https://nypost.com/2026/12/26/us-news/ozempic-wegovy-among-15-prescription-drugs-getting-major-medicare-price-cuts-jan-1-heres-what-patients-need-to-know/",
+    "title": "51. Ozempic、Wegovy等15种处方药将于1月1日起大幅降价，Medicare价格下调——患者需要了解这些 - New York Post",
+    "body": "Ozempic, Wegovy among 15 prescription drugs getting major Medicare price cuts Jan. 1 — here’s what patients need to know ( nypost.com ) 12-26 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T20:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 11228250930991683451
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "51. Ozempic、Wegovy等15种处方药将于1月1日起大幅降价，Medicare价格下调——患者需要了解这些 - New York Post",
+      "when": "2026-12-26T20:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "51. Ozempic、Wegovy等15种处方药将于1月1日起大幅降价，Medicare价格下调——患者需要了解这些 - New York Post Ozempic, Wegovy among 15 prescription drugs getting major Medicare price cuts Jan. 1 — here’s what patients need to know ( nypost.com ) 12-26 #New York Post"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "51. Ozempic、Wegovy等15种处方药将于1月1日起大幅降价，Medicare价格下调——患者需要了解这些 - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/26/us-news/ozempic-wegovy-among-15-prescription-drugs-getting-major-medicare-price-cuts-jan-1-heres-what-patients-need-to-know/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "51. Ozempic、",
+      "keywords": [
+        "cuts",
+        "getting",
+        "need",
+        "York",
+        "Wegovy",
+        "here",
+        "nypost",
+        "among",
+        "what",
+        "New",
+        "Medicare",
+        "major",
+        "know",
+        "Ozempic",
+        "price",
+        "patients",
+        "com",
+        "drugs",
+        "Jan",
+        "prescription",
+        "Post"
+      ],
+      "start_hint": "2026-12-26T20:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "51. Ozempic、Wegovy等15种处方药将于1月1日起大幅降价，Medicare价格下调——患者需要了解这些 - New York Post",
+        "happened_at": "2026-12-26T20:00:00+08:00",
+        "reported_at": "2026-12-26T20:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__08c453088167a2e3bfb55e2dbe875cae56d2110b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "796e0f58bd8c"
+  }
+}

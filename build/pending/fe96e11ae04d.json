@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "fe96e11ae04d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D",
+    "original_link": "",
+    "title": "“我不敢花1000却敢花100个9块9”",
+    "body": "博主近日分享“抠抠搜搜花一大笔钱”的经历引发网友共鸣。博主自述因嫌店里开衫299元太贵，转而网购大量9.9元、19.9元等低价商品。因单笔金额小毫无心疼感，直到看账单才发现竟不知不觉花掉五万多元，网友感叹仿佛看见了自身经历。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/d2d8bfb5544cf7b5607f8c5d7f31d240",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "7712093",
+    "simhash": 13484394421060884073
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“我不敢花1000却敢花100个9块9”",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "博主自述因嫌店里开衫299元太贵，转而网购大量9.9元、19.9元等低价商品",
+        "因单笔金额小毫无心疼感，直到看账单才发现竟不知不觉花掉五万多元，网友感叹仿佛看见了自身经历"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "我不敢花1000却敢花100个9块9",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D"
+      },
+      {
+        "text": "抠抠搜搜花一大笔钱",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“我不敢花1000却敢花100个9块9”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“我不敢花1000却敢花",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“我不敢花1000却敢花100个9块9”",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fe96e11ae04d"
+  }
+}

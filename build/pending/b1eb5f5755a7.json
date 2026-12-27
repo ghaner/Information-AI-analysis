@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "b1eb5f5755a7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__5560549bec94c86dfc011b942cd1522f55843cfa",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__5560549bec94c86dfc011b942cd1522f55843cfa/",
+    "original_link": "https://www.nj.com/news/2026/12/18-year-old-charged-with-kidnapping-after-alleged-newark-airport-shuttle-theft-on-christmas-eve.html",
+    "title": "32. 少年因涉嫌在平安夜盗窃纽瓦克机场班车后被控绑架 - NJ.com",
+    "body": "Teen charged with kidnapping after alleged Newark airport shuttle theft on Christmas Eve ( www.nj.com ) 12-26 #NJ.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T07:47:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 568861518198887398
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 少年因涉嫌在平安夜盗窃纽瓦克机场班车后被控绑架 - NJ.com",
+      "when": "2026-12-26T07:47:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "32. 少年因涉嫌在平安夜盗窃纽瓦克机场班车后被控绑架 - NJ.com Teen charged with kidnapping after alleged Newark airport shuttle theft on Christmas Eve ( www.nj.com ) 12-26 #NJ.com"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 少年因涉嫌在平安夜盗窃纽瓦克机场班车后被控绑架 - NJ.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nj.com/news/2026/12/18-year-old-charged-with-kidnapping-after-alleged-newark-airport-shuttle-theft-on-christmas-eve.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 少年因涉嫌在平安",
+      "keywords": [
+        "with",
+        "after",
+        "charged",
+        "alleged",
+        "com",
+        "airport",
+        "theft",
+        "Teen",
+        "shuttle",
+        "Christmas",
+        "Newark",
+        "Eve",
+        "www",
+        "kidnapping"
+      ],
+      "start_hint": "2026-12-26T07:47:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 少年因涉嫌在平安夜盗窃纽瓦克机场班车后被控绑架 - NJ.com",
+        "happened_at": "2026-12-26T07:47:00+08:00",
+        "reported_at": "2026-12-26T07:47:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__5560549bec94c86dfc011b942cd1522f55843cfa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b1eb5f5755a7"
+  }
+}

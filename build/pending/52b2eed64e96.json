@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "52b2eed64e96",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E6%90%BA%E5%A5%B3%E5%84%BF%E5%AF%9F%E7%9C%8B%E9%A3%9F%E5%93%81%E5%8E%82%E6%B8%A9%E5%AE%A4%E7%A7%8D%E6%A4%8D%E5%9F%BA%E5%9C%B0",
+    "link": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E6%90%BA%E5%A5%B3%E5%84%BF%E5%AF%9F%E7%9C%8B%E9%A3%9F%E5%93%81%E5%8E%82%E6%B8%A9%E5%AE%A4%E7%A7%8D%E6%A4%8D%E5%9F%BA%E5%9C%B0",
+    "original_link": "",
+    "title": "金正恩携女儿察看食品厂温室种植基地",
+    "body": "近日，金正恩携女儿察看食品厂、温室种植基地，要求提高生产工序无人化水平来切实保证产品卫生安全。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/22d659c4e7b7841ad638ea7ff3f318a4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "3901512",
+    "simhash": 5206213982614520056
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "金正恩携女儿察看食品厂温室种植基地",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "金正恩携女儿察看食品厂温室种植基地",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E6%90%BA%E5%A5%B3%E5%84%BF%E5%AF%9F%E7%9C%8B%E9%A3%9F%E5%93%81%E5%8E%82%E6%B8%A9%E5%AE%A4%E7%A7%8D%E6%A4%8D%E5%9F%BA%E5%9C%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金正恩携女儿察看食品厂温",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "金正恩携女儿察看食品厂温室种植基地",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E6%90%BA%E5%A5%B3%E5%84%BF%E5%AF%9F%E7%9C%8B%E9%A3%9F%E5%93%81%E5%8E%82%E6%B8%A9%E5%AE%A4%E7%A7%8D%E6%A4%8D%E5%9F%BA%E5%9C%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "52b2eed64e96"
+  }
+}

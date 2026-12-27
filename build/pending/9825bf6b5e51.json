@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "9825bf6b5e51",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__2416981b21eb80ed741447d628d510d44fc5df7b",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__2416981b21eb80ed741447d628d510d44fc5df7b/",
+    "original_link": "https://nypost.com/2026/12/26/business/chevys-fresh-mex-closes-iconic-sacramento-restaurant-on-christmas-day/",
+    "title": "28. 加州标志性墨西哥餐厅圣诞节当天关门，因母公司停止支付租金 - New York Post",
+    "body": "Iconic California Mexican restaurant shuts down on Christmas Day after parent company stops paying rent ( nypost.com ) 03:07 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T03:07:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 5995418781130258383
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "因母公司"
+      ],
+      "what": "28. 加州标志性墨西哥餐厅圣诞节当天关门，因母公司停止支付租金 - New York Post",
+      "when": "2026-12-27T03:07:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "28. 加州标志性墨西哥餐厅圣诞节当天关门，因母公司停止支付租金 - New York Post Iconic California Mexican restaurant shuts down on Christmas Day after parent company stops paying rent ( nypost.com ) 03:07 #New York Post"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 加州标志性墨西哥餐厅圣诞节当天关门，因母公司停止支付租金 - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/26/business/chevys-fresh-mex-closes-iconic-sacramento-restaurant-on-christmas-day/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "因母公司",
+      "keywords": [
+        "company",
+        "Christmas",
+        "restaurant",
+        "York",
+        "Day",
+        "因母公司",
+        "down",
+        "nypost",
+        "New",
+        "rent",
+        "parent",
+        "Mexican",
+        "Iconic",
+        "paying",
+        "stops",
+        "California",
+        "after",
+        "shuts",
+        "com",
+        "Post"
+      ],
+      "start_hint": "2026-12-27T03:07:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 加州标志性墨西哥餐厅圣诞节当天关门，因母公司停止支付租金 - New York Post",
+        "happened_at": "2026-12-27T03:07:00+08:00",
+        "reported_at": "2026-12-27T03:07:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__2416981b21eb80ed741447d628d510d44fc5df7b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9825bf6b5e51"
+  }
+}

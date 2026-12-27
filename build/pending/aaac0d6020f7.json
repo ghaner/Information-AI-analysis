@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "aaac0d6020f7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__fc966095bfa3fa8bf2173583760c2a77598350b3",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__fc966095bfa3fa8bf2173583760c2a77598350b3/",
+    "original_link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+    "title": "21. 博科圣地袭击造成56名乍得士兵死亡、145人受伤 - Euronews",
+    "body": "Boko Haram attack killed 56 Chadian soldiers, wounded 145 ( www.euronews.com ) 12-26 #Euronews",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T21:09:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 4947207059951981380
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 博科圣地袭击造成56名乍得士兵死亡、145人受伤 - Euronews",
+      "when": "2026-12-26T21:09:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "21. 博科圣地袭击造成56名乍得士兵死亡、145人受伤 - Euronews Boko Haram attack killed 56 Chadian soldiers, wounded 145 ( www.euronews.com ) 12-26 #Euronews"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 博科圣地袭击造成56名乍得士兵死亡、145人受伤 - Euronews",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 博科圣地袭击造成",
+      "keywords": [
+        "killed",
+        "Boko",
+        "com",
+        "euronews",
+        "attack",
+        "Euronews",
+        "Chadian",
+        "wounded",
+        "soldiers",
+        "www",
+        "Haram"
+      ],
+      "start_hint": "2026-12-26T21:09:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 博科圣地袭击造成56名乍得士兵死亡、145人受伤 - Euronews",
+        "happened_at": "2026-12-26T21:09:31+08:00",
+        "reported_at": "2026-12-26T21:09:31+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__fc966095bfa3fa8bf2173583760c2a77598350b3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aaac0d6020f7"
+  }
+}

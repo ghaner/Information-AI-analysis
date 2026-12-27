@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "bd48dc988205",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__3e069b98b6e716698c97ab61ba2f2b9a1b21a824",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__3e069b98b6e716698c97ab61ba2f2b9a1b21a824/",
+    "original_link": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/",
+    "title": "58. 巴基斯坦因报道巴里克矿场袭击事件关闭半岛电视台业务 - Reuters",
+    "body": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage ( www.reuters.com ) 12-26 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T19:28:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 11567034557587683312
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "58. 巴基斯坦因报道巴里克矿场袭击事件关闭半岛电视台业务 - Reuters",
+      "when": "2026-12-26T19:28:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "58. 巴基斯坦因报道巴里克矿场袭击事件关闭半岛电视台业务 - Reuters Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage ( www.reuters.com ) 12-26 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "58. 巴基斯坦因报道巴里克矿场袭击事件关闭半岛电视台业务 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "58. 巴基斯坦因报道巴",
+      "keywords": [
+        "Pakistan",
+        "over",
+        "reuters",
+        "operations",
+        "mine",
+        "shuts",
+        "Jazeera",
+        "com",
+        "Reuters",
+        "down",
+        "attack",
+        "coverage",
+        "www",
+        "Barrick"
+      ],
+      "start_hint": "2026-12-26T19:28:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "58. 巴基斯坦因报道巴里克矿场袭击事件关闭半岛电视台业务 - Reuters",
+        "happened_at": "2026-12-26T19:28:46+08:00",
+        "reported_at": "2026-12-26T19:28:46+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__3e069b98b6e716698c97ab61ba2f2b9a1b21a824/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bd48dc988205"
+  }
+}

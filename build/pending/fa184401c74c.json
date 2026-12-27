@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "fa184401c74c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8B%8F%E4%B8%B9%E5%86%B2%E7%AA%81%E5%8F%8C%E6%96%B9%E8%BF%9E%E7%BB%AD%E4%B8%A4%E5%A4%A9%E5%9C%A8%E4%B8%9C%E9%83%A8%E4%BA%A4%E7%81%AB",
+    "link": "https://www.baidu.com/s?wd=%E8%8B%8F%E4%B8%B9%E5%86%B2%E7%AA%81%E5%8F%8C%E6%96%B9%E8%BF%9E%E7%BB%AD%E4%B8%A4%E5%A4%A9%E5%9C%A8%E4%B8%9C%E9%83%A8%E4%BA%A4%E7%81%AB",
+    "original_link": "",
+    "title": "苏丹冲突双方连续两天在东部交火",
+    "body": "当地时间12月25日至26日，苏丹武装部队与快速支援部队在加达里夫州交火，战火向东部蔓延。苏丹指责埃塞俄比亚参与行动遭否认。",
+    "image": "http://t14.baidu.com/it/u=3475409753,1158106378&fm=225&app=113&f=JPEG?w=800&h=450&s=5A2792451642055B1EB1F0290300F040",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "894096",
+    "simhash": 1629395141024093817
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "苏丹冲突双方连续两天在东部交火",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "苏丹冲突双方连续两天在东部交火",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8B%8F%E4%B8%B9%E5%86%B2%E7%AA%81%E5%8F%8C%E6%96%B9%E8%BF%9E%E7%BB%AD%E4%B8%A4%E5%A4%A9%E5%9C%A8%E4%B8%9C%E9%83%A8%E4%BA%A4%E7%81%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "苏丹冲突双方连续两天在东",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "苏丹冲突双方连续两天在东部交火",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8B%8F%E4%B8%B9%E5%86%B2%E7%AA%81%E5%8F%8C%E6%96%B9%E8%BF%9E%E7%BB%AD%E4%B8%A4%E5%A4%A9%E5%9C%A8%E4%B8%9C%E9%83%A8%E4%BA%A4%E7%81%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fa184401c74c"
+  }
+}

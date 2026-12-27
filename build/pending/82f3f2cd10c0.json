@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "82f3f2cd10c0",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E9%BA%A6%E5%BD%93%E5%8A%B3%E9%99%B7%E7%BB%8F%E8%90%A5%E9%A3%8E%E6%B3%A2",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E9%BA%A6%E5%BD%93%E5%8A%B3%E9%99%B7%E7%BB%8F%E8%90%A5%E9%A3%8E%E6%B3%A2",
+    "original_link": "",
+    "title": "河南麦当劳陷经营风波",
+    "body": "12月26日，河南部分麦当劳门店商品缺货、外卖停摆。针对此事，麦当劳中国12月25日回应称，已启动终止当地加盟商迈乐加特许经营权程序，正商讨转为直营方案。此前，迈乐加运营河南麦当劳十余年，开店不足百家，且曾陷入食品安全及债务风波。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6d2bd9999adf0f4b57281f828994adde",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "921439",
+    "simhash": 2860594127846313220
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "河南麦当劳陷经营风波",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "针对此事，麦当劳中国12月25日回应称，已启动终止当地加盟商迈乐加特许经营权程序，正商讨转为直营方案"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "河南麦当劳陷经营风波",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E9%BA%A6%E5%BD%93%E5%8A%B3%E9%99%B7%E7%BB%8F%E8%90%A5%E9%A3%8E%E6%B3%A2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "河南麦当劳陷经营风波",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "河南麦当劳陷经营风波",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E9%BA%A6%E5%BD%93%E5%8A%B3%E9%99%B7%E7%BB%8F%E8%90%A5%E9%A3%8E%E6%B3%A2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "82f3f2cd10c0"
+  }
+}

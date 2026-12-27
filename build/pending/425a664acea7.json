@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "425a664acea7",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=7%E5%B2%81%E5%A7%90%E5%A7%90%E6%8E%A82%E5%B2%81%E5%A6%B9%E5%A6%B9%E8%87%B4%E5%85%B6%E7%BC%9D4%E9%92%88",
+    "link": "https://www.baidu.com/s?wd=7%E5%B2%81%E5%A7%90%E5%A7%90%E6%8E%A82%E5%B2%81%E5%A6%B9%E5%A6%B9%E8%87%B4%E5%85%B6%E7%BC%9D4%E9%92%88",
+    "original_link": "",
+    "title": "7岁姐姐推2岁妹妹致其缝4针",
+    "body": "近日，一名母亲发文称，快7岁的姐姐无故推倒快2岁的妹妹，导致妹妹受伤缝了4针。该母亲表示，看到满地是血的妹妹心里很难受，既心疼妹妹又恼火姐姐，更自责自己没看好孩子，同时正反思对姐姐的教育。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3aaf10602c75e4e4e1e5f3f1669bc933",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:55+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:55+08:00",
+    "hot_score": "3232998",
+    "simhash": 15058634006166088800
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7岁姐姐推2岁妹妹致其缝4针",
+      "when": "2026-12-27T14:12:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "7岁姐姐推2岁妹妹致其缝4针 近日，一名母亲发文称，快7岁的姐姐无故推倒快2岁的妹妹，导致妹妹受伤缝了4针",
+        "该母亲表示，看到满地是血的妹妹心里很难受，既心疼妹妹又恼火姐姐，更自责自己没看好孩子，同时正反思对姐姐的教育"
+      ],
+      "how": [
+        "该母亲表示，看到满地是血的妹妹心里很难受，既心疼妹妹又恼火姐姐，更自责自己没看好孩子，同时正反思对姐姐的教育"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7岁姐姐推2岁妹妹致其缝4针",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=7%E5%B2%81%E5%A7%90%E5%A7%90%E6%8E%A82%E5%B2%81%E5%A6%B9%E5%A6%B9%E8%87%B4%E5%85%B6%E7%BC%9D4%E9%92%88"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7岁姐姐推2岁妹妹致其缝",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7岁姐姐推2岁妹妹致其缝4针",
+        "happened_at": "2026-12-27T14:12:55+08:00",
+        "reported_at": "2026-12-27T14:12:55+08:00",
+        "source": "https://www.baidu.com/s?wd=7%E5%B2%81%E5%A7%90%E5%A7%90%E6%8E%A82%E5%B2%81%E5%A6%B9%E5%A6%B9%E8%87%B4%E5%85%B6%E7%BC%9D4%E9%92%88"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "425a664acea7"
+  }
+}

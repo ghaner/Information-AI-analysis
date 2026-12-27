@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "e30f17ca1edb",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_26__www-sciencealert-com---234602",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_26__www-sciencealert-com---234602/",
+    "original_link": "https://www.sciencealert.com/scientists-may-have-discovered-what-fuels-kleptomania-and-its-not-the-usual-suspects",
+    "title": "4. 科学家或已发现偷窃癖的成因——而罪魁祸首并非那些常见因素",
+    "body": "Scientists May Have Discovered What Fuels Kleptomania – And It's Not The Usual Suspects ( www.sciencealert.com ) 00:00",
+    "image": "https://www.sciencealert.com/images/2026/12/person-stealing-2.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 16505823689043453756
+  },
+  "analysis": {
+    "background": "4. 科学家或已发现偷窃癖的成因——而罪魁祸首并非那些常见因素 Scientists May Have Discovered What Fuels Kleptomania – And It's Not The Usual Suspects ( www.sciencealert.com ) 00:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "4. 科学家或已发现偷窃癖的成因——而罪魁祸首并非那些常见因素",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-27T00:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "4. 科学家或已发现偷窃",
+      "keywords": [
+        "Not",
+        "Usual",
+        "And",
+        "sciencealert",
+        "Have",
+        "Kleptomania",
+        "Discovered",
+        "Fuels"
+      ],
+      "start_hint": "2026-12-27T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 科学家或已发现偷窃癖的成因——而罪魁祸首并非那些常见因素",
+        "happened_at": "2026-12-27T00:00:00+08:00",
+        "reported_at": "2026-12-27T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_26__www-sciencealert-com---234602/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "e30f17ca1edb"
+  }
+}

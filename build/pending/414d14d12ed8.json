@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "414d14d12ed8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__0862389ec01c859d2fa3115cdbed5359bb8b9ab8",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__0862389ec01c859d2fa3115cdbed5359bb8b9ab8/",
+    "original_link": "https://www.newsweek.com/old-farmers-almanac-predicts-january-weather-across-us-12875371",
+    "title": "18. 《老农民年鉴》预测美国各地1月天气 - Newsweek",
+    "body": "Old Farmer’s Almanac Predicts January Weather Across US ( www.newsweek.com ) 02:04 #Newsweek",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T02:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 15100076874044776127
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 《老农民年鉴》预测美国各地1月天气 - Newsweek",
+      "when": "2026-12-27T02:04:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 《老农民年鉴》预测美国各地1月天气 - Newsweek",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newsweek.com/old-farmers-almanac-predicts-january-weather-across-us-12875371"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 《老农民年鉴》预",
+      "keywords": [
+        "Almanac",
+        "com",
+        "Farmer",
+        "January",
+        "newsweek",
+        "Newsweek",
+        "Old",
+        "Across",
+        "www",
+        "Weather",
+        "Predicts",
+        "美国"
+      ],
+      "start_hint": "2026-12-27T02:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 《老农民年鉴》预测美国各地1月天气 - Newsweek",
+        "happened_at": "2026-12-27T02:04:00+08:00",
+        "reported_at": "2026-12-27T02:04:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__0862389ec01c859d2fa3115cdbed5359bb8b9ab8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "414d14d12ed8"
+  }
+}

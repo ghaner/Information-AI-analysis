@@ -1,0 +1,128 @@
+{
+  "article": {
+    "id": "0053369d31b4",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__88cc54a2d8d09b1f6096e41002e43ef812e5d3b7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__88cc54a2d8d09b1f6096e41002e43ef812e5d3b7/",
+    "original_link": "https://abc7chicago.com/post/home-run-inn-pizza-recall-alert-chicago-area-company-recalling-more-55000-pounds-frozen-pizzas-due-plastic-usda-says/20196549/",
+    "title": "39. Home Run Inn Pizza召回警报：美国农业部称，芝加哥地区一家企业因产品含有塑料，正在召回超过55,000磅冷冻披萨 - ABC7 Chicago",
+    "body": "Home Run Inn Pizza recall alert: Chicago-area company recalling more than 55,000 pounds of frozen pizzas due to plastic, USDA says ( abc7chicago.com ) 12-26 #ABC7 Chicago",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T12:02:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 6712644372646829406
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "39. Home Run Inn Pizza召回警报：美国农业部称，芝加哥地区一家企业因产品含有塑料，正在召回超过55,000磅冷冻披萨 - ABC7 Chicago",
+      "when": "2026-12-26T12:02:35+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "39. Home Run Inn Pizza召回警报：美国农业部称，芝加哥地区一家企业因产品含有塑料，正在召回超过55,000磅冷冻披萨 - ABC7 Chicago Home Run Inn Pizza recall alert: Chicago-area company recalling more than 55,000 pounds of frozen pizzas due to plastic, USDA says ( abc7chicago.com ) 12-26 #ABC7 Chicago"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "39. Home Run Inn Pizza召回警报：美国农业部称，芝加哥地区一家企业因产品含有塑料，正在召回超过55,000磅冷冻披萨 - ABC7 Chicago",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abc7chicago.com/post/home-run-inn-pizza-recall-alert-chicago-area-company-recalling-more-55000-pounds-frozen-pizzas-due-plastic-usda-says/20196549/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "39. Home Run",
+      "keywords": [
+        "due",
+        "company",
+        "recalling",
+        "pounds",
+        "Home",
+        "frozen",
+        "USDA",
+        "recall",
+        "Pizza",
+        "Inn",
+        "alert",
+        "area",
+        "plastic",
+        "abc7chicago",
+        "more",
+        "Chicago",
+        "says",
+        "pizzas",
+        "than",
+        "Run",
+        "com",
+        "ABC7",
+        "美国"
+      ],
+      "start_hint": "2026-12-26T12:02:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "39. Home Run Inn Pizza召回警报：美国农业部称，芝加哥地区一家企业因产品含有塑料，正在召回超过55,000磅冷冻披萨 - ABC7 Chicago",
+        "happened_at": "2026-12-26T12:02:35+08:00",
+        "reported_at": "2026-12-26T12:02:35+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__88cc54a2d8d09b1f6096e41002e43ef812e5d3b7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0053369d31b4"
+  }
+}

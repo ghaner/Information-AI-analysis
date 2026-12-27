@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "5b5cd7ca3893",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__c84e8423eda41c67d6af9b7a3a45ac1deb4c8ec9",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__c84e8423eda41c67d6af9b7a3a45ac1deb4c8ec9/",
+    "original_link": "https://nypost.com/2026/12/26/us-news/mississippi-waffle-house-shooting-leaves-one-dead-another-injured-cops/",
+    "title": "24. 圣诞节当天顾客争执后，Waffle House枪击事件造成一人死亡、另一人受伤：警方 - New York Post",
+    "body": "Waffle House shooting leaves one dead, another injured after diners’ Christmas Day argument: cops ( nypost.com ) 12-26 #New York Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T21:31:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 16077908642593209900
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "24. 圣诞节当天顾客争执后，Waffle House枪击事件造成一人死亡、另一人受伤：警方 - New York Post",
+      "when": "2026-12-26T21:31:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "24. 圣诞节当天顾客争执后，Waffle House枪击事件造成一人死亡、另一人受伤：警方 - New York Post Waffle House shooting leaves one dead, another injured after diners’ Christmas Day argument: cops ( nypost.com ) 12-26 #New York Post"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 圣诞节当天顾客争执后，Waffle House枪击事件造成一人死亡、另一人受伤：警方 - New York Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://nypost.com/2026/12/26/us-news/mississippi-waffle-house-shooting-leaves-one-dead-another-injured-cops/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "24. 圣诞节当天顾客争",
+      "keywords": [
+        "Waffle",
+        "House",
+        "argument",
+        "another",
+        "Christmas",
+        "York",
+        "Day",
+        "nypost",
+        "New",
+        "leaves",
+        "shooting",
+        "injured",
+        "after",
+        "cops",
+        "Post",
+        "com",
+        "dead",
+        "diners",
+        "one"
+      ],
+      "start_hint": "2026-12-26T21:31:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 圣诞节当天顾客争执后，Waffle House枪击事件造成一人死亡、另一人受伤：警方 - New York Post",
+        "happened_at": "2026-12-26T21:31:00+08:00",
+        "reported_at": "2026-12-26T21:31:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_26__c84e8423eda41c67d6af9b7a3a45ac1deb4c8ec9/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5b5cd7ca3893"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "265511109b9d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__5812ecd89bc60ac01d892ae9c6e395f7ffe7599b",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__5812ecd89bc60ac01d892ae9c6e395f7ffe7599b/",
+    "original_link": "https://www.cnn.com/2026/12/26/africa/boko-haram-attack-kills-56-chadian-soldiers-intl",
+    "title": "70. 军方称，博科圣地袭击造成56名乍得士兵死亡，是该圣战组织发动的最致命袭击之一 - CNN",
+    "body": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists ( www.cnn.com ) 12-26 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T17:24:51+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 15835028116203515910
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "是该圣战组织"
+      ],
+      "what": "70. 军方称，博科圣地袭击造成56名乍得士兵死亡，是该圣战组织发动的最致命袭击之一 - CNN",
+      "when": "2026-12-26T17:24:51+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "70. 军方称，博科圣地袭击造成56名乍得士兵死亡，是该圣战组织发动的最致命袭击之一 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/26/africa/boko-haram-attack-kills-56-chadian-soldiers-intl"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "是该圣战组织",
+      "keywords": [
+        "kills",
+        "CNN",
+        "www",
+        "attacks",
+        "是该圣战组织",
+        "Boko",
+        "com",
+        "the",
+        "cnn",
+        "attack",
+        "says",
+        "jihadists",
+        "Chadian",
+        "deadliest",
+        "soldiers",
+        "one",
+        "Haram",
+        "army"
+      ],
+      "start_hint": "2026-12-26T17:24:51+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "70. 军方称，博科圣地袭击造成56名乍得士兵死亡，是该圣战组织发动的最致命袭击之一 - CNN",
+        "happened_at": "2026-12-26T17:24:51+08:00",
+        "reported_at": "2026-12-26T17:24:51+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__5812ecd89bc60ac01d892ae9c6e395f7ffe7599b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "265511109b9d"
+  }
+}

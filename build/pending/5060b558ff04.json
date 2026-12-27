@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "5060b558ff04",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%91%E4%BB%B7%E6%B3%A2%E5%8A%A8+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%9D%A5%E6%8A%A2%E2%80%9C%E7%BE%8A%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E6%B3%A2%E5%8A%A8+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%9D%A5%E6%8A%A2%E2%80%9C%E7%BE%8A%E2%80%9D",
+    "original_link": "",
+    "title": "金价波动 年轻人来抢“羊”",
+    "body": "今年国际金价波动剧烈，但年底的金饰柜台前，人气依旧火热。婚嫁备金、贺岁送礼、悦己佩戴等需求旺盛，最为突出的是，随着羊年临近，带有生肖羊元素的黄金饰品成了各大金店的销售爆款。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e82340f930c689abe0fb1396f403ea90",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "2159136",
+    "simhash": 11490376247283845906
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "金价波动 年轻人来抢“羊”",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "金价波动 年轻人来抢“羊”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E6%B3%A2%E5%8A%A8+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%9D%A5%E6%8A%A2%E2%80%9C%E7%BE%8A%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金价波动 年轻人来抢“羊",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "金价波动 年轻人来抢“羊”",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E6%B3%A2%E5%8A%A8+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%9D%A5%E6%8A%A2%E2%80%9C%E7%BE%8A%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5060b558ff04"
+  }
+}

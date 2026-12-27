@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "1ace2266f9eb",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_26__www-sciencealert-com---234499",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_26__www-sciencealert-com---234499/",
+    "original_link": "https://www.sciencealert.com/a-single-30-minute-workout-can-change-whats-in-breast-milk-study-finds",
+    "title": "6. 研究发现，一次30分钟的锻炼就能改变母乳中的成分",
+    "body": "A Single 30-Minute Workout Can Change What's in Breast Milk, Study Finds ( www.sciencealert.com ) 12-26",
+    "image": "https://www.sciencealert.com/images/2026/12/baby-closeup.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-26T21:01:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 14127853237690689144
+  },
+  "analysis": {
+    "background": "6. 研究发现，一次30分钟的锻炼就能改变母乳中的成分 A Single 30-Minute Workout Can Change What's in Breast Milk, Study Finds ( www.sciencealert.com ) 12-26",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "6. 研究发现，一次30分钟的锻炼就能改变母乳中的成分",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-26T21:01:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "6. 研究发现，一次30",
+      "keywords": [
+        "Workout",
+        "Minute",
+        "sciencealert",
+        "Milk",
+        "Breast",
+        "com",
+        "Study",
+        "What"
+      ],
+      "start_hint": "2026-12-26T21:01:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 研究发现，一次30分钟的锻炼就能改变母乳中的成分",
+        "happened_at": "2026-12-26T21:01:00+08:00",
+        "reported_at": "2026-12-26T21:01:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_26__www-sciencealert-com---234499/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "1ace2266f9eb"
+  }
+}

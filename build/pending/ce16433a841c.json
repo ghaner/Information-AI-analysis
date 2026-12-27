@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "ce16433a841c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__cbb41470b7a21c6c57cd9f69bc82e9faf2b2c9bb",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__cbb41470b7a21c6c57cd9f69bc82e9faf2b2c9bb/",
+    "original_link": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+    "title": "22. 以色列官员称，以军瞄准了真主党的最高军事指挥官 - Axios",
+    "body": "IDF targets Hezbollah's top military commander, Israeli officials say ( www.axios.com ) 04:49 #Axios",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T04:49:14+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-27T14:12:51+08:00",
+    "hot_score": "",
+    "simhash": 17117464819418965890
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "22. 以色列官员称，以军瞄准了真主党的最高军事指挥官 - Axios",
+      "when": "2026-12-27T04:49:14+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "22. 以色列官员称，以军瞄准了真主党的最高军事指挥官 - Axios",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "22. 以色列官员称，以",
+      "keywords": [
+        "commander",
+        "say",
+        "military",
+        "以色列",
+        "Axios",
+        "officials",
+        "com",
+        "axios",
+        "targets",
+        "www",
+        "IDF",
+        "top",
+        "Hezbollah",
+        "Israeli"
+      ],
+      "start_hint": "2026-12-27T04:49:14+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "22. 以色列官员称，以军瞄准了真主党的最高军事指挥官 - Axios",
+        "happened_at": "2026-12-27T04:49:14+08:00",
+        "reported_at": "2026-12-27T04:49:14+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_26__cbb41470b7a21c6c57cd9f69bc82e9faf2b2c9bb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ce16433a841c"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "c3dc64e2e9d5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%A9%BF%E5%86%9B%E8%A3%85%E8%A7%86%E5%AF%9F%E6%AD%A6%E8%A3%85%E5%8A%9B%E9%87%8F",
+    "link": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%A9%BF%E5%86%9B%E8%A3%85%E8%A7%86%E5%AF%9F%E6%AD%A6%E8%A3%85%E5%8A%9B%E9%87%8F",
+    "original_link": "",
+    "title": "古巴国家主席穿军装视察武装力量",
+    "body": "当地时间25日，古巴国家主席迪亚斯-卡内尔视察古巴革命武装力量和内政部机构，称在国家命运攸关时刻深感荣幸。此前，当地时间24日有目击者拍到一艘美军军舰现身古巴近海海域。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/508817221f27dfbfeeab68ff67f129e2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:12:54+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-27T14:12:54+08:00",
+    "hot_score": "3744230",
+    "simhash": 6340248702014807442
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "古巴国家主席穿军装视察武装力量",
+      "when": "2026-12-27T14:12:54+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "古巴国家主席穿军装视察武装力量",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%A9%BF%E5%86%9B%E8%A3%85%E8%A7%86%E5%AF%9F%E6%AD%A6%E8%A3%85%E5%8A%9B%E9%87%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "古巴国家主席穿军装视察武",
+      "keywords": [],
+      "start_hint": "2026-12-27T14:12:54+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "古巴国家主席穿军装视察武装力量",
+        "happened_at": "2026-12-27T14:12:54+08:00",
+        "reported_at": "2026-12-27T14:12:54+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%A9%BF%E5%86%9B%E8%A3%85%E8%A7%86%E5%AF%9F%E6%AD%A6%E8%A3%85%E5%8A%9B%E9%87%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3dc64e2e9d5"
+  }
+}
