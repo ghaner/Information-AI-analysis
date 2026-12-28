@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "55bcc740d43e",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_27__www-sciencealert-com---234441",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_27__www-sciencealert-com---234441/",
+    "original_link": "https://www.sciencealert.com/popular-supplement-can-increase-strength-even-without-exercise-study-finds",
+    "title": "7. 研究发现：一种热门补充剂即使在不锻炼的情况下也能增强力量",
+    "body": "Popular Supplement Can Increase Strength Even Without Exercise, Study Finds ( www.sciencealert.com ) 12-27",
+    "image": "https://www.sciencealert.com/images/2026/09/protein-shake.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 14813596650108809098
+  },
+  "analysis": {
+    "background": "7. 研究发现：一种热门补充剂即使在不锻炼的情况下也能增强力量 Popular Supplement Can Increase Strength Even Without Exercise, Study Finds ( www.sciencealert.com ) 12-27",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "7. 研究发现：一种热门补充剂即使在不锻炼的情况下也能增强力量",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2026-12-27T19:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "7. 研究发现：一种热门",
+      "keywords": [
+        "Can",
+        "Even",
+        "Without",
+        "www",
+        "Increase",
+        "sciencealert",
+        "Study",
+        "Supplement"
+      ],
+      "start_hint": "2026-12-27T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 研究发现：一种热门补充剂即使在不锻炼的情况下也能增强力量",
+        "happened_at": "2026-12-27T19:00:00+08:00",
+        "reported_at": "2026-12-27T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_27__www-sciencealert-com---234441/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "55bcc740d43e"
+  }
+}

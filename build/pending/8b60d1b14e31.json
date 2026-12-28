@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "8b60d1b14e31",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__70228a8e4c085f27c55a6c8052bd6d61cba444b0",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__70228a8e4c085f27c55a6c8052bd6d61cba444b0/",
+    "original_link": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+    "title": "31. “AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+    "body": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’ ( thehill.com ) 00:24 #The Hill",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T00:24:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 1289171610305242478
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "31. “AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+      "when": "2026-12-28T00:24:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "让我们继续存在下去",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__70228a8e4c085f27c55a6c8052bd6d61cba444b0/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. “AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "31. “AI教父”警告",
+      "keywords": [
+        "Godfather",
+        "thehill",
+        "around",
+        "incentive",
+        "little",
+        "keep",
+        "has",
+        "Hill",
+        "com",
+        "warns",
+        "The"
+      ],
+      "start_hint": "2026-12-28T00:24:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. “AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+        "happened_at": "2026-12-28T00:24:00+08:00",
+        "reported_at": "2026-12-28T00:24:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__70228a8e4c085f27c55a6c8052bd6d61cba444b0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8b60d1b14e31"
+  }
+}

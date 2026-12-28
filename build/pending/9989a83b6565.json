@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "9989a83b6565",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%9C%89%E6%9C%BA%E4%BC%9A%E2%80%9C%E8%A7%A3%E6%94%BE%E5%8F%A4%E5%B7%B4%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%9C%89%E6%9C%BA%E4%BC%9A%E2%80%9C%E8%A7%A3%E6%94%BE%E5%8F%A4%E5%B7%B4%E2%80%9D",
+    "original_link": "",
+    "title": "特朗普：美国有机会“解放古巴”",
+    "body": "当地时间12月27日，特朗普接受电话采访时说，他对古巴制造导弹和无人机表示不满，再次强调古巴对美国构成威胁，宣称美国有机会“解放古巴”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/02c21cd6ea5a077b4907dd4e6d846c17",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "1537476",
+    "simhash": 15504769211170128512
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普：美国有机会“解放古巴”",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "特朗普：美国有机会“解放古巴” 当地时间12月27日，特朗普接受电话采访时说，他对古巴制造导弹和无人机表示不满，再次强调古巴对美国构成威胁，宣称美国有机会“解放古巴”"
+      ],
+      "how": [
+        "特朗普：美国有机会“解放古巴” 当地时间12月27日，特朗普接受电话采访时说，他对古巴制造导弹和无人机表示不满，再次强调古巴对美国构成威胁，宣称美国有机会“解放古巴”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普：美国有机会“解放古巴”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%9C%89%E6%9C%BA%E4%BC%9A%E2%80%9C%E8%A7%A3%E6%94%BE%E5%8F%A4%E5%B7%B4%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普：美国有机会“解放",
+      "keywords": [
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普：美国有机会“解放古巴”",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%9C%89%E6%9C%BA%E4%BC%9A%E2%80%9C%E8%A7%A3%E6%94%BE%E5%8F%A4%E5%B7%B4%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9989a83b6565"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a46b839fc9fb",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%EF%BC%9A%E9%AB%98%E7%AE%A1%E4%B8%8D%E8%AF%84%E4%BB%B7%E5%90%8C%E8%A1%8C+%E6%86%8B%E4%B8%8D%E4%BD%8F%E5%8F%AF%E4%BB%A5%E5%A4%B8",
+    "link": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%EF%BC%9A%E9%AB%98%E7%AE%A1%E4%B8%8D%E8%AF%84%E4%BB%B7%E5%90%8C%E8%A1%8C+%E6%86%8B%E4%B8%8D%E4%BD%8F%E5%8F%AF%E4%BB%A5%E5%A4%B8",
+    "original_link": "",
+    "title": "王传福：高管不评价同行 憋不住可以夸",
+    "body": "近日，比亚迪公关负责人李云飞透露，王传福要求高管对外发言客观准确，不评价同行和竞品，实在忍不住就去夸同行，称不主动拉踩是公司的底线。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f76f60851a308fc63ea33725090509bd",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "4056224",
+    "simhash": 1551426785308808
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "称不主动拉踩是公司"
+      ],
+      "what": "王传福：高管不评价同行 憋不住可以夸",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "王传福：高管不评价同行 憋不住可以夸",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%EF%BC%9A%E9%AB%98%E7%AE%A1%E4%B8%8D%E8%AF%84%E4%BB%B7%E5%90%8C%E8%A1%8C+%E6%86%8B%E4%B8%8D%E4%BD%8F%E5%8F%AF%E4%BB%A5%E5%A4%B8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "称不主动拉踩是公司",
+      "keywords": [
+        "称不主动拉踩是公司"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "王传福：高管不评价同行 憋不住可以夸",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%EF%BC%9A%E9%AB%98%E7%AE%A1%E4%B8%8D%E8%AF%84%E4%BB%B7%E5%90%8C%E8%A1%8C+%E6%86%8B%E4%B8%8D%E4%BD%8F%E5%8F%AF%E4%BB%A5%E5%A4%B8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a46b839fc9fb"
+  }
+}

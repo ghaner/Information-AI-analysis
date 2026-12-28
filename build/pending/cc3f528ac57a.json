@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "cc3f528ac57a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__e3d8955d50d7f930d0c27f913357eb241f2e28f4",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__e3d8955d50d7f930d0c27f913357eb241f2e28f4/",
+    "original_link": "https://www.bbc.com/news/articles/cx2447z85m8do",
+    "title": "18. 泽连斯基赞扬使用纯乌克兰弹道导弹和巡航导弹对俄罗斯发动的袭击 - BBC",
+    "body": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles ( www.bbc.com ) 07:05 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T07:05:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 17272243876130933734
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 泽连斯基赞扬使用纯乌克兰弹道导弹和巡航导弹对俄罗斯发动的袭击 - BBC",
+      "when": "2026-12-28T07:05:52+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 泽连斯基赞扬使用纯乌克兰弹道导弹和巡航导弹对俄罗斯发动的袭击 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/cx2447z85m8do"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 泽连斯基赞扬使用",
+      "keywords": [
+        "俄罗斯",
+        "hails",
+        "www",
+        "乌克兰",
+        "bbc",
+        "strike",
+        "missiles",
+        "BBC",
+        "and",
+        "cruise",
+        "only",
+        "Zelensky",
+        "com",
+        "Ukrainian",
+        "Russia",
+        "ballistic",
+        "using"
+      ],
+      "start_hint": "2026-12-28T07:05:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 泽连斯基赞扬使用纯乌克兰弹道导弹和巡航导弹对俄罗斯发动的袭击 - BBC",
+        "happened_at": "2026-12-28T07:05:52+08:00",
+        "reported_at": "2026-12-28T07:05:52+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__e3d8955d50d7f930d0c27f913357eb241f2e28f4/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cc3f528ac57a"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "cd09c7b6e8fa",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__5be307b992f9ede40880bdca9a89d17dd01eb0fa",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__5be307b992f9ede40880bdca9a89d17dd01eb0fa/",
+    "original_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rY1dqbjlfTlE5WjJ5NFhiWVFlSWRWd2ZvdUV0NXZDNnFvWExCQkJpc0JGWnBxb3hKYkJHS0E2ZGpLSEpFZkVPOWNCLTZ4TF9xS3hRN0Z0Mzc1cW8?oc=5",
+    "title": "4. 喀麦隆 Tiakola 演唱会踩踏事故致21人死亡，组织者被拘留 - BBC",
+    "body": "Organisers detained after 21 die at Tiakola concert crush in Cameroon ( news.google.com ) 09:13 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T09:13:42+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 1727447191171318007
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 喀麦隆 Tiakola 演唱会踩踏事故致21人死亡，组织者被拘留 - BBC",
+      "when": "2026-12-28T09:13:42+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 喀麦隆 Tiakola 演唱会踩踏事故致21人死亡，组织者被拘留 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rY1dqbjlfTlE5WjJ5NFhiWVFlSWRWd2ZvdUV0NXZDNnFvWExCQkJpc0JGWnBxb3hKYkJHS0E2ZGpLSEpFZkVPOWNCLTZ4TF9xS3hRN0Z0Mzc1cW8?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 喀麦隆 Tiako",
+      "keywords": [
+        "concert",
+        "die",
+        "detained",
+        "BBC",
+        "news",
+        "com",
+        "google",
+        "Tiakola",
+        "Cameroon",
+        "crush",
+        "after",
+        "Organisers"
+      ],
+      "start_hint": "2026-12-28T09:13:42+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 喀麦隆 Tiakola 演唱会踩踏事故致21人死亡，组织者被拘留 - BBC",
+        "happened_at": "2026-12-28T09:13:42+08:00",
+        "reported_at": "2026-12-28T09:13:42+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__5be307b992f9ede40880bdca9a89d17dd01eb0fa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cd09c7b6e8fa"
+  }
+}

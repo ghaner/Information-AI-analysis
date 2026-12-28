@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "5f46bd8728f4",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__37f876055b7fe4fb91518e718038290531fffe11",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__37f876055b7fe4fb91518e718038290531fffe11/",
+    "original_link": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d",
+    "title": "84. 塞尔维亚在致命工厂爆炸事件后举行总统选举投票 - AP News",
+    "body": "Serbia votes in presidential election in the wake of deadly factory blasts ( apnews.com ) 12-27 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T14:03:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 13451221176189871395
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "84. 塞尔维亚在致命工厂爆炸事件后举行总统选举投票 - AP News",
+      "when": "2026-12-27T14:03:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "84. 塞尔维亚在致命工厂爆炸事件后举行总统选举投票 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "84. 塞尔维亚在致命工",
+      "keywords": [
+        "the",
+        "factory",
+        "presidential",
+        "apnews",
+        "News",
+        "wake",
+        "Serbia",
+        "votes",
+        "com",
+        "election",
+        "blasts",
+        "deadly"
+      ],
+      "start_hint": "2026-12-27T14:03:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "84. 塞尔维亚在致命工厂爆炸事件后举行总统选举投票 - AP News",
+        "happened_at": "2026-12-27T14:03:00+08:00",
+        "reported_at": "2026-12-27T14:03:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__37f876055b7fe4fb91518e718038290531fffe11/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5f46bd8728f4"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ae2abfdf935c",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%BB%B6%E9%95%BF%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90+%E8%A6%81%E5%A4%9A%E6%8E%8F%E9%92%B1%E5%90%97",
+    "link": "https://www.baidu.com/s?wd=%E5%BB%B6%E9%95%BF%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90+%E8%A6%81%E5%A4%9A%E6%8E%8F%E9%92%B1%E5%90%97",
+    "original_link": "",
+    "title": "延长医保最低缴费年限 要多掏钱吗",
+    "body": "最近，河南、安徽、广东发布政策，逐步提高职工医保最低缴费年限。针对“医保没钱、老百姓多掏钱”的猜测，评论指出医保基金收大于支，不缺钱，改革旨在统一标准防套利且不降待遇。但灵活就业群体负担将加重。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3fad57e828869534587cd19984ba7f70",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:07+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:07+08:00",
+    "hot_score": "3978694",
+    "simhash": 12710646896318402699
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "延长医保最低缴费年限 要多掏钱吗",
+      "when": "2026-12-28T15:08:07+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "但灵活就业群体负担将加重"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "医保没钱、老百姓多掏钱",
+        "source": "https://www.baidu.com/s?wd=%E5%BB%B6%E9%95%BF%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90+%E8%A6%81%E5%A4%9A%E6%8E%8F%E9%92%B1%E5%90%97"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "延长医保最低缴费年限 要多掏钱吗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%BB%B6%E9%95%BF%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90+%E8%A6%81%E5%A4%9A%E6%8E%8F%E9%92%B1%E5%90%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "延长医保最低缴费年限 要",
+      "keywords": [],
+      "start_hint": "2026-12-28T15:08:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "延长医保最低缴费年限 要多掏钱吗",
+        "happened_at": "2026-12-28T15:08:07+08:00",
+        "reported_at": "2026-12-28T15:08:07+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%BB%B6%E9%95%BF%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90+%E8%A6%81%E5%A4%9A%E6%8E%8F%E9%92%B1%E5%90%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ae2abfdf935c"
+  }
+}

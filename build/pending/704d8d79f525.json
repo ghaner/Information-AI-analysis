@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "704d8d79f525",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%81%AD%E9%81%87%E6%9E%81%E7%AB%AF%E6%9A%B4%E9%A3%8E%E9%9B%AA%E5%A4%A9%E6%B0%94",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%81%AD%E9%81%87%E6%9E%81%E7%AB%AF%E6%9A%B4%E9%A3%8E%E9%9B%AA%E5%A4%A9%E6%B0%94",
+    "original_link": "",
+    "title": "日本遭遇极端暴风雪天气",
+    "body": "12月26日至27日，日本多地遭极端强降雪。札幌积雪达65厘米，鸟取县局地降雪80厘米。暴雪致交通瘫痪，超500趟列车停运、200余航班取消，数万旅客受阻。",
+    "image": "http://t13.baidu.com/it/u=3219777317,986738009&fm=225&app=113&f=JPEG?w=1080&h=1440&s=D6E1BD444A2684CC0461E014030030DB",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "2015293",
+    "simhash": 4039756186968938010
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本遭遇极端暴风雪天气",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "暴雪致交通瘫痪，超500趟列车停运、200余航班取消，数万旅客受阻"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本遭遇极端暴风雪天气",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%81%AD%E9%81%87%E6%9E%81%E7%AB%AF%E6%9A%B4%E9%A3%8E%E9%9B%AA%E5%A4%A9%E6%B0%94"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本遭遇极端暴风雪天气",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本遭遇极端暴风雪天气",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%81%AD%E9%81%87%E6%9E%81%E7%AB%AF%E6%9A%B4%E9%A3%8E%E9%9B%AA%E5%A4%A9%E6%B0%94"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "704d8d79f525"
+  }
+}

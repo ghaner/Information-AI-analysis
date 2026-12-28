@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "acdf8661256a",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__6f8d53d1327c8f95454f97b18064af5c3826ec17",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__6f8d53d1327c8f95454f97b18064af5c3826ec17/",
+    "original_link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+    "title": "67. 法国说唱歌手喀麦隆演唱会前，体育场踩踏事件至少造成9人死亡 - France 24",
+    "body": "At least nine killed in stadium crush before French rapper's Cameroon concert ( www.france24.com ) 12-27 #France 24",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T18:08:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 1505625800823919257
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "67. 法国说唱歌手喀麦隆演唱会前，体育场踩踏事件至少造成9人死亡 - France 24",
+      "when": "2026-12-27T18:08:35+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "67. 法国说唱歌手喀麦隆演唱会前，体育场踩踏事件至少造成9人死亡 - France 24",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "67. 法国说唱歌手喀麦",
+      "keywords": [
+        "French",
+        "法国",
+        "concert",
+        "killed",
+        "www",
+        "France",
+        "stadium",
+        "france24",
+        "nine",
+        "com",
+        "before",
+        "least",
+        "crush",
+        "rapper",
+        "Cameroon"
+      ],
+      "start_hint": "2026-12-27T18:08:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "67. 法国说唱歌手喀麦隆演唱会前，体育场踩踏事件至少造成9人死亡 - France 24",
+        "happened_at": "2026-12-27T18:08:35+08:00",
+        "reported_at": "2026-12-27T18:08:35+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__6f8d53d1327c8f95454f97b18064af5c3826ec17/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "acdf8661256a"
+  }
+}

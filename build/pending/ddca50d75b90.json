@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "ddca50d75b90",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__1798629db4583726ae36aab8a6a44dd3bc7142dd",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__1798629db4583726ae36aab8a6a44dd3bc7142dd/",
+    "original_link": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f",
+    "title": "66. 暴力反政府抗议后，艾森科特誓言采取“强硬手段”，以及其他中东新闻 - AP News",
+    "body": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news ( apnews.com ) 12-27 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T21:18:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 1442437062762390053
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "暴力反政府"
+      ],
+      "what": "66. 暴力反政府抗议后，艾森科特誓言采取“强硬手段”，以及其他中东新闻 - AP News",
+      "when": "2026-12-27T21:18:00+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "66. 暴力反政府抗议后，艾森科特誓言采取“强硬手段”，以及其他中东新闻 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "暴力反政府",
+      "keywords": [
+        "government",
+        "vows",
+        "Eisenkot",
+        "apnews",
+        "other",
+        "News",
+        "and",
+        "news",
+        "hand",
+        "anti",
+        "violent",
+        "protests",
+        "com",
+        "暴力反政府",
+        "firm",
+        "after",
+        "Mideast",
+        "中东"
+      ],
+      "start_hint": "2026-12-27T21:18:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "66. 暴力反政府抗议后，艾森科特誓言采取“强硬手段”，以及其他中东新闻 - AP News",
+        "happened_at": "2026-12-27T21:18:00+08:00",
+        "reported_at": "2026-12-27T21:18:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__1798629db4583726ae36aab8a6a44dd3bc7142dd/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ddca50d75b90"
+  }
+}

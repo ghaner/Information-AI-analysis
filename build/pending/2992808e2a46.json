@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "2992808e2a46",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__61c821f685904b89bc087c6b10b4ee7bb2cfa869",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__61c821f685904b89bc087c6b10b4ee7bb2cfa869/",
+    "original_link": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+    "title": "6. Google 推出 Gemini 安全防护措施，以遏制密码学风险 - Reuters",
+    "body": "Google rolls out Gemini safeguards to curb cryptography risks ( www.reuters.com ) 05:37 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T05:37:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 4906444887359373810
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. Google 推出 Gemini 安全防护措施，以遏制密码学风险 - Reuters",
+      "when": "2026-12-28T05:37:46+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. Google 推出 Gemini 安全防护措施，以遏制密码学风险 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. Google 推出",
+      "keywords": [
+        "www",
+        "Google",
+        "curb",
+        "reuters",
+        "Gemini",
+        "com",
+        "out",
+        "safeguards",
+        "cryptography",
+        "risks",
+        "rolls",
+        "Reuters"
+      ],
+      "start_hint": "2026-12-28T05:37:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. Google 推出 Gemini 安全防护措施，以遏制密码学风险 - Reuters",
+        "happened_at": "2026-12-28T05:37:46+08:00",
+        "reported_at": "2026-12-28T05:37:46+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__61c821f685904b89bc087c6b10b4ee7bb2cfa869/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2992808e2a46"
+  }
+}

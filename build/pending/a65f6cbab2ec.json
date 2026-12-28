@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a65f6cbab2ec",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%9C%A8%E9%A6%99%E6%B8%AF%E6%8B%9B%E7%89%8C%E6%83%B9%E4%BA%89%E8%AE%AE%E8%BF%9E%E5%A4%9C%E6%8B%86%E9%99%A4",
+    "link": "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%9C%A8%E9%A6%99%E6%B8%AF%E6%8B%9B%E7%89%8C%E6%83%B9%E4%BA%89%E8%AE%AE%E8%BF%9E%E5%A4%9C%E6%8B%86%E9%99%A4",
+    "original_link": "",
+    "title": "瑞幸在香港招牌惹争议连夜拆除",
+    "body": "12月26日凌晨，瑞幸咖啡香港旺角在建门店的争议招牌被施工人员用红色帆布完整包裹遮盖。此前，该门店深蓝底白字招牌引发网友热议，不少香港网友认为设计“不吉利”，像殡葬行业招牌，瑞幸遂连夜采取遮盖措施。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8646329e2108514b3c5105be36d18b40",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:07+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:07+08:00",
+    "hot_score": "5524924",
+    "simhash": 5333196962462314512
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "瑞幸在香港招牌惹争议连夜拆除",
+      "when": "2026-12-28T15:08:07+08:00",
+      "where": [
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "瑞幸在香港招牌惹争议连夜拆除",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%9C%A8%E9%A6%99%E6%B8%AF%E6%8B%9B%E7%89%8C%E6%83%B9%E4%BA%89%E8%AE%AE%E8%BF%9E%E5%A4%9C%E6%8B%86%E9%99%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "瑞幸在香港招牌惹争议连夜",
+      "keywords": [
+        "香港"
+      ],
+      "start_hint": "2026-12-28T15:08:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "瑞幸在香港招牌惹争议连夜拆除",
+        "happened_at": "2026-12-28T15:08:07+08:00",
+        "reported_at": "2026-12-28T15:08:07+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E5%9C%A8%E9%A6%99%E6%B8%AF%E6%8B%9B%E7%89%8C%E6%83%B9%E4%BA%89%E8%AE%AE%E8%BF%9E%E5%A4%9C%E6%8B%86%E9%99%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a65f6cbab2ec"
+  }
+}

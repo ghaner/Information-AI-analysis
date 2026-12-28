@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d33d36bf8d03",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__3170c8448567ff196d1680dc89c9199dbc2b4fea",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__3170c8448567ff196d1680dc89c9199dbc2b4fea/",
+    "original_link": "https://www.nbcnews.com/world/africa/several-killed-stampede-french-rapper-tiakolas-concert-rcna616579",
+    "title": "50. 当局称，喀麦隆法国说唱歌手 Tiakola 演唱会开始前发生踩踏事件，至少21人死亡 - NBC News",
+    "body": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say ( www.nbcnews.com ) 12-27 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T23:53:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 12991555822705463491
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "50. 当局称，喀麦隆法国说唱歌手 Tiakola 演唱会开始前发生踩踏事件，至少21人死亡 - NBC News",
+      "when": "2026-12-27T23:53:12+08:00",
+      "where": [
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "50. 当局称，喀麦隆法国说唱歌手 Tiakola 演唱会开始前发生踩踏事件，至少21人死亡 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/africa/several-killed-stampede-french-rapper-tiakolas-concert-rcna616579"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "50. 当局称，喀麦隆法",
+      "keywords": [
+        "French",
+        "法国",
+        "concert",
+        "killed",
+        "ahead",
+        "www",
+        "say",
+        "News",
+        "nbcnews",
+        "com",
+        "stampede",
+        "NBC",
+        "Tiakola",
+        "authorities",
+        "least",
+        "rapper",
+        "Cameroon"
+      ],
+      "start_hint": "2026-12-27T23:53:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "50. 当局称，喀麦隆法国说唱歌手 Tiakola 演唱会开始前发生踩踏事件，至少21人死亡 - NBC News",
+        "happened_at": "2026-12-27T23:53:12+08:00",
+        "reported_at": "2026-12-27T23:53:12+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__3170c8448567ff196d1680dc89c9199dbc2b4fea/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d33d36bf8d03"
+  }
+}

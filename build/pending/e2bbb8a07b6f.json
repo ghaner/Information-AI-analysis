@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e2bbb8a07b6f",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__ed5b742f0875e04dc6f2e1c67a51c0de5e9c3fc1",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__ed5b742f0875e04dc6f2e1c67a51c0de5e9c3fc1/",
+    "original_link": "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/",
+    "title": "57. 印度某邦承诺为谢赫·哈西娜计划返回孟加拉国提供安全保障 - Reuters",
+    "body": "Indian state promises security for Sheikh Hasina's planned Bangladesh return ( www.reuters.com ) 12-27 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T21:09:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 9423355202539751866
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 印度某邦承诺为谢赫·哈西娜计划返回孟加拉国提供安全保障 - Reuters",
+      "when": "2026-12-27T21:09:43+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "57. 印度某邦承诺为谢赫·哈西娜计划返回孟加拉国提供安全保障 - Reuters Indian state promises security for Sheikh Hasina's planned Bangladesh return ( www.reuters.com ) 12-27 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 印度某邦承诺为谢赫·哈西娜计划返回孟加拉国提供安全保障 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 印度某邦承诺为谢",
+      "keywords": [
+        "security",
+        "www",
+        "state",
+        "Sheikh",
+        "promises",
+        "return",
+        "reuters",
+        "印度",
+        "Hasina",
+        "com",
+        "for",
+        "planned",
+        "Bangladesh",
+        "Reuters",
+        "Indian"
+      ],
+      "start_hint": "2026-12-27T21:09:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 印度某邦承诺为谢赫·哈西娜计划返回孟加拉国提供安全保障 - Reuters",
+        "happened_at": "2026-12-27T21:09:43+08:00",
+        "reported_at": "2026-12-27T21:09:43+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__ed5b742f0875e04dc6f2e1c67a51c0de5e9c3fc1/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e2bbb8a07b6f"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "7ae4e20660f2",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A2%83%E5%86%85%E5%8F%91%E7%8E%B0%E9%92%88%E5%AF%B9AI%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%9C%A8%E9%A9%AC%E7%97%85%E6%AF%92",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A2%83%E5%86%85%E5%8F%91%E7%8E%B0%E9%92%88%E5%AF%B9AI%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%9C%A8%E9%A9%AC%E7%97%85%E6%AF%92",
+    "original_link": "",
+    "title": "中国境内发现针对AI开发环境木马病毒",
+    "body": "近日，国家计算机病毒应急处理中心在我国境内发现针对人工智能开发环境的木马病毒。该病毒伪装成系统服务驻留后台，不仅利用本机算力恶意“挖矿”，还意图窃取AI编程助手及主流浏览器登录凭据，可能造成敏感信息泄露及经济损失。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/bdba4d1ad26c0b3fbb9ccdc2fa5a475e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "3736332",
+    "simhash": 10701393335128902276
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国境内发现针对AI开发环境木马病毒",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国境内发现针对AI开发环境木马病毒",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "算力"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A2%83%E5%86%85%E5%8F%91%E7%8E%B0%E9%92%88%E5%AF%B9AI%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%9C%A8%E9%A9%AC%E7%97%85%E6%AF%92"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国境内发现针对AI开发",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国境内发现针对AI开发环境木马病毒",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A2%83%E5%86%85%E5%8F%91%E7%8E%B0%E9%92%88%E5%AF%B9AI%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%9C%A8%E9%A9%AC%E7%97%85%E6%AF%92"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7ae4e20660f2"
+  }
+}

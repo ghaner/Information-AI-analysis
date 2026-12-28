@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "5af95ba56941",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__eb1f3f2e4914d5b347c445206a7814ca88e6a766",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__eb1f3f2e4914d5b347c445206a7814ca88e6a766/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+    "title": "34. 以色列的艾森科特在暴力反政府抗议后誓言采取“强硬手段” - The Washington Post",
+    "body": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests ( www.washingtonpost.com ) 04:22 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T04:22:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 10521572621763097186
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "列的艾森科特在暴力反政府"
+      ],
+      "what": "34. 以色列的艾森科特在暴力反政府抗议后誓言采取“强硬手段” - The Washington Post",
+      "when": "2026-12-28T04:22:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "34. 以色列的艾森科特在暴力反政府抗议后誓言采取“强硬手段” - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "列的艾森科特在暴力反政府",
+      "keywords": [
+        "government",
+        "www",
+        "washingtonpost",
+        "vows",
+        "Eisenkot",
+        "Israel",
+        "以色列",
+        "hand",
+        "anti",
+        "after",
+        "violent",
+        "protests",
+        "Post",
+        "com",
+        "firm",
+        "The",
+        "Washington",
+        "艾森科特在暴力反政府"
+      ],
+      "start_hint": "2026-12-28T04:22:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "34. 以色列的艾森科特在暴力反政府抗议后誓言采取“强硬手段” - The Washington Post",
+        "happened_at": "2026-12-28T04:22:02+08:00",
+        "reported_at": "2026-12-28T04:22:02+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__eb1f3f2e4914d5b347c445206a7814ca88e6a766/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5af95ba56941"
+  }
+}

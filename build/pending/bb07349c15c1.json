@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "bb07349c15c1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__b5f9bfdbdda4cf03b7685323be6a747e76cf6309",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__b5f9bfdbdda4cf03b7685323be6a747e76cf6309/",
+    "original_link": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-26-2026/",
+    "title": "91. 俄罗斯进攻行动评估，2026年12月26日 - 战争研究所",
+    "body": "Russian Offensive Campaign Assessment, December 26, 2026 - Institute for the Study of War ( understandingwar.org ) 12-27",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T11:28:12+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 9434299767280070589
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "战争研究所"
+      ],
+      "what": "91. 俄罗斯进攻行动评估，2026年12月26日 - 战争研究所",
+      "when": "2026-12-27T11:28:12+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "91. 俄罗斯进攻行动评估，2026年12月26日 - 战争研究所",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-26-2026/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "战争研究所",
+      "keywords": [
+        "俄罗斯",
+        "the",
+        "org",
+        "Campaign",
+        "Study",
+        "Russian",
+        "understandingwar",
+        "Assessment",
+        "December",
+        "for",
+        "Institute",
+        "Offensive",
+        "战争研究所",
+        "War"
+      ],
+      "start_hint": "2026-12-27T11:28:12+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "91. 俄罗斯进攻行动评估，2026年12月26日 - 战争研究所",
+        "happened_at": "2026-12-27T11:28:12+08:00",
+        "reported_at": "2026-12-27T11:28:12+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__b5f9bfdbdda4cf03b7685323be6a747e76cf6309/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bb07349c15c1"
+  }
+}

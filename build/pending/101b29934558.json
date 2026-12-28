@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "101b29934558",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__60517a9d1996616fd24bf6044cae5391ae757c29",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__60517a9d1996616fd24bf6044cae5391ae757c29/",
+    "original_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
+    "title": "94. 多米尼加共和国从一艘驶往古巴的船上查获7万加仑柴油 - AP News",
+    "body": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba ( news.google.com ) 12-27 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T07:05:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 3191671517667616446
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "94. 多米尼加共和国从一艘驶往古巴的船上查获7万加仑柴油 - AP News",
+      "when": "2026-12-27T07:05:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "94. 多米尼加共和国从一艘驶往古巴的船上查获7万加仑柴油 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "94. 多米尼加共和国从",
+      "keywords": [
+        "seizes",
+        "Republic",
+        "from",
+        "headed",
+        "News",
+        "ship",
+        "news",
+        "Dominican",
+        "diesel",
+        "google",
+        "com",
+        "Cuba",
+        "gallons"
+      ],
+      "start_hint": "2026-12-27T07:05:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "94. 多米尼加共和国从一艘驶往古巴的船上查获7万加仑柴油 - AP News",
+        "happened_at": "2026-12-27T07:05:10+08:00",
+        "reported_at": "2026-12-27T07:05:10+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__60517a9d1996616fd24bf6044cae5391ae757c29/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "101b29934558"
+  }
+}

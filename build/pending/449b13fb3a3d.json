@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "449b13fb3a3d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__e1d53dbc539415822543a20d884f0e37fd0c6f8a",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__e1d53dbc539415822543a20d884f0e37fd0c6f8a/",
+    "original_link": "https://www.mynbc5.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
+    "title": "21. 多米尼加共和国查获一艘驶往古巴的船上7万加仑柴油 - WPTZ",
+    "body": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba ( www.mynbc5.com ) 12-27 #WPTZ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T10:10:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 14072376735465621160
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 多米尼加共和国查获一艘驶往古巴的船上7万加仑柴油 - WPTZ",
+      "when": "2026-12-27T10:10:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 多米尼加共和国查获一艘驶往古巴的船上7万加仑柴油 - WPTZ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.mynbc5.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 多米尼加共和国查",
+      "keywords": [
+        "seizes",
+        "mynbc5",
+        "Republic",
+        "www",
+        "from",
+        "headed",
+        "ship",
+        "diesel",
+        "gallons",
+        "com",
+        "Cuba",
+        "Dominican",
+        "WPTZ"
+      ],
+      "start_hint": "2026-12-27T10:10:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 多米尼加共和国查获一艘驶往古巴的船上7万加仑柴油 - WPTZ",
+        "happened_at": "2026-12-27T10:10:00+08:00",
+        "reported_at": "2026-12-27T10:10:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__e1d53dbc539415822543a20d884f0e37fd0c6f8a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "449b13fb3a3d"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "4958b9ee56ee",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%A0%BC%E9%99%B5%E5%85%B0%E5%B2%9B%E6%80%BB%E7%90%86%E5%9B%9B%E6%AC%A1%E6%8B%92%E7%BB%9D%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D",
+    "link": "https://www.baidu.com/s?wd=%E6%A0%BC%E9%99%B5%E5%85%B0%E5%B2%9B%E6%80%BB%E7%90%86%E5%9B%9B%E6%AC%A1%E6%8B%92%E7%BB%9D%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D",
+    "original_link": "",
+    "title": "格陵兰岛总理四次拒绝与特朗普通话",
+    "body": "近日，格陵兰岛自治政府总理尼尔森透露，在格陵兰岛归属问题引发紧张局势期间，他曾四次拒绝美国总统特朗普的直接通话请求，令欧洲同僚惊讶得“差点从椅子上掉下来”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/233b9640e730abd0297aa6ac76694f70",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "1074974",
+    "simhash": 295188138976782907
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "格陵兰岛自治政府"
+      ],
+      "what": "格陵兰岛总理四次拒绝与特朗普通话",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "美国",
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "差点从椅子上掉下来",
+        "source": "https://www.baidu.com/s?wd=%E6%A0%BC%E9%99%B5%E5%85%B0%E5%B2%9B%E6%80%BB%E7%90%86%E5%9B%9B%E6%AC%A1%E6%8B%92%E7%BB%9D%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "格陵兰岛总理四次拒绝与特朗普通话",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%A0%BC%E9%99%B5%E5%85%B0%E5%B2%9B%E6%80%BB%E7%90%86%E5%9B%9B%E6%AC%A1%E6%8B%92%E7%BB%9D%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "格陵兰岛自治政府",
+      "keywords": [
+        "格陵兰岛自治政府",
+        "特朗普",
+        "美国",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "格陵兰岛总理四次拒绝与特朗普通话",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%A0%BC%E9%99%B5%E5%85%B0%E5%B2%9B%E6%80%BB%E7%90%86%E5%9B%9B%E6%AC%A1%E6%8B%92%E7%BB%9D%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4958b9ee56ee"
+  }
+}

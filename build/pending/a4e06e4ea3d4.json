@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "a4e06e4ea3d4",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%83%B8%E7%97%9B%E5%80%92%E5%9C%B0%E6%97%81%E8%BE%B9%E4%B8%80%E5%B1%8B%E5%AD%90%E4%B8%93%E5%AE%B6",
+    "link": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%83%B8%E7%97%9B%E5%80%92%E5%9C%B0%E6%97%81%E8%BE%B9%E4%B8%80%E5%B1%8B%E5%AD%90%E4%B8%93%E5%AE%B6",
+    "original_link": "",
+    "title": "男子胸痛倒地旁边一屋子专家",
+    "body": "近日，在深圳市一酒店内，一名男子突然胸痛倒地。幸运的是，旁边正有参与医学学术会议的心内科等科室医生，中山大学附属第八医院心血管内科医生相继赶到现场，紧急处置，男子症状逐步缓解。随后120将其送医，确诊为左侧气胸，肺组织压缩90%。目前男子病情已经稳定。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c010df0523040573f06633ae8121e7aa",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:07+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:07+08:00",
+    "hot_score": "7426349",
+    "simhash": 4194417270775146024
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "中山大学"
+      ],
+      "what": "男子胸痛倒地旁边一屋子专家",
+      "when": "2026-12-28T15:08:07+08:00",
+      "where": [
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "随后120将其送医，确诊为左侧气胸，肺组织压缩90%"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "男子胸痛倒地旁边一屋子专家",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%83%B8%E7%97%9B%E5%80%92%E5%9C%B0%E6%97%81%E8%BE%B9%E4%B8%80%E5%B1%8B%E5%AD%90%E4%B8%93%E5%AE%B6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中山大学",
+      "keywords": [
+        "中山大学",
+        "深圳"
+      ],
+      "start_hint": "2026-12-28T15:08:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "男子胸痛倒地旁边一屋子专家",
+        "happened_at": "2026-12-28T15:08:07+08:00",
+        "reported_at": "2026-12-28T15:08:07+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%83%B8%E7%97%9B%E5%80%92%E5%9C%B0%E6%97%81%E8%BE%B9%E4%B8%80%E5%B1%8B%E5%AD%90%E4%B8%93%E5%AE%B6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a4e06e4ea3d4"
+  }
+}

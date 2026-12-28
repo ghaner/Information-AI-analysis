@@ -1,0 +1,113 @@
+{
+  "article": {
+    "id": "a4ed1406c317",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%9A%82%E8%9A%81%E8%81%94%E5%90%88%E5%B9%B3%E5%A4%B4%E5%93%A5%E5%AE%8C%E6%88%90%E5%A4%9A%E6%AC%BE%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96",
+    "link": "https://www.baidu.com/s?wd=%E8%9A%82%E8%9A%81%E8%81%94%E5%90%88%E5%B9%B3%E5%A4%B4%E5%93%A5%E5%AE%8C%E6%88%90%E5%A4%9A%E6%AC%BE%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96",
+    "original_link": "",
+    "title": "蚂蚁联合平头哥完成多款模型推理优化",
+    "body": "12月28日，蚂蚁集团联合平头哥完成Qwen、DeepSeek、Kimi等多款模型在真武AI芯片的适配与推理优化，覆盖推理全链路，单卡吞吐显著提升。",
+    "image": "http://t7.baidu.com/it/u=2906675123,2716416791&fm=3035&app=3035&f=JPEG?w=500&h=312&s=30EF48B6AC413CC647A2169103007098",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "462357",
+    "simhash": 7877263471547648705
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "蚂蚁集团"
+      ],
+      "what": "蚂蚁联合平头哥完成多款模型推理优化",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "蚂蚁联合平头哥完成多款模型推理优化",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [
+          "DeepSeek"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%9A%82%E8%9A%81%E8%81%94%E5%90%88%E5%B9%B3%E5%A4%B4%E5%93%A5%E5%AE%8C%E6%88%90%E5%A4%9A%E6%AC%BE%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "蚂蚁集团",
+      "keywords": [
+        "Kimi",
+        "Qwen",
+        "DeepSeek",
+        "蚂蚁集团"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "蚂蚁联合平头哥完成多款模型推理优化",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%9A%82%E8%9A%81%E8%81%94%E5%90%88%E5%B9%B3%E5%A4%B4%E5%93%A5%E5%AE%8C%E6%88%90%E5%A4%9A%E6%AC%BE%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a4ed1406c317"
+  }
+}

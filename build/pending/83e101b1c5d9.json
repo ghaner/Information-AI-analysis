@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "83e101b1c5d9",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E7%BA%A0%E7%BA%B7%E8%A3%81%E5%86%B3%E7%BB%93%E6%9E%9C%E5%87%BA%E7%82%89",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E7%BA%A0%E7%BA%B7%E8%A3%81%E5%86%B3%E7%BB%93%E6%9E%9C%E5%87%BA%E7%82%89",
+    "original_link": "",
+    "title": "大疆竞业纠纷裁决结果出炉",
+    "body": "大疆与三名前员工竞业纠纷迎裁决。三人入职竞争企业违约，须返还补偿金并支付违约金。仲裁委确认视频取证合法，并澄清竞业名单仅18至21家企业。",
+    "image": "http://t14.baidu.com/it/u=812821822,2729307676&fm=225&app=113&f=JPEG?w=381&h=508&s=EB9A6F874C5630CC02B4EDC103003051",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "3106009",
+    "simhash": 6975361433129371948
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "大疆竞业纠纷裁决结果出炉",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "大疆竞业纠纷裁决结果出炉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E7%BA%A0%E7%BA%B7%E8%A3%81%E5%86%B3%E7%BB%93%E6%9E%9C%E5%87%BA%E7%82%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "大疆竞业纠纷裁决结果出炉",
+      "keywords": [],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "大疆竞业纠纷裁决结果出炉",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E7%BA%A0%E7%BA%B7%E8%A3%81%E5%86%B3%E7%BB%93%E6%9E%9C%E5%87%BA%E7%82%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "83e101b1c5d9"
+  }
+}

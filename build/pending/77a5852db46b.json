@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "77a5852db46b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E4%B8%BA%E4%BD%95%E8%BF%9E%E7%BB%AD%E7%A9%BA%E8%A2%AD%E9%BB%8E%E5%B7%B4%E5%AB%A9%E8%B4%9D%E5%8D%A1%E8%B0%B7%E5%9C%B0",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E4%B8%BA%E4%BD%95%E8%BF%9E%E7%BB%AD%E7%A9%BA%E8%A2%AD%E9%BB%8E%E5%B7%B4%E5%AB%A9%E8%B4%9D%E5%8D%A1%E8%B0%B7%E5%9C%B0",
+    "original_link": "",
+    "title": "以军为何连续空袭黎巴嫩贝卡谷地",
+    "body": "当地时间12月27日，以军连续空袭黎巴嫩贝卡谷地，旨在阻止真主党恢复武器生产能力，摧毁其原导弹生产设施及待发发射装置，以削弱其军事潜力。",
+    "image": "http://t7.baidu.com/it/u=2543378266,1952687593&fm=3035&app=3035&f=JPEG?w=899&h=599&s=A696146DC88377641EBC8D810300E083",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "892217",
+    "simhash": 9139348130145563599
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "以军为何连续空袭黎巴嫩贝卡谷地",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "以军为何连续空袭黎巴嫩贝卡谷地",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E4%B8%BA%E4%BD%95%E8%BF%9E%E7%BB%AD%E7%A9%BA%E8%A2%AD%E9%BB%8E%E5%B7%B4%E5%AB%A9%E8%B4%9D%E5%8D%A1%E8%B0%B7%E5%9C%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "以军为何连续空袭黎巴嫩贝",
+      "keywords": [],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "以军为何连续空袭黎巴嫩贝卡谷地",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E4%B8%BA%E4%BD%95%E8%BF%9E%E7%BB%AD%E7%A9%BA%E8%A2%AD%E9%BB%8E%E5%B7%B4%E5%AB%A9%E8%B4%9D%E5%8D%A1%E8%B0%B7%E5%9C%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "77a5852db46b"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "2a1450bd9791",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__17f6001125c7f172485e1bc05d83ee47a0008b4c",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__17f6001125c7f172485e1bc05d83ee47a0008b4c/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
+    "title": "41. 中东紧张局势升温之际，以色列击毙真主党指挥官 - Bloomberg.com",
+    "body": "Israel Kills Hezbollah Commander as Mideast Tensions Flare ( www.bloomberg.com ) 02:49 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T02:49:38+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 14881389799152980953
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "41. 中东紧张局势升温之际，以色列击毙真主党指挥官 - Bloomberg.com",
+      "when": "2026-12-28T02:49:38+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "41. 中东紧张局势升温之际，以色列击毙真主党指挥官 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "41. 中东紧张局势升温",
+      "keywords": [
+        "Tensions",
+        "www",
+        "Israel",
+        "Commander",
+        "以色列",
+        "Mideast",
+        "com",
+        "bloomberg",
+        "Hezbollah",
+        "Kills",
+        "Bloomberg",
+        "Flare",
+        "中东"
+      ],
+      "start_hint": "2026-12-28T02:49:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "41. 中东紧张局势升温之际，以色列击毙真主党指挥官 - Bloomberg.com",
+        "happened_at": "2026-12-28T02:49:38+08:00",
+        "reported_at": "2026-12-28T02:49:38+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__17f6001125c7f172485e1bc05d83ee47a0008b4c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2a1450bd9791"
+  }
+}

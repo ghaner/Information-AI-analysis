@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e91d3d7523d6",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_27__www-sciencealert-com---234825",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_27__www-sciencealert-com---234825/",
+    "original_link": "https://www.sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas",
+    "title": "4. 科学家们算出了你这个假期会喝多少酒",
+    "body": "Scientists Figured Out How Much Alcohol You're Going to Drink This Holiday Season ( www.sciencealert.com ) 00:00",
+    "image": "https://www.sciencealert.com/images/2026/12/christmas-alcohol.jpg",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T00:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 6495395605520369655
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 科学家们算出了你这个假期会喝多少酒",
+      "when": "2026-12-28T00:00:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 科学家们算出了你这个假期会喝多少酒",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "ScienceAlert 中文",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 科学家们算出了你这",
+      "keywords": [
+        "Alcohol",
+        "www",
+        "You",
+        "sciencealert",
+        "This",
+        "Drink",
+        "Figured",
+        "How",
+        "Much",
+        "Out",
+        "Going",
+        "Season",
+        "com",
+        "Holiday",
+        "Scientists"
+      ],
+      "start_hint": "2026-12-28T00:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 科学家们算出了你这个假期会喝多少酒",
+        "happened_at": "2026-12-28T00:00:00+08:00",
+        "reported_at": "2026-12-28T00:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/52/en_rss_2026_12_27__www-sciencealert-com---234825/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e91d3d7523d6"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "4aeff72f5ca9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__af2c358f6f97c801d51118b41d560fe867dab443",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__af2c358f6f97c801d51118b41d560fe867dab443/",
+    "original_link": "https://apnews.com/article/nepal-helicopter-crash-6e18716da6d629a1914a28b5392761e1",
+    "title": "58. 一架直升机在尼泊尔山区坠毁，机上4人全部遇难 - AP News",
+    "body": "A helicopter crash on a Nepal mountain kills all 4 aboard ( apnews.com ) 12-27 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T15:15:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 6562114798985994467
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "58. 一架直升机在尼泊尔山区坠毁，机上4人全部遇难 - AP News",
+      "when": "2026-12-27T15:15:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "58. 一架直升机在尼泊尔山区坠毁，机上4人全部遇难 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/nepal-helicopter-crash-6e18716da6d629a1914a28b5392761e1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "58. 一架直升机在尼泊",
+      "keywords": [
+        "all",
+        "kills",
+        "crash",
+        "mountain",
+        "apnews",
+        "helicopter",
+        "News",
+        "com",
+        "Nepal",
+        "aboard"
+      ],
+      "start_hint": "2026-12-27T15:15:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "58. 一架直升机在尼泊尔山区坠毁，机上4人全部遇难 - AP News",
+        "happened_at": "2026-12-27T15:15:00+08:00",
+        "reported_at": "2026-12-27T15:15:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__af2c358f6f97c801d51118b41d560fe867dab443/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4aeff72f5ca9"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "33af69e5bed5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__c161df8985291efe2025fce4777d6c51829f72d8",
+    "link": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__c161df8985291efe2025fce4777d6c51829f72d8/",
+    "original_link": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/",
+    "title": "64. 以色列在击杀真主党军事指挥官后，对黎巴嫩东部发动一轮空袭 - Reuters",
+    "body": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander ( www.reuters.com ) 12-27 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T21:17:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 14073247363434960892
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "64. 以色列在击杀真主党军事指挥官后，对黎巴嫩东部发动一轮空袭 - Reuters",
+      "when": "2026-12-27T21:17:48+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "64. 以色列在击杀真主党军事指挥官后，对黎巴嫩东部发动一轮空袭 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "64. 以色列在击杀真主",
+      "keywords": [
+        "wave",
+        "www",
+        "military",
+        "Lebanon",
+        "Israel",
+        "reuters",
+        "strikes",
+        "eastern",
+        "以色列",
+        "killing",
+        "after",
+        "com",
+        "launches",
+        "Reuters",
+        "Hezbollah",
+        "commander"
+      ],
+      "start_hint": "2026-12-27T21:17:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "64. 以色列在击杀真主党军事指挥官后，对黎巴嫩东部发动一轮空袭 - Reuters",
+        "happened_at": "2026-12-27T21:17:48+08:00",
+        "reported_at": "2026-12-27T21:17:48+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/52/en_googlenews_2026_12_27__c161df8985291efe2025fce4777d6c51829f72d8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "33af69e5bed5"
+  }
+}

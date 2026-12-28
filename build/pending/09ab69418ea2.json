@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "09ab69418ea2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__8e170930ce66db7455a19962fb10fdd6fe4fde1a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__8e170930ce66db7455a19962fb10fdd6fe4fde1a/",
+    "original_link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "title": "17. Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+    "body": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography ( techcrunch.com ) 03:32 #TechCrunch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T03:32:22+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 5227325275193426450
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+      "when": "2026-12-28T03:32:22+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "17. Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch Google says it’s adding guardrails to prevent Gemini from weakening cryptography ( techcrunch.com ) 03:32 #TechCrunch"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. Google表示",
+      "keywords": [
+        "prevent",
+        "techcrunch",
+        "from",
+        "Google",
+        "guardrails",
+        "weakening",
+        "adding",
+        "TechCrunch",
+        "Gemini",
+        "com",
+        "says",
+        "cryptography"
+      ],
+      "start_hint": "2026-12-28T03:32:22+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+        "happened_at": "2026-12-28T03:32:22+08:00",
+        "reported_at": "2026-12-28T03:32:22+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__8e170930ce66db7455a19962fb10fdd6fe4fde1a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "09ab69418ea2"
+  }
+}

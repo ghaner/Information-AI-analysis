@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "6f691d59bbec",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%96%E6%B1%87%E5%BD%93%E5%B1%80%E4%B8%8E%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%E5%85%AC%E5%9B%A2%E8%BE%BE%E6%88%90%E5%8D%8F%E8%AE%AE",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%96%E6%B1%87%E5%BD%93%E5%B1%80%E4%B8%8E%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%E5%85%AC%E5%9B%A2%E8%BE%BE%E6%88%90%E5%8D%8F%E8%AE%AE",
+    "original_link": "",
+    "title": "韩国外汇当局与国民年金公团达成协议",
+    "body": "12月24日，韩国外汇当局与国民年金公团达成协议，将规模上限为650亿美元的外汇互换协议期限延长至2027年底。",
+    "image": "http://t13.baidu.com/it/u=2172897577,2458766564&fm=225&app=113&f=JPEG?w=1080&h=1920&s=0DF17B861D6382CC48E5F10B030030D3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "1375905",
+    "simhash": 2315990849794148516
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "韩国外汇当局与国民年金公团达成协议",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "韩国外汇当局与国民年金公团达成协议 12月24日，韩国外汇当局与国民年金公团达成协议，将规模上限为650亿美元的外汇互换协议期限延长至2027年底"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩国外汇当局与国民年金公团达成协议",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%96%E6%B1%87%E5%BD%93%E5%B1%80%E4%B8%8E%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%E5%85%AC%E5%9B%A2%E8%BE%BE%E6%88%90%E5%8D%8F%E8%AE%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩国外汇当局与国民年金公",
+      "keywords": [
+        "韩国"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩国外汇当局与国民年金公团达成协议",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E5%A4%96%E6%B1%87%E5%BD%93%E5%B1%80%E4%B8%8E%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%E5%85%AC%E5%9B%A2%E8%BE%BE%E6%88%90%E5%8D%8F%E8%AE%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6f691d59bbec"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "44f4a8cde474",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%A7%E6%89%B9%E5%86%9B%E6%9C%BA%E6%8A%B5%E8%BE%BE%E4%BD%9B%E5%B7%9E+%E7%BE%8E%E5%86%9B%E5%8A%A8%E4%BD%9C%E9%A2%91%E9%A2%91",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%89%B9%E5%86%9B%E6%9C%BA%E6%8A%B5%E8%BE%BE%E4%BD%9B%E5%B7%9E+%E7%BE%8E%E5%86%9B%E5%8A%A8%E4%BD%9C%E9%A2%91%E9%A2%91",
+    "original_link": "",
+    "title": "大批军机抵达佛州 美军动作频频",
+    "body": "当地时间25日至26日，超20架美军机抵达佛罗里达州，美军舰现身古巴近海。面对美方扬言对古动武，美国多名议员及前防长质疑并警告军事行动风险。27日，古巴国家主席表态不惧怕战争，加勒比共同体愿作美古沟通方。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/76f16e7968d41690c84eb15124f12802",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "1685478",
+    "simhash": 13149556798100423035
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "大批军机抵达佛州 美军动作频频",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "大批军机抵达佛州 美军动作频频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%A7%E6%89%B9%E5%86%9B%E6%9C%BA%E6%8A%B5%E8%BE%BE%E4%BD%9B%E5%B7%9E+%E7%BE%8E%E5%86%9B%E5%8A%A8%E4%BD%9C%E9%A2%91%E9%A2%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "大批军机抵达佛州 美军动",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "大批军机抵达佛州 美军动作频频",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%89%B9%E5%86%9B%E6%9C%BA%E6%8A%B5%E8%BE%BE%E4%BD%9B%E5%B7%9E+%E7%BE%8E%E5%86%9B%E5%8A%A8%E4%BD%9C%E9%A2%91%E9%A2%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "44f4a8cde474"
+  }
+}

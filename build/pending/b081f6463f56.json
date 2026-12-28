@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "b081f6463f56",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E6%98%8E%E7%A1%AE%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%B8%8D%E7%BB%84%E7%BB%87%E5%AE%98%E6%96%B9%E5%BA%86%E7%A5%9D%E6%B4%BB%E5%8A%A8",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E6%98%8E%E7%A1%AE%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%B8%8D%E7%BB%84%E7%BB%87%E5%AE%98%E6%96%B9%E5%BA%86%E7%A5%9D%E6%B4%BB%E5%8A%A8",
+    "original_link": "",
+    "title": "多地明确跨年夜不组织官方庆祝活动",
+    "body": "12月23日，福建泉州明确古城钟楼区域不组织任何官方跨年活动，并实施临时交通限制。此前，陕西西安、河南开封已于12月22日发布通告，明确跨年夜不举办官方庆祝及大型集会活动。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:07+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:07+08:00",
+    "hot_score": "4665578",
+    "simhash": 7200019856826625144
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "多地明确跨年夜不组织",
+        "州明确古城钟楼区域不组织"
+      ],
+      "what": "多地明确跨年夜不组织官方庆祝活动",
+      "when": "2026-12-28T15:08:07+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "多地明确跨年夜不组织官方庆祝活动",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E6%98%8E%E7%A1%AE%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%B8%8D%E7%BB%84%E7%BB%87%E5%AE%98%E6%96%B9%E5%BA%86%E7%A5%9D%E6%B4%BB%E5%8A%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "多地明确跨年夜不组织",
+      "keywords": [
+        "确古城钟楼区域不组织",
+        "多地明确跨年夜不组织"
+      ],
+      "start_hint": "2026-12-28T15:08:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "多地明确跨年夜不组织官方庆祝活动",
+        "happened_at": "2026-12-28T15:08:07+08:00",
+        "reported_at": "2026-12-28T15:08:07+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E6%98%8E%E7%A1%AE%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%B8%8D%E7%BB%84%E7%BB%87%E5%AE%98%E6%96%B9%E5%BA%86%E7%A5%9D%E6%B4%BB%E5%8A%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b081f6463f56"
+  }
+}

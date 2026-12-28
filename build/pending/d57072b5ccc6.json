@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "d57072b5ccc6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__10510f02a6187d9916de9eec6e7d2c76ee752f8d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__10510f02a6187d9916de9eec6e7d2c76ee752f8d/",
+    "original_link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "title": "21. 特朗普称将允许出口管制法案在未经其签署的情况下成为法律 - CNBC",
+    "body": "Trump says he will let export-control bill become law without his signature ( www.cnbc.com ) 06:40 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T06:40:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 15195838425182760908
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 特朗普称将允许出口管制法案在未经其签署的情况下成为法律 - CNBC",
+      "when": "2026-12-28T06:40:57+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "21. 特朗普称将允许出口管制法案在未经其签署的情况下成为法律 - CNBC Trump says he will let export-control bill become law without his signature ( www.cnbc.com ) 06:40 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 特朗普称将允许出口管制法案在未经其签署的情况下成为法律 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 特朗普称将允许出",
+      "keywords": [
+        "control",
+        "www",
+        "without",
+        "特朗普",
+        "let",
+        "export",
+        "CNBC",
+        "Trump",
+        "will",
+        "his",
+        "says",
+        "signature",
+        "com",
+        "bill",
+        "law",
+        "cnbc",
+        "become"
+      ],
+      "start_hint": "2026-12-28T06:40:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 特朗普称将允许出口管制法案在未经其签署的情况下成为法律 - CNBC",
+        "happened_at": "2026-12-28T06:40:57+08:00",
+        "reported_at": "2026-12-28T06:40:57+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__10510f02a6187d9916de9eec6e7d2c76ee752f8d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d57072b5ccc6"
+  }
+}

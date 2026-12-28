@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "050358997b3d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__622cf37e589f2e6ac088fdfbd52fc2d846c19e34",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__622cf37e589f2e6ac088fdfbd52fc2d846c19e34/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
+    "title": "2. 据当地媒体报道，日本处决两名死囚 - Al Jazeera",
+    "body": "Japan executes two death-row inmates, local media report ( www.aljazeera.com ) 11:54 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T11:54:30+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 16983292100598821846
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "2. 据当地媒体报道，日本处决两名死囚 - Al Jazeera",
+      "when": "2026-12-28T11:54:30+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "2. 据当地媒体报道，日本处决两名死囚 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "2. 据当地媒体报道，日",
+      "keywords": [
+        "www",
+        "two",
+        "local",
+        "Jazeera",
+        "row",
+        "media",
+        "Japan",
+        "death",
+        "aljazeera",
+        "com",
+        "inmates",
+        "日本",
+        "report",
+        "executes"
+      ],
+      "start_hint": "2026-12-28T11:54:30+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "2. 据当地媒体报道，日本处决两名死囚 - Al Jazeera",
+        "happened_at": "2026-12-28T11:54:30+08:00",
+        "reported_at": "2026-12-28T11:54:30+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__622cf37e589f2e6ac088fdfbd52fc2d846c19e34/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "050358997b3d"
+  }
+}

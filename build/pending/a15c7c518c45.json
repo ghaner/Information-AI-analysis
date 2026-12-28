@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "a15c7c518c45",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%91%E4%BB%B7%E5%A4%A7%E5%B9%85%E5%9B%9E%E8%90%BD+%E6%B0%B4%E8%B4%9D%E6%9F%9C%E5%8F%B0%E5%89%8D%E4%BA%BA%E6%8C%A4%E4%BA%BA",
+    "link": "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E5%A4%A7%E5%B9%85%E5%9B%9E%E8%90%BD+%E6%B0%B4%E8%B4%9D%E6%9F%9C%E5%8F%B0%E5%89%8D%E4%BA%BA%E6%8C%A4%E4%BA%BA",
+    "original_link": "",
+    "title": "金价大幅回落 水贝柜台前人挤人",
+    "body": "近日，广东深圳水贝市场金饰柜台人气旺盛，商户忙到没空吃饭。金价自2月高峰持续回落，12月中旬国内足金价格较年内高点降约35%，目前降至920多元/克。受金价回落及双节临近影响，购金需求集中释放，部分商户生肖挂件销量环比上涨两到三成。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/140cd3d629e283d217ab3e20c9c09f3d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "3895902",
+    "simhash": 5263787157814510929
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "金价大幅回落 水贝柜台前人挤人",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "深圳"
+      ],
+      "why": [
+        "受金价回落及双节临近影响，购金需求集中释放，部分商户生肖挂件销量环比上涨两到三成"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "金价大幅回落 水贝柜台前人挤人",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E5%A4%A7%E5%B9%85%E5%9B%9E%E8%90%BD+%E6%B0%B4%E8%B4%9D%E6%9F%9C%E5%8F%B0%E5%89%8D%E4%BA%BA%E6%8C%A4%E4%BA%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金价大幅回落 水贝柜台前",
+      "keywords": [
+        "深圳"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "金价大幅回落 水贝柜台前人挤人",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E5%A4%A7%E5%B9%85%E5%9B%9E%E8%90%BD+%E6%B0%B4%E8%B4%9D%E6%9F%9C%E5%8F%B0%E5%89%8D%E4%BA%BA%E6%8C%A4%E4%BA%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a15c7c518c45"
+  }
+}

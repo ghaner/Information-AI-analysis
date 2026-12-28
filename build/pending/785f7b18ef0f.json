@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "785f7b18ef0f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%EF%BC%9A%E5%BC%A0%E9%9B%AA%E5%B3%B0%E6%8E%A5%E7%8F%AD%E4%BA%BA%E5%8F%AA%E6%9C%89%E4%BB%96%E5%A5%B3%E5%84%BF",
+    "link": "https://www.baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%EF%BC%9A%E5%BC%A0%E9%9B%AA%E5%B3%B0%E6%8E%A5%E7%8F%AD%E4%BA%BA%E5%8F%AA%E6%9C%89%E4%BB%96%E5%A5%B3%E5%84%BF",
+    "original_link": "",
+    "title": "武亮：张雪峰接班人只有他女儿",
+    "body": "近日，峰学蔚来总经理武亮在年度专访中回应“张雪峰接班人”称呼，称张雪峰的接班人只有女儿张姩菡，目前自己负责公司运营，并表示自己没有公司任何股权。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1894c2b20077553396dd0f03fdd4bb2f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "4373856",
+    "simhash": 14077955302741297138
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "目前自己负责公司",
+        "并表示自己没有公司"
+      ],
+      "what": "武亮：张雪峰接班人只有他女儿",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "武亮：张雪峰接班人只有他女儿 近日，峰学蔚来总经理武亮在年度专访中回应“张雪峰接班人”称呼，称张雪峰的接班人只有女儿张姩菡，目前自己负责公司运营，并表示自己没有公司任何股权"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "张雪峰接班人",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%EF%BC%9A%E5%BC%A0%E9%9B%AA%E5%B3%B0%E6%8E%A5%E7%8F%AD%E4%BA%BA%E5%8F%AA%E6%9C%89%E4%BB%96%E5%A5%B3%E5%84%BF"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "武亮：张雪峰接班人只有他女儿",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%EF%BC%9A%E5%BC%A0%E9%9B%AA%E5%B3%B0%E6%8E%A5%E7%8F%AD%E4%BA%BA%E5%8F%AA%E6%9C%89%E4%BB%96%E5%A5%B3%E5%84%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "目前自己负责公司",
+      "keywords": [
+        "目前自己负责公司",
+        "并表示自己没有公司"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "武亮：张雪峰接班人只有他女儿",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%EF%BC%9A%E5%BC%A0%E9%9B%AA%E5%B3%B0%E6%8E%A5%E7%8F%AD%E4%BA%BA%E5%8F%AA%E6%9C%89%E4%BB%96%E5%A5%B3%E5%84%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "785f7b18ef0f"
+  }
+}

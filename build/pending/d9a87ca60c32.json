@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "d9a87ca60c32",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__c079e9b78b6d45693d1cba689bb2cbf3e7713844",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__c079e9b78b6d45693d1cba689bb2cbf3e7713844/",
+    "original_link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+    "title": "73. 在深圳电子市场，一个中国梦与一场美国头痛 - The New York Times",
+    "body": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache ( www.nytimes.com ) 12-27 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T13:01:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 16106742223566360744
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "73. 在深圳电子市场，一个中国梦与一场美国头痛 - The New York Times",
+      "when": "2026-12-27T13:01:10+08:00",
+      "where": [
+        "中国",
+        "美国",
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 在深圳电子市场，一个中国梦与一场美国头痛 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国",
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "73. 在深圳电子市场，",
+      "keywords": [
+        "York",
+        "Shenzhen",
+        "Electronics",
+        "Chinese",
+        "www",
+        "New",
+        "and",
+        "Times",
+        "Dream",
+        "com",
+        "Headache",
+        "Bazaar",
+        "The",
+        "nytimes",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-27T13:01:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 在深圳电子市场，一个中国梦与一场美国头痛 - The New York Times",
+        "happened_at": "2026-12-27T13:01:10+08:00",
+        "reported_at": "2026-12-27T13:01:10+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__c079e9b78b6d45693d1cba689bb2cbf3e7713844/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d9a87ca60c32"
+  }
+}

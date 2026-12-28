@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "c854e19d7b11",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E6%88%91%E4%BF%A1%E4%BB%BB%E7%89%B9%E6%9C%97%E6%99%AE+%E5%B8%8C%E6%9C%9B%E4%BB%96%E4%B9%9F%E4%BF%A1%E4%BB%BB%E6%88%91",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E6%88%91%E4%BF%A1%E4%BB%BB%E7%89%B9%E6%9C%97%E6%99%AE+%E5%B8%8C%E6%9C%9B%E4%BB%96%E4%B9%9F%E4%BF%A1%E4%BB%BB%E6%88%91",
+    "original_link": "",
+    "title": "普京：我信任特朗普 希望他也信任我",
+    "body": "当地时间12月27日，俄罗斯总统普京在电视节目中谈及俄美元首深圳会谈时称，特朗普在他耳边低语，是希望谈话仅限于两人之间；他表示，两人之间有“化学反应”，自己信任特朗普，也希望对方同样信任自己。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/426fcaf441806672ea5e5fb80f045eb5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "4060510",
+    "simhash": 5475927012704613616
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京：我信任特朗普 希望他也信任我",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "俄罗斯",
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "普京：我信任特朗普 希望他也信任我 当地时间12月27日，俄罗斯总统普京在电视节目中谈及俄美元首深圳会谈时称，特朗普在他耳边低语，是希望谈话仅限于两人之间；他表示，两人之间有“化学反应”，自己信任特朗普，也希望对方同样信任自己"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京：我信任特朗普 希望他也信任我",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯",
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E6%88%91%E4%BF%A1%E4%BB%BB%E7%89%B9%E6%9C%97%E6%99%AE+%E5%B8%8C%E6%9C%9B%E4%BB%96%E4%B9%9F%E4%BF%A1%E4%BB%BB%E6%88%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京：我信任特朗普 希望",
+      "keywords": [
+        "俄罗斯",
+        "普京",
+        "特朗普",
+        "深圳"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京：我信任特朗普 希望他也信任我",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E6%88%91%E4%BF%A1%E4%BB%BB%E7%89%B9%E6%9C%97%E6%99%AE+%E5%B8%8C%E6%9C%9B%E4%BB%96%E4%B9%9F%E4%BF%A1%E4%BB%BB%E6%88%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c854e19d7b11"
+  }
+}

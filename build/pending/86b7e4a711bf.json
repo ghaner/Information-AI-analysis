@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "86b7e4a711bf",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__bdd1b75b3a0d16e461060587384bc63e70db97ac",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__bdd1b75b3a0d16e461060587384bc63e70db97ac/",
+    "original_link": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4",
+    "title": "28. 国会通过芯片法案后，特朗普警告称中国“必然”会入侵台湾 - WSJ",
+    "body": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill ( www.wsj.com ) 05:53 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T05:53:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 13952528276983335402
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "28. 国会通过芯片法案后，特朗普警告称中国“必然”会入侵台湾 - WSJ",
+      "when": "2026-12-28T05:53:00+08:00",
+      "where": [
+        "中国",
+        "台湾"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "28. 国会通过芯片法案后，特朗普警告称中国“必然”会入侵台湾 - WSJ Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill ( www.wsj.com ) 05:53 #WSJ"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "28. 国会通过芯片法案后，特朗普警告称中国“必然”会入侵台湾 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "台湾"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "28. 国会通过芯片法案",
+      "keywords": [
+        "Chinese",
+        "www",
+        "特朗普",
+        "Passes",
+        "Invasion",
+        "Inevitable",
+        "Trump",
+        "Chip",
+        "Congress",
+        "After",
+        "Bill",
+        "Taiwan",
+        "WSJ",
+        "wsj",
+        "com",
+        "Warns",
+        "中国",
+        "台湾"
+      ],
+      "start_hint": "2026-12-28T05:53:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "28. 国会通过芯片法案后，特朗普警告称中国“必然”会入侵台湾 - WSJ",
+        "happened_at": "2026-12-28T05:53:00+08:00",
+        "reported_at": "2026-12-28T05:53:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__bdd1b75b3a0d16e461060587384bc63e70db97ac/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "86b7e4a711bf"
+  }
+}

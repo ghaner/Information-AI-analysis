@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "9e3b7d4c9c11",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3",
+    "original_link": "",
+    "title": "普京：希望乌克兰实现和平",
+    "body": "当地时间12月27日，俄罗斯总统普京接受采访时表示，希望乌克兰实现和平，越快越好。普京称，俄方愿恢复与欧洲的全面关系，恢复程度取决于欧洲意愿。此外，普京表示他信任美国总统特朗普，希望双方合作取得积极成果。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c1e79cc3405e6dcacbd05c321b44d21a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "3104779",
+    "simhash": 7829913397938897126
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京：希望乌克兰实现和平",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "美国",
+        "欧洲",
+        "俄罗斯"
+      ],
+      "why": [
+        "普京：希望乌克兰实现和平 当地时间12月27日，俄罗斯总统普京接受采访时表示，希望乌克兰实现和平，越快越好"
+      ],
+      "how": [
+        "普京：希望乌克兰实现和平 当地时间12月27日，俄罗斯总统普京接受采访时表示，希望乌克兰实现和平，越快越好",
+        "此外，普京表示他信任美国总统特朗普，希望双方合作取得积极成果"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京：希望乌克兰实现和平",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "欧洲",
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京：希望乌克兰实现和平",
+      "keywords": [
+        "俄罗斯",
+        "普京",
+        "特朗普",
+        "乌克兰",
+        "美国",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京：希望乌克兰实现和平",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%B9%8C%E5%85%8B%E5%85%B0%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9e3b7d4c9c11"
+  }
+}

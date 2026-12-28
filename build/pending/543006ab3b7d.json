@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "543006ab3b7d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E5%BB%BA%E8%AE%AE%E6%99%AE%E9%80%9A%E4%BA%BA%E5%A4%87%E5%A5%BD%E7%8E%B0%E9%87%91%E5%BA%94%E5%AF%B9AI%E6%94%BB%E5%87%BB",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E5%BB%BA%E8%AE%AE%E6%99%AE%E9%80%9A%E4%BA%BA%E5%A4%87%E5%A5%BD%E7%8E%B0%E9%87%91%E5%BA%94%E5%AF%B9AI%E6%94%BB%E5%87%BB",
+    "original_link": "",
+    "title": "专家建议普通人备好现金应对AI攻击",
+    "body": "近期，网络安全专家及欧洲央行等机构建议民众备好现金，以应对人工智能驱动的网络攻击可能导致的银行系统瘫痪及电子支付中断风险。",
+    "image": "http://gips1.baidu.com/it/u=943392235,2565079830&fm=3041&app=3041&f=JPEG?w=690&h=460&s=BA8DA0445F63B3595CF200950300C08B",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "1069261",
+    "simhash": 5118628585352806679
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "的网络攻击可能导致的银行"
+      ],
+      "what": "专家建议普通人备好现金应对AI攻击",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "欧洲"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "专家建议普通人备好现金应对AI攻击",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E5%BB%BA%E8%AE%AE%E6%99%AE%E9%80%9A%E4%BA%BA%E5%A4%87%E5%A5%BD%E7%8E%B0%E9%87%91%E5%BA%94%E5%AF%B9AI%E6%94%BB%E5%87%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "的网络攻击可能导致的银行",
+      "keywords": [
+        "络攻击可能导致的银行",
+        "央行",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "专家建议普通人备好现金应对AI攻击",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E5%BB%BA%E8%AE%AE%E6%99%AE%E9%80%9A%E4%BA%BA%E5%A4%87%E5%A5%BD%E7%8E%B0%E9%87%91%E5%BA%94%E5%AF%B9AI%E6%94%BB%E5%87%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "543006ab3b7d"
+  }
+}

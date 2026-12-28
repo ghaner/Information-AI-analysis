@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "dd5e572e9527",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B0%B4%E4%BA%A7%E6%89%B9%E5%8F%91%E8%A1%8C%E5%8D%96%E9%BB%84%E9%AA%A8%E9%B1%BC%E6%A3%80%E5%87%BA%E5%8F%AF%E8%87%B4%E7%99%8C%E8%BF%9D%E7%A6%81%E8%8D%AF",
+    "link": "https://www.baidu.com/s?wd=%E6%B0%B4%E4%BA%A7%E6%89%B9%E5%8F%91%E8%A1%8C%E5%8D%96%E9%BB%84%E9%AA%A8%E9%B1%BC%E6%A3%80%E5%87%BA%E5%8F%AF%E8%87%B4%E7%99%8C%E8%BF%9D%E7%A6%81%E8%8D%AF",
+    "original_link": "",
+    "title": "水产批发行卖黄骨鱼检出可致癌违禁药",
+    "body": "近日，深圳一水产批发行销售的黄骨鱼检出违禁兽药孔雀石绿，涉案同批次共2261斤。检察机关查明上下游多人共同涉案，经营者被判刑一年，并处罚金及十倍销售额公益赔偿。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1c6bbf54ae679aa74bc66837f36c1f68",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:07+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:07+08:00",
+    "hot_score": "3624288",
+    "simhash": 4793439887363530426
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "水产批发行卖黄骨鱼检出可致癌违禁药",
+      "when": "2026-12-28T15:08:07+08:00",
+      "where": [
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "水产批发行卖黄骨鱼检出可致癌违禁药",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B0%B4%E4%BA%A7%E6%89%B9%E5%8F%91%E8%A1%8C%E5%8D%96%E9%BB%84%E9%AA%A8%E9%B1%BC%E6%A3%80%E5%87%BA%E5%8F%AF%E8%87%B4%E7%99%8C%E8%BF%9D%E7%A6%81%E8%8D%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "水产批发行卖黄骨鱼检出可",
+      "keywords": [
+        "深圳"
+      ],
+      "start_hint": "2026-12-28T15:08:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "水产批发行卖黄骨鱼检出可致癌违禁药",
+        "happened_at": "2026-12-28T15:08:07+08:00",
+        "reported_at": "2026-12-28T15:08:07+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B0%B4%E4%BA%A7%E6%89%B9%E5%8F%91%E8%A1%8C%E5%8D%96%E9%BB%84%E9%AA%A8%E9%B1%BC%E6%A3%80%E5%87%BA%E5%8F%AF%E8%87%B4%E7%99%8C%E8%BF%9D%E7%A6%81%E8%8D%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dd5e572e9527"
+  }
+}

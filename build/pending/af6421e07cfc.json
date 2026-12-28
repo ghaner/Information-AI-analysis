@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "af6421e07cfc",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%E6%8A%AB%E9%9C%B2%E5%B3%B0%E5%AD%A6%E8%94%9A%E6%9D%A5%E7%9C%9F%E5%AE%9E%E6%83%85%E5%86%B5",
+    "link": "https://www.baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%E6%8A%AB%E9%9C%B2%E5%B3%B0%E5%AD%A6%E8%94%9A%E6%9D%A5%E7%9C%9F%E5%AE%9E%E6%83%85%E5%86%B5",
+    "original_link": "",
+    "title": "武亮披露峰学蔚来真实情况",
+    "body": "12月末，峰学蔚来总经理武亮披露公司现状，回应退费与股权争议，称新增报名近4000人远超退费人数；其本人零持股，公司归属张雪峰亲属，未来交由其女接班。",
+    "image": "http://t13.baidu.com/it/u=1399133247,3557577685&fm=225&app=113&f=JPEG?w=720&h=1280&s=6571AA66849CA47711D04C9303008092",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "4526473",
+    "simhash": 2928741482863740501
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "学蔚来总经理武亮披露公司"
+      ],
+      "what": "武亮披露峰学蔚来真实情况",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "武亮披露峰学蔚来真实情况",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%E6%8A%AB%E9%9C%B2%E5%B3%B0%E5%AD%A6%E8%94%9A%E6%9D%A5%E7%9C%9F%E5%AE%9E%E6%83%85%E5%86%B5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "学蔚来总经理武亮披露公司",
+      "keywords": [
+        "来总经理武亮披露公司"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "武亮披露峰学蔚来真实情况",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%A6%E4%BA%AE%E6%8A%AB%E9%9C%B2%E5%B3%B0%E5%AD%A6%E8%94%9A%E6%9D%A5%E7%9C%9F%E5%AE%9E%E6%83%85%E5%86%B5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "af6421e07cfc"
+  }
+}

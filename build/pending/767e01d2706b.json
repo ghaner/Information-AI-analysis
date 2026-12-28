@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "767e01d2706b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B4%BE%E5%9B%BD%E9%BE%99%E6%96%B0%E5%93%81%E7%89%8C%E5%A4%9A%E5%BA%97%E5%81%9C%E4%B8%9A",
+    "link": "https://www.baidu.com/s?wd=%E8%B4%BE%E5%9B%BD%E9%BE%99%E6%96%B0%E5%93%81%E7%89%8C%E5%A4%9A%E5%BA%97%E5%81%9C%E4%B8%9A",
+    "original_link": "",
+    "title": "贾国龙新品牌多店停业",
+    "body": "近日，贾国龙旗下“天边”系列第二个品牌“天边羊多”北京首店开业仅4个多月便闭店，官方称系总部战略调整。“天边砂锅焖面”也已有多家门店歇业关闭。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e0896b17d50df909352ac30bcf1a45f6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:06+08:00",
+    "hot_score": "3580289",
+    "simhash": 4624191392376326756
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "贾国龙新品牌多店停业",
+      "when": "2026-12-28T15:08:06+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "天边砂锅焖面",
+        "source": "https://www.baidu.com/s?wd=%E8%B4%BE%E5%9B%BD%E9%BE%99%E6%96%B0%E5%93%81%E7%89%8C%E5%A4%9A%E5%BA%97%E5%81%9C%E4%B8%9A"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "贾国龙新品牌多店停业",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B4%BE%E5%9B%BD%E9%BE%99%E6%96%B0%E5%93%81%E7%89%8C%E5%A4%9A%E5%BA%97%E5%81%9C%E4%B8%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "贾国龙新品牌多店停业",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2026-12-28T15:08:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "贾国龙新品牌多店停业",
+        "happened_at": "2026-12-28T15:08:06+08:00",
+        "reported_at": "2026-12-28T15:08:06+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B4%BE%E5%9B%BD%E9%BE%99%E6%96%B0%E5%93%81%E7%89%8C%E5%A4%9A%E5%BA%97%E5%81%9C%E4%B8%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "767e01d2706b"
+  }
+}

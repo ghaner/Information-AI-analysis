@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "0a70b6923366",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__04d682f3a696f29f215a0e013868f019b60d7e04",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__04d682f3a696f29f215a0e013868f019b60d7e04/",
+    "original_link": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+    "title": "30. 特朗普称不会签署对 AI 芯片出口施加严格限制的法案 - BBC",
+    "body": "Trump says he will not sign bill that puts tight limits on AI chip exports ( www.bbc.com ) 05:55 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T05:55:02+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 9633241491873449922
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "30. 特朗普称不会签署对 AI 芯片出口施加严格限制的法案 - BBC",
+      "when": "2026-12-28T05:55:02+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. 特朗普称不会签署对 AI 芯片出口施加严格限制的法案 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "30. 特朗普称不会签署",
+      "keywords": [
+        "www",
+        "sign",
+        "bbc",
+        "not",
+        "特朗普",
+        "BBC",
+        "limits",
+        "chip",
+        "Trump",
+        "will",
+        "com",
+        "says",
+        "exports",
+        "that",
+        "bill",
+        "tight",
+        "puts"
+      ],
+      "start_hint": "2026-12-28T05:55:02+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. 特朗普称不会签署对 AI 芯片出口施加严格限制的法案 - BBC",
+        "happened_at": "2026-12-28T05:55:02+08:00",
+        "reported_at": "2026-12-28T05:55:02+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__04d682f3a696f29f215a0e013868f019b60d7e04/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0a70b6923366"
+  }
+}

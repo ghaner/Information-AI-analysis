@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "5c3a6e4f6879",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__0c652d924f798c3ebaf2bd4dfb5c4e7dd2319696",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__0c652d924f798c3ebaf2bd4dfb5c4e7dd2319696/",
+    "original_link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+    "title": "1. 马斯克称 SpaceX 将向所谓的美国儿童账户转让两股股票 - Reuters - Investing.com",
+    "body": "Musk says SpaceX will transfer two shares to claimed US child accounts By Reuters ( www.investing.com ) 12-27 #Investing.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-27T10:32:46+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 1501394729318892010
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 马斯克称 SpaceX 将向所谓的美国儿童账户转让两股股票 - Reuters - Investing.com",
+      "when": "2026-12-27T10:32:46+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "1. 马斯克称 SpaceX 将向所谓的美国儿童账户转让两股股票 - Reuters - Investing.com Musk says SpaceX will transfer two shares to claimed US child accounts By Reuters ( www.investing.com ) 12-27 #Investing.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 马斯克称 SpaceX 将向所谓的美国儿童账户转让两股股票 - Reuters - Investing.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 马斯克称 Spac",
+      "keywords": [
+        "www",
+        "two",
+        "马斯克",
+        "shares",
+        "claimed",
+        "Musk",
+        "child",
+        "accounts",
+        "will",
+        "com",
+        "Investing",
+        "says",
+        "investing",
+        "transfer",
+        "SpaceX",
+        "Reuters",
+        "美国"
+      ],
+      "start_hint": "2026-12-27T10:32:46+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 马斯克称 SpaceX 将向所谓的美国儿童账户转让两股股票 - Reuters - Investing.com",
+        "happened_at": "2026-12-27T10:32:46+08:00",
+        "reported_at": "2026-12-27T10:32:46+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__0c652d924f798c3ebaf2bd4dfb5c4e7dd2319696/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5c3a6e4f6879"
+  }
+}

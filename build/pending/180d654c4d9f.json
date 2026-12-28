@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "180d654c4d9f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E2%80%9D%E7%9C%9F%E7%9A%84%E8%B5%B0%E8%BF%9B%E6%97%B6%E5%B0%9A%E5%9C%88%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E2%80%9D%E7%9C%9F%E7%9A%84%E8%B5%B0%E8%BF%9B%E6%97%B6%E5%B0%9A%E5%9C%88%E4%BA%86",
+    "original_link": "",
+    "title": "“沈阳保洁大叔”真的走进时尚圈了",
+    "body": "近日，沈阳保洁大叔陈景福继瑞幸再接代言，和高伟光合体首次拍摄时尚芭莎，网友称其真的走进时尚圈了。陈景福直言：现在工作轻松许多，这两个月很不真实。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0a4c6e2a8cfaee4b52c8918476395a52",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:08:07+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-28T15:08:07+08:00",
+    "hot_score": "6096307",
+    "simhash": 11968503955169275574
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“沈阳保洁大叔”真的走进时尚圈了",
+      "when": "2026-12-28T15:08:07+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "沈阳保洁大叔",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E2%80%9D%E7%9C%9F%E7%9A%84%E8%B5%B0%E8%BF%9B%E6%97%B6%E5%B0%9A%E5%9C%88%E4%BA%86"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“沈阳保洁大叔”真的走进时尚圈了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E2%80%9D%E7%9C%9F%E7%9A%84%E8%B5%B0%E8%BF%9B%E6%97%B6%E5%B0%9A%E5%9C%88%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“沈阳保洁大叔”真的走进",
+      "keywords": [],
+      "start_hint": "2026-12-28T15:08:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“沈阳保洁大叔”真的走进时尚圈了",
+        "happened_at": "2026-12-28T15:08:07+08:00",
+        "reported_at": "2026-12-28T15:08:07+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E2%80%9D%E7%9C%9F%E7%9A%84%E8%B5%B0%E8%BF%9B%E6%97%B6%E5%B0%9A%E5%9C%88%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "180d654c4d9f"
+  }
+}

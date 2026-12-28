@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "3ccfb52e8f6d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__b9d184cec2e46eda72aca3e778df7ffa947ab31f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__b9d184cec2e46eda72aca3e778df7ffa947ab31f/",
+    "original_link": "https://www.bbc.com/news/articles/c60rrq5gnxpro",
+    "title": "47. 巴黎历史悠久的BHV百货商店营业170年后关闭 - BBC",
+    "body": "Historic Paris BHV department store closes after 170 years ( www.bbc.com ) 00:09 #BBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T00:09:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-28T15:08:04+08:00",
+    "hot_score": "",
+    "simhash": 7726530292764787429
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "47. 巴黎历史悠久的BHV百货商店营业170年后关闭 - BBC",
+      "when": "2026-12-28T00:09:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "47. 巴黎历史悠久的BHV百货商店营业170年后关闭 - BBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bbc.com/news/articles/c60rrq5gnxpro"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "47. 巴黎历史悠久的B",
+      "keywords": [
+        "Paris",
+        "Historic",
+        "www",
+        "store",
+        "bbc",
+        "closes",
+        "years",
+        "BBC",
+        "BHV",
+        "com",
+        "department",
+        "after"
+      ],
+      "start_hint": "2026-12-28T00:09:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "47. 巴黎历史悠久的BHV百货商店营业170年后关闭 - BBC",
+        "happened_at": "2026-12-28T00:09:39+08:00",
+        "reported_at": "2026-12-28T00:09:39+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/52/en_googlenews_2026_12_27__b9d184cec2e46eda72aca3e778df7ffa947ab31f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3ccfb52e8f6d"
+  }
+}
