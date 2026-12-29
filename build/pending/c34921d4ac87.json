@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "c34921d4ac87",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__5aa6ff5f2d7c0ad4ad68c24ad1c52ae6e5794718",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__5aa6ff5f2d7c0ad4ad68c24ad1c52ae6e5794718/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+    "title": "11. 乌克兰战争简报：普京承认俄罗斯导弹在“非故意事件”中进入芬兰 - The Guardian",
+    "body": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’ ( www.theguardian.com ) 09:04 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T09:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 5254809092427352634
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "11. 乌克兰战争简报：普京承认俄罗斯导弹在“非故意事件”中进入芬兰 - The Guardian",
+      "when": "2026-12-29T09:04:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "11. 乌克兰战争简报：普京承认俄罗斯导弹在“非故意事件”中进入芬兰 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "11. 乌克兰战争简报：",
+      "keywords": [
+        "entered",
+        "Finland",
+        "unintentional",
+        "admits",
+        "俄罗斯",
+        "incident",
+        "Guardian",
+        "com",
+        "briefing",
+        "乌克兰",
+        "The",
+        "war",
+        "Ukraine",
+        "missile",
+        "www",
+        "Russian",
+        "Putin",
+        "普京",
+        "theguardian"
+      ],
+      "start_hint": "2026-12-29T09:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "11. 乌克兰战争简报：普京承认俄罗斯导弹在“非故意事件”中进入芬兰 - The Guardian",
+        "happened_at": "2026-12-29T09:04:00+08:00",
+        "reported_at": "2026-12-29T09:04:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__5aa6ff5f2d7c0ad4ad68c24ad1c52ae6e5794718/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c34921d4ac87"
+  }
+}

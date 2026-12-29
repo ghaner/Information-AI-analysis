@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "39ac296d17b0",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE27%E5%B9%B4%E5%89%8D%E5%A3%B0%E7%A7%B0%E8%A6%81%E2%80%9C%E8%A7%A3%E6%94%BE%E2%80%9D%E5%8F%A4%E5%B7%B4",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE27%E5%B9%B4%E5%89%8D%E5%A3%B0%E7%A7%B0%E8%A6%81%E2%80%9C%E8%A7%A3%E6%94%BE%E2%80%9D%E5%8F%A4%E5%B7%B4",
+    "original_link": "",
+    "title": "特朗普27年前声称要“解放”古巴",
+    "body": "当地时间12月28日，特朗普发动对古巴的军事打击。与此同时，一段1999年特朗普谈及古巴的视频重新走红。视频中特朗普称，要等古巴获得“自由”后再去，并自称“可能是你们多年来最伟大的总统”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b8cde79e1173e6f869d6110286e22df6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "3897977",
+    "simhash": 17296009205462874794
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普27年前声称要“解放”古巴",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "可能是你们多年来最伟大的总统",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE27%E5%B9%B4%E5%89%8D%E5%A3%B0%E7%A7%B0%E8%A6%81%E2%80%9C%E8%A7%A3%E6%94%BE%E2%80%9D%E5%8F%A4%E5%B7%B4"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普27年前声称要“解放”古巴",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE27%E5%B9%B4%E5%89%8D%E5%A3%B0%E7%A7%B0%E8%A6%81%E2%80%9C%E8%A7%A3%E6%94%BE%E2%80%9D%E5%8F%A4%E5%B7%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普27年前声称要“解",
+      "keywords": [
+        "特朗普"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普27年前声称要“解放”古巴",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE27%E5%B9%B4%E5%89%8D%E5%A3%B0%E7%A7%B0%E8%A6%81%E2%80%9C%E8%A7%A3%E6%94%BE%E2%80%9D%E5%8F%A4%E5%B7%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "39ac296d17b0"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "9082b9a94269",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI",
+    "link": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI",
+    "original_link": "",
+    "title": "人民日报评李乃文批一些演员不如AI",
+    "body": "近日，演员李乃文在演讲中批评部分演员“不对词、不走戏”，直言其表演比不上AI。人民日报对此评论指出，这不仅是表演问题，更是专业态度问题。评论认为，演员放弃对词走戏等功课是先行自我放弃，纵容流量凌驾于创作之上将伤害影视创作生命力，呼吁坚决制止该现象，让敬畏表演成为共识。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ed9c5e31d1c5f461e83d3c5c656cb549",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "6094293",
+    "simhash": 15943212542235377406
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "人民日报评李乃文批一些演员不如AI",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "评论认为，演员放弃对词走戏等功课是先行自我放弃，纵容流量凌驾于创作之上将伤害影视创作生命力，呼吁坚决制止该现象，让敬畏表演成为共识"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "不对词、不走戏",
+        "source": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "人民日报评李乃文批一些演员不如AI",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "人民日报评李乃文批一些演",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "人民日报评李乃文批一些演员不如AI",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9082b9a94269"
+  }
+}

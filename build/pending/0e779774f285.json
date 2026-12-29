@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0e779774f285",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%9C%81%E9%95%BF%E8%A6%81%E6%9F%A5%E7%9A%84%E2%80%9C%E5%86%85%E5%BA%94%E2%80%9D%E4%B8%BA%E5%95%A5%E6%AD%A4%E5%89%8D%E8%A2%AB%E5%BF%BD%E8%A7%86",
+    "link": "https://www.baidu.com/s?wd=%E7%9C%81%E9%95%BF%E8%A6%81%E6%9F%A5%E7%9A%84%E2%80%9C%E5%86%85%E5%BA%94%E2%80%9D%E4%B8%BA%E5%95%A5%E6%AD%A4%E5%89%8D%E8%A2%AB%E5%BF%BD%E8%A7%86",
+    "original_link": "",
+    "title": "省长要查的“内应”为啥此前被忽视",
+    "body": "12月27日晚，海南省长刘小明督导海口南北通物流园隐患整改，要求查清谁在充当“内应”通风报信。此前，央视曝光该物流园存在重大粉尘爆炸风险，企业弄虚作假规避督查。评论指出，突击检查沦为形式，“内应”长期未被察觉令人惊诧，呼吁揪出“内应”击碎利益链，强化常态化监管。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/99f1aca5ae9dffd5e97fc1e1a704dce7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "4746066",
+    "simhash": 113671038620518700
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "省长要查的“内应”为啥此前被忽视",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "省长要查的“内应”为啥此前被忽视",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%9C%81%E9%95%BF%E8%A6%81%E6%9F%A5%E7%9A%84%E2%80%9C%E5%86%85%E5%BA%94%E2%80%9D%E4%B8%BA%E5%95%A5%E6%AD%A4%E5%89%8D%E8%A2%AB%E5%BF%BD%E8%A7%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "省长要查的“内应”为啥此",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "省长要查的“内应”为啥此前被忽视",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%9C%81%E9%95%BF%E8%A6%81%E6%9F%A5%E7%9A%84%E2%80%9C%E5%86%85%E5%BA%94%E2%80%9D%E4%B8%BA%E5%95%A5%E6%AD%A4%E5%89%8D%E8%A2%AB%E5%BF%BD%E8%A7%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0e779774f285"
+  }
+}

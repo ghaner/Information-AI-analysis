@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "5256cb691703",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=A%E8%82%A1%E9%9B%B6%E5%94%AE%E8%82%A1%E5%B1%80%E9%83%A8%E5%BC%82%E5%8A%A8+%E5%9B%BD%E5%85%89%E8%BF%9E%E9%94%81%E5%8D%88%E5%90%8E%E6%B6%A8%E5%81%9C",
+    "link": "https://www.baidu.com/s?wd=A%E8%82%A1%E9%9B%B6%E5%94%AE%E8%82%A1%E5%B1%80%E9%83%A8%E5%BC%82%E5%8A%A8+%E5%9B%BD%E5%85%89%E8%BF%9E%E9%94%81%E5%8D%88%E5%90%8E%E6%B6%A8%E5%81%9C",
+    "original_link": "",
+    "title": "A股零售股局部异动 国光连锁午后涨停",
+    "body": "12月29日，A股零售股局部异动，国光连锁午后涨停。此外，东百集团、国芳集团、上海九百、中百集团及百联股份等多只概念股跟随上涨。",
+    "image": "http://t7.baidu.com/it/u=4150330081,2430450119&fm=3035&app=3035&f=JPEG?w=900&h=702&s=EF0AA444C014CE6D4C1EB58B0300E098",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "3738223",
+    "simhash": 7984001860529846666
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "东百集团",
+        "国芳集团",
+        "中百集团"
+      ],
+      "what": "A股零售股局部异动 国光连锁午后涨停",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "A股零售股局部异动 国光连锁午后涨停",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=A%E8%82%A1%E9%9B%B6%E5%94%AE%E8%82%A1%E5%B1%80%E9%83%A8%E5%BC%82%E5%8A%A8+%E5%9B%BD%E5%85%89%E8%BF%9E%E9%94%81%E5%8D%88%E5%90%8E%E6%B6%A8%E5%81%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "东百集团",
+      "keywords": [
+        "东百集团",
+        "国芳集团",
+        "中百集团",
+        "上海"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "A股零售股局部异动 国光连锁午后涨停",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=A%E8%82%A1%E9%9B%B6%E5%94%AE%E8%82%A1%E5%B1%80%E9%83%A8%E5%BC%82%E5%8A%A8+%E5%9B%BD%E5%85%89%E8%BF%9E%E9%94%81%E5%8D%88%E5%90%8E%E6%B6%A8%E5%81%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5256cb691703"
+  }
+}

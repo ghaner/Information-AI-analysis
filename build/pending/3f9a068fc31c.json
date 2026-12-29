@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "3f9a068fc31c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__6ce5b9c3065f7d2206b1c49f00f7b54a54623e1d",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__6ce5b9c3065f7d2206b1c49f00f7b54a54623e1d/",
+    "original_link": "https://abc13.com/post/japan-executes-2-death-row-inmates-including-2016-care-home-killer-satoshi-uematsu-shozo-nishiyama/20201875/",
+    "title": "21. 日本处决两名死刑犯，其中包括2016年护理院杀人案凶手植松聪和西山正三 - ABC13 Houston",
+    "body": "Japan executes 2 death row inmates including 2016 care home killer Satoshi Uematsu and Shozo Nishiyama ( abc13.com ) 12-28 #ABC13 Houston",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T23:42:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 14560643071001444203
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "21. 日本处决两名死刑犯，其中包括2016年护理院杀人案凶手植松聪和西山正三 - ABC13 Houston",
+      "when": "2026-12-28T23:42:52+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "21. 日本处决两名死刑犯，其中包括2016年护理院杀人案凶手植松聪和西山正三 - ABC13 Houston",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abc13.com/post/japan-executes-2-death-row-inmates-including-2016-care-home-killer-satoshi-uematsu-shozo-nishiyama/20201875/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "21. 日本处决两名死刑",
+      "keywords": [
+        "Nishiyama",
+        "care",
+        "Houston",
+        "death",
+        "inmates",
+        "com",
+        "Shozo",
+        "Uematsu",
+        "and",
+        "ABC13",
+        "executes",
+        "Japan",
+        "row",
+        "home",
+        "including",
+        "killer",
+        "Satoshi",
+        "日本",
+        "abc13"
+      ],
+      "start_hint": "2026-12-28T23:42:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "21. 日本处决两名死刑犯，其中包括2016年护理院杀人案凶手植松聪和西山正三 - ABC13 Houston",
+        "happened_at": "2026-12-28T23:42:52+08:00",
+        "reported_at": "2026-12-28T23:42:52+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__6ce5b9c3065f7d2206b1c49f00f7b54a54623e1d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3f9a068fc31c"
+  }
+}

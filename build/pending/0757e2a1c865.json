@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "0757e2a1c865",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AD%A5%E5%B1%A5%E6%89%80%E8%87%B3+%E7%89%B5%E6%8C%82%E7%BB%B5%E9%95%BF",
+    "link": "https://www.baidu.com/s?wd=%E6%AD%A5%E5%B1%A5%E6%89%80%E8%87%B3+%E7%89%B5%E6%8C%82%E7%BB%B5%E9%95%BF",
+    "original_link": "",
+    "title": "步履所至 牵挂绵长",
+    "body": "开局之年，步履不停。从千年古都到未来之城，从塞北草原到南海之滨，习近平总书记看产业、谋创新，到田间、问农事，进社区、察民情，在繁忙日程中擘画高质量发展“大棋局”，引领中国式现代化谱写新篇章。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6a2dfd194ef4ee9bcbe91cf8b56fd45b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "7904142",
+    "simhash": 12621891471257362760
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "步履所至 牵挂绵长",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "步履所至 牵挂绵长",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AD%A5%E5%B1%A5%E6%89%80%E8%87%B3+%E7%89%B5%E6%8C%82%E7%BB%B5%E9%95%BF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "步履所至 牵挂绵长",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "步履所至 牵挂绵长",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AD%A5%E5%B1%A5%E6%89%80%E8%87%B3+%E7%89%B5%E6%8C%82%E7%BB%B5%E9%95%BF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0757e2a1c865"
+  }
+}

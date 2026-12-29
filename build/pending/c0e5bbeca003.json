@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "c0e5bbeca003",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__d18593e018dd5758e224cb29eed3c33dfee87f40",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__d18593e018dd5758e224cb29eed3c33dfee87f40/",
+    "original_link": "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425",
+    "title": "6. 加沙卫生部称，以色列与哈马斯战争中的巴勒斯坦死亡人数已达75,000人 - AP News",
+    "body": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says ( apnews.com ) 04:50 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T04:50:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 452981951172142464
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 加沙卫生部称，以色列与哈马斯战争中的巴勒斯坦死亡人数已达75,000人 - AP News",
+      "when": "2026-12-29T04:50:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 加沙卫生部称，以色列与哈马斯战争中的巴勒斯坦死亡人数已达75,000人 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 加沙卫生部称，以色",
+      "keywords": [
+        "toll",
+        "Ministry",
+        "reached",
+        "death",
+        "Health",
+        "from",
+        "com",
+        "apnews",
+        "News",
+        "以色列",
+        "Gaza",
+        "war",
+        "Israel",
+        "has",
+        "Hamas",
+        "Palestinian",
+        "the",
+        "巴勒斯坦",
+        "says"
+      ],
+      "start_hint": "2026-12-29T04:50:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 加沙卫生部称，以色列与哈马斯战争中的巴勒斯坦死亡人数已达75,000人 - AP News",
+        "happened_at": "2026-12-29T04:50:00+08:00",
+        "reported_at": "2026-12-29T04:50:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__d18593e018dd5758e224cb29eed3c33dfee87f40/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c0e5bbeca003"
+  }
+}

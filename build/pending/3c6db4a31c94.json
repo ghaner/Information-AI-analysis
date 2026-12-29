@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "3c6db4a31c94",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__db9e88d12e5a88e383ed7992e904af127acd5660",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__db9e88d12e5a88e383ed7992e904af127acd5660/",
+    "original_link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069672/",
+    "title": "19. 拉夫罗夫：俄罗斯将继续战争，除非达成“协议”，且“无论谈判结果如何” - Українська правда",
+    "body": "Lavrov: Russia will continue war unless \"agreements\" are reached \"regardless of negotiations\" ( www.pravda.com.ua ) 12-28 #Українська правда",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T11:28:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 14331600367536751562
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 拉夫罗夫：俄罗斯将继续战争，除非达成“协议”，且“无论谈判结果如何” - Українська правда",
+      "when": "2026-12-28T11:28:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "19. 拉夫罗夫：俄罗斯将继续战争，除非达成“协议”，且“无论谈判结果如何” - Українська правда Lavrov: Russia will continue war unless \"agreements\" are reached \"regardless of negotiations\" ( www.pravda.com.ua ) 12-28 #Українська правда"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "无论谈判结果如何",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__db9e88d12e5a88e383ed7992e904af127acd5660/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 拉夫罗夫：俄罗斯将继续战争，除非达成“协议”，且“无论谈判结果如何” - Українська правда",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pravda.com.ua/eng/news/2026/12/28/8069672/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 拉夫罗夫：俄罗斯",
+      "keywords": [
+        "will",
+        "continue",
+        "俄罗斯",
+        "pravda",
+        "war",
+        "agreements",
+        "com",
+        "reached",
+        "are",
+        "negotiations",
+        "unless",
+        "regardless",
+        "www",
+        "Lavrov",
+        "Russia"
+      ],
+      "start_hint": "2026-12-28T11:28:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 拉夫罗夫：俄罗斯将继续战争，除非达成“协议”，且“无论谈判结果如何” - Українська правда",
+        "happened_at": "2026-12-28T11:28:00+08:00",
+        "reported_at": "2026-12-28T11:28:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__db9e88d12e5a88e383ed7992e904af127acd5660/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3c6db4a31c94"
+  }
+}

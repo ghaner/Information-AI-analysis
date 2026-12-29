@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "a4fd4228affa",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__abe93a2dfe1a7b2d36566296af541b17e08a8af8",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__abe93a2dfe1a7b2d36566296af541b17e08a8af8/",
+    "original_link": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
+    "title": "81. 12月会议纪要显示，日本央行曾讨论日元疲软对通胀的影响 - Reuters",
+    "body": "Bank of Japan debated inflationary impact of weak yen, December summary shows ( www.reuters.com ) 12-28 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T10:13:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 9319919054422430834
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "81. 12月会议纪要显示，日本央行曾讨论日元疲软对通胀的影响 - Reuters",
+      "when": "2026-12-28T10:13:44+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "81. 12月会议纪要显示，日本央行曾讨论日元疲软对通胀的影响 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "81. 12月会议纪要显",
+      "keywords": [
+        "reuters",
+        "Japan",
+        "weak",
+        "Bank",
+        "央行",
+        "impact",
+        "日本",
+        "December",
+        "summary",
+        "com",
+        "debated",
+        "yen",
+        "www",
+        "Reuters",
+        "shows",
+        "inflationary"
+      ],
+      "start_hint": "2026-12-28T10:13:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "81. 12月会议纪要显示，日本央行曾讨论日元疲软对通胀的影响 - Reuters",
+        "happened_at": "2026-12-28T10:13:44+08:00",
+        "reported_at": "2026-12-28T10:13:44+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__abe93a2dfe1a7b2d36566296af541b17e08a8af8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a4fd4228affa"
+  }
+}

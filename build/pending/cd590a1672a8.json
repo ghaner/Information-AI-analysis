@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "cd590a1672a8",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__e377293ba4ebe9ce5cae4afbabef45f96e70cc66",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__e377293ba4ebe9ce5cae4afbabef45f96e70cc66/",
+    "original_link": "https://www.newser.com/story/402208/before-you-let-ai-access-your-accounts-heed-bank-warnings.html",
+    "title": "3. 在允许 AI 访问你的账户前，请听从银行的警告 - Newser",
+    "body": "Before You Let AI Access Your Accounts, Heed Bank Warnings ( www.newser.com ) 12-28 #Newser",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T07:02:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 14538586837651506022
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "请听从银行"
+      ],
+      "what": "3. 在允许 AI 访问你的账户前，请听从银行的警告 - Newser",
+      "when": "2026-12-28T07:02:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3. 在允许 AI 访问你的账户前，请听从银行的警告 - Newser",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newser.com/story/402208/before-you-let-ai-access-your-accounts-heed-bank-warnings.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "请听从银行",
+      "keywords": [
+        "You",
+        "Heed",
+        "newser",
+        "Accounts",
+        "Bank",
+        "Newser",
+        "com",
+        "Access",
+        "Before",
+        "www",
+        "Your",
+        "Warnings",
+        "请听从银行",
+        "Let"
+      ],
+      "start_hint": "2026-12-28T07:02:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3. 在允许 AI 访问你的账户前，请听从银行的警告 - Newser",
+        "happened_at": "2026-12-28T07:02:00+08:00",
+        "reported_at": "2026-12-28T07:02:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__e377293ba4ebe9ce5cae4afbabef45f96e70cc66/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cd590a1672a8"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "b79c97c8485f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90",
+    "link": "https://www.baidu.com/s?wd=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90",
+    "original_link": "",
+    "title": "北面3398元羽绒服露肚脐",
+    "body": "近日，北面因联名新品陷入争议。其一款售价3398元的羽绒服短到遮不住胃部，肚脐眼裸露在外，被网友评价为“震撼百年的设计”“堪比露肩羽绒服”。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/29fd49b50057d11c35fbc5d5276e9db1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "7712250",
+    "simhash": 8090960712698159538
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "北面3398元羽绒服露肚脐",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "北面3398元羽绒服露肚脐 近日，北面因联名新品陷入争议"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "震撼百年的设计",
+        "source": "https://www.baidu.com/s?wd=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90"
+      },
+      {
+        "text": "堪比露肩羽绒服",
+        "source": "https://www.baidu.com/s?wd=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "北面3398元羽绒服露肚脐",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "北面3398元羽绒服露肚",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "北面3398元羽绒服露肚脐",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b79c97c8485f"
+  }
+}

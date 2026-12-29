@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "4d2aa5d48f4f",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%B0%91%E7%94%9F%E6%94%BF%E7%AD%96%E7%9B%B4%E8%BE%BE%E5%AE%B6%E9%97%A8%E5%8F%A3",
+    "link": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%B0%91%E7%94%9F%E6%94%BF%E7%AD%96%E7%9B%B4%E8%BE%BE%E5%AE%B6%E9%97%A8%E5%8F%A3",
+    "original_link": "",
+    "title": "今年这些民生政策直达家门口",
+    "body": "今年，国家推出系列针对性民生举措，聚焦“一老一小”并坚持投资于物投资于人紧密结合。养老服务持续扩容，长期护理险走向全国；中央财政安排近千亿元育儿补贴惠及2900多万名婴幼儿。此外，新就业形态人员职业伤害保障全国推开，多地推进老旧电梯更新与医保目录新增药品，把民生实事办到群众身上。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/526556005551cb3a93181feb313a23ea",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "7619538",
+    "simhash": 14880079675931052312
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "今年这些民生政策直达家门口",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "今年这些民生政策直达家门口",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%B0%91%E7%94%9F%E6%94%BF%E7%AD%96%E7%9B%B4%E8%BE%BE%E5%AE%B6%E9%97%A8%E5%8F%A3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "今年这些民生政策直达家门",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "今年这些民生政策直达家门口",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%B0%91%E7%94%9F%E6%94%BF%E7%AD%96%E7%9B%B4%E8%BE%BE%E5%AE%B6%E9%97%A8%E5%8F%A3"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4d2aa5d48f4f"
+  }
+}

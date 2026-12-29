@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "1c7a28e98837",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__abc6fd7330a987be1495d914bb0b9a09875eef53",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__abc6fd7330a987be1495d914bb0b9a09875eef53/",
+    "original_link": "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism",
+    "title": "20. 热门岛屿将游客税最高上调567%，当地居民称“被过度旅游压得喘不过气” - Fox News",
+    "body": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism' ( www.foxnews.com ) 02:35 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T02:35:10+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 9075336021645151790
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "20. 热门岛屿将游客税最高上调567%，当地居民称“被过度旅游压得喘不过气” - Fox News",
+      "when": "2026-12-29T02:35:10+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "20. 热门岛屿将游客税最高上调567%，当地居民称“被过度旅游压得喘不过气” - Fox News Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism' ( www.foxnews.com ) 02:35 #Fox News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "被过度旅游压得喘不过气",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__abc6fd7330a987be1495d914bb0b9a09875eef53/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "20. 热门岛屿将游客税最高上调567%，当地居民称“被过度旅游压得喘不过气” - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "20. 热门岛屿将游客税",
+      "keywords": [
+        "News",
+        "island",
+        "feel",
+        "tourist",
+        "crushed",
+        "foxnews",
+        "overtourism",
+        "com",
+        "Popular",
+        "Fox",
+        "hikes",
+        "www",
+        "locals",
+        "tax"
+      ],
+      "start_hint": "2026-12-29T02:35:10+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "20. 热门岛屿将游客税最高上调567%，当地居民称“被过度旅游压得喘不过气” - Fox News",
+        "happened_at": "2026-12-29T02:35:10+08:00",
+        "reported_at": "2026-12-29T02:35:10+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__abc6fd7330a987be1495d914bb0b9a09875eef53/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1c7a28e98837"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7e5a423378e8",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AD%99%E6%B5%A9%E8%87%AA%E6%9B%9D%E8%A2%AB%E4%BB%96%E4%BA%BA%E9%99%8D%E4%BB%B7%E6%88%AA%E8%83%A1%E8%A7%92%E8%89%B2",
+    "link": "https://www.baidu.com/s?wd=%E5%AD%99%E6%B5%A9%E8%87%AA%E6%9B%9D%E8%A2%AB%E4%BB%96%E4%BA%BA%E9%99%8D%E4%BB%B7%E6%88%AA%E8%83%A1%E8%A7%92%E8%89%B2",
+    "original_link": "",
+    "title": "孙浩自曝被他人降价截胡角色",
+    "body": "近日，演员孙浩在综艺《快乐老家2》自曝，一个即将签约的角色被另一男演员主动降价截胡，事后对方还求他引荐人脉。孙浩始终未透露对方姓名。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/179759b632910cc6fb1e1266581f9d0c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "5995992",
+    "simhash": 14140119715559647150
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "孙浩自曝被他人降价截胡角色",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "孙浩自曝被他人降价截胡角色 近日，演员孙浩在综艺《快乐老家2》自曝，一个即将签约的角色被另一男演员主动降价截胡，事后对方还求他引荐人脉"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "孙浩自曝被他人降价截胡角色",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AD%99%E6%B5%A9%E8%87%AA%E6%9B%9D%E8%A2%AB%E4%BB%96%E4%BA%BA%E9%99%8D%E4%BB%B7%E6%88%AA%E8%83%A1%E8%A7%92%E8%89%B2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "孙浩自曝被他人降价截胡角",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "孙浩自曝被他人降价截胡角色",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%99%E6%B5%A9%E8%87%AA%E6%9B%9D%E8%A2%AB%E4%BB%96%E4%BA%BA%E9%99%8D%E4%BB%B7%E6%88%AA%E8%83%A1%E8%A7%92%E8%89%B2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7e5a423378e8"
+  }
+}

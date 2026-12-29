@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "3c5616ba39e5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%AD%A6%E5%99%A8%E4%B8%8E%E7%BE%8E%E5%86%9B%E4%B8%8D%E5%9C%A8%E4%B8%80%E4%B8%AA%E5%B1%82%E7%BA%A7",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%AD%A6%E5%99%A8%E4%B8%8E%E7%BE%8E%E5%86%9B%E4%B8%8D%E5%9C%A8%E4%B8%80%E4%B8%AA%E5%B1%82%E7%BA%A7",
+    "original_link": "",
+    "title": "专家称古巴武器与美军不在一个层级",
+    "body": "当地时间12月28日凌晨，美军对古巴发动精确打击。专家指出古巴武器与美军不在一个层级，其优势在于内部领导力与反渗透能力。",
+    "image": "http://t15.baidu.com/it/u=1455094461,481729527&fm=225&app=113&f=JPEG?w=381&h=508&s=E6107085CCEE86CA5A8C11FE030080B1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "297012",
+    "simhash": 2259527710073721131
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "专家称古巴武器与美军不在一个层级",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "专家称古巴武器与美军不在一个层级",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%AD%A6%E5%99%A8%E4%B8%8E%E7%BE%8E%E5%86%9B%E4%B8%8D%E5%9C%A8%E4%B8%80%E4%B8%AA%E5%B1%82%E7%BA%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "专家称古巴武器与美军不在",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "专家称古巴武器与美军不在一个层级",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%AD%A6%E5%99%A8%E4%B8%8E%E7%BE%8E%E5%86%9B%E4%B8%8D%E5%9C%A8%E4%B8%80%E4%B8%AA%E5%B1%82%E7%BA%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3c5616ba39e5"
+  }
+}

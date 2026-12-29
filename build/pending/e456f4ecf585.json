@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "e456f4ecf585",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%92%92%E8%B0%8E%E8%A2%AB%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%8B%86%E7%A9%BF%E5%90%8E%E5%B0%B4%E5%B0%AC%E5%9C%B0%E7%AC%91%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E6%92%92%E8%B0%8E%E8%A2%AB%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%8B%86%E7%A9%BF%E5%90%8E%E5%B0%B4%E5%B0%AC%E5%9C%B0%E7%AC%91%E4%BA%86",
+    "original_link": "",
+    "title": "撒谎被中央巡查组拆穿后尴尬地笑了",
+    "body": "12月3日上午，中央安全生产考核巡查组在沈阳康平农村供水工程检查，安全管理人员被追问有限空间气体检测细节时答不上来尴尬一笑；另查出保温材料不阻燃、方案引用废止规范等问题，负责人称立即整改。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ad8edc455fc52571b2cf7edf50b2d844",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "7428371",
+    "simhash": 12416426853909954899
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "撒谎被中央巡查组拆穿后尴尬地笑了",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "撒谎被中央巡查组拆穿后尴尬地笑了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%92%92%E8%B0%8E%E8%A2%AB%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%8B%86%E7%A9%BF%E5%90%8E%E5%B0%B4%E5%B0%AC%E5%9C%B0%E7%AC%91%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "撒谎被中央巡查组拆穿后尴",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "撒谎被中央巡查组拆穿后尴尬地笑了",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%92%92%E8%B0%8E%E8%A2%AB%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%8B%86%E7%A9%BF%E5%90%8E%E5%B0%B4%E5%B0%AC%E5%9C%B0%E7%AC%91%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e456f4ecf585"
+  }
+}

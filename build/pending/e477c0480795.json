@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e477c0480795",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__55be4236b290e5a9e26f70d1eb56635231966b3a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__55be4236b290e5a9e26f70d1eb56635231966b3a/",
+    "original_link": "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/",
+    "title": "78. 随着 AI 加剧黑客威胁，全球银行将技术资源集中用于网络防御 - Reuters",
+    "body": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats ( www.reuters.com ) 12-28 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T19:25:24+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 9302031623434034290
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "全球银行"
+      ],
+      "what": "78. 随着 AI 加剧黑客威胁，全球银行将技术资源集中用于网络防御 - Reuters",
+      "when": "2026-12-28T19:25:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "78. 随着 AI 加剧黑客威胁，全球银行将技术资源集中用于网络防御 - Reuters Global banks focusing tech resources on cyber defenses as AI fuels hacking threats ( www.reuters.com ) 12-28 #Reuters"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "78. 随着 AI 加剧黑客威胁，全球银行将技术资源集中用于网络防御 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "全球银行",
+      "keywords": [
+        "resources",
+        "reuters",
+        "全球银行",
+        "banks",
+        "cyber",
+        "hacking",
+        "fuels",
+        "com",
+        "Global",
+        "focusing",
+        "tech",
+        "threats",
+        "www",
+        "Reuters",
+        "defenses"
+      ],
+      "start_hint": "2026-12-28T19:25:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "78. 随着 AI 加剧黑客威胁，全球银行将技术资源集中用于网络防御 - Reuters",
+        "happened_at": "2026-12-28T19:25:24+08:00",
+        "reported_at": "2026-12-28T19:25:24+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__55be4236b290e5a9e26f70d1eb56635231966b3a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e477c0480795"
+  }
+}

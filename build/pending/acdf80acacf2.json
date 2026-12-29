@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "acdf80acacf2",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__16b62ec392a437f072afe6e1be782632bd2262ec",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__16b62ec392a437f072afe6e1be782632bd2262ec/",
+    "original_link": "https://kyivindependent.com/ukraines-military-helped-overthrow-syrias-assad-nyt-reports/",
+    "title": "51. 《纽约时报》报道称，乌克兰军方协助推翻了叙利亚的阿萨德政权 - The Kyiv Independent",
+    "body": "Ukraine's military helped overthrow Syria's Assad, NYT reports ( kyivindependent.com ) 12-28 #The Kyiv Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T12:56:31+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 947113285758587279
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "51. 《纽约时报》报道称，乌克兰军方协助推翻了叙利亚的阿萨德政权 - The Kyiv Independent",
+      "when": "2026-12-28T12:56:31+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "51. 《纽约时报》报道称，乌克兰军方协助推翻了叙利亚的阿萨德政权 - The Kyiv Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://kyivindependent.com/ukraines-military-helped-overthrow-syrias-assad-nyt-reports/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "51. 《纽约时报》报道",
+      "keywords": [
+        "overthrow",
+        "Syria",
+        "The",
+        "kyivindependent",
+        "com",
+        "Ukraine",
+        "Independent",
+        "乌克兰",
+        "helped",
+        "Kyiv",
+        "Assad",
+        "NYT",
+        "reports",
+        "military"
+      ],
+      "start_hint": "2026-12-28T12:56:31+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "51. 《纽约时报》报道称，乌克兰军方协助推翻了叙利亚的阿萨德政权 - The Kyiv Independent",
+        "happened_at": "2026-12-28T12:56:31+08:00",
+        "reported_at": "2026-12-28T12:56:31+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__16b62ec392a437f072afe6e1be782632bd2262ec/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "acdf80acacf2"
+  }
+}

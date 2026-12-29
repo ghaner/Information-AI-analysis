@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "4412210b8019",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E5%90%8E+%E6%9C%80%E5%B0%B4%E5%B0%AC%E7%9A%84%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E5%90%8E+%E6%9C%80%E5%B0%B4%E5%B0%AC%E7%9A%84%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86",
+    "original_link": "",
+    "title": "美国对古巴动手后 最尴尬的人出现了",
+    "body": "12月28日，美国空袭古巴引发多国谴责。法国总统马克龙就此发声，因批评美国绵软无力又指指点点古巴内政，落得两头挨批。随后，特朗普回怼马克龙管好法国，网民调侃“法国已投降”。目前，马克龙尚未回应。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/de8fcf82f9c56d9d07ebd7e498cf0a60",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "4055622",
+    "simhash": 2455050082058688329
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国对古巴动手后 最尴尬的人出现了",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "美国",
+        "法国"
+      ],
+      "why": [
+        "法国总统马克龙就此发声，因批评美国绵软无力又指指点点古巴内政，落得两头挨批"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国对古巴动手后 最尴尬的人出现了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E5%90%8E+%E6%9C%80%E5%B0%B4%E5%B0%AC%E7%9A%84%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国对古巴动手后 最尴尬",
+      "keywords": [
+        "特朗普",
+        "法国",
+        "美国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国对古巴动手后 最尴尬的人出现了",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E5%90%8E+%E6%9C%80%E5%B0%B4%E5%B0%AC%E7%9A%84%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4412210b8019"
+  }
+}

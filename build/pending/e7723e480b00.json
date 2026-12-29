@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "e7723e480b00",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__cf3f706b7a3b0283de1783148ccbdf82db08eae7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__cf3f706b7a3b0283de1783148ccbdf82db08eae7/",
+    "original_link": "https://finance.yahoo.com/markets/article/cuba-strikes-and-a-china-chip-export-ban-are-threatening-to-crush-the-year-end-rally-135937692.html",
+    "title": "75. 古巴遭袭和中国芯片出口禁令正威胁着令年末涨势戛然而止 - Yahoo Finance",
+    "body": "Cuba strikes and a China chip export ban are threatening to crush the year-end rally ( finance.yahoo.com ) 12-28 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T21:59:37+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 5184613540162645286
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "75. 古巴遭袭和中国芯片出口禁令正威胁着令年末涨势戛然而止 - Yahoo Finance",
+      "when": "2026-12-28T21:59:37+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "75. 古巴遭袭和中国芯片出口禁令正威胁着令年末涨势戛然而止 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/cuba-strikes-and-a-china-chip-export-ban-are-threatening-to-crush-the-year-end-rally-135937692.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "75. 古巴遭袭和中国芯",
+      "keywords": [
+        "end",
+        "crush",
+        "year",
+        "are",
+        "Cuba",
+        "rally",
+        "yahoo",
+        "Finance",
+        "com",
+        "and",
+        "Yahoo",
+        "strikes",
+        "threatening",
+        "finance",
+        "export",
+        "China",
+        "the",
+        "ban",
+        "chip",
+        "中国"
+      ],
+      "start_hint": "2026-12-28T21:59:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "75. 古巴遭袭和中国芯片出口禁令正威胁着令年末涨势戛然而止 - Yahoo Finance",
+        "happened_at": "2026-12-28T21:59:37+08:00",
+        "reported_at": "2026-12-28T21:59:37+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__cf3f706b7a3b0283de1783148ccbdf82db08eae7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e7723e480b00"
+  }
+}

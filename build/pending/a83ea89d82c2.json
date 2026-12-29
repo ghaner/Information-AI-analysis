@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "a83ea89d82c2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__cddc104aba90c1e055af11bcf2ade7a7ec1bb13f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__cddc104aba90c1e055af11bcf2ade7a7ec1bb13f/",
+    "original_link": "https://www.stlpr.org/economy-business/2026-12-28/st-louis-trump-accounts-wash-u-expert",
+    "title": "57. 家庭对特朗普账户有疑问。一位参与制定该政策的华盛顿大学专家给出了答案 - STLPR",
+    "body": "Families have questions about Trump Accounts. A Wash U expert who worked on the policy has answers ( www.stlpr.org ) 12-28 #STLPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T19:03:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 17834319063831872768
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "与制定该政策的华盛顿大学"
+      ],
+      "what": "57. 家庭对特朗普账户有疑问。一位参与制定该政策的华盛顿大学专家给出了答案 - STLPR",
+      "when": "2026-12-28T19:03:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 家庭对特朗普账户有疑问。一位参与制定该政策的华盛顿大学专家给出了答案 - STLPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.stlpr.org/economy-business/2026-12-28/st-louis-trump-accounts-wash-u-expert"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "与制定该政策的华盛顿大学",
+      "keywords": [
+        "Trump",
+        "定该政策的华盛顿大学",
+        "worked",
+        "特朗普",
+        "about",
+        "questions",
+        "expert",
+        "STLPR",
+        "have",
+        "Families",
+        "Accounts",
+        "org",
+        "Wash",
+        "answers",
+        "has",
+        "www",
+        "policy",
+        "who",
+        "the",
+        "stlpr"
+      ],
+      "start_hint": "2026-12-28T19:03:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 家庭对特朗普账户有疑问。一位参与制定该政策的华盛顿大学专家给出了答案 - STLPR",
+        "happened_at": "2026-12-28T19:03:45+08:00",
+        "reported_at": "2026-12-28T19:03:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__cddc104aba90c1e055af11bcf2ade7a7ec1bb13f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a83ea89d82c2"
+  }
+}

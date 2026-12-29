@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "956a241f7a3e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E8%BF%9E%E7%BB%AD8%E5%B9%B4%E6%88%90%E7%94%9F%E8%82%B2%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81",
+    "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E8%BF%9E%E7%BB%AD8%E5%B9%B4%E6%88%90%E7%94%9F%E8%82%B2%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81",
+    "original_link": "",
+    "title": "广东连续8年成生育第一大省",
+    "body": "",
+    "image": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "3420317",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "广东连续8年成生育第一大省",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "广东连续8年成生育第一大省",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E8%BF%9E%E7%BB%AD8%E5%B9%B4%E6%88%90%E7%94%9F%E8%82%B2%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "广东连续8年成生育第一大",
+      "keywords": [],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "广东连续8年成生育第一大省",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E8%BF%9E%E7%BB%AD8%E5%B9%B4%E6%88%90%E7%94%9F%E8%82%B2%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "956a241f7a3e"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "65e03dcb8918",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%B9%B4%E8%BD%BB%E5%B9%B2%E9%83%A8%E4%B8%8D%E8%83%BD%E6%90%9E%E8%87%AA%E6%88%91%E8%AE%BE%E8%AE%A1",
+    "link": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%B9%B4%E8%BD%BB%E5%B9%B2%E9%83%A8%E4%B8%8D%E8%83%BD%E6%90%9E%E8%87%AA%E6%88%91%E8%AE%BE%E8%AE%A1",
+    "original_link": "",
+    "title": "人民日报：年轻干部不能搞自我设计",
+    "body": "近日，《人民日报》刊文指出“年轻干部不能搞自我设计”，这一观点旨在引导年轻干部树立正确的成长观和政绩观，强调‌服从组织安排、乐于实干苦干‌，反对心浮气躁和走捷径。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/55536ca1ffca0d9dd6f9f9aa4322d225",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "4545431",
+    "simhash": 6360251286477523664
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "服从组织"
+      ],
+      "what": "人民日报：年轻干部不能搞自我设计",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "年轻干部不能搞自我设计",
+        "source": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%B9%B4%E8%BD%BB%E5%B9%B2%E9%83%A8%E4%B8%8D%E8%83%BD%E6%90%9E%E8%87%AA%E6%88%91%E8%AE%BE%E8%AE%A1"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "人民日报：年轻干部不能搞自我设计",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%B9%B4%E8%BD%BB%E5%B9%B2%E9%83%A8%E4%B8%8D%E8%83%BD%E6%90%9E%E8%87%AA%E6%88%91%E8%AE%BE%E8%AE%A1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "服从组织",
+      "keywords": [
+        "服从组织"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "人民日报：年轻干部不能搞自我设计",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%B9%B4%E8%BD%BB%E5%B9%B2%E9%83%A8%E4%B8%8D%E8%83%BD%E6%90%9E%E8%87%AA%E6%88%91%E8%AE%BE%E8%AE%A1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "65e03dcb8918"
+  }
+}

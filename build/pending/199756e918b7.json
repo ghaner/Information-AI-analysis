@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "199756e918b7",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E8%B5%A0%E5%87%BA93.3%E4%B8%87%E8%82%A1%E8%82%A1%E7%A5%A8",
+    "link": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E8%B5%A0%E5%87%BA93.3%E4%B8%87%E8%82%A1%E8%82%A1%E7%A5%A8",
+    "original_link": "",
+    "title": "黄仁勋赠出93.3万股股票",
+    "body": "当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达首席执行官黄仁勋于12月22日通过信托无偿捐赠93.3万股英伟达股票，其中62.2万股捐赠给黄仁勋与妻子共同设立的慈善基金会，另有31.1万股转入捐赠者建议基金。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c58342662bc8c270804ba75da990f7e9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "2963865",
+    "simhash": 5046323929041068985
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国证券交易委员会"
+      ],
+      "what": "黄仁勋赠出93.3万股股票",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "黄仁勋赠出93.3万股股票 当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达首席执行官黄仁勋于12月22日通过信托无偿捐赠93.3万股英伟达股票，其中62.2万股捐赠给黄仁勋与妻子共同设立的慈善基金会，另有31.1万股转入捐赠者建议基金"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "黄仁勋赠出93.3万股股票",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E8%B5%A0%E5%87%BA93.3%E4%B8%87%E8%82%A1%E8%82%A1%E7%A5%A8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国证券交易委员会",
+      "keywords": [
+        "英伟达",
+        "美国证券交易委员会",
+        "SEC",
+        "美国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "黄仁勋赠出93.3万股股票",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E8%B5%A0%E5%87%BA93.3%E4%B8%87%E8%82%A1%E8%82%A1%E7%A5%A8"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "199756e918b7"
+  }
+}

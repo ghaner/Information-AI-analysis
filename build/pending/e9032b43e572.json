@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "e9032b43e572",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__ffe37c301c8ce05bf0f990096bda39d16922f4b2",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__ffe37c301c8ce05bf0f990096bda39d16922f4b2/",
+    "original_link": "https://gizmodo.com/the-u-s-air-force-reportedly-kicked-off-the-iran-war-with-one-tech-whoopsie-after-another-2000856818",
+    "title": "56. 据报道，美国空军接连犯下技术失误，拉开了伊朗战争的序幕 - Gizmodo",
+    "body": "The U.S. Air Force Reportedly Kicked Off the Iran War With One Tech Whoopsie After Another ( gizmodo.com ) 12-28 #Gizmodo",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T18:00:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 17567460935023537454
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 据报道，美国空军接连犯下技术失误，拉开了伊朗战争的序幕 - Gizmodo",
+      "when": "2026-12-28T18:00:33+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 据报道，美国空军接连犯下技术失误，拉开了伊朗战争的序幕 - Gizmodo",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://gizmodo.com/the-u-s-air-force-reportedly-kicked-off-the-iran-war-with-one-tech-whoopsie-after-another-2000856818"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 据报道，美国空军",
+      "keywords": [
+        "Tech",
+        "Reportedly",
+        "伊朗",
+        "Kicked",
+        "Air",
+        "com",
+        "With",
+        "Force",
+        "gizmodo",
+        "Iran",
+        "The",
+        "One",
+        "Gizmodo",
+        "Another",
+        "Whoopsie",
+        "the",
+        "War",
+        "After",
+        "Off",
+        "美国"
+      ],
+      "start_hint": "2026-12-28T18:00:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 据报道，美国空军接连犯下技术失误，拉开了伊朗战争的序幕 - Gizmodo",
+        "happened_at": "2026-12-28T18:00:33+08:00",
+        "reported_at": "2026-12-28T18:00:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__ffe37c301c8ce05bf0f990096bda39d16922f4b2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e9032b43e572"
+  }
+}

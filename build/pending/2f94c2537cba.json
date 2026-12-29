@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "2f94c2537cba",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__71303c72bf213115eaeda9bdb142299cbe45bbf7",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__71303c72bf213115eaeda9bdb142299cbe45bbf7/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
+    "title": "105. 特朗普暗示将允许对华芯片限制措施成为法律 - Bloomberg.com",
+    "body": "Trump Signals He’ll Allow China Chip Curbs to Become Law ( www.bloomberg.com ) 12-28 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T12:12:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 17213166447017253868
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "105. 特朗普暗示将允许对华芯片限制措施成为法律 - Bloomberg.com",
+      "when": "2026-12-28T12:12:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "105. 特朗普暗示将允许对华芯片限制措施成为法律 - Bloomberg.com Trump Signals He’ll Allow China Chip Curbs to Become Law ( www.bloomberg.com ) 12-28 #Bloomberg.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "105. 特朗普暗示将允许对华芯片限制措施成为法律 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "105. 特朗普暗示将允",
+      "keywords": [
+        "China",
+        "Curbs",
+        "com",
+        "Become",
+        "Chip",
+        "Law",
+        "Trump",
+        "Bloomberg",
+        "Signals",
+        "特朗普",
+        "www",
+        "Allow",
+        "bloomberg"
+      ],
+      "start_hint": "2026-12-28T12:12:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "105. 特朗普暗示将允许对华芯片限制措施成为法律 - Bloomberg.com",
+        "happened_at": "2026-12-28T12:12:00+08:00",
+        "reported_at": "2026-12-28T12:12:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__71303c72bf213115eaeda9bdb142299cbe45bbf7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2f94c2537cba"
+  }
+}

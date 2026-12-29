@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "d5151a41e6ca",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__d13bc4acdf525aa7a2da65eff7ed16f922d124cc",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__d13bc4acdf525aa7a2da65eff7ed16f922d124cc/",
+    "original_link": "https://www.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk",
+    "title": "73. 被罢黜的领导人谢赫·哈西娜试图返回孟加拉国，她在那里面临死刑判决 - CNN",
+    "body": "Ousted leader Sheikh Hasina attempts to return to Bangladesh, where she faces a death sentence ( www.cnn.com ) 12-28 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T15:07:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 14057239166074632328
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "73. 被罢黜的领导人谢赫·哈西娜试图返回孟加拉国，她在那里面临死刑判决 - CNN",
+      "when": "2026-12-28T15:07:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 被罢黜的领导人谢赫·哈西娜试图返回孟加拉国，她在那里面临死刑判决 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "73. 被罢黜的领导人谢",
+      "keywords": [
+        "Hasina",
+        "cnn",
+        "CNN",
+        "attempts",
+        "com",
+        "leader",
+        "Ousted",
+        "return",
+        "where",
+        "faces",
+        "death",
+        "she",
+        "sentence",
+        "Sheikh",
+        "www",
+        "Bangladesh"
+      ],
+      "start_hint": "2026-12-28T15:07:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 被罢黜的领导人谢赫·哈西娜试图返回孟加拉国，她在那里面临死刑判决 - CNN",
+        "happened_at": "2026-12-28T15:07:32+08:00",
+        "reported_at": "2026-12-28T15:07:32+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__d13bc4acdf525aa7a2da65eff7ed16f922d124cc/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d5151a41e6ca"
+  }
+}

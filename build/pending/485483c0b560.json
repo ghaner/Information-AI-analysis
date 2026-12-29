@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "485483c0b560",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__6071745f404cabb7522a4980ee033ad0baa72dbe",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__6071745f404cabb7522a4980ee033ad0baa72dbe/",
+    "original_link": "https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/",
+    "title": "80. 随着 AI 加剧金融公司的网络安全风险，这对消费者意味着什么？ - Reuters",
+    "body": "As AI raises cyber risks for financial firms, what does it mean for consumers? ( www.reuters.com ) 12-28 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T21:17:07+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 14039538223491276151
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "加剧金融公司"
+      ],
+      "what": "80. 随着 AI 加剧金融公司的网络安全风险，这对消费者意味着什么？ - Reuters",
+      "when": "2026-12-28T21:17:07+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "80. 随着 AI 加剧金融公司的网络安全风险，这对消费者意味着什么？ - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "加剧金融公司",
+      "keywords": [
+        "raises",
+        "reuters",
+        "for",
+        "what",
+        "mean",
+        "firms",
+        "financial",
+        "cyber",
+        "com",
+        "does",
+        "加剧金融公司",
+        "risks",
+        "consumers",
+        "www",
+        "Reuters"
+      ],
+      "start_hint": "2026-12-28T21:17:07+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "80. 随着 AI 加剧金融公司的网络安全风险，这对消费者意味着什么？ - Reuters",
+        "happened_at": "2026-12-28T21:17:07+08:00",
+        "reported_at": "2026-12-28T21:17:07+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__6071745f404cabb7522a4980ee033ad0baa72dbe/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "485483c0b560"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "01c69e01e628",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__ea8d8e31a2cb14c8306a7352ff65cdb95f806e98",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__ea8d8e31a2cb14c8306a7352ff65cdb95f806e98/",
+    "original_link": "https://www.usatoday.com/story/cars/news/automotive-trends/2026/12/28/2026-new-car-sales-record-prices-affordability/93349789007/",
+    "title": "73. 人们都说汽车太贵了。那为什么仍有数百万人在买？ - USA Today",
+    "body": "People say cars cost too much. So why are millions still buying them? ( www.usatoday.com ) 12-28 #USA Today",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T20:02:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 10096039175647349723
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "73. 人们都说汽车太贵了。那为什么仍有数百万人在买？ - USA Today",
+      "when": "2026-12-28T20:02:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 人们都说汽车太贵了。那为什么仍有数百万人在买？ - USA Today",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.usatoday.com/story/cars/news/automotive-trends/2026/12/28/2026-new-car-sales-record-prices-affordability/93349789007/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "73. 人们都说汽车太贵",
+      "keywords": [
+        "too",
+        "millions",
+        "why",
+        "still",
+        "say",
+        "People",
+        "them",
+        "usatoday",
+        "com",
+        "Today",
+        "are",
+        "cost",
+        "buying",
+        "much",
+        "cars",
+        "www",
+        "USA"
+      ],
+      "start_hint": "2026-12-28T20:02:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 人们都说汽车太贵了。那为什么仍有数百万人在买？ - USA Today",
+        "happened_at": "2026-12-28T20:02:00+08:00",
+        "reported_at": "2026-12-28T20:02:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__ea8d8e31a2cb14c8306a7352ff65cdb95f806e98/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "01c69e01e628"
+  }
+}

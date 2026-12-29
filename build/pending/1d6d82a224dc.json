@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "1d6d82a224dc",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%BE%BE%E6%A0%87%E5%B9%B6%E5%A8%81%E8%83%81%E5%85%B6%E5%8B%BF%E6%8A%A5%E5%A4%8D",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%BE%BE%E6%A0%87%E5%B9%B6%E5%A8%81%E8%83%81%E5%85%B6%E5%8B%BF%E6%8A%A5%E5%A4%8D",
+    "original_link": "",
+    "title": "美称对古军事行动达标并威胁其勿报复",
+    "body": "当地时间12月28日，美国总统特朗普宣布美军对古巴发动精确打击，称已摧毁其进攻性武器。美防长警告古巴勿报复，否则将遭压倒性回击。联合国谴责美方违反国际法。",
+    "image": "http://t8.baidu.com/it/u=2214483429,232315029&fm=3035&app=3035&f=JPEG?w=700&h=393&s=E3738B7408287B01977C5CC4030070B8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "1867178",
+    "simhash": 4732726311249787785
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美称对古军事行动达标并威胁其勿报复",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美称对古军事行动达标并威胁其勿报复 当地时间12月28日，美国总统特朗普宣布美军对古巴发动精确打击，称已摧毁其进攻性武器",
+        "美防长警告古巴勿报复，否则将遭压倒性回击"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美称对古军事行动达标并威胁其勿报复",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%BE%BE%E6%A0%87%E5%B9%B6%E5%A8%81%E8%83%81%E5%85%B6%E5%8B%BF%E6%8A%A5%E5%A4%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美称对古军事行动达标并威",
+      "keywords": [
+        "联合国",
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美称对古军事行动达标并威胁其勿报复",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%BE%BE%E6%A0%87%E5%B9%B6%E5%A8%81%E8%83%81%E5%85%B6%E5%8B%BF%E6%8A%A5%E5%A4%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1d6d82a224dc"
+  }
+}

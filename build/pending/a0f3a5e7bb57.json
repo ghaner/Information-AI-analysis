@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "a0f3a5e7bb57",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__4b41ca9d7fd56d77fec637f4d0713529c55658ff",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__4b41ca9d7fd56d77fec637f4d0713529c55658ff/",
+    "original_link": "https://fortune.com/2026/12/28/trump-precision-strike-cuba-warsh-federal-reserve-interest-rates/",
+    "title": "69. 尽管夜间对古巴发动了“精准打击”，特朗普仍称美联储“是我们国家最大、最危险的敌人” - Fortune",
+    "body": "Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most dangerous enemy’ ( fortune.com ) 12-28 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T20:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 17071134240788274182
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "69. 尽管夜间对古巴发动了“精准打击”，特朗普仍称美联储“是我们国家最大、最危险的敌人” - Fortune",
+      "when": "2026-12-28T20:51:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "是我们国家最大、最危险的敌人",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__4b41ca9d7fd56d77fec637f4d0713529c55658ff/"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "69. 尽管夜间对古巴发动了“精准打击”，特朗普仍称美联储“是我们国家最大、最危险的敌人” - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/28/trump-precision-strike-cuba-warsh-federal-reserve-interest-rates/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "69. 尽管夜间对古巴发",
+      "keywords": [
+        "Fortune",
+        "strike",
+        "our",
+        "Trump",
+        "enemy",
+        "Cuba",
+        "com",
+        "country",
+        "dangerous",
+        "most",
+        "and",
+        "特朗普",
+        "precision",
+        "Fed",
+        "美联储",
+        "launching",
+        "fortune",
+        "the",
+        "Despite",
+        "biggest",
+        "says",
+        "overnight"
+      ],
+      "start_hint": "2026-12-28T20:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "69. 尽管夜间对古巴发动了“精准打击”，特朗普仍称美联储“是我们国家最大、最危险的敌人” - Fortune",
+        "happened_at": "2026-12-28T20:51:00+08:00",
+        "reported_at": "2026-12-28T20:51:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_28__4b41ca9d7fd56d77fec637f4d0713529c55658ff/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a0f3a5e7bb57"
+  }
+}

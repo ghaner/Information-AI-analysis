@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "e26a1c7a521d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__15c851db2c4c3fba0b2ae9dbb9a379d88669971a",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__15c851db2c4c3fba0b2ae9dbb9a379d88669971a/",
+    "original_link": "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/",
+    "title": "33. 俄罗斯总统普京承认导弹侵入芬兰领空，称系技术故障所致 - Reuters",
+    "body": "Russia's Putin admits Finland missile incursion, blames technical fault ( www.reuters.com ) 02:01 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T02:01:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 14002851660322267122
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "33. 俄罗斯总统普京承认导弹侵入芬兰领空，称系技术故障所致 - Reuters",
+      "when": "2026-12-29T02:01:52+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "33. 俄罗斯总统普京承认导弹侵入芬兰领空，称系技术故障所致 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "33. 俄罗斯总统普京承",
+      "keywords": [
+        "reuters",
+        "俄罗斯",
+        "fault",
+        "Putin",
+        "blames",
+        "incursion",
+        "com",
+        "technical",
+        "普京",
+        "missile",
+        "Finland",
+        "admits",
+        "www",
+        "Reuters",
+        "Russia"
+      ],
+      "start_hint": "2026-12-29T02:01:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "33. 俄罗斯总统普京承认导弹侵入芬兰领空，称系技术故障所致 - Reuters",
+        "happened_at": "2026-12-29T02:01:52+08:00",
+        "reported_at": "2026-12-29T02:01:52+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__15c851db2c4c3fba0b2ae9dbb9a379d88669971a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e26a1c7a521d"
+  }
+}

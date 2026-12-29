@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "937780ccea84",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1%E4%BA%91%E7%BD%91%E8%BF%90%E8%90%A5%E9%83%A8%E5%8E%9F%E5%89%AF%E6%80%BB%E8%A2%AB%E6%9F%A5",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1%E4%BA%91%E7%BD%91%E8%BF%90%E8%90%A5%E9%83%A8%E5%8E%9F%E5%89%AF%E6%80%BB%E8%A2%AB%E6%9F%A5",
+    "original_link": "",
+    "title": "中国电信云网运营部原副总被查",
+    "body": "中国电信集团云网运营部原副总经理许洪涉嫌严重违纪违法，正接受中央纪委国家监委驻中国电信纪检监察组纪律审查与内蒙古呼伦贝尔市监委监察调查。",
+    "image": "http://t13.baidu.com/it/u=297511767,1848461392&fm=225&app=113&f=JPEG?w=381&h=508&s=5E98788D5ED21BC41DACD18603007000",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "4372217",
+    "simhash": 1569733582006650120
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "中国电信集团"
+      ],
+      "what": "中国电信云网运营部原副总被查",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "中国电信云网运营部原副总被查 中国电信集团云网运营部原副总经理许洪涉嫌严重违纪违法，正接受中央纪委国家监委驻中国电信纪检监察组纪律审查与内蒙古呼伦贝尔市监委监察调查"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国电信云网运营部原副总被查",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1%E4%BA%91%E7%BD%91%E8%BF%90%E8%90%A5%E9%83%A8%E5%8E%9F%E5%89%AF%E6%80%BB%E8%A2%AB%E6%9F%A5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国电信集团",
+      "keywords": [
+        "中国电信集团",
+        "中国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国电信云网运营部原副总被查",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1%E4%BA%91%E7%BD%91%E8%BF%90%E8%90%A5%E9%83%A8%E5%8E%9F%E5%89%AF%E6%80%BB%E8%A2%AB%E6%9F%A5"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "937780ccea84"
+  }
+}

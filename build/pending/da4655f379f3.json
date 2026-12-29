@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "da4655f379f3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__ad26528020d1d8662624c41cd61b10d1f777ee59",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__ad26528020d1d8662624c41cd61b10d1f777ee59/",
+    "original_link": "https://apnews.com/article/japan-education-minister-resignation-corruption-b892af51d179c654eeaf24a058a494f8",
+    "title": "22. 日本文部科学大臣因筹款丑闻辞职，给高市早苗造成打击 - AP News",
+    "body": "Japan’s education minister resigns over fundraising scandal in blow to Takaichi ( apnews.com ) 12-28 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T22:17:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 17617322481986291111
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "22. 日本文部科学大臣因筹款丑闻辞职，给高市早苗造成打击 - AP News",
+      "when": "2026-12-28T22:17:00+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "22. 日本文部科学大臣因筹款丑闻辞职，给高市早苗造成打击 - AP News Japan’s education minister resigns over fundraising scandal in blow to Takaichi ( apnews.com ) 12-28 #AP News"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "22. 日本文部科学大臣因筹款丑闻辞职，给高市早苗造成打击 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/japan-education-minister-resignation-corruption-b892af51d179c654eeaf24a058a494f8"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "22. 日本文部科学大臣",
+      "keywords": [
+        "minister",
+        "News",
+        "Japan",
+        "scandal",
+        "resigns",
+        "education",
+        "com",
+        "日本",
+        "blow",
+        "Takaichi",
+        "over",
+        "apnews",
+        "fundraising"
+      ],
+      "start_hint": "2026-12-28T22:17:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "22. 日本文部科学大臣因筹款丑闻辞职，给高市早苗造成打击 - AP News",
+        "happened_at": "2026-12-28T22:17:00+08:00",
+        "reported_at": "2026-12-28T22:17:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__ad26528020d1d8662624c41cd61b10d1f777ee59/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "da4655f379f3"
+  }
+}

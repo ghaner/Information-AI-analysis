@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "46a084faa2bb",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E7%A7%98%E4%B9%A6%E9%95%BF%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD",
+    "link": "https://www.baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E7%A7%98%E4%B9%A6%E9%95%BF%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD",
+    "original_link": "",
+    "title": "联合国秘书长发表声明谴责美国",
+    "body": "12月28日，联合国秘书长古特雷斯在纽约联合国总部发表声明，谴责美国对古巴发动军事行动，明确指出这一行径违反国际法，呼吁各方避免局势进一步升级。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/999a604a8b6bc7bb4b31d75ee93b87f5",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "2472133",
+    "simhash": 184828458195583022
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "联合国秘书长发表声明谴责美国",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "联合国秘书长发表声明谴责美国",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E7%A7%98%E4%B9%A6%E9%95%BF%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "联合国秘书长发表声明谴责",
+      "keywords": [
+        "联合国",
+        "美国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "联合国秘书长发表声明谴责美国",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E7%A7%98%E4%B9%A6%E9%95%BF%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "46a084faa2bb"
+  }
+}

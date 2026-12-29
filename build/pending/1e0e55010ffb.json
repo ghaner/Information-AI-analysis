@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "1e0e55010ffb",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__14f0d8ea00b3a58072fb15fb4fc99f3a091df87b",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__14f0d8ea00b3a58072fb15fb4fc99f3a091df87b/",
+    "original_link": "https://www.reuters.com/world/multiple-people-injured-traffic-accident-hangzhou-china-police-say-2026-12-28/",
+    "title": "63. 警方称，中国杭州发生交通事故，多人受伤 - Reuters",
+    "body": "Multiple people injured in traffic accident in Hangzhou, China, police say ( www.reuters.com ) 12-28 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-28T16:11:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-29T15:30:25+08:00",
+    "hot_score": "",
+    "simhash": 16912491772510903986
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "63. 警方称，中国杭州发生交通事故，多人受伤 - Reuters",
+      "when": "2026-12-28T16:11:48+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "63. 警方称，中国杭州发生交通事故，多人受伤 - Reuters Multiple people injured in traffic accident in Hangzhou, China, police say ( www.reuters.com ) 12-28 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "63. 警方称，中国杭州发生交通事故，多人受伤 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/multiple-people-injured-traffic-accident-hangzhou-china-police-say-2026-12-28/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "63. 警方称，中国杭州",
+      "keywords": [
+        "reuters",
+        "traffic",
+        "people",
+        "accident",
+        "China",
+        "Multiple",
+        "say",
+        "com",
+        "Hangzhou",
+        "injured",
+        "www",
+        "police",
+        "Reuters",
+        "中国"
+      ],
+      "start_hint": "2026-12-28T16:11:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "63. 警方称，中国杭州发生交通事故，多人受伤 - Reuters",
+        "happened_at": "2026-12-28T16:11:48+08:00",
+        "reported_at": "2026-12-28T16:11:48+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_28__14f0d8ea00b3a58072fb15fb4fc99f3a091df87b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1e0e55010ffb"
+  }
+}

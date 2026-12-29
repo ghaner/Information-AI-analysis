@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "5512274cf304",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%B0%86%E5%8F%A4%E5%B7%B4%E6%97%85%E8%A1%8C%E8%AD%A6%E5%91%8A%E4%B8%8A%E8%B0%83%E8%87%B33%E7%BA%A7",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%B0%86%E5%8F%A4%E5%B7%B4%E6%97%85%E8%A1%8C%E8%AD%A6%E5%91%8A%E4%B8%8A%E8%B0%83%E8%87%B33%E7%BA%A7",
+    "original_link": "",
+    "title": "美国务院将古巴旅行警告上调至3级",
+    "body": "12月29日，美国务院将古巴旅行警告上调至3级，敦促公民重新考虑前往，指出当地存在社会动荡及电力短缺等风险，并重申禁止以旅游为目的赴古。",
+    "image": "http://t8.baidu.com/it/u=165180707,2324276375&fm=3035&app=3035&f=JPEG?w=800&h=533&s=DF3606C50842FECC4E3918440300A090",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "2175686",
+    "simhash": 14267720334777065729
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国务院将古巴旅行警告上调至3级",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美国务院将古巴旅行警告上调至3级 12月29日，美国务院将古巴旅行警告上调至3级，敦促公民重新考虑前往，指出当地存在社会动荡及电力短缺等风险，并重申禁止以旅游为目的赴古"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国务院将古巴旅行警告上调至3级",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "电力设备"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%B0%86%E5%8F%A4%E5%B7%B4%E6%97%85%E8%A1%8C%E8%AD%A6%E5%91%8A%E4%B8%8A%E8%B0%83%E8%87%B33%E7%BA%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国务院将古巴旅行警告上",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国务院将古巴旅行警告上调至3级",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%B0%86%E5%8F%A4%E5%B7%B4%E6%97%85%E8%A1%8C%E8%AD%A6%E5%91%8A%E4%B8%8A%E8%B0%83%E8%87%B33%E7%BA%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5512274cf304"
+  }
+}

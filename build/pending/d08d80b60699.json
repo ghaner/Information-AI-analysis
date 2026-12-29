@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "d08d80b60699",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E9%BB%84%E9%87%91%E5%A4%A7%E5%A4%96%E7%8E%AF%E2%80%9D%E5%B7%B2%E5%BB%BA%E6%88%902.6%E4%B8%87%E5%85%AC%E9%87%8C",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E9%BB%84%E9%87%91%E5%A4%A7%E5%A4%96%E7%8E%AF%E2%80%9D%E5%B7%B2%E5%BB%BA%E6%88%902.6%E4%B8%87%E5%85%AC%E9%87%8C",
+    "original_link": "",
+    "title": "“黄金大外环”已建成2.6万公里",
+    "body": "“十五五”时期，我国将全面贯通沿边国道G219、G331和沿海国道G228三条陆路骨干通道，形成贯通国家沿边沿海的“黄金大外环”。截至目前，“黄金大外环”已建成约2.6万公里，剩余待贯通路段不到1000公里。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/1d43b5dc548fac493456125ba3ddf61c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "5320465",
+    "simhash": 8000387587141146107
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“黄金大外环”已建成2.6万公里",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "“黄金大外环”已建成2.6万公里 “十五五”时期，我国将全面贯通沿边国道G219、G331和沿海国道G228三条陆路骨干通道，形成贯通国家沿边沿海的“黄金大外环”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“黄金大外环”已建成2.6万公里",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "贵金属"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E9%BB%84%E9%87%91%E5%A4%A7%E5%A4%96%E7%8E%AF%E2%80%9D%E5%B7%B2%E5%BB%BA%E6%88%902.6%E4%B8%87%E5%85%AC%E9%87%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“黄金大外环”已建成2.",
+      "keywords": [
+        "G331",
+        "G219",
+        "G228"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“黄金大外环”已建成2.6万公里",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E9%BB%84%E9%87%91%E5%A4%A7%E5%A4%96%E7%8E%AF%E2%80%9D%E5%B7%B2%E5%BB%BA%E6%88%902.6%E4%B8%87%E5%85%AC%E9%87%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d08d80b60699"
+  }
+}

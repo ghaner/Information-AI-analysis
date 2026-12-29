@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1c95a7bc3042",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%AB%E6%98%9F%E5%9B%BE%E6%98%BE%E7%A4%BA%E5%8F%A4%E5%B7%B4%E8%87%B3%E5%B0%918%E6%A0%8B%E5%BB%BA%E7%AD%91%E6%8D%9F%E6%AF%81",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%AB%E6%98%9F%E5%9B%BE%E6%98%BE%E7%A4%BA%E5%8F%A4%E5%B7%B4%E8%87%B3%E5%B0%918%E6%A0%8B%E5%BB%BA%E7%AD%91%E6%8D%9F%E6%AF%81",
+    "original_link": "",
+    "title": "卫星图显示古巴至少8栋建筑损毁",
+    "body": "当地时间12月28日，据美国方面消息，卫星图像显示，美军当天凌晨对古巴哈瓦那港军事设施的空袭造成至少8栋建筑损毁，部分建筑受损情况与使用小型精确制导武器进行的打击特征相符。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/379aef61536dabe58fc370330f08c75f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T15:30:32+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-29T15:30:32+08:00",
+    "hot_score": "2328584",
+    "simhash": 8094996244962777027
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "卫星图显示古巴至少8栋建筑损毁",
+      "when": "2026-12-29T15:30:32+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "卫星图显示古巴至少8栋建筑损毁 当地时间12月28日，据美国方面消息，卫星图像显示，美军当天凌晨对古巴哈瓦那港军事设施的空袭造成至少8栋建筑损毁，部分建筑受损情况与使用小型精确制导武器进行的打击特征相符"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "卫星图显示古巴至少8栋建筑损毁",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%AB%E6%98%9F%E5%9B%BE%E6%98%BE%E7%A4%BA%E5%8F%A4%E5%B7%B4%E8%87%B3%E5%B0%918%E6%A0%8B%E5%BB%BA%E7%AD%91%E6%8D%9F%E6%AF%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "卫星图显示古巴至少8栋建",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-29T15:30:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "卫星图显示古巴至少8栋建筑损毁",
+        "happened_at": "2026-12-29T15:30:32+08:00",
+        "reported_at": "2026-12-29T15:30:32+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%AB%E6%98%9F%E5%9B%BE%E6%98%BE%E7%A4%BA%E5%8F%A4%E5%B7%B4%E8%87%B3%E5%B0%918%E6%A0%8B%E5%BB%BA%E7%AD%91%E6%8D%9F%E6%AF%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1c95a7bc3042"
+  }
+}
