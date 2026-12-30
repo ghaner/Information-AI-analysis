@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "1ee2eb2ec7c7",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__b8f699f4695243d4dafc9a1726ecff971893c8ef",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__b8f699f4695243d4dafc9a1726ecff971893c8ef/",
+    "original_link": "https://www.deseret.com/business/2026/12/29/donald-trump-us-economy-affordability-crisis-housing-inflation-gas-prices-jobs-groceries-iran-war/",
+    "title": "54. 2026年的美国经济呈现出贫富分化的景象 - Deseret News",
+    "body": "The 2026 U.S. economy is a tale of haves and have-nots ( www.deseret.com ) 12-29 #Deseret News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T19:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 11505841890577841058
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "54. 2026年的美国经济呈现出贫富分化的景象 - Deseret News",
+      "when": "2026-12-29T19:00:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "54. 2026年的美国经济呈现出贫富分化的景象 - Deseret News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.deseret.com/business/2026/12/29/donald-trump-us-economy-affordability-crisis-housing-inflation-gas-prices-jobs-groceries-iran-war/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "54. 2026年的美国",
+      "keywords": [
+        "and",
+        "News",
+        "tale",
+        "nots",
+        "deseret",
+        "economy",
+        "Deseret",
+        "www",
+        "The",
+        "com",
+        "have",
+        "haves",
+        "美国"
+      ],
+      "start_hint": "2026-12-29T19:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "54. 2026年的美国经济呈现出贫富分化的景象 - Deseret News",
+        "happened_at": "2026-12-29T19:00:00+08:00",
+        "reported_at": "2026-12-29T19:00:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__b8f699f4695243d4dafc9a1726ecff971893c8ef/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1ee2eb2ec7c7"
+  }
+}

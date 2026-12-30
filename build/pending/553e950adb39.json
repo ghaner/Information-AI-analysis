@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "553e950adb39",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__89507ea6a7ec70b6f8001de8966a93c47f1e2503",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__89507ea6a7ec70b6f8001de8966a93c47f1e2503/",
+    "original_link": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
+    "title": "18. 据报道，特朗普被以色列情报部门警告称，古巴境内有伊朗无人机，可能袭击海湖庄园 - The Independent",
+    "body": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago ( www.independent.co.uk ) 07:08 #The Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T07:08:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 7079836792450397478
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "18. 据报道，特朗普被以色列情报部门警告称，古巴境内有伊朗无人机，可能袭击海湖庄园 - The Independent",
+      "when": "2026-12-30T07:08:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "18. 据报道，特朗普被以色列情报部门警告称，古巴境内有伊朗无人机，可能袭击海湖庄园 - The Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "18. 据报道，特朗普被",
+      "keywords": [
+        "Cuba",
+        "Trump",
+        "伊朗",
+        "特朗普",
+        "以色列",
+        "attack",
+        "Israeli",
+        "www",
+        "The",
+        "Independent",
+        "could",
+        "Iranian",
+        "Lago",
+        "independent",
+        "warned",
+        "intelligence",
+        "reportedly",
+        "that",
+        "drones",
+        "Mar"
+      ],
+      "start_hint": "2026-12-30T07:08:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "18. 据报道，特朗普被以色列情报部门警告称，古巴境内有伊朗无人机，可能袭击海湖庄园 - The Independent",
+        "happened_at": "2026-12-30T07:08:00+08:00",
+        "reported_at": "2026-12-30T07:08:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__89507ea6a7ec70b6f8001de8966a93c47f1e2503/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "553e950adb39"
+  }
+}

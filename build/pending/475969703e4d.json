@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "475969703e4d",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%80%9A%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E5%BA%A7%E6%A8%A1%E5%9E%8B",
+    "link": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%80%9A%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E5%BA%A7%E6%A8%A1%E5%9E%8B",
+    "original_link": "",
+    "title": "小米发布新一代通用机器人基座模型",
+    "body": "12月30日，小米发布新一代通用机器人基座模型并计划近期开源。模型实现开箱即用与低成本适配，仅需五分之一微调数据即达上代水平。",
+    "image": "http://t14.baidu.com/it/u=2302746485,2585351803&fm=225&app=113&f=JPEG?w=658&h=370&s=50350774095C4DC84CD431DE030050BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "1685627",
+    "simhash": 6084538207543515360
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "小米发布新一代通用机器人基座模型",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "小米发布新一代通用机器人基座模型 12月30日，小米发布新一代通用机器人基座模型并计划近期开源"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "小米发布新一代通用机器人基座模型",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%80%9A%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E5%BA%A7%E6%A8%A1%E5%9E%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "小米发布新一代通用机器人",
+      "keywords": [
+        "小米"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "小米发布新一代通用机器人基座模型",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E9%80%9A%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E5%BA%A7%E6%A8%A1%E5%9E%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "475969703e4d"
+  }
+}

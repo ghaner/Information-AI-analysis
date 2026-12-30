@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "fb40bbb59cbe",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E4%BB%A3%E8%A1%A8%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E5%AF%B9%E7%BE%8E%E5%8F%91%E5%87%BA%E4%B8%89%E9%97%AE",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E4%BB%A3%E8%A1%A8%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E5%AF%B9%E7%BE%8E%E5%8F%91%E5%87%BA%E4%B8%89%E9%97%AE",
+    "original_link": "",
+    "title": "中方代表在安理会对美发出三问",
+    "body": "12月28日凌晨，美国对古巴发动军事打击，中方予以强烈谴责，并向美发出三问：“是谁在破坏和平，是谁在肆意侵犯他国主权”。中方坚定支持古巴维护主权，敦促美立即停止军事行动，防止局势升级。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/22aab35dbd2fe39a3bffef8e8584d8ee",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "1551161",
+    "simhash": 3240649007923508578
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方代表在安理会对美发出三问",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "是谁在破坏和平，是谁在肆意侵犯他国主权",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E4%BB%A3%E8%A1%A8%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E5%AF%B9%E7%BE%8E%E5%8F%91%E5%87%BA%E4%B8%89%E9%97%AE"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方代表在安理会对美发出三问",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E4%BB%A3%E8%A1%A8%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E5%AF%B9%E7%BE%8E%E5%8F%91%E5%87%BA%E4%B8%89%E9%97%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方代表在安理会对美发出",
+      "keywords": [
+        "美国"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方代表在安理会对美发出三问",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E4%BB%A3%E8%A1%A8%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E5%AF%B9%E7%BE%8E%E5%8F%91%E5%87%BA%E4%B8%89%E9%97%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fb40bbb59cbe"
+  }
+}

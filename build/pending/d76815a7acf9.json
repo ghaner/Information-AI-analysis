@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d76815a7acf9",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%94%A88%E5%85%83%E7%94%B5%E8%AF%9D%E5%A5%97%E9%A4%90%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E2%80%9C%E4%BD%8E%E7%AB%AF%E5%AE%A2%E6%88%B7%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E7%94%A88%E5%85%83%E7%94%B5%E8%AF%9D%E5%A5%97%E9%A4%90%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E2%80%9C%E4%BD%8E%E7%AB%AF%E5%AE%A2%E6%88%B7%E2%80%9D",
+    "original_link": "",
+    "title": "用8元电话套餐怎么成了“低端客户”",
+    "body": "近日，山东烟台杨先生使用8元套餐，接到中国移动外呼推销电话时被称“低端客户”。录音曝光后，涉事方致歉称新人培训不到位，杨先生不接受口头道歉，要求书面致歉。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5412b6487cc5ee66e467383f7d8475ba",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "7714173",
+    "simhash": 7197238026396131795
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "用8元电话套餐怎么成了“低端客户”",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "录音曝光后，涉事方致歉称新人培训不到位，杨先生不接受口头道歉，要求书面致歉"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "用8元电话套餐怎么成了“低端客户”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%94%A88%E5%85%83%E7%94%B5%E8%AF%9D%E5%A5%97%E9%A4%90%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E2%80%9C%E4%BD%8E%E7%AB%AF%E5%AE%A2%E6%88%B7%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "用8元电话套餐怎么成了“",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "用8元电话套餐怎么成了“低端客户”",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%94%A88%E5%85%83%E7%94%B5%E8%AF%9D%E5%A5%97%E9%A4%90%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E2%80%9C%E4%BD%8E%E7%AB%AF%E5%AE%A2%E6%88%B7%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d76815a7acf9"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "08edf0401119",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%98%BF%E9%87%8C%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E8%AF%AD%E9%9F%B3%E6%A8%A1%E5%9E%8B",
+    "link": "https://www.baidu.com/s?wd=%E9%98%BF%E9%87%8C%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E8%AF%AD%E9%9F%B3%E6%A8%A1%E5%9E%8B",
+    "original_link": "",
+    "title": "阿里发布新一代语音模型",
+    "body": "12月30日，阿里发布Qwen-Audio-4系列，含Live、TTS与ASR模型。TTS登顶合成榜，ASR支持153种语言，部分训练基于平头哥芯片完成。",
+    "image": "http://t13.baidu.com/it/u=4167031649,23352616&fm=225&app=113&f=JPEG?w=1080&h=1920&s=4541DB02C20A0DED53ADA50B030030D3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "430089",
+    "simhash": 11014371091964236501
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "阿里发布新一代语音模型",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "阿里发布新一代语音模型",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%98%BF%E9%87%8C%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E8%AF%AD%E9%9F%B3%E6%A8%A1%E5%9E%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "阿里发布新一代语音模型",
+      "keywords": [
+        "Audio",
+        "Live",
+        "Qwen",
+        "TTS",
+        "ASR"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "阿里发布新一代语音模型",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%98%BF%E9%87%8C%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E8%AF%AD%E9%9F%B3%E6%A8%A1%E5%9E%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "08edf0401119"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "da6823ad7f91",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%EF%BC%9A%E6%99%AE%E4%BA%AC%E9%81%93%E6%AD%89%E5%BE%88%E7%BD%95%E8%A7%81",
+    "link": "https://www.baidu.com/s?wd=%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%EF%BC%9A%E6%99%AE%E4%BA%AC%E9%81%93%E6%AD%89%E5%BE%88%E7%BD%95%E8%A7%81",
+    "original_link": "",
+    "title": "芬兰总统：普京道歉很罕见",
+    "body": "当地时间12月29日，芬兰总统斯图布回应普京就俄军导弹误入芬兰领空道歉，称俄罗斯领导人道歉相当罕见，或反映事态严重。他表示，芬兰掌握导弹飞行路线，俄方曾试图将其击落但未成功；芬兰已拿到导弹“黑匣子”，将展开调查。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f56ab8af04abd19d1415a6d23e6284a6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "4213847",
+    "simhash": 4816685154191347866
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "芬兰总统：普京道歉很罕见",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "他表示，芬兰掌握导弹飞行路线，俄方曾试图将其击落但未成功；芬兰已拿到导弹“黑匣子”，将展开调查"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "芬兰总统：普京道歉很罕见",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%EF%BC%9A%E6%99%AE%E4%BA%AC%E9%81%93%E6%AD%89%E5%BE%88%E7%BD%95%E8%A7%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "芬兰总统：普京道歉很罕见",
+      "keywords": [
+        "普京",
+        "俄罗斯"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "芬兰总统：普京道歉很罕见",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%EF%BC%9A%E6%99%AE%E4%BA%AC%E9%81%93%E6%AD%89%E5%BE%88%E7%BD%95%E8%A7%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "da6823ad7f91"
+  }
+}

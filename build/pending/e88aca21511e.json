@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "e88aca21511e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%A2%86%E8%A2%96%E6%8C%87%E7%A4%BA%E5%AE%B6%E4%BA%BA%EF%BC%9A%E8%8B%A5%E7%BE%8E%E5%86%9B%E5%85%A5%E4%BE%B5%E5%B0%B1%E6%9D%80%E4%BB%96",
+    "link": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%A2%86%E8%A2%96%E6%8C%87%E7%A4%BA%E5%AE%B6%E4%BA%BA%EF%BC%9A%E8%8B%A5%E7%BE%8E%E5%86%9B%E5%85%A5%E4%BE%B5%E5%B0%B1%E6%9D%80%E4%BB%96",
+    "original_link": "",
+    "title": "古巴领袖指示家人：若美军入侵就杀他",
+    "body": "古巴前领导人劳尔·卡斯特罗指示家人，若美军入侵务必将其杀死以免被俘。近期美军空袭哈瓦那及抓捕马杜罗加剧局势，古巴官方表态将留守战斗。",
+    "image": "http://t14.baidu.com/it/u=2948685712,3094036035&fm=225&app=113&f=JPEG?w=381&h=508&s=AFA264854AE3B0C8220550BC0300C080",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "268707",
+    "simhash": 5298658938841727185
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "古巴领袖指示家人：若美军入侵就杀他",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "古巴领袖指示家人：若美军入侵就杀他 古巴前领导人劳尔·卡斯特罗指示家人，若美军入侵务必将其杀死以免被俘",
+        "近期美军空袭哈瓦那及抓捕马杜罗加剧局势，古巴官方表态将留守战斗"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "古巴领袖指示家人：若美军入侵就杀他",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%A2%86%E8%A2%96%E6%8C%87%E7%A4%BA%E5%AE%B6%E4%BA%BA%EF%BC%9A%E8%8B%A5%E7%BE%8E%E5%86%9B%E5%85%A5%E4%BE%B5%E5%B0%B1%E6%9D%80%E4%BB%96"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "古巴领袖指示家人：若美军",
+      "keywords": [],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "古巴领袖指示家人：若美军入侵就杀他",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%A2%86%E8%A2%96%E6%8C%87%E7%A4%BA%E5%AE%B6%E4%BA%BA%EF%BC%9A%E8%8B%A5%E7%BE%8E%E5%86%9B%E5%85%A5%E4%BE%B5%E5%B0%B1%E6%9D%80%E4%BB%96"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e88aca21511e"
+  }
+}

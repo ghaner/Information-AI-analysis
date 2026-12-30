@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "bddcc0a55572",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__1409681ab04170dbba222bc3befeba9679e3903c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__1409681ab04170dbba222bc3befeba9679e3903c/",
+    "original_link": "https://apnews.com/article/elizabeth-holmes-theranos-you-can-see-everything-84d1655472759cdec2902ba054be9e6a",
+    "title": "7. 检察官称，Elizabeth Holmes 新一轮法庭交锋仍基于“重新包装”的失败论点 - AP News",
+    "body": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says ( apnews.com ) 11:32 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T11:32:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 6085300528174588698
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "7. 检察官称，Elizabeth Holmes 新一轮法庭交锋仍基于“重新包装”的失败论点 - AP News",
+      "when": "2026-12-30T11:32:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "7. 检察官称，Elizabeth Holmes 新一轮法庭交锋仍基于“重新包装”的失败论点 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/elizabeth-holmes-theranos-you-can-see-everything-84d1655472759cdec2902ba054be9e6a"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "7. 检察官称，Eliz",
+      "keywords": [
+        "failed",
+        "says",
+        "fight",
+        "News",
+        "new",
+        "arguments",
+        "Holmes",
+        "prosecutor",
+        "com",
+        "rests",
+        "apnews",
+        "court",
+        "repackaged",
+        "Elizabeth"
+      ],
+      "start_hint": "2026-12-30T11:32:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "7. 检察官称，Elizabeth Holmes 新一轮法庭交锋仍基于“重新包装”的失败论点 - AP News",
+        "happened_at": "2026-12-30T11:32:00+08:00",
+        "reported_at": "2026-12-30T11:32:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__1409681ab04170dbba222bc3befeba9679e3903c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bddcc0a55572"
+  }
+}

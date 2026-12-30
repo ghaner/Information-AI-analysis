@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "73d5eba8a75b",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%97%A0%E7%AB%AF%E6%94%BB%E5%87%BB%E5%8F%A4%E5%B7%B4",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%97%A0%E7%AB%AF%E6%94%BB%E5%87%BB%E5%8F%A4%E5%B7%B4",
+    "original_link": "",
+    "title": "中方强烈谴责美国无端攻击古巴",
+    "body": "12月29日，联合国安理会就古巴局势举行紧急会议。中国常驻联合国代表傅聪会前表示，中方强烈谴责美国对古巴发起的无端攻击，称其严重违反国际法并侵犯古巴主权。中方敦促美国停止任何进一步的军事行动。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f6346d1da474d3fb302a7145fd7e1073",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "2320287",
+    "simhash": 5324131894415678187
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中方强烈谴责美国无端攻击古巴",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中国常驻联合国代表傅聪会前表示，中方强烈谴责美国对古巴发起的无端攻击，称其严重违反国际法并侵犯古巴主权"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中方强烈谴责美国无端攻击古巴",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%97%A0%E7%AB%AF%E6%94%BB%E5%87%BB%E5%8F%A4%E5%B7%B4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中方强烈谴责美国无端攻击",
+      "keywords": [
+        "联合国",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中方强烈谴责美国无端攻击古巴",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%97%A0%E7%AB%AF%E6%94%BB%E5%87%BB%E5%8F%A4%E5%B7%B4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "73d5eba8a75b"
+  }
+}

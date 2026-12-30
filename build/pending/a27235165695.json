@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "a27235165695",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__a4f868cb238711d58809ff3b3e777156fd364cbb",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__a4f868cb238711d58809ff3b3e777156fd364cbb/",
+    "original_link": "https://www.dw.com/en/an-11-year-old-takes-mongolias-highest-buddhist-throne/a-80314543",
+    "title": "36. 一名11岁儿童登上蒙古最高佛教宝座 - dw.com",
+    "body": "An 11-year-old takes Mongolia's highest Buddhist throne ( www.dw.com ) 12-29 #dw.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T22:19:47+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 5593596776343553742
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "36. 一名11岁儿童登上蒙古最高佛教宝座 - dw.com",
+      "when": "2026-12-29T22:19:47+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "36. 一名11岁儿童登上蒙古最高佛教宝座 - dw.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/an-11-year-old-takes-mongolias-highest-buddhist-throne/a-80314543"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "36. 一名11岁儿童登",
+      "keywords": [
+        "throne",
+        "old",
+        "Mongolia",
+        "highest",
+        "Buddhist",
+        "www",
+        "com",
+        "year",
+        "takes"
+      ],
+      "start_hint": "2026-12-29T22:19:47+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "36. 一名11岁儿童登上蒙古最高佛教宝座 - dw.com",
+        "happened_at": "2026-12-29T22:19:47+08:00",
+        "reported_at": "2026-12-29T22:19:47+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__a4f868cb238711d58809ff3b3e777156fd364cbb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a27235165695"
+  }
+}

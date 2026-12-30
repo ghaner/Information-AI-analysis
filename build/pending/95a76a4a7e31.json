@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "95a76a4a7e31",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%90%89%E7%90%83%E4%B8%BB%E6%9D%83%E5%BD%92%E5%B1%9E%E8%87%B3%E4%BB%8A%E6%9C%AA%E7%A1%AE%E5%AE%9A",
+    "link": "https://www.baidu.com/s?wd=%E7%90%89%E7%90%83%E4%B8%BB%E6%9D%83%E5%BD%92%E5%B1%9E%E8%87%B3%E4%BB%8A%E6%9C%AA%E7%A1%AE%E5%AE%9A",
+    "original_link": "",
+    "title": "琉球主权归属至今未确定",
+    "body": "近日，中国社科院国际法研究所在北京主办研讨会探讨琉球问题。与会学者指出，自1879年至今，琉球领土主权地位长期处于未确定状态。学者还认为，琉球在日本施政下经济垫底，人权利益长期受侵害，且面临被强化为军事堡垒的危险倾向，是其沦为地缘政治牺牲品的体现。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fdb0ed5a9338934d4c232738a47e63d1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "4843045",
+    "simhash": 10482609458728846651
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "中国社科院国际法研究所"
+      ],
+      "what": "琉球主权归属至今未确定",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "中国",
+        "日本",
+        "北京"
+      ],
+      "why": [
+        "学者还认为，琉球在日本施政下经济垫底，人权利益长期受侵害，且面临被强化为军事堡垒的危险倾向，是其沦为地缘政治牺牲品的体现"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "琉球主权归属至今未确定",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "日本",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%90%89%E7%90%83%E4%B8%BB%E6%9D%83%E5%BD%92%E5%B1%9E%E8%87%B3%E4%BB%8A%E6%9C%AA%E7%A1%AE%E5%AE%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国社科院国际法研究所",
+      "keywords": [
+        "日本",
+        "中国社科院国际法研究所",
+        "中国"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "琉球主权归属至今未确定",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%90%89%E7%90%83%E4%B8%BB%E6%9D%83%E5%BD%92%E5%B1%9E%E8%87%B3%E4%BB%8A%E6%9C%AA%E7%A1%AE%E5%AE%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "95a76a4a7e31"
+  }
+}

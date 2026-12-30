@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "8e400360e5d5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__3cc9e4f5da62cb59adefecc6a653d82a195c32fb",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__3cc9e4f5da62cb59adefecc6a653d82a195c32fb/",
+    "original_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
+    "title": "72. 特朗普对古巴的打击会给中国在台湾问题上更大的空间吗？ - The New York Times",
+    "body": "Could Trump’s Strike on Cuba Give China More Room on Taiwan? ( news.google.com ) 12-29 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T18:55:20+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 16691941173352951083
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "72. 特朗普对古巴的打击会给中国在台湾问题上更大的空间吗？ - The New York Times",
+      "when": "2026-12-29T18:55:20+08:00",
+      "where": [
+        "中国",
+        "台湾"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "72. 特朗普对古巴的打击会给中国在台湾问题上更大的空间吗？ - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "台湾"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "72. 特朗普对古巴的打",
+      "keywords": [
+        "Cuba",
+        "More",
+        "Give",
+        "Trump",
+        "Taiwan",
+        "特朗普",
+        "New",
+        "Times",
+        "York",
+        "google",
+        "Room",
+        "news",
+        "China",
+        "Could",
+        "The",
+        "Strike",
+        "com",
+        "中国",
+        "台湾"
+      ],
+      "start_hint": "2026-12-29T18:55:20+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "72. 特朗普对古巴的打击会给中国在台湾问题上更大的空间吗？ - The New York Times",
+        "happened_at": "2026-12-29T18:55:20+08:00",
+        "reported_at": "2026-12-29T18:55:20+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__3cc9e4f5da62cb59adefecc6a653d82a195c32fb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8e400360e5d5"
+  }
+}

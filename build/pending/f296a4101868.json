@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "f296a4101868",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__c26009eebeb0e027d15ca5dc1c91ef2cbfdd578b",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__c26009eebeb0e027d15ca5dc1c91ef2cbfdd578b/",
+    "original_link": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
+    "title": "25. 梵蒂冈确认，松狮犬幼犬是教皇利奥家庭的一员 - PBS",
+    "body": "Vatican confirms chow chow puppy is part of Pope Leo’s household ( www.pbs.org ) 00:50 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T00:50:18+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 12902840983736979700
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. 梵蒂冈确认，松狮犬幼犬是教皇利奥家庭的一员 - PBS",
+      "when": "2026-12-30T00:50:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. 梵蒂冈确认，松狮犬幼犬是教皇利奥家庭的一员 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. 梵蒂冈确认，松狮",
+      "keywords": [
+        "puppy",
+        "part",
+        "PBS",
+        "confirms",
+        "Vatican",
+        "chow",
+        "Pope",
+        "pbs",
+        "org",
+        "www",
+        "household",
+        "Leo"
+      ],
+      "start_hint": "2026-12-30T00:50:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. 梵蒂冈确认，松狮犬幼犬是教皇利奥家庭的一员 - PBS",
+        "happened_at": "2026-12-30T00:50:18+08:00",
+        "reported_at": "2026-12-30T00:50:18+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__c26009eebeb0e027d15ca5dc1c91ef2cbfdd578b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f296a4101868"
+  }
+}

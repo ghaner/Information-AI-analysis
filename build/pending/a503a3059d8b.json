@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "a503a3059d8b",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=Meta%E9%A6%96%E5%B8%ADAI%E5%AE%98%E9%97%AD%E9%97%A8%E5%BD%95%E9%9F%B3%E6%B3%84%E5%AF%86%EF%BC%9A%E4%BA%BA%E7%B1%BB%E5%A4%AA%E8%A0%A2",
+    "link": "https://www.baidu.com/s?wd=Meta%E9%A6%96%E5%B8%ADAI%E5%AE%98%E9%97%AD%E9%97%A8%E5%BD%95%E9%9F%B3%E6%B3%84%E5%AF%86%EF%BC%9A%E4%BA%BA%E7%B1%BB%E5%A4%AA%E8%A0%A2",
+    "original_link": "",
+    "title": "Meta首席AI官闭门录音泄密：人类太蠢",
+    "body": "北京时间12月30日，一段泄露的闭门录音显示，Meta首席AI官亚历山大·王称人类“太蠢”，认为AI在赚钱和创办企业方面的能力终将超越人类，并会取代劳动者。他对科技巨头掌控全球经济的前景表达了担忧。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/e58fa14c80225893cbe935e23fb3b8c0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "4766530",
+    "simhash": 17271080891577976229
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "他对科技"
+      ],
+      "what": "Meta首席AI官闭门录音泄密：人类太蠢",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "Meta首席AI官闭门录音泄密：人类太蠢 北京时间12月30日，一段泄露的闭门录音显示，Meta首席AI官亚历山大·王称人类“太蠢”，认为AI在赚钱和创办企业方面的能力终将超越人类，并会取代劳动者"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "Meta首席AI官闭门录音泄密：人类太蠢",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=Meta%E9%A6%96%E5%B8%ADAI%E5%AE%98%E9%97%AD%E9%97%A8%E5%BD%95%E9%9F%B3%E6%B3%84%E5%AF%86%EF%BC%9A%E4%BA%BA%E7%B1%BB%E5%A4%AA%E8%A0%A2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "他对科技",
+      "keywords": [
+        "他对科技",
+        "Meta",
+        "北京"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "Meta首席AI官闭门录音泄密：人类太蠢",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=Meta%E9%A6%96%E5%B8%ADAI%E5%AE%98%E9%97%AD%E9%97%A8%E5%BD%95%E9%9F%B3%E6%B3%84%E5%AF%86%EF%BC%9A%E4%BA%BA%E7%B1%BB%E5%A4%AA%E8%A0%A2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a503a3059d8b"
+  }
+}

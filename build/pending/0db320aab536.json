@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "0db320aab536",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__94c9a75aeedf94316bc10e3bac43add6b530298b",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__94c9a75aeedf94316bc10e3bac43add6b530298b/",
+    "original_link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+    "title": "5. 土耳其采矿热潮威胁着有8,000年历史的洞穴艺术 - NPR",
+    "body": "8,000-year-old cave art under threat from mining boom in Turkey ( www.npr.org ) 04:01 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T04:01:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 14057469233651389343
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 土耳其采矿热潮威胁着有8,000年历史的洞穴艺术 - NPR",
+      "when": "2026-12-30T04:01:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 土耳其采矿热潮威胁着有8,000年历史的洞穴艺术 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 土耳其采矿热潮威胁",
+      "keywords": [
+        "NPR",
+        "art",
+        "old",
+        "npr",
+        "under",
+        "mining",
+        "Turkey",
+        "www",
+        "year",
+        "from",
+        "org",
+        "threat",
+        "boom",
+        "cave"
+      ],
+      "start_hint": "2026-12-30T04:01:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 土耳其采矿热潮威胁着有8,000年历史的洞穴艺术 - NPR",
+        "happened_at": "2026-12-30T04:01:21+08:00",
+        "reported_at": "2026-12-30T04:01:21+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__94c9a75aeedf94316bc10e3bac43add6b530298b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0db320aab536"
+  }
+}

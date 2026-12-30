@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "8930a50b62c5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__a823610cb5371187f4fc0496ce29f78ae96af9ec",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__a823610cb5371187f4fc0496ce29f78ae96af9ec/",
+    "original_link": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
+    "title": "29. 蒙古国拥立一名11岁男孩为国家精神领袖，引发中国批评 - PBS",
+    "body": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism ( www.pbs.org ) 02:00 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T02:00:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 10586899515603293996
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "29. 蒙古国拥立一名11岁男孩为国家精神领袖，引发中国批评 - PBS",
+      "when": "2026-12-30T02:00:44+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "29. 蒙古国拥立一名11岁男孩为国家精神领袖，引发中国批评 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "29. 蒙古国拥立一名1",
+      "keywords": [
+        "the",
+        "enthrones",
+        "old",
+        "PBS",
+        "Mongolia",
+        "pbs",
+        "leader",
+        "country",
+        "China",
+        "www",
+        "spiritual",
+        "year",
+        "criticism",
+        "drawing",
+        "org",
+        "boy",
+        "中国"
+      ],
+      "start_hint": "2026-12-30T02:00:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "29. 蒙古国拥立一名11岁男孩为国家精神领袖，引发中国批评 - PBS",
+        "happened_at": "2026-12-30T02:00:44+08:00",
+        "reported_at": "2026-12-30T02:00:44+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__a823610cb5371187f4fc0496ce29f78ae96af9ec/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8930a50b62c5"
+  }
+}

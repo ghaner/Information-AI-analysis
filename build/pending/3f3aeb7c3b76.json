@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "3f3aeb7c3b76",
+    "source_id": "cls_1139",
+    "source_name": "财联社·每日收评",
+    "tier": 1,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://cls.cn/detail/2575727",
+    "link": "https://www.cls.cn/detail/2575727",
+    "original_link": "",
+    "title": "【每日收评】创业板指冲高回落涨0.23%，成交额连续两日低于1.2万亿，网络安全概念集体爆发",
+    "body": "①今日市场延续震荡走势，三大指数虽冲高回落但全线收红，成交额连续两日低于1.2万亿； ②盘面上，网络安全概念集体爆发，10余只成分股涨停，旅游酒店、机器人概念股反复活跃，算力硬件方向再度反弹，中际旭创、天孚通信等涨超3%。",
+    "image": "https://image.cls.cn/images/20261229/0MTaaWl3kp_818x520.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T16:40:18+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-30T14:57:00+08:00",
+    "hot_score": "",
+    "simhash": 9034626309099259917
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "【每日收评】创业板指冲高回落涨0.23%，成交额连续两日低于1.2万亿，网络安全概念集体爆发",
+      "when": "2026-12-29T16:40:18+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "【每日收评】创业板指冲高回落涨0.23%，成交额连续两日低于1.2万亿，网络安全概念集体爆发",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "算力"
+        ],
+        "stocks": [
+          "天孚通信"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "财联社·每日收评",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cls.cn/detail/2575727"
+      ],
+      "cross_checks": [],
+      "reliability": "tier1"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "【每日收评】创业板指冲高",
+      "keywords": [
+        "天孚通信"
+      ],
+      "start_hint": "2026-12-29T16:40:18+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "【每日收评】创业板指冲高回落涨0.23%，成交额连续两日低于1.2万亿，网络安全概念集体爆发",
+        "happened_at": "2026-12-29T16:40:18+08:00",
+        "reported_at": "2026-12-29T16:40:18+08:00",
+        "source": "https://www.cls.cn/detail/2575727"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3f3aeb7c3b76"
+  }
+}

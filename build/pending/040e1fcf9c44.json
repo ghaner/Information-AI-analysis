@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "040e1fcf9c44",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B5%B5%E9%9C%B2%E6%80%9D%E7%88%86%E6%AC%BE%E8%80%B3%E6%9C%BA%E5%93%81%E6%8E%A7%E5%BC%95%E4%BA%89%E8%AE%AE",
+    "link": "https://www.baidu.com/s?wd=%E8%B5%B5%E9%9C%B2%E6%80%9D%E7%88%86%E6%AC%BE%E8%80%B3%E6%9C%BA%E5%93%81%E6%8E%A7%E5%BC%95%E4%BA%89%E8%AE%AE",
+    "original_link": "",
+    "title": "赵露思爆款耳机品控引争议",
+    "body": "12月29日，赵露思耳机品牌方回应消费者反馈的断线、开裂、配件脱落等问题，该系列已发货5.4万个，其中电流声、配件脱落、断线问题分别为111单、110单、89单。品牌已成立专项售后小组逐单处理，并排查改进相关配件和工艺。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/93cfb269718d79588a01ed50d31f1191",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "3228269",
+    "simhash": 15211024944996165428
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "赵露思爆款耳机品控引争议",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "赵露思爆款耳机品控引争议",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B5%B5%E9%9C%B2%E6%80%9D%E7%88%86%E6%AC%BE%E8%80%B3%E6%9C%BA%E5%93%81%E6%8E%A7%E5%BC%95%E4%BA%89%E8%AE%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "赵露思爆款耳机品控引争议",
+      "keywords": [],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "赵露思爆款耳机品控引争议",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B5%B5%E9%9C%B2%E6%80%9D%E7%88%86%E6%AC%BE%E8%80%B3%E6%9C%BA%E5%93%81%E6%8E%A7%E5%BC%95%E4%BA%89%E8%AE%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "040e1fcf9c44"
+  }
+}

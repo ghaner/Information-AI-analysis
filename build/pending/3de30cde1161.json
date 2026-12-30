@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "3de30cde1161",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%85%B4%E9%80%9A%E8%AE%AF%EF%BC%9A2026%E5%B9%B4%E7%BB%8F%E8%90%A5%E8%A7%84%E6%A8%A1%E7%A8%B3%E6%AD%A5%E6%94%80%E5%8D%87",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B4%E9%80%9A%E8%AE%AF%EF%BC%9A2026%E5%B9%B4%E7%BB%8F%E8%90%A5%E8%A7%84%E6%A8%A1%E7%A8%B3%E6%AD%A5%E6%94%80%E5%8D%87",
+    "original_link": "",
+    "title": "中兴通讯：2026年经营规模稳步攀升",
+    "body": "12月30日，中兴通讯董事长方榕发布新年致辞，表示2026年经营规模稳步攀升，连接业务稳守基本盘，算力产品成为增长重要支柱。",
+    "image": "http://t14.baidu.com/it/u=1312618102,2212534612&fm=225&app=113&f=JPEG?w=720&h=1280&s=E1778F740F4A5D4D005AB4C90300E0B9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "304015",
+    "simhash": 11539982722915148723
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中兴通讯：2026年经营规模稳步攀升",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "中兴通讯：2026年经营规模稳步攀升 12月30日，中兴通讯董事长方榕发布新年致辞，表示2026年经营规模稳步攀升，连接业务稳守基本盘，算力产品成为增长重要支柱"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中兴通讯：2026年经营规模稳步攀升",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "算力"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B4%E9%80%9A%E8%AE%AF%EF%BC%9A2026%E5%B9%B4%E7%BB%8F%E8%90%A5%E8%A7%84%E6%A8%A1%E7%A8%B3%E6%AD%A5%E6%94%80%E5%8D%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中兴通讯：2026年经营",
+      "keywords": [],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中兴通讯：2026年经营规模稳步攀升",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B4%E9%80%9A%E8%AE%AF%EF%BC%9A2026%E5%B9%B4%E7%BB%8F%E8%90%A5%E8%A7%84%E6%A8%A1%E7%A8%B3%E6%AD%A5%E6%94%80%E5%8D%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3de30cde1161"
+  }
+}

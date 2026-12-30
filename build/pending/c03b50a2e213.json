@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c03b50a2e213",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%8F%B2%E8%88%B9%E5%8F%AA%E9%9D%9E%E6%B3%95%E4%BE%B5%E6%9D%83+%E5%B7%9D%E5%B1%B1%E8%88%B0%EF%BC%9A%E7%9B%AE%E6%A0%87%E5%B7%B2%E9%A9%B1%E7%A6%BB",
+    "link": "https://www.baidu.com/s?wd=%E8%8F%B2%E8%88%B9%E5%8F%AA%E9%9D%9E%E6%B3%95%E4%BE%B5%E6%9D%83+%E5%B7%9D%E5%B1%B1%E8%88%B0%EF%BC%9A%E7%9B%AE%E6%A0%87%E5%B7%B2%E9%A9%B1%E7%A6%BB",
+    "original_link": "",
+    "title": "菲船只非法侵权 川山舰：目标已驱离",
+    "body": "近日，中国海警川山舰在黄岩岛领海及周边区域执法巡查时，驱离一批企图非法侵闯的菲律宾船只，并称“目标已驱离”。12月以来，中国海警持续加强该海域执法巡查，依法处置非法侵权船只。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/de20c39dc0a892e2bcb5626e4f4b7d19",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "3590885",
+    "simhash": 14208856834502115390
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "菲船只非法侵权 川山舰：目标已驱离",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "菲船只非法侵权 川山舰：目标已驱离",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%8F%B2%E8%88%B9%E5%8F%AA%E9%9D%9E%E6%B3%95%E4%BE%B5%E6%9D%83+%E5%B7%9D%E5%B1%B1%E8%88%B0%EF%BC%9A%E7%9B%AE%E6%A0%87%E5%B7%B2%E9%A9%B1%E7%A6%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "菲船只非法侵权 川山舰：",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "菲船只非法侵权 川山舰：目标已驱离",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%8F%B2%E8%88%B9%E5%8F%AA%E9%9D%9E%E6%B3%95%E4%BE%B5%E6%9D%83+%E5%B7%9D%E5%B1%B1%E8%88%B0%EF%BC%9A%E7%9B%AE%E6%A0%87%E5%B7%B2%E9%A9%B1%E7%A6%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c03b50a2e213"
+  }
+}

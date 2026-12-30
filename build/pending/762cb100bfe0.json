@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "762cb100bfe0",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__66c2567a323f17157dfbeb6e071f01e955783955",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__66c2567a323f17157dfbeb6e071f01e955783955/",
+    "original_link": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+    "title": "47. AI担忧和收益率上升引发谨慎情绪，标普500指数和纳斯达克指数收跌 - Reuters",
+    "body": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution ( www.reuters.com ) 05:01 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T05:01:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 8084581048445359986
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "47. AI担忧和收益率上升引发谨慎情绪，标普500指数和纳斯达克指数收跌 - Reuters",
+      "when": "2026-12-30T05:01:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "47. AI担忧和收益率上升引发谨慎情绪，标普500指数和纳斯达克指数收跌 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "47. AI担忧和收益率",
+      "keywords": [
+        "Nasdaq",
+        "end",
+        "yields",
+        "reuters",
+        "lower",
+        "worries",
+        "Reuters",
+        "www",
+        "rising",
+        "com",
+        "caution",
+        "stir"
+      ],
+      "start_hint": "2026-12-30T05:01:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "47. AI担忧和收益率上升引发谨慎情绪，标普500指数和纳斯达克指数收跌 - Reuters",
+        "happened_at": "2026-12-30T05:01:39+08:00",
+        "reported_at": "2026-12-30T05:01:39+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__66c2567a323f17157dfbeb6e071f01e955783955/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "762cb100bfe0"
+  }
+}

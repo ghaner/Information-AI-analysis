@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "14a80e8b5ce2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__50ac8130b4b3b33c377d022b6b3ef6357b58628a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__50ac8130b4b3b33c377d022b6b3ef6357b58628a/",
+    "original_link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/",
+    "title": "27. 美国打击行动后，深入调查特朗普政府与古巴钴矿开采的关系 - Snopes",
+    "body": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes ( www.snopes.com ) 12-29 #Snopes",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T23:43:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 4707178791559251188
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "深入调查特朗普政府"
+      ],
+      "what": "27. 美国打击行动后，深入调查特朗普政府与古巴钴矿开采的关系 - Snopes",
+      "when": "2026-12-29T23:43:01+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "27. 美国打击行动后，深入调查特朗普政府与古巴钴矿开采的关系 - Snopes",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "深入调查特朗普政府",
+      "keywords": [
+        "strikes",
+        "Trump",
+        "特朗普",
+        "admin",
+        "ties",
+        "cobalt",
+        "mining",
+        "into",
+        "Snopes",
+        "www",
+        "Digging",
+        "snopes",
+        "com",
+        "深入调查特朗普政府",
+        "Cuban",
+        "after",
+        "美国"
+      ],
+      "start_hint": "2026-12-29T23:43:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "27. 美国打击行动后，深入调查特朗普政府与古巴钴矿开采的关系 - Snopes",
+        "happened_at": "2026-12-29T23:43:01+08:00",
+        "reported_at": "2026-12-29T23:43:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__50ac8130b4b3b33c377d022b6b3ef6357b58628a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "14a80e8b5ce2"
+  }
+}

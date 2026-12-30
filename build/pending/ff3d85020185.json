@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "ff3d85020185",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__ed45bb70807d705a358429358b15025b6b2da877",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__ed45bb70807d705a358429358b15025b6b2da877/",
+    "original_link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump",
+    "title": "73. 今日股市：收益率上升，道琼斯工业平均指数、标普500指数和纳斯达克指数下跌；国会传唤人工智能行业领袖后，科技股走低——实时更新 - MarketWatch",
+    "body": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline after Congress summons AI leaders — live updates ( www.marketwatch.com ) 00:47 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T00:47:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 14841741691714178022
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "73. 今日股市：收益率上升，道琼斯工业平均指数、标普500指数和纳斯达克指数下跌；国会传唤人工智能行业领袖后，科技股走低——实时更新 - MarketWatch",
+      "when": "2026-12-30T00:47:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "73. 今日股市：收益率上升，道琼斯工业平均指数、标普500指数和纳斯达克指数下跌；国会传唤人工智能行业领袖后，科技股走低——实时更新 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "73. 今日股市：收益率",
+      "keywords": [
+        "tech",
+        "stocks",
+        "fall",
+        "and",
+        "decline",
+        "rise",
+        "Stock",
+        "updates",
+        "com",
+        "leaders",
+        "yields",
+        "Market",
+        "www",
+        "Today",
+        "live",
+        "after",
+        "Nasdaq",
+        "summons",
+        "Dow",
+        "MarketWatch",
+        "Congress",
+        "marketwatch"
+      ],
+      "start_hint": "2026-12-30T00:47:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "73. 今日股市：收益率上升，道琼斯工业平均指数、标普500指数和纳斯达克指数下跌；国会传唤人工智能行业领袖后，科技股走低——实时更新 - MarketWatch",
+        "happened_at": "2026-12-30T00:47:00+08:00",
+        "reported_at": "2026-12-30T00:47:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__ed45bb70807d705a358429358b15025b6b2da877/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ff3d85020185"
+  }
+}

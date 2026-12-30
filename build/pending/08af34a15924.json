@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "08af34a15924",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__82c0fdd642fd3da05761a890e06fa4fe4ad34e26",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__82c0fdd642fd3da05761a890e06fa4fe4ad34e26/",
+    "original_link": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+    "title": "24. 周二波动最大的股票：Moderna、Alphabet、SpaceX、Fortinet等 - CNBC",
+    "body": "Stocks making the biggest moves Tuesday: Moderna, Alphabet, SpaceX, Fortinet & more ( www.cnbc.com ) 12-29 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T22:36:26+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 15557218433806579451
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "24. 周二波动最大的股票：Moderna、Alphabet、SpaceX、Fortinet等 - CNBC",
+      "when": "2026-12-29T22:36:26+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "24. 周二波动最大的股票：Moderna、Alphabet、SpaceX、Fortinet等 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "24. 周二波动最大的股",
+      "keywords": [
+        "the",
+        "more",
+        "SpaceX",
+        "Fortinet",
+        "moves",
+        "making",
+        "biggest",
+        "Alphabet",
+        "www",
+        "Moderna",
+        "cnbc",
+        "com",
+        "Tuesday",
+        "CNBC",
+        "Stocks"
+      ],
+      "start_hint": "2026-12-29T22:36:26+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "24. 周二波动最大的股票：Moderna、Alphabet、SpaceX、Fortinet等 - CNBC",
+        "happened_at": "2026-12-29T22:36:26+08:00",
+        "reported_at": "2026-12-29T22:36:26+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__82c0fdd642fd3da05761a890e06fa4fe4ad34e26/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "08af34a15924"
+  }
+}

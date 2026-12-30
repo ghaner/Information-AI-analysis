@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "87c687060206",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E9%A2%84%E8%AE%A12026%E5%B9%B4%E9%94%80%E5%94%AE%E6%94%B6%E5%85%A5%E8%B6%85%E8%BF%871%E4%B8%87%E4%BA%BF%E5%85%83",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E9%A2%84%E8%AE%A12026%E5%B9%B4%E9%94%80%E5%94%AE%E6%94%B6%E5%85%A5%E8%B6%85%E8%BF%871%E4%B8%87%E4%BA%BF%E5%85%83",
+    "original_link": "",
+    "title": "华为预计2026年销售收入超过1万亿元",
+    "body": "12月30日，华为轮值董事长徐直军在2027年新年致辞中披露，预计2026年销售收入超1万亿元人民币，创历史新高。徐直军表示，公司通过战略聚焦实现稳健经营，5G-A、昇腾算力及鸿蒙生态等业务发展态势良好，鸿蒙设备数超1亿台跨越规模临界点。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/95cb15feceec417f3e15e4ab0c60088e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "4554348",
+    "simhash": 7217752344444535728
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "华为预计2026年销售收入超过1万亿元",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "徐直军表示，公司通过战略聚焦实现稳健经营，5G-A、昇腾算力及鸿蒙生态等业务发展态势良好，鸿蒙设备数超1亿台跨越规模临界点"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "华为预计2026年销售收入超过1万亿元",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [
+          "算力",
+          "国产算力"
+        ],
+        "stocks": [
+          "昇腾"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E9%A2%84%E8%AE%A12026%E5%B9%B4%E9%94%80%E5%94%AE%E6%94%B6%E5%85%A5%E8%B6%85%E8%BF%871%E4%B8%87%E4%BA%BF%E5%85%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "华为预计2026年销售收",
+      "keywords": [
+        "华为",
+        "昇腾"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "华为预计2026年销售收入超过1万亿元",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E9%A2%84%E8%AE%A12026%E5%B9%B4%E9%94%80%E5%94%AE%E6%94%B6%E5%85%A5%E8%B6%85%E8%BF%871%E4%B8%87%E4%BA%BF%E5%85%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "87c687060206"
+  }
+}

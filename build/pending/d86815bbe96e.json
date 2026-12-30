@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "d86815bbe96e",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__89c0d62ae88600e0218d48674f8945ca6036c305",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__89c0d62ae88600e0218d48674f8945ca6036c305/",
+    "original_link": "https://www.foxbusiness.com/economy/companies-plan-2027-price-hikes-americans-keep-paying",
+    "title": "36. 随着美国人持续买单，企业计划在2027年涨价 - Fox Business",
+    "body": "Companies plan 2027 price hikes as Americans keep paying ( www.foxbusiness.com ) 06:18 #Fox Business",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T06:18:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 17461990396051981054
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "36. 随着美国人持续买单，企业计划在2027年涨价 - Fox Business",
+      "when": "2026-12-30T06:18:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "36. 随着美国人持续买单，企业计划在2027年涨价 - Fox Business Companies plan 2027 price hikes as Americans keep paying ( www.foxbusiness.com ) 06:18 #Fox Business"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "36. 随着美国人持续买单，企业计划在2027年涨价 - Fox Business",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxbusiness.com/economy/companies-plan-2027-price-hikes-americans-keep-paying"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "36. 随着美国人持续买",
+      "keywords": [
+        "Fox",
+        "Americans",
+        "plan",
+        "hikes",
+        "Companies",
+        "price",
+        "paying",
+        "www",
+        "foxbusiness",
+        "com",
+        "Business",
+        "keep",
+        "美国"
+      ],
+      "start_hint": "2026-12-30T06:18:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "36. 随着美国人持续买单，企业计划在2027年涨价 - Fox Business",
+        "happened_at": "2026-12-30T06:18:00+08:00",
+        "reported_at": "2026-12-30T06:18:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__89c0d62ae88600e0218d48674f8945ca6036c305/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d86815bbe96e"
+  }
+}

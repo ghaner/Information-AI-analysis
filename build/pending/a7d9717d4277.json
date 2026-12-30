@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "a7d9717d4277",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%8A%95%E5%96%82%E5%AD%A4%E7%8B%AC%E7%97%87%E8%80%81%E5%90%8C%E5%AD%A6%E7%9A%84%E6%91%8A%E4%B8%BB%E6%B6%A8%E7%B2%8940%E4%BD%99%E4%B8%87",
+    "link": "https://www.baidu.com/s?wd=%E6%8A%95%E5%96%82%E5%AD%A4%E7%8B%AC%E7%97%87%E8%80%81%E5%90%8C%E5%AD%A6%E7%9A%84%E6%91%8A%E4%B8%BB%E6%B6%A8%E7%B2%8940%E4%BD%99%E4%B8%87",
+    "original_link": "",
+    "title": "投喂孤独症老同学的摊主涨粉40余万",
+    "body": "近日，河北煎饼摊主小言投喂孤独症老同学走红，不到两月涨粉40余万，相关视频播放量超千万。小言回应网上舆论称，把好事传播出去会让这份善意被放大，并呼吁大家将善意更多地给到身边力所能及的人。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/50e45964756fe4315e13a64d56bb37e0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "4262206",
+    "simhash": 1160007335043248
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "投喂孤独症老同学的摊主涨粉40余万",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "小言回应网上舆论称，把好事传播出去会让这份善意被放大，并呼吁大家将善意更多地给到身边力所能及的人"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "投喂孤独症老同学的摊主涨粉40余万",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%8A%95%E5%96%82%E5%AD%A4%E7%8B%AC%E7%97%87%E8%80%81%E5%90%8C%E5%AD%A6%E7%9A%84%E6%91%8A%E4%B8%BB%E6%B6%A8%E7%B2%8940%E4%BD%99%E4%B8%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "投喂孤独症老同学的摊主涨",
+      "keywords": [],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "投喂孤独症老同学的摊主涨粉40余万",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%8A%95%E5%96%82%E5%AD%A4%E7%8B%AC%E7%97%87%E8%80%81%E5%90%8C%E5%AD%A6%E7%9A%84%E6%91%8A%E4%B8%BB%E6%B6%A8%E7%B2%8940%E4%BD%99%E4%B8%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a7d9717d4277"
+  }
+}

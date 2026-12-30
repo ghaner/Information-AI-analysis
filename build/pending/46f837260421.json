@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "46f837260421",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__d234e34b30675b28efc8c74338e9278c8053f3d5",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__d234e34b30675b28efc8c74338e9278c8053f3d5/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+    "title": "52. 法官暂时叫停股票永续合约，认定特朗普政府的 CFTC 可能越权 - Yahoo Finance",
+    "body": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped ( finance.yahoo.com ) 04:13 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T04:13:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 17348783369992166830
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "认定特朗普政府"
+      ],
+      "what": "52. 法官暂时叫停股票永续合约，认定特朗普政府的 CFTC 可能越权 - Yahoo Finance",
+      "when": "2026-12-30T04:13:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 法官暂时叫停股票永续合约，认定特朗普政府的 CFTC 可能越权 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "认定特朗普政府",
+      "keywords": [
+        "认定特朗普政府",
+        "CFTC",
+        "stock",
+        "Trump",
+        "finance",
+        "temporarily",
+        "Finance",
+        "特朗普",
+        "finding",
+        "likely",
+        "yahoo",
+        "Yahoo",
+        "halts",
+        "perpetuals",
+        "com",
+        "Judge",
+        "overstepped"
+      ],
+      "start_hint": "2026-12-30T04:13:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 法官暂时叫停股票永续合约，认定特朗普政府的 CFTC 可能越权 - Yahoo Finance",
+        "happened_at": "2026-12-30T04:13:01+08:00",
+        "reported_at": "2026-12-30T04:13:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__d234e34b30675b28efc8c74338e9278c8053f3d5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "46f837260421"
+  }
+}

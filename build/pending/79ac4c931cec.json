@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "79ac4c931cec",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E2%80%9C%E6%9C%89%E9%99%90%E6%89%93%E5%87%BB%E2%80%9D%E5%8F%A4%E5%B7%B4%E7%9A%84%E8%80%83%E9%87%8F%E4%B8%8E%E5%9B%B0%E5%A2%83",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E2%80%9C%E6%9C%89%E9%99%90%E6%89%93%E5%87%BB%E2%80%9D%E5%8F%A4%E5%B7%B4%E7%9A%84%E8%80%83%E9%87%8F%E4%B8%8E%E5%9B%B0%E5%A2%83",
+    "original_link": "",
+    "title": "美国“有限打击”古巴的考量与困境",
+    "body": "当地时间12月28日凌晨，美国总统特朗普下令对古巴发动 “有限打击”。美方旨在通过震慑迫使古巴妥协，但面临其体制坚韧、无经济收益及国际谴责等困境。",
+    "image": "http://t9.baidu.com/it/u=4160277890,764894403&fm=3035&app=3035&f=JPEG?w=1000&h=666&s=55AB2FF1440BD8EA101D6C56030010D2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "1701510",
+    "simhash": 5955401900490765160
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国“有限打击”古巴的考量与困境",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "美方旨在通过震慑迫使古巴妥协，但面临其体制坚韧、无经济收益及国际谴责等困境"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国“有限打击”古巴的考量与困境",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E2%80%9C%E6%9C%89%E9%99%90%E6%89%93%E5%87%BB%E2%80%9D%E5%8F%A4%E5%B7%B4%E7%9A%84%E8%80%83%E9%87%8F%E4%B8%8E%E5%9B%B0%E5%A2%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国“有限打击”古巴的考",
+      "keywords": [
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国“有限打击”古巴的考量与困境",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E2%80%9C%E6%9C%89%E9%99%90%E6%89%93%E5%87%BB%E2%80%9D%E5%8F%A4%E5%B7%B4%E7%9A%84%E8%80%83%E9%87%8F%E4%B8%8E%E5%9B%B0%E5%A2%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "79ac4c931cec"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "9be82bddb015",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__ecbcb05fb2db8ca09e3b5c619ec8bab4e2138849",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__ecbcb05fb2db8ca09e3b5c619ec8bab4e2138849/",
+    "original_link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+    "title": "33. 加沙遇难巴勒斯坦人超过7.5万人，最新遇难者是一名10岁女孩 - The Guardian",
+    "body": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim ( www.theguardian.com ) 04:12 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T04:12:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 119152564387581362
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "33. 加沙遇难巴勒斯坦人超过7.5万人，最新遇难者是一名10岁女孩 - The Guardian",
+      "when": "2026-12-30T04:12:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "33. 加沙遇难巴勒斯坦人超过7.5万人，最新遇难者是一名10岁女孩 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "33. 加沙遇难巴勒斯坦",
+      "keywords": [
+        "girl",
+        "巴勒斯坦",
+        "killed",
+        "theguardian",
+        "Number",
+        "Guardian",
+        "www",
+        "passes",
+        "The",
+        "com",
+        "Gaza",
+        "Palestinians",
+        "victim",
+        "latest"
+      ],
+      "start_hint": "2026-12-30T04:12:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "33. 加沙遇难巴勒斯坦人超过7.5万人，最新遇难者是一名10岁女孩 - The Guardian",
+        "happened_at": "2026-12-30T04:12:00+08:00",
+        "reported_at": "2026-12-30T04:12:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_29__ecbcb05fb2db8ca09e3b5c619ec8bab4e2138849/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9be82bddb015"
+  }
+}

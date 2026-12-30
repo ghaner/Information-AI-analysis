@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "7ee7fdf3cf16",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__17692e343ee063f3b0fddc2fe49e405d5e6bd631",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__17692e343ee063f3b0fddc2fe49e405d5e6bd631/",
+    "original_link": "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/",
+    "title": "17. 直播：特朗普在佛罗里达州召集美洲盾牌领导人 - The Hill",
+    "body": "Watch live: Trump convenes Shield of the Americas leaders in Florida ( thehill.com ) 04:36 #The Hill",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T04:36:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 3507694155566144876
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 直播：特朗普在佛罗里达州召集美洲盾牌领导人 - The Hill",
+      "when": "2026-12-30T04:36:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 直播：特朗普在佛罗里达州召集美洲盾牌领导人 - The Hill",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 直播：特朗普在佛",
+      "keywords": [
+        "the",
+        "Trump",
+        "Americas",
+        "Hill",
+        "特朗普",
+        "Watch",
+        "Shield",
+        "The",
+        "thehill",
+        "live",
+        "convenes",
+        "com",
+        "Florida",
+        "leaders"
+      ],
+      "start_hint": "2026-12-30T04:36:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 直播：特朗普在佛罗里达州召集美洲盾牌领导人 - The Hill",
+        "happened_at": "2026-12-30T04:36:00+08:00",
+        "reported_at": "2026-12-30T04:36:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__17692e343ee063f3b0fddc2fe49e405d5e6bd631/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7ee7fdf3cf16"
+  }
+}

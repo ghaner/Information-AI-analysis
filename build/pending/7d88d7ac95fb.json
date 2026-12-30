@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "7d88d7ac95fb",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__be26bdc0a3941954ef9f7762c084cddfd9457d60",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__be26bdc0a3941954ef9f7762c084cddfd9457d60/",
+    "original_link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b",
+    "title": "113. 市场希望美国对古巴的袭击不会升级，亚洲股市上涨 - WSJ",
+    "body": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate ( www.wsj.com ) 12-29 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-29T13:30:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-30T14:56:57+08:00",
+    "hot_score": "",
+    "simhash": 14153010400209523050
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "113. 市场希望美国对古巴的袭击不会升级，亚洲股市上涨 - WSJ",
+      "when": "2026-12-29T13:30:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "113. 市场希望美国对古巴的袭击不会升级，亚洲股市上涨 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "113. 市场希望美国对",
+      "keywords": [
+        "Cuba",
+        "Rise",
+        "Amid",
+        "WSJ",
+        "Escalate",
+        "Won",
+        "Asian",
+        "www",
+        "Hopes",
+        "com",
+        "wsj",
+        "Attack",
+        "Stocks",
+        "美国"
+      ],
+      "start_hint": "2026-12-29T13:30:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "113. 市场希望美国对古巴的袭击不会升级，亚洲股市上涨 - WSJ",
+        "happened_at": "2026-12-29T13:30:00+08:00",
+        "reported_at": "2026-12-29T13:30:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_29__be26bdc0a3941954ef9f7762c084cddfd9457d60/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7d88d7ac95fb"
+  }
+}

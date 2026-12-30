@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "5ae4d35a7334",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%BD%9C%E9%80%83%E5%91%BD%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%82%AC%E8%B5%8F10%E4%B8%87+%E5%9B%9B%E4%BA%94%E7%99%BE%E4%BA%BA%E6%90%9C%E6%8D%95",
+    "link": "https://www.baidu.com/s?wd=%E6%BD%9C%E9%80%83%E5%91%BD%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%82%AC%E8%B5%8F10%E4%B8%87+%E5%9B%9B%E4%BA%94%E7%99%BE%E4%BA%BA%E6%90%9C%E6%8D%95",
+    "original_link": "",
+    "title": "潜逃命案嫌犯悬赏10万 四五百人搜捕",
+    "body": "12月30日，记者多方核实获悉，广西来宾24日伤人潜逃的韦某声仍在搜捕中，当地镇政府发公告悬赏10万元给予线索提供者。目前，搜捕工作正在进行，村干部称四五百人上山搜捕。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6c7b0008a9522faed69a7a9d5b520a74",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T14:56:58+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-30T14:56:58+08:00",
+    "hot_score": "5025178",
+    "simhash": 4633302151073367936
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "当地镇政府"
+      ],
+      "what": "潜逃命案嫌犯悬赏10万 四五百人搜捕",
+      "when": "2026-12-30T14:56:58+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "潜逃命案嫌犯悬赏10万 四五百人搜捕",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%BD%9C%E9%80%83%E5%91%BD%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%82%AC%E8%B5%8F10%E4%B8%87+%E5%9B%9B%E4%BA%94%E7%99%BE%E4%BA%BA%E6%90%9C%E6%8D%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "当地镇政府",
+      "keywords": [
+        "当地镇政府"
+      ],
+      "start_hint": "2026-12-30T14:56:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "潜逃命案嫌犯悬赏10万 四五百人搜捕",
+        "happened_at": "2026-12-30T14:56:58+08:00",
+        "reported_at": "2026-12-30T14:56:58+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%BD%9C%E9%80%83%E5%91%BD%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%82%AC%E8%B5%8F10%E4%B8%87+%E5%9B%9B%E4%BA%94%E7%99%BE%E4%BA%BA%E6%90%9C%E6%8D%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5ae4d35a7334"
+  }
+}
