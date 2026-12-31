@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "c2a1bbcc7b6a",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%BC%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A%E6%95%B2%E9%92%9F%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%AE%BD%E4%B8%BA%E4%BD%9C%E7%A7%80",
+    "link": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%BC%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A%E6%95%B2%E9%92%9F%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%AE%BD%E4%B8%BA%E4%BD%9C%E7%A7%80",
+    "original_link": "",
+    "title": "高市早苗缺席国会敲钟被网友讽为作秀",
+    "body": "12月30日，高市早苗出席日本股市年末收官仪式敲钟，因姿势怪异且缺席国会却频繁出席活动，被日本网民讽刺为作秀并遭群嘲。",
+    "image": "http://t13.baidu.com/it/u=2520857071,3698055827&fm=225&app=113&f=JPEG?w=381&h=508&s=1696548408D7C4DC840C71890300E082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "1852105",
+    "simhash": 4625251584381520984
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "高市早苗缺席国会敲钟被网友讽为作秀",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "日本"
+      ],
+      "why": [
+        "高市早苗缺席国会敲钟被网友讽为作秀 12月30日，高市早苗出席日本股市年末收官仪式敲钟，因姿势怪异且缺席国会却频繁出席活动，被日本网民讽刺为作秀并遭群嘲"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "高市早苗缺席国会敲钟被网友讽为作秀",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "日本"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%BC%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A%E6%95%B2%E9%92%9F%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%AE%BD%E4%B8%BA%E4%BD%9C%E7%A7%80"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "高市早苗缺席国会敲钟被网",
+      "keywords": [
+        "日本"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "高市早苗缺席国会敲钟被网友讽为作秀",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%BC%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A%E6%95%B2%E9%92%9F%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%AE%BD%E4%B8%BA%E4%BD%9C%E7%A7%80"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c2a1bbcc7b6a"
+  }
+}

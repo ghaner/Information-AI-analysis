@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "8fb186f079bf",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=Knight+%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
+    "link": "https://www.baidu.com/s?wd=Knight+%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
+    "original_link": "",
+    "title": "Knight 央视跨年晚会",
+    "body": "近日，有网友发现BLG中单Knight将登上央视跨年晚会，与说唱歌手沙一汀合作舞台。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0200f38e5c855bf72762036cdcf46f57",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "4856779",
+    "simhash": 13991692343723362824
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "Knight 央视跨年晚会",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "Knight 央视跨年晚会 近日，有网友发现BLG中单Knight将登上央视跨年晚会，与说唱歌手沙一汀合作舞台"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "Knight 央视跨年晚会",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=Knight+%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "Knight 央视跨年晚",
+      "keywords": [
+        "BLG",
+        "Knight"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "Knight 央视跨年晚会",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=Knight+%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8fb186f079bf"
+  }
+}

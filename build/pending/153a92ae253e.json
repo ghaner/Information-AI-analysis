@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "153a92ae253e",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D",
+    "original_link": "",
+    "title": "“你喜欢2026年吗”",
+    "body": "2026年末，《人物》“The Moment”栏目发布年度瞬间征集合集。本年度征集收到近千份来稿，投稿者最小14岁，最大71岁。来稿中“自己”被提及212次、“朋友”164次、“第一次”103次。关于2026年的共同叙事是，大家都在努力生活，找回自己。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ff781fcd52c4dd5cfa704ffc70aec5b8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "3520647",
+    "simhash": 12664676285316004741
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“你喜欢2026年吗”",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "你喜欢2026年吗",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D"
+      },
+      {
+        "text": "The Moment",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“你喜欢2026年吗”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“你喜欢2026年吗”",
+      "keywords": [
+        "Moment",
+        "The"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“你喜欢2026年吗”",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "153a92ae253e"
+  }
+}

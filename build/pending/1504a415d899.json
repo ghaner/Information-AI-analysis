@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "1504a415d899",
+    "source_id": "xuangutong_jingxuan",
+    "source_name": "选股通·精选",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://xuangutong.com.cn/article/1316372",
+    "link": "https://xuangutong.com.cn/article/1316372",
+    "original_link": "https://xuangutong.com.cn/article/1316372",
+    "title": "12月30日晚间公告 | 中国中铁中标716亿海外重大工程；金海高科签31亿算力服务合同",
+    "body": "中国中铁中标8个海外重大工程，中标价合计716.11亿元；金海高科子公司签署算力服务合同，合计约31.61亿元；贵州燃气拟发行股份购买贵州页岩气100%股权并募集配套资金；青鸟智控拟4.98亿元收购广东敏华等四家公司100%股权；三友化工拟投资建设36万吨/年莱赛尔绿色纤维素纤维一期18万吨/年项目，总投资25.43亿元、24.6亿元；杭钢股份拟投资建设浙江云计算数据中心项目，总投资19.26亿元；龙建股份被确定为格鲁吉亚第比利斯绕城高速公路第三期项目LO1、LO2标段中标人，两标段中标金额合计约24.12亿元。",
+    "image": "https://image.xuangubao.com.cn/FiCZIAUjn30qreMzdxTbXtSa_lKR",
+    "stocks": [
+      "中国中铁",
+      "金海高科"
+    ],
+    "plates": [],
+    "published_at": "2026-12-30T20:26:00+08:00",
+    "pub_conf": 0.95,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "",
+    "simhash": 364561264018625445
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "金海高科子公司",
+        "元收购广东敏华等四家公司"
+      ],
+      "what": "12月30日晚间公告 | 中国中铁中标716亿海外重大工程；金海高科签31亿算力服务合同",
+      "when": "2026-12-30T20:26:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12月30日晚间公告 | 中国中铁中标716亿海外重大工程；金海高科签31亿算力服务合同",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "报道直接标注 A 股个股/板块",
+        "sectors": [
+          "算力"
+        ],
+        "stocks": [
+          "中国中铁",
+          "金海高科"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "选股通·精选",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://xuangutong.com.cn/article/1316372"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金海高科子公司",
+      "keywords": [
+        "金海高科子公司",
+        "购广东敏华等四家公司",
+        "LO2",
+        "LO1",
+        "中国中铁",
+        "金海高科",
+        "中国"
+      ],
+      "start_hint": "2026-12-30T20:26:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12月30日晚间公告 | 中国中铁中标716亿海外重大工程；金海高科签31亿算力服务合同",
+        "happened_at": "2026-12-30T20:26:00+08:00",
+        "reported_at": "2026-12-30T20:26:00+08:00",
+        "source": "https://xuangutong.com.cn/article/1316372"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1504a415d899"
+  }
+}

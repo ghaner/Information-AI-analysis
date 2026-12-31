@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "94874bb0899c",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C",
+    "link": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C",
+    "original_link": "",
+    "title": "金正恩：中国国际地位提升鼓舞朝鲜",
+    "body": "12月29日，朝鲜劳动党总书记金正恩在平壤举行的第十五届最高人民会议第二次会议上发表施政演说。他表示，中国国际地位和影响力日益提升令朝鲜鼓舞，2027年要更加重视发展对华关系。金正恩强调，将朝中关系加强发展为最巩固的战略关系，是朝鲜对外政策的第一项战略任务。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/2b065a173fbc5f03ad426215c5b6bf2f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "4683875",
+    "simhash": 2628008172018801300
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "金正恩：中国国际地位提升鼓舞朝鲜",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "他表示，中国国际地位和影响力日益提升令朝鲜鼓舞，2027年要更加重视发展对华关系",
+        "金正恩强调，将朝中关系加强发展为最巩固的战略关系，是朝鲜对外政策的第一项战略任务"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "金正恩：中国国际地位提升鼓舞朝鲜",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金正恩：中国国际地位提升",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "金正恩：中国国际地位提升鼓舞朝鲜",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "94874bb0899c"
+  }
+}

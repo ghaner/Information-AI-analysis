@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "10e0581f4d84",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95",
+    "link": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95",
+    "original_link": "",
+    "title": "湖南卫视跨年节目单",
+    "body": "湖南卫视跨年演唱会节目单出炉，群星齐聚广州南沙跨年港，将带来合唱、唱跳、金曲新编及跨界联动等表演。今晚19:30，湖南卫视、芒果TV同步直播，共迎2027年。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/adf80572ee4410bf17a175d968278d8c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "4762800",
+    "simhash": 9070775205780121100
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "湖南卫视跨年节目单",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "湖南卫视跨年节目单 湖南卫视跨年演唱会节目单出炉，群星齐聚广州南沙跨年港，将带来合唱、唱跳、金曲新编及跨界联动等表演"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "湖南卫视跨年节目单",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "湖南卫视跨年节目单",
+      "keywords": [
+        "广州"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "湖南卫视跨年节目单",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "10e0581f4d84"
+  }
+}

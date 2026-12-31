@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "2382a726d5f1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__7b3a6f8e5b0d274da4c4362432d8720347c2a78a",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__7b3a6f8e5b0d274da4c4362432d8720347c2a78a/",
+    "original_link": "https://www.newsweek.com/putins-apology-wayward-missiles-landed-right-on-nato-target-12897206",
+    "title": "14. 普京为何为偏离航向的导弹道歉，恰恰说中了要害 - Newsweek",
+    "body": "Why Putin’s Apology for Wayward Missiles Landed Right on Target ( www.newsweek.com ) 04:02 #Newsweek",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T04:02:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:21+08:00",
+    "hot_score": "",
+    "simhash": 4712735410724871098
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 普京为何为偏离航向的导弹道歉，恰恰说中了要害 - Newsweek",
+      "when": "2026-12-31T04:02:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 普京为何为偏离航向的导弹道歉，恰恰说中了要害 - Newsweek",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.newsweek.com/putins-apology-wayward-missiles-landed-right-on-nato-target-12897206"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 普京为何为偏离航",
+      "keywords": [
+        "for",
+        "Putin",
+        "newsweek",
+        "Why",
+        "Newsweek",
+        "www",
+        "Apology",
+        "Missiles",
+        "Right",
+        "普京",
+        "Wayward",
+        "com",
+        "Landed",
+        "Target"
+      ],
+      "start_hint": "2026-12-31T04:02:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 普京为何为偏离航向的导弹道歉，恰恰说中了要害 - Newsweek",
+        "happened_at": "2026-12-31T04:02:00+08:00",
+        "reported_at": "2026-12-31T04:02:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__7b3a6f8e5b0d274da4c4362432d8720347c2a78a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2382a726d5f1"
+  }
+}

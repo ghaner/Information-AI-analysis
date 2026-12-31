@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "05c7c3a73c2e",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E6%9C%80%E4%B8%A5%E2%80%9D%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%EF%BC%9F%E6%8D%9F%E4%BA%BA%E5%AE%B3%E5%B7%B1%EF%BC%81",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%80%E4%B8%A5%E2%80%9D%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%EF%BC%9F%E6%8D%9F%E4%BA%BA%E5%AE%B3%E5%B7%B1%EF%BC%81",
+    "original_link": "",
+    "title": "“最严”芯片禁令？损人害己！",
+    "body": "近日，美国国会通过《2026年出口管制现代化法案》，号称“最严”对华芯片禁令，限制对华芯片供应并强推“长臂管辖”。虽特朗普表示不愿签署，但法案仍将自动生效。中方批其损人害己。分析指出，此举引发短期扰动，但反加快中国半导体自给自足，美国封堵不住中国科技发展。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8199075affa4c0f2e9db420895ace634",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "302781",
+    "simhash": 12437370313533565560
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "美国封堵不住中国科技"
+      ],
+      "what": "“最严”芯片禁令？损人害己！",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        " 近日，美国国会通过《2026年出口管制现代化法案》，号称“最严”对华芯片禁令，限制对华芯片供应并强推“长臂管辖”",
+        "虽特朗普表示不愿签署，但法案仍将自动生效"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“最严”芯片禁令？损人害己！",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%80%E4%B8%A5%E2%80%9D%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%EF%BC%9F%E6%8D%9F%E4%BA%BA%E5%AE%B3%E5%B7%B1%EF%BC%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国封堵不住中国科技",
+      "keywords": [
+        "美国封堵不住中国科技",
+        "特朗普",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“最严”芯片禁令？损人害己！",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%80%E4%B8%A5%E2%80%9D%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%EF%BC%9F%E6%8D%9F%E4%BA%BA%E5%AE%B3%E5%B7%B1%EF%BC%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "05c7c3a73c2e"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "646bc3b8bc05",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=Grok%E8%A2%AB%E6%9B%9D%E7%94%A8Claude%E8%AE%AD%E7%BB%83",
+    "link": "https://www.baidu.com/s?wd=Grok%E8%A2%AB%E6%9B%9D%E7%94%A8Claude%E8%AE%AD%E7%BB%83",
+    "original_link": "",
+    "title": "Grok被曝用Claude训练",
+    "body": "12月30日，SpaceX被曝秘密使用Claude模型训练Grok。Anthropic交涉后SpaceX叫停项目并切断员工权限，马斯克随后发文反驳并抨击媒体。",
+    "image": "http://t14.baidu.com/it/u=146588482,419387636&fm=225&app=113&f=JPEG?w=1120&h=630&s=69C03A628C539FD6C8E96C9301008091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "4369282",
+    "simhash": 1412815443296522555
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "Grok被曝用Claude训练",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "Grok被曝用Claude训练",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=Grok%E8%A2%AB%E6%9B%9D%E7%94%A8Claude%E8%AE%AD%E7%BB%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "Grok被曝用Claud",
+      "keywords": [
+        "Grok",
+        "Claude",
+        "SpaceX",
+        "Anthropic",
+        "马斯克"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "Grok被曝用Claude训练",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=Grok%E8%A2%AB%E6%9B%9D%E7%94%A8Claude%E8%AE%AD%E7%BB%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "646bc3b8bc05"
+  }
+}

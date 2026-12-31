@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "ce0aba5da5b1",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%99%A2%E5%A3%AB%E5%9C%A8%E6%B7%B1%E5%9C%B3%E8%B0%88%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%8D%AF%E7%A0%94%E5%8F%91%E6%9C%89%E6%9C%9B%E5%87%BA%E6%88%90%E6%9E%9C",
+    "link": "https://www.baidu.com/s?wd=%E9%99%A2%E5%A3%AB%E5%9C%A8%E6%B7%B1%E5%9C%B3%E8%B0%88%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%8D%AF%E7%A0%94%E5%8F%91%E6%9C%89%E6%9C%9B%E5%87%BA%E6%88%90%E6%9E%9C",
+    "original_link": "",
+    "title": "院士在深圳谈中国新药研发有望出成果",
+    "body": "12月30日，中科院院士马大为在深圳就AI时代创新药研发发表演讲，指出未来十年中国新药研发有望产出重要成果，产业将迈向研发差异化产品的2.0时代。",
+    "image": "http://t7.baidu.com/it/u=3092791083,1837275301&fm=217&app=125&f=JPEG?w=690&h=388&s=F03B38D4913189CE42EE6A830300F088",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "931010",
+    "simhash": 9615901340193885613
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "院士在深圳谈中国新药研发有望出成果",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "中国",
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "院士在深圳谈中国新药研发有望出成果 12月30日，中科院院士马大为在深圳就AI时代创新药研发发表演讲，指出未来十年中国新药研发有望产出重要成果，产业将迈向研发差异化产品的2.0时代"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "院士在深圳谈中国新药研发有望出成果",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%99%A2%E5%A3%AB%E5%9C%A8%E6%B7%B1%E5%9C%B3%E8%B0%88%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%8D%AF%E7%A0%94%E5%8F%91%E6%9C%89%E6%9C%9B%E5%87%BA%E6%88%90%E6%9E%9C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "院士在深圳谈中国新药研发",
+      "keywords": [
+        "中国",
+        "深圳"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "院士在深圳谈中国新药研发有望出成果",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%99%A2%E5%A3%AB%E5%9C%A8%E6%B7%B1%E5%9C%B3%E8%B0%88%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%8D%AF%E7%A0%94%E5%8F%91%E6%9C%89%E6%9C%9B%E5%87%BA%E6%88%90%E6%9E%9C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ce0aba5da5b1"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "1dca1b6da8de",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BA%94%E5%A4%A7AI%E5%B7%A8%E5%A4%B4%E5%B0%86%E5%87%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BA%94%E5%A4%A7AI%E5%B7%A8%E5%A4%B4%E5%B0%86%E5%87%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A",
+    "original_link": "",
+    "title": "美国五大AI巨头将出席国会",
+    "body": "2027年2月9日，马斯克、奥尔特曼等五位美国头部AI企业CEO将出席美国国会众议院听证会，就AI安全及行业监管接受质询，系该群体首次共同作证。",
+    "image": "http://t14.baidu.com/it/u=3944707002,4076672179&fm=225&app=113&f=JPEG?w=800&h=450&s=DAA48C0930DA07C0408155DB0300D0B2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "1538655",
+    "simhash": 11025073334148202902
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美国五大AI巨头将出席国会",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "美国五大AI巨头将出席国会 2027年2月9日，马斯克、奥尔特曼等五位美国头部AI企业CEO将出席美国国会众议院听证会，就AI安全及行业监管接受质询，系该群体首次共同作证"
+      ],
+      "how": [
+        "美国五大AI巨头将出席国会 2027年2月9日，马斯克、奥尔特曼等五位美国头部AI企业CEO将出席美国国会众议院听证会，就AI安全及行业监管接受质询，系该群体首次共同作证"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美国五大AI巨头将出席国会",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BA%94%E5%A4%A7AI%E5%B7%A8%E5%A4%B4%E5%B0%86%E5%87%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美国五大AI巨头将出席国",
+      "keywords": [
+        "CEO",
+        "马斯克",
+        "美国"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美国五大AI巨头将出席国会",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BA%94%E5%A4%A7AI%E5%B7%A8%E5%A4%B4%E5%B0%86%E5%87%BA%E5%B8%AD%E5%9B%BD%E4%BC%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1dca1b6da8de"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "b528daea3427",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9D%8E%E9%98%B3%E4%B8%8B%E8%B7%AA%E8%87%B4%E6%95%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5%E5%90%8E%E5%8F%88%E5%90%91%E7%8C%AA%E8%82%89%E9%9E%A0%E8%BA%AC",
+    "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E9%98%B3%E4%B8%8B%E8%B7%AA%E8%87%B4%E6%95%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5%E5%90%8E%E5%8F%88%E5%90%91%E7%8C%AA%E8%82%89%E9%9E%A0%E8%BA%AC",
+    "original_link": "",
+    "title": "李阳下跪致敬环卫工后又向猪肉鞠躬",
+    "body": "12月31日，涉事账号已删除疯狂英语李阳向环卫工下跪的视频，并更新李阳拜猪肉的视频。此前，李阳当街向环卫工人下跪引发争议。他还曾拜过马桶和行李箱，习惯用夸张出格行为博取关注。网友批评其博眼球，评论指出劳动者值得尊重，但不应是流量道具。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ece58ee4378373c5e26b51ba618f6fe6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "5897819",
+    "simhash": 11890442418733582786
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "李阳下跪致敬环卫工后又向猪肉鞠躬",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "李阳下跪致敬环卫工后又向猪肉鞠躬",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9D%8E%E9%98%B3%E4%B8%8B%E8%B7%AA%E8%87%B4%E6%95%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5%E5%90%8E%E5%8F%88%E5%90%91%E7%8C%AA%E8%82%89%E9%9E%A0%E8%BA%AC"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "李阳下跪致敬环卫工后又向",
+      "keywords": [],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "李阳下跪致敬环卫工后又向猪肉鞠躬",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9D%8E%E9%98%B3%E4%B8%8B%E8%B7%AA%E8%87%B4%E6%95%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5%E5%90%8E%E5%8F%88%E5%90%91%E7%8C%AA%E8%82%89%E9%9E%A0%E8%BA%AC"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b528daea3427"
+  }
+}

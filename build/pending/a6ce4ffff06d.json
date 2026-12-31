@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "a6ce4ffff06d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E8%A8%80%E4%B8%80%E8%A1%8C%E7%9A%84%E5%8A%9B%E9%87%8F",
+    "link": "https://www.baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E8%A8%80%E4%B8%80%E8%A1%8C%E7%9A%84%E5%8A%9B%E9%87%8F",
+    "original_link": "",
+    "title": "总书记的2026 一言一行的力量",
+    "body": "2026年，从人民大会堂到乡村社区，从首都北京到南海之滨，从“未来之城”到塞上草原，从亚太经合组织（APEC）深圳会议到二十国集团（G20）迈阿密峰会，习近平总书记在一场场重要会议、一次次考察调研、一个个重大外交场合发表一系列重要讲话，凝聚共识、指引方向，传递着奋进前行的智慧和力量。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/dc3d3c7b6b1f0663144ebbe17feed6e7",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "7903966",
+    "simhash": 7613547285412326249
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "从亚太经合组织",
+        "深圳会议到二十国集团"
+      ],
+      "what": "总书记的2026 一言一行的力量",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "北京",
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "总书记的2026 一言一行的力量",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京",
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E8%A8%80%E4%B8%80%E8%A1%8C%E7%9A%84%E5%8A%9B%E9%87%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "从亚太经合组织",
+      "keywords": [
+        "深圳会议到二十国集团",
+        "G20",
+        "从亚太经合组织",
+        "APEC",
+        "北京",
+        "深圳"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "总书记的2026 一言一行的力量",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E8%A8%80%E4%B8%80%E8%A1%8C%E7%9A%84%E5%8A%9B%E9%87%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a6ce4ffff06d"
+  }
+}

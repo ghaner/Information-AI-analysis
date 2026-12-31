@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "601f1f779d1f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E6%88%90%E7%AC%AC%E4%B8%80%E5%A4%A7%E5%87%BA%E5%8F%A3%E4%BA%A7%E5%93%81",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E6%88%90%E7%AC%AC%E4%B8%80%E5%A4%A7%E5%87%BA%E5%8F%A3%E4%BA%A7%E5%93%81",
+    "original_link": "",
+    "title": "中国芯片成第一大出口产品",
+    "body": "我国集成电路出口额达3015.6亿美元，超越汽车成为第一大出口商品，外贸出口结构加速向高技术密度转变。",
+    "image": "http://t9.baidu.com/it/u=878977370,278603901&fm=3035&app=3035&f=JPEG?w=840&h=560&s=5EAD9544C681094B3E9BAD930300A09A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "2806445",
+    "simhash": 15051532867080467413
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国芯片成第一大出口产品",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国芯片成第一大出口产品",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E6%88%90%E7%AC%AC%E4%B8%80%E5%A4%A7%E5%87%BA%E5%8F%A3%E4%BA%A7%E5%93%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国芯片成第一大出口产品",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国芯片成第一大出口产品",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E6%88%90%E7%AC%AC%E4%B8%80%E5%A4%A7%E5%87%BA%E5%8F%A3%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "601f1f779d1f"
+  }
+}

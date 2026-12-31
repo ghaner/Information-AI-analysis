@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ed34a8917333",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%9C%89%E4%BA%9B%E7%9E%AC%E9%97%B4+%E4%BB%8E%E5%B9%B4%E5%88%9D%E6%9A%96%E5%88%B0%E4%BA%86%E5%B2%81%E6%9C%AB",
+    "link": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%9B%E7%9E%AC%E9%97%B4+%E4%BB%8E%E5%B9%B4%E5%88%9D%E6%9A%96%E5%88%B0%E4%BA%86%E5%B2%81%E6%9C%AB",
+    "original_link": "",
+    "title": "有些瞬间 从年初暖到了岁末",
+    "body": "有些瞬间很短，却从年初暖到了岁末。日子一天天过去，温暖一点点攒下。那些不期而遇的善意，那些朝夕相处的陪伴。原来所有美好一直都在，从未走远。让我们带着彼此给予的温暖，奔赴新的一年。2027，愿岁岁有暖，事事有盼。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0e52952d557db82137b24d0c4144d6b6",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "3131581",
+    "simhash": 8100501864258985759
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "有些瞬间 从年初暖到了岁末",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "有些瞬间 从年初暖到了岁末",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%9B%E7%9E%AC%E9%97%B4+%E4%BB%8E%E5%B9%B4%E5%88%9D%E6%9A%96%E5%88%B0%E4%BA%86%E5%B2%81%E6%9C%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "有些瞬间 从年初暖到了岁",
+      "keywords": [],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "有些瞬间 从年初暖到了岁末",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%9B%E7%9E%AC%E9%97%B4+%E4%BB%8E%E5%B9%B4%E5%88%9D%E6%9A%96%E5%88%B0%E4%BA%86%E5%B2%81%E6%9C%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ed34a8917333"
+  }
+}

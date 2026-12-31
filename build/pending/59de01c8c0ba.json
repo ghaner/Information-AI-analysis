@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "59de01c8c0ba",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%98%8E%E5%A4%A9%E5%B0%B12027%E5%B9%B4%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E6%98%8E%E5%A4%A9%E5%B0%B12027%E5%B9%B4%E4%BA%86",
+    "original_link": "",
+    "title": "明天就2027年了",
+    "body": "撕掉日历，明天我们就要进入2027年了。有人把遗憾过成坦然，有人把细碎欢喜妥帖收藏，有人把一份关心送给陌生人，有人把温柔留给平凡日常……选一张属于你的画面收下，说说2027年你最想为自己做的一件事。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/10e7d13db49d104e6a91ce8b6fa1173b",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "3335468",
+    "simhash": 2657911604144378556
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "明天就2027年了",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "明天就2027年了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%98%8E%E5%A4%A9%E5%B0%B12027%E5%B9%B4%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "明天就2027年了",
+      "keywords": [],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "明天就2027年了",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%98%8E%E5%A4%A9%E5%B0%B12027%E5%B9%B4%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "59de01c8c0ba"
+  }
+}

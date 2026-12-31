@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "92337da7ed28",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__b630efbd264c10de1016fbb89e0336d97e69c7c2",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__b630efbd264c10de1016fbb89e0336d97e69c7c2/",
+    "original_link": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+    "title": "57. 美联储12月会议纪要显示强烈倾向于进一步加息，对通胀的担忧加剧 - Reuters",
+    "body": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern ( www.reuters.com ) 04:02 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T04:02:36+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 10328789284089582706
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 美联储12月会议纪要显示强烈倾向于进一步加息，对通胀的担忧加剧 - Reuters",
+      "when": "2026-12-31T04:02:36+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 美联储12月会议纪要显示强烈倾向于进一步加息，对通胀的担忧加剧 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 美联储12月会议",
+      "keywords": [
+        "heightened",
+        "minutes",
+        "hikes",
+        "concern",
+        "meeting",
+        "com",
+        "Reuters",
+        "reuters",
+        "www",
+        "lean",
+        "show",
+        "rate",
+        "美联储",
+        "December",
+        "more",
+        "Fed",
+        "strong",
+        "inflation"
+      ],
+      "start_hint": "2026-12-31T04:02:36+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 美联储12月会议纪要显示强烈倾向于进一步加息，对通胀的担忧加剧 - Reuters",
+        "happened_at": "2026-12-31T04:02:36+08:00",
+        "reported_at": "2026-12-31T04:02:36+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__b630efbd264c10de1016fbb89e0336d97e69c7c2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "92337da7ed28"
+  }
+}

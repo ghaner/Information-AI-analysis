@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "cf2a06ffb7ed",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__8889484589df36ea6e241fe3e7c50b369193d6aa",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__8889484589df36ea6e241fe3e7c50b369193d6aa/",
+    "original_link": "https://www.wsbtv.com/news/local/atlanta/gasoline-prices-will-rise-333-cents-per-gallon-when-tax-relief-ends/T3ILMYPNYFEIPL5M5GX7BKOGKE/",
+    "title": "23. 州长 Kemp 将结束汽油税暂停征收，每加仑价格将上涨 33.3 美分 - WSB-TV",
+    "body": "Gov. Kemp to lift gas tax suspension, prices will rise 33.3 cents per gallon ( www.wsbtv.com ) 12-30 #WSB-TV",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T23:55:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 5071909119156476325
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "23. 州长 Kemp 将结束汽油税暂停征收，每加仑价格将上涨 33.3 美分 - WSB-TV",
+      "when": "2026-12-30T23:55:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "23. 州长 Kemp 将结束汽油税暂停征收，每加仑价格将上涨 33.3 美分 - WSB-TV Gov. Kemp to lift gas tax suspension, prices will rise 33.3 cents per gallon ( www.wsbtv.com ) 12-30 #WSB-TV"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "23. 州长 Kemp 将结束汽油税暂停征收，每加仑价格将上涨 33.3 美分 - WSB-TV",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsbtv.com/news/local/atlanta/gasoline-prices-will-rise-333-cents-per-gallon-when-tax-relief-ends/T3ILMYPNYFEIPL5M5GX7BKOGKE/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "23. 州长 Kemp ",
+      "keywords": [
+        "gallon",
+        "prices",
+        "wsbtv",
+        "suspension",
+        "com",
+        "Kemp",
+        "www",
+        "will",
+        "rise",
+        "gas",
+        "cents",
+        "Gov",
+        "WSB",
+        "tax",
+        "lift",
+        "per"
+      ],
+      "start_hint": "2026-12-30T23:55:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "23. 州长 Kemp 将结束汽油税暂停征收，每加仑价格将上涨 33.3 美分 - WSB-TV",
+        "happened_at": "2026-12-30T23:55:01+08:00",
+        "reported_at": "2026-12-30T23:55:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__8889484589df36ea6e241fe3e7c50b369193d6aa/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cf2a06ffb7ed"
+  }
+}

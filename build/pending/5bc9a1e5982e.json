@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "5bc9a1e5982e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__ae8f87eb1b1f59d3a51541d9db07a74aa6ec350f",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__ae8f87eb1b1f59d3a51541d9db07a74aa6ec350f/",
+    "original_link": "https://www.kmbc.com/article/new-species-discovered-2026/74813097",
+    "title": "1. 从一种新发现的野猫到会布置死亡陷阱的蜘蛛，2026年的新物种发现震惊了世界 - KMBC",
+    "body": "From a new wild cat to a spider with a death trap, New species discoveries stunned the world in 2026 ( www.kmbc.com ) 09:49 #KMBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T09:49:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:21+08:00",
+    "hot_score": "",
+    "simhash": 10269566349060077464
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 从一种新发现的野猫到会布置死亡陷阱的蜘蛛，2026年的新物种发现震惊了世界 - KMBC",
+      "when": "2026-12-31T09:49:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 从一种新发现的野猫到会布置死亡陷阱的蜘蛛，2026年的新物种发现震惊了世界 - KMBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.kmbc.com/article/new-species-discovered-2026/74813097"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 从一种新发现的野猫",
+      "keywords": [
+        "death",
+        "kmbc",
+        "with",
+        "stunned",
+        "world",
+        "www",
+        "discoveries",
+        "new",
+        "species",
+        "spider",
+        "cat",
+        "From",
+        "New",
+        "KMBC",
+        "com",
+        "trap",
+        "wild",
+        "the"
+      ],
+      "start_hint": "2026-12-31T09:49:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 从一种新发现的野猫到会布置死亡陷阱的蜘蛛，2026年的新物种发现震惊了世界 - KMBC",
+        "happened_at": "2026-12-31T09:49:00+08:00",
+        "reported_at": "2026-12-31T09:49:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__ae8f87eb1b1f59d3a51541d9db07a74aa6ec350f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5bc9a1e5982e"
+  }
+}

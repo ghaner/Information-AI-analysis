@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "36db2947538c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__397ee412eadba51415e242718e9fbb73ece69780",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__397ee412eadba51415e242718e9fbb73ece69780/",
+    "original_link": "https://www.mtv.com.lb/en/news/1773045",
+    "title": "15. 视频：军方逮捕巴士司机及助手，的黎波里袭击事件详情 - MTV Lebanon",
+    "body": "Watch: Tripoli Strike Details as Army Arrests Bus Driver and Assistant ( www.mtv.com.lb ) 12-30 #MTV Lebanon",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T23:14:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:21+08:00",
+    "hot_score": "",
+    "simhash": 5756519821453229222
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "15. 视频：军方逮捕巴士司机及助手，的黎波里袭击事件详情 - MTV Lebanon",
+      "when": "2026-12-30T23:14:57+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "15. 视频：军方逮捕巴士司机及助手，的黎波里袭击事件详情 - MTV Lebanon",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.mtv.com.lb/en/news/1773045"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "15. 视频：军方逮捕巴",
+      "keywords": [
+        "Lebanon",
+        "MTV",
+        "Assistant",
+        "Arrests",
+        "Strike",
+        "www",
+        "Driver",
+        "and",
+        "Bus",
+        "mtv",
+        "Tripoli",
+        "com",
+        "Army",
+        "Details",
+        "Watch"
+      ],
+      "start_hint": "2026-12-30T23:14:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "15. 视频：军方逮捕巴士司机及助手，的黎波里袭击事件详情 - MTV Lebanon",
+        "happened_at": "2026-12-30T23:14:57+08:00",
+        "reported_at": "2026-12-30T23:14:57+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__397ee412eadba51415e242718e9fbb73ece69780/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "36db2947538c"
+  }
+}

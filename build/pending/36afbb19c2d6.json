@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "36afbb19c2d6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__22494c23da082e3bc98c846c07217603217e9130",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__22494c23da082e3bc98c846c07217603217e9130/",
+    "original_link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "title": "25. NSA确认ECC、DSA和Diffie-Hellman加密技术存在弱点 - BleepingComputer",
+    "body": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography ( www.bleepingcomputer.com ) 06:47 #BleepingComputer",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T06:47:28+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 14700334907328911982
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "25. NSA确认ECC、DSA和Diffie-Hellman加密技术存在弱点 - BleepingComputer",
+      "when": "2026-12-31T06:47:28+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "25. NSA确认ECC、DSA和Diffie-Hellman加密技术存在弱点 - BleepingComputer",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "25. NSA确认ECC",
+      "keywords": [
+        "cryptography",
+        "Hellman",
+        "www",
+        "ECC",
+        "and",
+        "Diffie",
+        "bleepingcomputer",
+        "confirms",
+        "com",
+        "BleepingComputer",
+        "NSA",
+        "DSA",
+        "weaknesses"
+      ],
+      "start_hint": "2026-12-31T06:47:28+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "25. NSA确认ECC、DSA和Diffie-Hellman加密技术存在弱点 - BleepingComputer",
+        "happened_at": "2026-12-31T06:47:28+08:00",
+        "reported_at": "2026-12-31T06:47:28+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__22494c23da082e3bc98c846c07217603217e9130/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "36afbb19c2d6"
+  }
+}

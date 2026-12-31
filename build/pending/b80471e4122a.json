@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "b80471e4122a",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__e7ca551bd892472f35d65d6e4b09564a9c280201",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__e7ca551bd892472f35d65d6e4b09564a9c280201/",
+    "original_link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+    "title": "34. 美联储会议纪要暗示利率将进一步上调后，美股下跌 - Financial Times",
+    "body": "US stocks slip after Fed minutes hint at further interest rate rises ( www.ft.com ) 04:50 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T04:50:05+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 1802760044549736547
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "34. 美联储会议纪要暗示利率将进一步上调后，美股下跌 - Financial Times",
+      "when": "2026-12-31T04:50:05+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "34. 美联储会议纪要暗示利率将进一步上调后，美股下跌 - Financial Times US stocks slip after Fed minutes hint at further interest rate rises ( www.ft.com ) 04:50 #Financial Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "34. 美联储会议纪要暗示利率将进一步上调后，美股下跌 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "34. 美联储会议纪要暗",
+      "keywords": [
+        "minutes",
+        "com",
+        "www",
+        "after",
+        "Financial",
+        "Times",
+        "stocks",
+        "slip",
+        "further",
+        "美联储",
+        "interest",
+        "rate",
+        "rises",
+        "Fed",
+        "hint"
+      ],
+      "start_hint": "2026-12-31T04:50:05+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "34. 美联储会议纪要暗示利率将进一步上调后，美股下跌 - Financial Times",
+        "happened_at": "2026-12-31T04:50:05+08:00",
+        "reported_at": "2026-12-31T04:50:05+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__e7ca551bd892472f35d65d6e4b09564a9c280201/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b80471e4122a"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "bf6a5f960944",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__859b421616a99e12746a0ad2dfaee89a453d7e51",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__859b421616a99e12746a0ad2dfaee89a453d7e51/",
+    "original_link": "https://fortune.com/2026/12/30/leaked-video-gucci-kering-luca-de-meo-cows-milked-until-exhaustion/",
+    "title": "107. 泄露视频显示，Gucci首席执行官Luca de Meo称顶级客户是应该被“挤奶”的“奶牛” - Fortune",
+    "body": "Leaked video shows Gucci chief Luca de Meo saying top customers are 'cows' who should be milked ( fortune.com ) 12-30 #Fortune",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T19:41:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 16589108458904733382
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "107. 泄露视频显示，Gucci首席执行官Luca de Meo称顶级客户是应该被“挤奶”的“奶牛” - Fortune",
+      "when": "2026-12-30T19:41:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "107. 泄露视频显示，Gucci首席执行官Luca de Meo称顶级客户是应该被“挤奶”的“奶牛” - Fortune",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://fortune.com/2026/12/30/leaked-video-gucci-kering-luca-de-meo-cows-milked-until-exhaustion/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "107. 泄露视频显示，",
+      "keywords": [
+        "Leaked",
+        "cows",
+        "video",
+        "fortune",
+        "top",
+        "should",
+        "Fortune",
+        "milked",
+        "Gucci",
+        "saying",
+        "are",
+        "customers",
+        "com",
+        "chief",
+        "who",
+        "Meo",
+        "Luca",
+        "shows"
+      ],
+      "start_hint": "2026-12-30T19:41:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "107. 泄露视频显示，Gucci首席执行官Luca de Meo称顶级客户是应该被“挤奶”的“奶牛” - Fortune",
+        "happened_at": "2026-12-30T19:41:00+08:00",
+        "reported_at": "2026-12-30T19:41:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__859b421616a99e12746a0ad2dfaee89a453d7e51/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bf6a5f960944"
+  }
+}

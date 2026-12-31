@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "5329af987f8b",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=370%E5%90%8D%E6%B7%B1%E5%9C%B3%E6%9C%AC%E7%A7%91%E7%94%9F%E9%80%A0%E2%80%9C%E8%8A%AF%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=370%E5%90%8D%E6%B7%B1%E5%9C%B3%E6%9C%AC%E7%A7%91%E7%94%9F%E9%80%A0%E2%80%9C%E8%8A%AF%E2%80%9D",
+    "original_link": "",
+    "title": "370名深圳本科生造“芯”",
+    "body": "9月至11月，深圳技术大学370名本科生首次完成硅基PN结二极管全流程流片，在真实工艺线走完设计至测试环节，并将姓名融入器件版图。",
+    "image": "http://t7.baidu.com/it/u=1850097111,2249399495&fm=217&app=125&f=JPEG?w=800&h=240&s=6043DE1C9EA1490142F345C1030080BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "2316912",
+    "simhash": 1672242388873692344
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "深圳技术大学"
+      ],
+      "what": "370名深圳本科生造“芯”",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "深圳"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "370名深圳本科生造“芯” 9月至11月，深圳技术大学370名本科生首次完成硅基PN结二极管全流程流片，在真实工艺线走完设计至测试环节，并将姓名融入器件版图"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "370名深圳本科生造“芯”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "深圳"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=370%E5%90%8D%E6%B7%B1%E5%9C%B3%E6%9C%AC%E7%A7%91%E7%94%9F%E9%80%A0%E2%80%9C%E8%8A%AF%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "深圳技术大学",
+      "keywords": [
+        "深圳技术大学",
+        "深圳"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "370名深圳本科生造“芯”",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=370%E5%90%8D%E6%B7%B1%E5%9C%B3%E6%9C%AC%E7%A7%91%E7%94%9F%E9%80%A0%E2%80%9C%E8%8A%AF%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5329af987f8b"
+  }
+}

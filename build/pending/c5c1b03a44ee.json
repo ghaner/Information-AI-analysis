@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "c5c1b03a44ee",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__b621ebdb6793f6d61823c458ad5b0cfed9f52e76",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__b621ebdb6793f6d61823c458ad5b0cfed9f52e76/",
+    "original_link": "https://www.dw.com/en/googles-gemini-ai-code-stolen-by-unknown-hacker/a-80318827",
+    "title": "118. Google 的 Gemini AI 代码在圣诞节遭不明黑客窃取 - DW.com",
+    "body": "Google's Gemini AI code stolen by unknown hacker on Christmas ( www.dw.com ) 12-30 #DW.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T18:08:17+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 5013914452890969070
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "118. Google 的 Gemini AI 代码在圣诞节遭不明黑客窃取 - DW.com",
+      "when": "2026-12-30T18:08:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "118. Google 的 Gemini AI 代码在圣诞节遭不明黑客窃取 - DW.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.dw.com/en/googles-gemini-ai-code-stolen-by-unknown-hacker/a-80318827"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "118. Google ",
+      "keywords": [
+        "unknown",
+        "Christmas",
+        "stolen",
+        "code",
+        "Google",
+        "www",
+        "hacker",
+        "Gemini",
+        "com"
+      ],
+      "start_hint": "2026-12-30T18:08:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "118. Google 的 Gemini AI 代码在圣诞节遭不明黑客窃取 - DW.com",
+        "happened_at": "2026-12-30T18:08:17+08:00",
+        "reported_at": "2026-12-30T18:08:17+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__b621ebdb6793f6d61823c458ad5b0cfed9f52e76/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c5c1b03a44ee"
+  }
+}

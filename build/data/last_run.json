@@ -1,7 +1,19 @@
 {
-  "started_at": "2026-12-30T14:56:57+08:00",
+  "started_at": "2026-12-31T14:59:21+08:00",
   "mode": "ci",
   "sources": [
+    {
+      "id": "buzzing_livescience",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 11
+    },
+    {
+      "id": "buzzing_news",
+      "status": "OK",
+      "raw": 300,
+      "fresh": 90
+    },
     {
       "id": "buzzing_nature",
       "status": "OK",
@@ -9,22 +21,10 @@
       "fresh": 30
     },
     {
-      "id": "buzzing_livescience",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 12
-    },
-    {
-      "id": "buzzing_news",
-      "status": "OK",
-      "raw": 300,
-      "fresh": 65
-    },
-    {
       "id": "buzzing_finance",
       "status": "OK",
       "raw": 300,
-      "fresh": 110
+      "fresh": 146
     },
     {
       "id": "buzzing_sciencealert",
@@ -33,10 +33,10 @@
       "fresh": 7
     },
     {
-      "id": "xuangutong_jihui",
-      "status": "OK(API)",
-      "raw": 10,
-      "fresh": 10
+      "id": "baidu_finance",
+      "status": "OK",
+      "raw": 29,
+      "fresh": 29
     },
     {
       "id": "baidu_internation",
@@ -51,19 +51,19 @@
       "fresh": 51
     },
     {
-      "id": "baidu_finance",
-      "status": "OK",
-      "raw": 30,
-      "fresh": 30
+      "id": "xuangutong_jihui",
+      "status": "OK(API)",
+      "raw": 10,
+      "fresh": 10
     },
     {
-      "id": "cls_1151",
+      "id": "cls_1141",
       "status": "OK",
       "raw": 20,
       "fresh": 2
     },
     {
-      "id": "cls_1141",
+      "id": "cls_1151",
       "status": "OK",
       "raw": 20,
       "fresh": 2
@@ -78,16 +78,10 @@
       "id": "cls_1161",
       "status": "OK",
       "raw": 20,
-      "fresh": 6
+      "fresh": 5
     },
     {
       "id": "cls_1139",
-      "status": "OK",
-      "raw": 20,
-      "fresh": 2
-    },
-    {
-      "id": "cls_1135",
       "status": "OK",
       "raw": 20,
       "fresh": 2
@@ -97,19 +91,25 @@
       "status": "OK",
       "raw": 20,
       "fresh": 2
+    },
+    {
+      "id": "cls_1135",
+      "status": "OK",
+      "raw": 20,
+      "fresh": 2
     }
   ],
-  "fetched": 365,
-  "after_dedupe": 292,
-  "deduped": 73,
+  "fetched": 423,
+  "after_dedupe": 335,
+  "deduped": 88,
   "analysis_engines": {
-    "rule": 292
+    "rule": 335
   },
-  "events": 3300,
-  "touched": 236,
+  "events": 3435,
+  "touched": 281,
   "feed": {
     "main_items": 100,
     "update_items": 100
   },
-  "finished_at": "2026-12-30T15:01:59+08:00"
+  "finished_at": "2026-12-31T15:03:40+08:00"
 }

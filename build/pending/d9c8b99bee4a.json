@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d9c8b99bee4a",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%EF%BC%9A%E5%8A%B3%E5%8A%A8%E5%8A%9B%E5%B8%82%E5%9C%BA%E6%8E%A5%E8%BF%91%E5%85%85%E5%88%86%E5%B0%B1%E4%B8%9A",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%EF%BC%9A%E5%8A%B3%E5%8A%A8%E5%8A%9B%E5%B8%82%E5%9C%BA%E6%8E%A5%E8%BF%91%E5%85%85%E5%88%86%E5%B0%B1%E4%B8%9A",
+    "original_link": "",
+    "title": "美联储：劳动力市场接近充分就业",
+    "body": "当地时间12月30日公布的美联储会议纪要显示，劳动力市场稳定且接近充分就业。为应对高通胀，美联储已将利率上调至4%-4.25%。",
+    "image": "http://t9.baidu.com/it/u=1224204540,3341291533&fm=3035&app=3035&f=JPEG?w=500&h=309&s=A0A0F1B11AF1F5FFC6A52C5E03008071",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "1062840",
+    "simhash": 6258623561051275148
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美联储：劳动力市场接近充分就业",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "为应对高通胀，美联储已将利率上调至4%-4.25%"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美联储：劳动力市场接近充分就业",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%EF%BC%9A%E5%8A%B3%E5%8A%A8%E5%8A%9B%E5%B8%82%E5%9C%BA%E6%8E%A5%E8%BF%91%E5%85%85%E5%88%86%E5%B0%B1%E4%B8%9A"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美联储：劳动力市场接近充",
+      "keywords": [
+        "美联储"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美联储：劳动力市场接近充分就业",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%EF%BC%9A%E5%8A%B3%E5%8A%A8%E5%8A%9B%E5%B8%82%E5%9C%BA%E6%8E%A5%E8%BF%91%E5%85%85%E5%88%86%E5%B0%B1%E4%B8%9A"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d9c8b99bee4a"
+  }
+}

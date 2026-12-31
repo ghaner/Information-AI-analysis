@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "0f69ba4b7bb7",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%8B%92%E6%90%AC%E5%87%BA%E5%AE%98%E9%82%B8+%E6%96%B0%E6%80%BB%E7%90%86%E4%BD%8F%E9%85%92%E5%BA%97",
+    "link": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%8B%92%E6%90%AC%E5%87%BA%E5%AE%98%E9%82%B8+%E6%96%B0%E6%80%BB%E7%90%86%E4%BD%8F%E9%85%92%E5%BA%97",
+    "original_link": "",
+    "title": "内塔尼亚胡拒搬出官邸 新总理住酒店",
+    "body": "目前，以色列前总理内塔尼亚胡卸任数周后仍拒绝搬离总理官邸，称其私宅需施工以满足安全标准，将自付租金并要求延住一个月，致新任总理被迫暂住酒店。此前，以色列议会于12月10日通过新政府信任投票，内塔尼亚胡长期执政局面宣告结束。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/dc43dab1addd38c84b4b5ed37373a900",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "4053004",
+    "simhash": 3166252577447442839
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "日通过新政府"
+      ],
+      "what": "内塔尼亚胡拒搬出官邸 新总理住酒店",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "内塔尼亚胡拒搬出官邸 新总理住酒店 目前，以色列前总理内塔尼亚胡卸任数周后仍拒绝搬离总理官邸，称其私宅需施工以满足安全标准，将自付租金并要求延住一个月，致新任总理被迫暂住酒店",
+        "此前，以色列议会于12月10日通过新政府信任投票，内塔尼亚胡长期执政局面宣告结束"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "内塔尼亚胡拒搬出官邸 新总理住酒店",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%8B%92%E6%90%AC%E5%87%BA%E5%AE%98%E9%82%B8+%E6%96%B0%E6%80%BB%E7%90%86%E4%BD%8F%E9%85%92%E5%BA%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日通过新政府",
+      "keywords": [
+        "日通过新政府",
+        "以色列"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "内塔尼亚胡拒搬出官邸 新总理住酒店",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E6%8B%92%E6%90%AC%E5%87%BA%E5%AE%98%E9%82%B8+%E6%96%B0%E6%80%BB%E7%90%86%E4%BD%8F%E9%85%92%E5%BA%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0f69ba4b7bb7"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "f5c1e112a76b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__135a92db900dc005a094ab7c27e4e13966d1282f",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__135a92db900dc005a094ab7c27e4e13966d1282f/",
+    "original_link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+    "title": "128. 美联储会议纪要公布前，美国国债收益率小幅走高，交易员权衡1月加息可能性 - CNBC",
+    "body": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike ( www.cnbc.com ) 12-30 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T15:49:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 11308019241328569275
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "128. 美联储会议纪要公布前，美国国债收益率小幅走高，交易员权衡1月加息可能性 - CNBC",
+      "when": "2026-12-30T15:49:43+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "128. 美联储会议纪要公布前，美国国债收益率小幅走高，交易员权衡1月加息可能性 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "128. 美联储会议纪要",
+      "keywords": [
+        "minutes",
+        "January",
+        "cnbc",
+        "www",
+        "hike",
+        "Treasury",
+        "traders",
+        "weigh",
+        "CNBC",
+        "yields",
+        "higher",
+        "美联储",
+        "com",
+        "Fed",
+        "ahead",
+        "edge",
+        "美国"
+      ],
+      "start_hint": "2026-12-30T15:49:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "128. 美联储会议纪要公布前，美国国债收益率小幅走高，交易员权衡1月加息可能性 - CNBC",
+        "happened_at": "2026-12-30T15:49:43+08:00",
+        "reported_at": "2026-12-30T15:49:43+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__135a92db900dc005a094ab7c27e4e13966d1282f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f5c1e112a76b"
+  }
+}

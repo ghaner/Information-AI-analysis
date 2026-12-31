@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "6b72a4877f00",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__a44ec74f39f1806bb8fd3fc6bb1c483fa1eefa72",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__a44ec74f39f1806bb8fd3fc6bb1c483fa1eefa72/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html",
+    "title": "71. 英伟达股价2026年仍下跌25%，如今其分销商也遭遇订单取消 - Yahoo Finance",
+    "body": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations ( finance.yahoo.com ) 12-30 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T21:37:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 16534493976860192311
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "71. 英伟达股价2026年仍下跌25%，如今其分销商也遭遇订单取消 - Yahoo Finance",
+      "when": "2026-12-30T21:37:34+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "71. 英伟达股价2026年仍下跌25%，如今其分销商也遭遇订单取消 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [
+          "英伟达"
+        ],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "71. 英伟达股价202",
+      "keywords": [
+        "Yahoo",
+        "Finance",
+        "Now",
+        "Are",
+        "Cancellations",
+        "yahoo",
+        "Down",
+        "英伟达",
+        "and",
+        "Seeing",
+        "Its",
+        "Stock",
+        "com",
+        "finance",
+        "Distributors",
+        "Nvidia",
+        "Still"
+      ],
+      "start_hint": "2026-12-30T21:37:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "71. 英伟达股价2026年仍下跌25%，如今其分销商也遭遇订单取消 - Yahoo Finance",
+        "happened_at": "2026-12-30T21:37:34+08:00",
+        "reported_at": "2026-12-30T21:37:34+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__a44ec74f39f1806bb8fd3fc6bb1c483fa1eefa72/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6b72a4877f00"
+  }
+}

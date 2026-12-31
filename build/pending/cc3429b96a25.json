@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "cc3429b96a25",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__dfc85309e1df0b3dbfa662e4dfb620be148a28ff",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__dfc85309e1df0b3dbfa662e4dfb620be148a28ff/",
+    "original_link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+    "title": "56. 法国极右翼总统将如何给欧洲带来一种新型冲击 - The New York Times",
+    "body": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe ( www.nytimes.com ) 12-30 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T20:31:35+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:21+08:00",
+    "hot_score": "",
+    "simhash": 6018738913032789002
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "56. 法国极右翼总统将如何给欧洲带来一种新型冲击 - The New York Times",
+      "when": "2026-12-30T20:31:35+08:00",
+      "where": [
+        "欧洲",
+        "法国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "56. 法国极右翼总统将如何给欧洲带来一种新型冲击 - The New York Times How a Far-Right President in France Would Deliver a New Kind of Shock to Europe ( www.nytimes.com ) 12-30 #The New York Times"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "56. 法国极右翼总统将如何给欧洲带来一种新型冲击 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "欧洲",
+        "法国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "56. 法国极右翼总统将",
+      "keywords": [
+        "Europe",
+        "法国",
+        "How",
+        "France",
+        "www",
+        "Deliver",
+        "Kind",
+        "The",
+        "York",
+        "Far",
+        "Times",
+        "New",
+        "Right",
+        "President",
+        "Would",
+        "com",
+        "Shock",
+        "nytimes",
+        "欧洲"
+      ],
+      "start_hint": "2026-12-30T20:31:35+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "56. 法国极右翼总统将如何给欧洲带来一种新型冲击 - The New York Times",
+        "happened_at": "2026-12-30T20:31:35+08:00",
+        "reported_at": "2026-12-30T20:31:35+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_30__dfc85309e1df0b3dbfa662e4dfb620be148a28ff/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cc3429b96a25"
+  }
+}

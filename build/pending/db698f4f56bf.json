@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "db698f4f56bf",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%87%E6%96%AF%E5%92%8C%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E4%B8%8A%E6%80%81%E5%BA%A6%E8%BF%A5%E5%BC%82",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%87%E6%96%AF%E5%92%8C%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E4%B8%8A%E6%80%81%E5%BA%A6%E8%BF%A5%E5%BC%82",
+    "original_link": "",
+    "title": "万斯和鲁比奥在古巴问题上态度迥异",
+    "body": "12月28日美国对古巴实施军事打击后，国务卿鲁比奥积极背书，副总统万斯缺席并拒绝公开表态。特朗普随后称万斯不反对打击，使其在2028年大选布局中陷入被动。",
+    "image": "http://gips2.baidu.com/it/u=1544948287,116049445&fm=3041&app=3041&f=JPEG?w=690&h=388&s=B2345384483304841B152DD3030030B0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "3735738",
+    "simhash": 4736588731333002543
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "万斯和鲁比奥在古巴问题上态度迥异",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "万斯和鲁比奥在古巴问题上态度迥异",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%87%E6%96%AF%E5%92%8C%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E4%B8%8A%E6%80%81%E5%BA%A6%E8%BF%A5%E5%BC%82"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "万斯和鲁比奥在古巴问题上",
+      "keywords": [
+        "特朗普",
+        "美国"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "万斯和鲁比奥在古巴问题上态度迥异",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%87%E6%96%AF%E5%92%8C%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9C%A8%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E4%B8%8A%E6%80%81%E5%BA%A6%E8%BF%A5%E5%BC%82"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "db698f4f56bf"
+  }
+}

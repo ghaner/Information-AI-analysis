@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "3bd523a37bcd",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%A4%AE%E8%A1%8C%E5%A4%9A%E4%B8%BE%E6%8E%AA%E5%91%B5%E6%8A%A4%E5%B8%82%E5%9C%BA%E6%B5%81%E5%8A%A8%E6%80%A7",
+    "link": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A1%8C%E5%A4%9A%E4%B8%BE%E6%8E%AA%E5%91%B5%E6%8A%A4%E5%B8%82%E5%9C%BA%E6%B5%81%E5%8A%A8%E6%80%A7",
+    "original_link": "",
+    "title": "央行多举措呵护市场流动性",
+    "body": "12月30日，央行开展2115亿元隔夜逆回购，净投放1085亿元。其通过多期限逆回购组合精准调控，保障年末资金面平稳跨年，并明确完善资本市场稳市机制以提供流动性保障。",
+    "image": "http://t9.baidu.com/it/u=314179442,1558383919&fm=3035&app=3035&f=JPEG?w=640&h=524&s=1C82689000C738EA049219C90300709E",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "1394681",
+    "simhash": 9406142805525718365
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "央行多举措呵护市场流动性",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "其通过多期限逆回购组合精准调控，保障年末资金面平稳跨年，并明确完善资本市场稳市机制以提供流动性保障"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "央行多举措呵护市场流动性",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A1%8C%E5%A4%9A%E4%B8%BE%E6%8E%AA%E5%91%B5%E6%8A%A4%E5%B8%82%E5%9C%BA%E6%B5%81%E5%8A%A8%E6%80%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "央行多举措呵护市场流动性",
+      "keywords": [
+        "央行"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "央行多举措呵护市场流动性",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A1%8C%E5%A4%9A%E4%B8%BE%E6%8E%AA%E5%91%B5%E6%8A%A4%E5%B8%82%E5%9C%BA%E6%B5%81%E5%8A%A8%E6%80%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3bd523a37bcd"
+  }
+}

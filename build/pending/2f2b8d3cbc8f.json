@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "2f2b8d3cbc8f",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__a517b619866596c994c43288b000a96e9fab6b8d",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__a517b619866596c994c43288b000a96e9fab6b8d/",
+    "original_link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+    "title": "10. Woolworths宣布因网络攻击损失10亿澳元销售额，David Jones暂停礼品卡业务 - The Guardian",
+    "body": "Woolworths announces 1bn in lost sales from cyber-attacks while David Jones pauses gift cards ( www.theguardian.com ) 11:33 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T11:33:45+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 5266675524358796662
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "10. Woolworths宣布因网络攻击损失10亿澳元销售额，David Jones暂停礼品卡业务 - The Guardian",
+      "when": "2026-12-31T11:33:45+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "10. Woolworths宣布因网络攻击损失10亿澳元销售额，David Jones暂停礼品卡业务 - The Guardian Woolworths announces 1bn in lost sales from cyber-attacks while David Jones pauses gift cards ( www.theguardian.com ) 11:33 #The Guardian"
+      ],
+      "how": [
+        "10. Woolworths宣布因网络攻击损失10亿澳元销售额，David Jones暂停礼品卡业务 - The Guardian Woolworths announces 1bn in lost sales from cyber-attacks while David Jones pauses gift cards ( www.theguardian.com ) 11:33 #The Guardian"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "10. Woolworths宣布因网络攻击损失10亿澳元销售额，David Jones暂停礼品卡业务 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "10. Woolwort",
+      "keywords": [
+        "Guardian",
+        "attacks",
+        "com",
+        "lost",
+        "from",
+        "Woolworths",
+        "www",
+        "theguardian",
+        "The",
+        "announces",
+        "sales",
+        "cyber",
+        "Jones",
+        "cards",
+        "gift",
+        "while",
+        "David",
+        "pauses"
+      ],
+      "start_hint": "2026-12-31T11:33:45+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "10. Woolworths宣布因网络攻击损失10亿澳元销售额，David Jones暂停礼品卡业务 - The Guardian",
+        "happened_at": "2026-12-31T11:33:45+08:00",
+        "reported_at": "2026-12-31T11:33:45+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__a517b619866596c994c43288b000a96e9fab6b8d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2f2b8d3cbc8f"
+  }
+}

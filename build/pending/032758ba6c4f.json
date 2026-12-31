@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "032758ba6c4f",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%B8%89%E8%BD%A6%E7%9B%B8%E6%92%9E3%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%B9%98%E5%AE%A2%E9%81%87%E9%9A%BE",
+    "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%B8%89%E8%BD%A6%E7%9B%B8%E6%92%9E3%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%B9%98%E5%AE%A2%E9%81%87%E9%9A%BE",
+    "original_link": "",
+    "title": "日本三车相撞3名中国乘客遇难",
+    "body": "当地时间12月30日晚，日本新潟市一条县道发生三车相撞事故，一辆车上的4名中国香港游客3死1伤，遇难者包括一名4岁女童、73岁男子和67岁女子。警方称路面结冰，正调查是否与打滑有关。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/7951631b7a12f9f91c925a11a7009e99",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "4215427",
+    "simhash": 3059735861982139913
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "日本三车相撞3名中国乘客遇难",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "中国",
+        "日本",
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "日本三车相撞3名中国乘客遇难",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "日本",
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%B8%89%E8%BD%A6%E7%9B%B8%E6%92%9E3%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%B9%98%E5%AE%A2%E9%81%87%E9%9A%BE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "日本三车相撞3名中国乘客",
+      "keywords": [
+        "日本",
+        "中国"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "日本三车相撞3名中国乘客遇难",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%B8%89%E8%BD%A6%E7%9B%B8%E6%92%9E3%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%B9%98%E5%AE%A2%E9%81%87%E9%9A%BE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "032758ba6c4f"
+  }
+}

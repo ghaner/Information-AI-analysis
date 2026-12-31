@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "48a82e95da45",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E5%BB%BA%E8%AE%AE%E6%8A%8AAI%E5%BD%93%E5%8A%A9%E6%89%8B%E8%80%8C%E9%9D%9E%E6%9B%BF%E8%BA%AB",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E5%BB%BA%E8%AE%AE%E6%8A%8AAI%E5%BD%93%E5%8A%A9%E6%89%8B%E8%80%8C%E9%9D%9E%E6%9B%BF%E8%BA%AB",
+    "original_link": "",
+    "title": "世界经济论坛建议把AI当助手而非替身",
+    "body": "当地时间12月2日，世界经济论坛发布《2027年未来就业报告》，建议“把AI当助手而非替身”防范“技能侵蚀”，指出AI效果取决于员工专业知识与使用方式。",
+    "image": "http://t7.baidu.com/it/u=1010705613,4177350303&fm=3035&app=3035&f=JPEG?w=1200&h=675&s=5555A9647BEF9A43025994110100A0C2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "3428330",
+    "simhash": 8248286474555970044
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "世界经济论坛建议把AI当助手而非替身",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "把AI当助手而非替身",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E5%BB%BA%E8%AE%AE%E6%8A%8AAI%E5%BD%93%E5%8A%A9%E6%89%8B%E8%80%8C%E9%9D%9E%E6%9B%BF%E8%BA%AB"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "世界经济论坛建议把AI当助手而非替身",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E5%BB%BA%E8%AE%AE%E6%8A%8AAI%E5%BD%93%E5%8A%A9%E6%89%8B%E8%80%8C%E9%9D%9E%E6%9B%BF%E8%BA%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "世界经济论坛建议把AI当",
+      "keywords": [],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "世界经济论坛建议把AI当助手而非替身",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E5%BB%BA%E8%AE%AE%E6%8A%8AAI%E5%BD%93%E5%8A%A9%E6%89%8B%E8%80%8C%E9%9D%9E%E6%9B%BF%E8%BA%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "48a82e95da45"
+  }
+}

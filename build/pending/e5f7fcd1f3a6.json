@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "e5f7fcd1f3a6",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%81%94%E5%A4%A7%E9%80%9A%E8%BF%872027%E5%B9%B4%E5%BA%A6%E8%81%94%E5%90%88%E5%9B%BD%E5%B8%B8%E8%A7%84%E9%A2%84%E7%AE%97",
+    "link": "https://www.baidu.com/s?wd=%E8%81%94%E5%A4%A7%E9%80%9A%E8%BF%872027%E5%B9%B4%E5%BA%A6%E8%81%94%E5%90%88%E5%9B%BD%E5%B8%B8%E8%A7%84%E9%A2%84%E7%AE%97",
+    "original_link": "",
+    "title": "联大通过2027年度联合国常规预算",
+    "body": "12月30日，第81届联合国大会批准总额约33.9亿美元的2027年度常规预算，略低于2026年。该预算用于支付维持机构运转的经常性开支。",
+    "image": "http://gips0.baidu.com/it/u=1274170959,3792534405&fm=3041&app=3041&f=JPEG?w=690&h=459&s=17A4FC048053EFD603165809030070C8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "2330858",
+    "simhash": 16564486899608524532
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "联大通过2027年度联合国常规预算",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "联大通过2027年度联合国常规预算 12月30日，第81届联合国大会批准总额约33.9亿美元的2027年度常规预算，略低于2026年"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "联大通过2027年度联合国常规预算",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%81%94%E5%A4%A7%E9%80%9A%E8%BF%872027%E5%B9%B4%E5%BA%A6%E8%81%94%E5%90%88%E5%9B%BD%E5%B8%B8%E8%A7%84%E9%A2%84%E7%AE%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "联大通过2027年度联合",
+      "keywords": [
+        "联合国"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "联大通过2027年度联合国常规预算",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%81%94%E5%A4%A7%E9%80%9A%E8%BF%872027%E5%B9%B4%E5%BA%A6%E8%81%94%E5%90%88%E5%9B%BD%E5%B8%B8%E8%A7%84%E9%A2%84%E7%AE%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e5f7fcd1f3a6"
+  }
+}

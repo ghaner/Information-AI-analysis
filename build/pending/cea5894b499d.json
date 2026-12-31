@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "cea5894b499d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__63a22b3cf46b1066a265ae6c14e879f3bff8a773",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__63a22b3cf46b1066a265ae6c14e879f3bff8a773/",
+    "original_link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "title": "79. 专家称，2027年AI将带来“神奇”的医疗进步，但人类有失去控制权的风险 - The Guardian",
+    "body": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert ( www.theguardian.com ) 12-30 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T22:36:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 8782255224903363750
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "79. 专家称，2027年AI将带来“神奇”的医疗进步，但人类有失去控制权的风险 - The Guardian",
+      "when": "2026-12-30T22:36:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "79. 专家称，2027年AI将带来“神奇”的医疗进步，但人类有失去控制权的风险 - The Guardian AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert ( www.theguardian.com ) 12-30 #The Guardian"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "79. 专家称，2027年AI将带来“神奇”的医疗进步，但人类有失去控制权的风险 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "79. 专家称，2027",
+      "keywords": [
+        "says",
+        "Guardian",
+        "expert",
+        "losing",
+        "bring",
+        "theguardian",
+        "www",
+        "medical",
+        "will",
+        "The",
+        "risk",
+        "magical",
+        "but",
+        "humans",
+        "control",
+        "com",
+        "run",
+        "advances"
+      ],
+      "start_hint": "2026-12-30T22:36:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "79. 专家称，2027年AI将带来“神奇”的医疗进步，但人类有失去控制权的风险 - The Guardian",
+        "happened_at": "2026-12-30T22:36:00+08:00",
+        "reported_at": "2026-12-30T22:36:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__63a22b3cf46b1066a265ae6c14e879f3bff8a773/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cea5894b499d"
+  }
+}

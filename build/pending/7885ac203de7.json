@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "7885ac203de7",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E5%91%8A%E5%88%AB%E6%80%BB%E9%83%A8%E5%B0%86%E8%B5%B4%E9%87%8C%E6%96%AF%E6%9C%AC%E5%B1%A5%E8%81%8C",
+    "link": "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E5%91%8A%E5%88%AB%E6%80%BB%E9%83%A8%E5%B0%86%E8%B5%B4%E9%87%8C%E6%96%AF%E6%9C%AC%E5%B1%A5%E8%81%8C",
+    "original_link": "",
+    "title": "古特雷斯告别总部将赴里斯本履职",
+    "body": "当地时间12月30日，古特雷斯在纽约联合国总部发表简短讲话后离开，31日卸任并于葡萄牙首都里斯本履职。因下一任联合国秘书长尚未选出，联合国首次面临任期届满无人接班。此前，12月23日第81届联大通过决议，任命凯瑟琳·波拉德为代理秘书长。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/0676d54d57e47fddc2f3c8295f69ff89",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:24+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:24+08:00",
+    "hot_score": "757457",
+    "simhash": 5896427595028857906
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "古特雷斯告别总部将赴里斯本履职",
+      "when": "2026-12-31T14:59:24+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "因下一任联合国秘书长尚未选出，联合国首次面临任期届满无人接班"
+      ],
+      "how": [
+        "古特雷斯告别总部将赴里斯本履职 当地时间12月30日，古特雷斯在纽约联合国总部发表简短讲话后离开，31日卸任并于葡萄牙首都里斯本履职",
+        "此前，12月23日第81届联大通过决议，任命凯瑟琳·波拉德为代理秘书长"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "古特雷斯告别总部将赴里斯本履职",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E5%91%8A%E5%88%AB%E6%80%BB%E9%83%A8%E5%B0%86%E8%B5%B4%E9%87%8C%E6%96%AF%E6%9C%AC%E5%B1%A5%E8%81%8C"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "古特雷斯告别总部将赴里斯",
+      "keywords": [
+        "联合国"
+      ],
+      "start_hint": "2026-12-31T14:59:24+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "古特雷斯告别总部将赴里斯本履职",
+        "happened_at": "2026-12-31T14:59:24+08:00",
+        "reported_at": "2026-12-31T14:59:24+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E5%91%8A%E5%88%AB%E6%80%BB%E9%83%A8%E5%B0%86%E8%B5%B4%E9%87%8C%E6%96%AF%E6%9C%AC%E5%B1%A5%E8%81%8C"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7885ac203de7"
+  }
+}

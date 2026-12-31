@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "c0b61bb5e9dd",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__bbe5b75e07b2ed0aa7e0faf732e1b28a6046cf43",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__bbe5b75e07b2ed0aa7e0faf732e1b28a6046cf43/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/china-to-subsidize-new-electric-cars-and-pickups-to-boost-sales",
+    "title": "146. 中国将补贴新款电动汽车和皮卡以提振销量 - Bloomberg.com",
+    "body": "China to Subsidize New Electric Cars and Pickups to Boost Sales ( www.bloomberg.com ) 12-30 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-30T10:49:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2026-12-31T14:59:22+08:00",
+    "hot_score": "",
+    "simhash": 14965567824276453898
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "146. 中国将补贴新款电动汽车和皮卡以提振销量 - Bloomberg.com",
+      "when": "2026-12-30T10:49:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "146. 中国将补贴新款电动汽车和皮卡以提振销量 - Bloomberg.com China to Subsidize New Electric Cars and Pickups to Boost Sales ( www.bloomberg.com ) 12-30 #Bloomberg.com"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "146. 中国将补贴新款电动汽车和皮卡以提振销量 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-29/china-to-subsidize-new-electric-cars-and-pickups-to-boost-sales"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "146. 中国将补贴新款",
+      "keywords": [
+        "Bloomberg",
+        "Sales",
+        "Electric",
+        "www",
+        "Boost",
+        "bloomberg",
+        "and",
+        "New",
+        "China",
+        "Subsidize",
+        "Cars",
+        "Pickups",
+        "com",
+        "中国"
+      ],
+      "start_hint": "2026-12-30T10:49:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "146. 中国将补贴新款电动汽车和皮卡以提振销量 - Bloomberg.com",
+        "happened_at": "2026-12-30T10:49:00+08:00",
+        "reported_at": "2026-12-30T10:49:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_30__bbe5b75e07b2ed0aa7e0faf732e1b28a6046cf43/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c0b61bb5e9dd"
+  }
+}

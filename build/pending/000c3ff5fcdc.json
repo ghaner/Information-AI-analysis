@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "000c3ff5fcdc",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8CEO%E7%A7%B0%E5%AE%A2%E6%88%B7%E4%B8%BA%E7%96%AF%E5%AD%90%E5%90%8E%E9%81%93%E6%AD%89",
+    "link": "https://www.baidu.com/s?wd=Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8CEO%E7%A7%B0%E5%AE%A2%E6%88%B7%E4%B8%BA%E7%96%AF%E5%AD%90%E5%90%8E%E9%81%93%E6%AD%89",
+    "original_link": "",
+    "title": "Gucci母公司CEO称客户为疯子后道歉",
+    "body": "近期，Gucci母公司开云集团CEO德梅奥发视频公开道歉。此前，12月4日他在意大利佛罗伦萨Gucci员工大会上，将顶级客户称为“疯子”，并称像给奶牛挤奶一样从他们身上榨取钱财。受此风波影响，12月30日，开云集团股价盘中创2016年以来新低，年内累跌超50%。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/f3e6a1aa1a05ce4ec9151425fbce07bc",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T14:59:23+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2026-12-31T14:59:23+08:00",
+    "hot_score": "4058145",
+    "simhash": 12496756445265007298
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "母公司开云集团",
+        "开云集团"
+      ],
+      "what": "Gucci母公司CEO称客户为疯子后道歉",
+      "when": "2026-12-31T14:59:23+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "受此风波影响，12月30日，开云集团股价盘中创2016年以来新低，年内累跌超50%"
+      ],
+      "how": [
+        "此前，12月4日他在意大利佛罗伦萨Gucci员工大会上，将顶级客户称为“疯子”，并称像给奶牛挤奶一样从他们身上榨取钱财"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "Gucci母公司CEO称客户为疯子后道歉",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "文本命中市场词汇，存在情绪层面传导",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8CEO%E7%A7%B0%E5%AE%A2%E6%88%B7%E4%B8%BA%E7%96%AF%E5%AD%90%E5%90%8E%E9%81%93%E6%AD%89"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "母公司开云集团",
+      "keywords": [
+        "Gucci",
+        "CEO",
+        "母公司开云集团",
+        "开云集团"
+      ],
+      "start_hint": "2026-12-31T14:59:23+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "Gucci母公司CEO称客户为疯子后道歉",
+        "happened_at": "2026-12-31T14:59:23+08:00",
+        "reported_at": "2026-12-31T14:59:23+08:00",
+        "source": "https://www.baidu.com/s?wd=Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8CEO%E7%A7%B0%E5%AE%A2%E6%88%B7%E4%B8%BA%E7%96%AF%E5%AD%90%E5%90%8E%E9%81%93%E6%AD%89"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "000c3ff5fcdc"
+  }
+}
