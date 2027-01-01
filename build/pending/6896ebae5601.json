@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "6896ebae5601",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__7391743a4e3393a0494ed0d873c041b41d57b2f6",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__7391743a4e3393a0494ed0d873c041b41d57b2f6/",
+    "original_link": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
+    "title": "14. 香港以史上规模最大的烟花表演迎接2027年 - Euronews.com",
+    "body": "Hong Kong welcomes 2027 with the largest fireworks display in its history ( www.euronews.com ) 01:59 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T01:59:33+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 14385627121372829096
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "14. 香港以史上规模最大的烟花表演迎接2027年 - Euronews.com",
+      "when": "2027-01-01T01:59:33+08:00",
+      "where": [
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "14. 香港以史上规模最大的烟花表演迎接2027年 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "14. 香港以史上规模最",
+      "keywords": [
+        "fireworks",
+        "history",
+        "www",
+        "Kong",
+        "the",
+        "display",
+        "euronews",
+        "Hong",
+        "its",
+        "largest",
+        "Euronews",
+        "welcomes",
+        "with",
+        "com",
+        "香港"
+      ],
+      "start_hint": "2027-01-01T01:59:33+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "14. 香港以史上规模最大的烟花表演迎接2027年 - Euronews.com",
+        "happened_at": "2027-01-01T01:59:33+08:00",
+        "reported_at": "2027-01-01T01:59:33+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__7391743a4e3393a0494ed0d873c041b41d57b2f6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6896ebae5601"
+  }
+}

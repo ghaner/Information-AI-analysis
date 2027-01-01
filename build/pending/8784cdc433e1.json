@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "8784cdc433e1",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E8%B6%85100%E4%B8%87%E5%8F%B0",
+    "link": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E8%B6%85100%E4%B8%87%E5%8F%B0",
+    "original_link": "",
+    "title": "零跑汽车2026年累计交付超100万台",
+    "body": "2026年12月28日，零跑汽车宣布2026年交付破100万台，成新势力首个年销破百万品牌。2027年目标140万辆，开启“世界模型智驾元年”。",
+    "image": "http://t13.baidu.com/it/u=3111106959,3513380778&fm=225&app=113&f=JPEG?w=658&h=370&s=1515CF300D5E5DCE44DC7DDE030080B4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "1379612",
+    "simhash": 7467759245120577424
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "零跑汽车2026年累计交付超100万台",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "零跑汽车2026年累计交付超100万台 2026年12月28日，零跑汽车宣布2026年交付破100万台，成新势力首个年销破百万品牌"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "世界模型智驾元年",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E8%B6%85100%E4%B8%87%E5%8F%B0"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "零跑汽车2026年累计交付超100万台",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E8%B6%85100%E4%B8%87%E5%8F%B0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "零跑汽车2026年累计交",
+      "keywords": [],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "零跑汽车2026年累计交付超100万台",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%B6%E8%B7%91%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E7%B4%AF%E8%AE%A1%E4%BA%A4%E4%BB%98%E8%B6%85100%E4%B8%87%E5%8F%B0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8784cdc433e1"
+  }
+}

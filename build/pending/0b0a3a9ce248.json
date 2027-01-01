@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "0b0a3a9ce248",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%8F%91%E8%A1%A82027%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
+    "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%8F%91%E8%A1%A82027%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
+    "original_link": "",
+    "title": "普京发表2027年新年贺词",
+    "body": "当地时间2026年12月31日，俄罗斯总统普京在克里姆林宫发表2027年新年贺词。普京感谢俄罗斯人民团结一致、从容应对时代挑战、捍卫国家利益。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8e9fae0b3a1b23049cfdb9323d6a1efe",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "3591651",
+    "simhash": 11844542165696917936
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "普京发表2027年新年贺词",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "普京发表2027年新年贺词",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%8F%91%E8%A1%A82027%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "普京发表2027年新年贺",
+      "keywords": [
+        "普京",
+        "俄罗斯"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "普京发表2027年新年贺词",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%8F%91%E8%A1%A82027%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0b0a3a9ce248"
+  }
+}

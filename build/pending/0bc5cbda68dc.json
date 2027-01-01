@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "0bc5cbda68dc",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%B8%BF%E8%92%99%E6%99%BA%E8%A1%8C12%E6%9C%88%E4%BA%A4%E4%BB%98%E9%87%8F",
+    "link": "https://www.baidu.com/s?wd=%E9%B8%BF%E8%92%99%E6%99%BA%E8%A1%8C12%E6%9C%88%E4%BA%A4%E4%BB%98%E9%87%8F",
+    "original_link": "",
+    "title": "鸿蒙智行12月交付量",
+    "body": "鸿蒙智行官宣2026年12月交付38930辆，全年交付47.6万辆，累计交付达167万辆，12月全系成交均价近42万元创年内新高。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/555d28b502b66ecbd96f8f2da977b517",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "6379327",
+    "simhash": 11558087445874853690
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "鸿蒙智行12月交付量",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "鸿蒙智行12月交付量",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%B8%BF%E8%92%99%E6%99%BA%E8%A1%8C12%E6%9C%88%E4%BA%A4%E4%BB%98%E9%87%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "鸿蒙智行12月交付量",
+      "keywords": [],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "鸿蒙智行12月交付量",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%B8%BF%E8%92%99%E6%99%BA%E8%A1%8C12%E6%9C%88%E4%BA%A4%E4%BB%98%E9%87%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0bc5cbda68dc"
+  }
+}

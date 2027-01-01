@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "bca6dd5c89f7",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD",
+    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD",
+    "original_link": "",
+    "title": "特朗普：我们与中国的关系非常好",
+    "body": "近日，美国总统特朗普表示美中关系非常好，并称期待未来有好事发生。此前，他曾与习近平主席会晤，并共进时长约四小时的晚宴。特朗普称自己与习主席相处融洽，美中关系已取得很大进展。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/106f937548bac158d51a953ecfe720f9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "6567731",
+    "simhash": 14430731304523950776
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "特朗普：我们与中国的关系非常好",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "特朗普：我们与中国的关系非常好 近日，美国总统特朗普表示美中关系非常好，并称期待未来有好事发生"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "特朗普：我们与中国的关系非常好",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "特朗普：我们与中国的关系",
+      "keywords": [
+        "特朗普",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "特朗普：我们与中国的关系非常好",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bca6dd5c89f7"
+  }
+}

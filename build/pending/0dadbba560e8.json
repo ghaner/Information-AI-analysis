@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "0dadbba560e8",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%83%E6%97%AC%E9%A6%99%E6%B8%AF%E5%A4%AB%E5%A6%87%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%B0%E5%8C%97%E4%BA%AC%E7%9C%8B%E5%8D%87%E6%97%97",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%83%E6%97%AC%E9%A6%99%E6%B8%AF%E5%A4%AB%E5%A6%87%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%B0%E5%8C%97%E4%BA%AC%E7%9C%8B%E5%8D%87%E6%97%97",
+    "original_link": "",
+    "title": "七旬香港夫妇第一次到北京看升旗",
+    "body": "1月1日，七旬香港夫妇携全家第一次来到北京天安门广场观看升旗仪式。他们凌晨1点多便起床准备，御寒衣物都是来京后临时购置。面对北京严寒，夫妇俩表示很激动，并祝愿祖国繁荣昌盛。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/03bfed03439ba515041b508aadec8aec",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "6473264",
+    "simhash": 9347969135585054207
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "七旬香港夫妇第一次到北京看升旗",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "北京",
+        "香港"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "面对北京严寒，夫妇俩表示很激动，并祝愿祖国繁荣昌盛"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "七旬香港夫妇第一次到北京看升旗",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京",
+        "香港"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%83%E6%97%AC%E9%A6%99%E6%B8%AF%E5%A4%AB%E5%A6%87%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%B0%E5%8C%97%E4%BA%AC%E7%9C%8B%E5%8D%87%E6%97%97"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "七旬香港夫妇第一次到北京",
+      "keywords": [
+        "北京",
+        "香港"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "七旬香港夫妇第一次到北京看升旗",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%83%E6%97%AC%E9%A6%99%E6%B8%AF%E5%A4%AB%E5%A6%87%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%B0%E5%8C%97%E4%BA%AC%E7%9C%8B%E5%8D%87%E6%97%97"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0dadbba560e8"
+  }
+}

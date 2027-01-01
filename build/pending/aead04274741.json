@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "aead04274741",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%90%8C%E5%BF%83%E5%AE%9E%E5%B9%B2%E3%80%81%E5%85%B1%E8%B5%B4%E6%96%B0%E7%A8%8B%E3%80%81%E7%BB%98%E5%B0%B1%E6%96%B0%E5%9B%BE%E6%99%AF",
+    "link": "https://www.baidu.com/s?wd=%E5%90%8C%E5%BF%83%E5%AE%9E%E5%B9%B2%E3%80%81%E5%85%B1%E8%B5%B4%E6%96%B0%E7%A8%8B%E3%80%81%E7%BB%98%E5%B0%B1%E6%96%B0%E5%9B%BE%E6%99%AF",
+    "original_link": "",
+    "title": "同心实干、共赴新程、绘就新图景",
+    "body": "习近平主席发表的二〇二七年新年贺词在广大干部群众中引发热烈反响。大家表示，将努力成为新时代的奋斗者，积聚奋发向上的力量，开辟中国式现代化更加广阔的前景。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/15bc04a907b1961ec9ca596bc58113cc",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "7616951",
+    "simhash": 13904311973086248072
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "同心实干、共赴新程、绘就新图景",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "大家表示，将努力成为新时代的奋斗者，积聚奋发向上的力量，开辟中国式现代化更加广阔的前景"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "同心实干、共赴新程、绘就新图景",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%90%8C%E5%BF%83%E5%AE%9E%E5%B9%B2%E3%80%81%E5%85%B1%E8%B5%B4%E6%96%B0%E7%A8%8B%E3%80%81%E7%BB%98%E5%B0%B1%E6%96%B0%E5%9B%BE%E6%99%AF"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "同心实干、共赴新程、绘就",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "同心实干、共赴新程、绘就新图景",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%90%8C%E5%BF%83%E5%AE%9E%E5%B9%B2%E3%80%81%E5%85%B1%E8%B5%B4%E6%96%B0%E7%A8%8B%E3%80%81%E7%BB%98%E5%B0%B1%E6%96%B0%E5%9B%BE%E6%99%AF"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "aead04274741"
+  }
+}

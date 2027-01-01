@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "e1952126ea5f",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9B%B6%E4%B8%8B12%E2%84%83%E6%8C%A1%E4%B8%8D%E4%BD%8F%EF%BC%81%E5%A4%A9%E5%AE%89%E9%97%A8%E5%89%8D%E6%8E%92%E8%B5%B7%E9%95%BF%E9%98%9F",
+    "link": "https://www.baidu.com/s?wd=%E9%9B%B6%E4%B8%8B12%E2%84%83%E6%8C%A1%E4%B8%8D%E4%BD%8F%EF%BC%81%E5%A4%A9%E5%AE%89%E9%97%A8%E5%89%8D%E6%8E%92%E8%B5%B7%E9%95%BF%E9%98%9F",
+    "original_link": "",
+    "title": "零下12℃挡不住！天安门前排起长队",
+    "body": "2027年1月1日，北京天安门前观众排起长队，在零下12℃的严寒中，共同迎接新年第一场升旗仪式。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fc8f947a71ca30619b11a9dce3cb771c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "746608",
+    "simhash": 7255800197559836182
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "零下12℃挡不住！天安门前排起长队",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "北京"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "零下12℃挡不住！天安门前排起长队",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9B%B6%E4%B8%8B12%E2%84%83%E6%8C%A1%E4%B8%8D%E4%BD%8F%EF%BC%81%E5%A4%A9%E5%AE%89%E9%97%A8%E5%89%8D%E6%8E%92%E8%B5%B7%E9%95%BF%E9%98%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "零下12℃挡不住！天安门",
+      "keywords": [
+        "北京"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "零下12℃挡不住！天安门前排起长队",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%B6%E4%B8%8B12%E2%84%83%E6%8C%A1%E4%B8%8D%E4%BD%8F%EF%BC%81%E5%A4%A9%E5%AE%89%E9%97%A8%E5%89%8D%E6%8E%92%E8%B5%B7%E9%95%BF%E9%98%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "e1952126ea5f"
+  }
+}

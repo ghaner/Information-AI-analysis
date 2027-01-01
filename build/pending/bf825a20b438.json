@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "bf825a20b438",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E5%A4%AB%E5%A6%87%E5%8F%91%E5%B8%83%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
+    "link": "https://www.baidu.com/s?wd=%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E5%A4%AB%E5%A6%87%E5%8F%91%E5%B8%83%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
+    "original_link": "",
+    "title": "郭晶晶霍启刚夫妇发布新年祝福",
+    "body": "1月1日，郭晶晶、霍启刚夫妇发布新年祝福。郭晶晶祝大家元旦快乐，霍启刚祝大家新年快乐。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/b621a870ee9c8e328b24994de055444d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "5804711",
+    "simhash": 13922552956898914572
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "郭晶晶霍启刚夫妇发布新年祝福",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "郭晶晶霍启刚夫妇发布新年祝福",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E5%A4%AB%E5%A6%87%E5%8F%91%E5%B8%83%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "郭晶晶霍启刚夫妇发布新年",
+      "keywords": [],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "郭晶晶霍启刚夫妇发布新年祝福",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E5%A4%AB%E5%A6%87%E5%8F%91%E5%B8%83%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "bf825a20b438"
+  }
+}

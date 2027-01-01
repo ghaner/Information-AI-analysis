@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "07d004d20edb",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%8F%A3%E5%B2%B8%E5%85%A8%E5%B9%B4%E5%87%BA%E5%85%A5%E5%A2%83%E4%BA%BA%E5%91%98%E8%B6%854395.7%E4%B8%87",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%8F%A3%E5%B2%B8%E5%85%A8%E5%B9%B4%E5%87%BA%E5%85%A5%E5%A2%83%E4%BA%BA%E5%91%98%E8%B6%854395.7%E4%B8%87",
+    "original_link": "",
+    "title": "上海口岸全年出入境人员超4395.7万",
+    "body": "2026年，上海口岸累计查验出入境人员超4395.7万人次，同比增长2.4%；查验交通运输工具29.8万架（艘）次，国际开放枢纽功能持续增强。",
+    "image": "http://t14.baidu.com/it/u=4160209460,4222911819&fm=225&app=113&f=JPEG?w=1080&h=1920&s=8F5C6A8603DA0FEF4BA9A50B030030C3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "1210270",
+    "simhash": 2842617104020089035
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "上海口岸全年出入境人员超4395.7万",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "上海"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "上海口岸全年出入境人员超4395.7万",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "上海"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%8F%A3%E5%B2%B8%E5%85%A8%E5%B9%B4%E5%87%BA%E5%85%A5%E5%A2%83%E4%BA%BA%E5%91%98%E8%B6%854395.7%E4%B8%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "上海口岸全年出入境人员超",
+      "keywords": [
+        "上海"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "上海口岸全年出入境人员超4395.7万",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%8F%A3%E5%B2%B8%E5%85%A8%E5%B9%B4%E5%87%BA%E5%85%A5%E5%A2%83%E4%BA%BA%E5%91%98%E8%B6%854395.7%E4%B8%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "07d004d20edb"
+  }
+}

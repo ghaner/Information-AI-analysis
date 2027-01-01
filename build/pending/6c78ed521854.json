@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "6c78ed521854",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%B0%81%E8%83%BD%E5%90%AC%E8%A7%81%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1%E7%9A%84%E7%94%9F%E6%80%81%E5%91%BC%E6%95%91",
+    "link": "https://www.baidu.com/s?wd=%E8%B0%81%E8%83%BD%E5%90%AC%E8%A7%81%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1%E7%9A%84%E7%94%9F%E6%80%81%E5%91%BC%E6%95%91",
+    "original_link": "",
+    "title": "谁能听见霍尔木兹海峡的生态呼救",
+    "body": "2026年美以战事致霍尔木兹海峡遭严重石油污染。伊朗南部300公里海岸线受损，格什姆岛红树林与海龟产卵地被焦油覆盖，海域现大面积油膜，生态危机严峻。",
+    "image": "http://t7.baidu.com/it/u=1252692071,3798425207&fm=3035&app=3035&f=JPEG?w=1020&h=680&s=1DA5C51440E955072B7805D3030080BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "2002572",
+    "simhash": 9864048666914849956
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "谁能听见霍尔木兹海峡的生态呼救",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "伊朗南部300公里海岸线受损，格什姆岛红树林与海龟产卵地被焦油覆盖，海域现大面积油膜，生态危机严峻"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "谁能听见霍尔木兹海峡的生态呼救",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%B0%81%E8%83%BD%E5%90%AC%E8%A7%81%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1%E7%9A%84%E7%94%9F%E6%80%81%E5%91%BC%E6%95%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "谁能听见霍尔木兹海峡的生",
+      "keywords": [
+        "伊朗"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "谁能听见霍尔木兹海峡的生态呼救",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%B0%81%E8%83%BD%E5%90%AC%E8%A7%81%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1%E7%9A%84%E7%94%9F%E6%80%81%E5%91%BC%E6%95%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6c78ed521854"
+  }
+}

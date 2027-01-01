@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "41e3e4f495f2",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__d022234809ec387c50cd857beb40c9cb3ecbd22a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__d022234809ec387c50cd857beb40c9cb3ecbd22a/",
+    "original_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkRkYzZXbXNMSV81aWdoa0FNMEhIZ0I2ckoxWGdkN3J2b2lnTEE2dWs5MkJSX3dqaGUxNTl5WDhKN3VfN1MzNjYycVpLTEFsTGg4UTNPNVJpMzV2WFczQVVnWExjZGlqaVJZSDRUcUpEU3BxWXcyb2VLXzRVVHJaWngyOW9yRzBWbTJWR3h4Y2s4d3FKYVZKalZkNjVrcjdUQ1VOc3NQZw?oc=5",
+    "title": "19. 美国已禁止中国汽车。以下是五件你需要了解的事。 - WSJ",
+    "body": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know. ( news.google.com ) 02:06 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T02:06:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 15385795628678467467
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 美国已禁止中国汽车。以下是五件你需要了解的事。 - WSJ",
+      "when": "2027-01-01T02:06:00+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 美国已禁止中国汽车。以下是五件你需要了解的事。 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkRkYzZXbXNMSV81aWdoa0FNMEhIZ0I2ckoxWGdkN3J2b2lnTEE2dWs5MkJSX3dqaGUxNTl5WDhKN3VfN1MzNjYycVpLTEFsTGg4UTNPNVJpMzV2WFczQVVnWExjZGlqaVJZSDRUcUpEU3BxWXcyb2VLXzRVVHJaWngyOW9yRzBWbTJWR3h4Y2s4d3FKYVZKalZkNjVrcjdUQ1VOc3NQZw?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 美国已禁止中国汽",
+      "keywords": [
+        "Chinese",
+        "Are",
+        "Five",
+        "WSJ",
+        "The",
+        "Here",
+        "Banned",
+        "google",
+        "Cars",
+        "Things",
+        "Has",
+        "news",
+        "com",
+        "Know",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2027-01-01T02:06:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 美国已禁止中国汽车。以下是五件你需要了解的事。 - WSJ",
+        "happened_at": "2027-01-01T02:06:00+08:00",
+        "reported_at": "2027-01-01T02:06:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__d022234809ec387c50cd857beb40c9cb3ecbd22a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "41e3e4f495f2"
+  }
+}

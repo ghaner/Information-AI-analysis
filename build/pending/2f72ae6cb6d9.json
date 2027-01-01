@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "2f72ae6cb6d9",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=44.9%E5%85%83%E6%B4%97%E4%B8%A4%E4%BB%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E5%9D%91%E6%83%A8%E4%BA%86%E5%B9%B4%E8%BD%BB%E4%BA%BA",
+    "link": "https://www.baidu.com/s?wd=44.9%E5%85%83%E6%B4%97%E4%B8%A4%E4%BB%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E5%9D%91%E6%83%A8%E4%BA%86%E5%B9%B4%E8%BD%BB%E4%BA%BA",
+    "original_link": "",
+    "title": "44.9元洗两件羽绒服 坑惨了年轻人",
+    "body": "近日，线上洗护平台大鲸洗因拖欠合作工厂洗涤费，导致多地消费者衣物被扣押。有消费者花44.9元清洗两件羽绒服，等近一个月仍未收到衣物，甚至不得不驱车前往工厂自行取回。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/31903bcd3c2f27eb4285a6be22adef86",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "4254022",
+    "simhash": 12993055532863726516
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44.9元洗两件羽绒服 坑惨了年轻人",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "44.9元洗两件羽绒服 坑惨了年轻人 近日，线上洗护平台大鲸洗因拖欠合作工厂洗涤费，导致多地消费者衣物被扣押"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44.9元洗两件羽绒服 坑惨了年轻人",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=44.9%E5%85%83%E6%B4%97%E4%B8%A4%E4%BB%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E5%9D%91%E6%83%A8%E4%BA%86%E5%B9%B4%E8%BD%BB%E4%BA%BA"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44.9元洗两件羽绒服 ",
+      "keywords": [],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44.9元洗两件羽绒服 坑惨了年轻人",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=44.9%E5%85%83%E6%B4%97%E4%B8%A4%E4%BB%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E5%9D%91%E6%83%A8%E4%BA%86%E5%B9%B4%E8%BD%BB%E4%BA%BA"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2f72ae6cb6d9"
+  }
+}

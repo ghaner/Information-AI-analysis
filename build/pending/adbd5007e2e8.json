@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "adbd5007e2e8",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B7%B2%E7%A0%94%E5%88%B6%E5%87%BA%E6%9E%81%E9%AB%98%E6%8B%A6%E6%88%AA%E7%8E%87%E5%AF%BC%E5%BC%B9%E7%B3%BB%E7%BB%9F",
+    "link": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B7%B2%E7%A0%94%E5%88%B6%E5%87%BA%E6%9E%81%E9%AB%98%E6%8B%A6%E6%88%AA%E7%8E%87%E5%AF%BC%E5%BC%B9%E7%B3%BB%E7%BB%9F",
+    "original_link": "",
+    "title": "金正恩称已研制出极高拦截率导弹系统",
+    "body": "据朝中社2027年1月1日报道，朝鲜最高领导人金正恩于2026年12月31日视察了一家军工厂，称它已研制出极高导弹拦截率的防空系统。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/30745a4eb51abba6f45ab24f423b012c",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "3735842",
+    "simhash": 12549147225089637792
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "金正恩称已研制出极高拦截率导弹系统",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "金正恩称已研制出极高拦截率导弹系统",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B7%B2%E7%A0%94%E5%88%B6%E5%87%BA%E6%9E%81%E9%AB%98%E6%8B%A6%E6%88%AA%E7%8E%87%E5%AF%BC%E5%BC%B9%E7%B3%BB%E7%BB%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "金正恩称已研制出极高拦截",
+      "keywords": [],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "金正恩称已研制出极高拦截率导弹系统",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B7%B2%E7%A0%94%E5%88%B6%E5%87%BA%E6%9E%81%E9%AB%98%E6%8B%A6%E6%88%AA%E7%8E%87%E5%AF%BC%E5%BC%B9%E7%B3%BB%E7%BB%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "adbd5007e2e8"
+  }
+}

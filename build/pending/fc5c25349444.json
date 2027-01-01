@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "fc5c25349444",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E6%99%BA%E9%A9%BE%E4%BA%91%E7%AB%AF%E6%99%BA%E7%AE%97%E8%A7%84%E6%A8%A1%E5%8D%A0%E5%85%A8%E5%9B%BD2%25",
+    "link": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E6%99%BA%E9%A9%BE%E4%BA%91%E7%AB%AF%E6%99%BA%E7%AE%97%E8%A7%84%E6%A8%A1%E5%8D%A0%E5%85%A8%E5%9B%BD2%25",
+    "original_link": "",
+    "title": "华为乾崑智驾云端智算规模占全国2%",
+    "body": "2026年华为乾崑智驾研发投入近200亿，云端算力投入80亿，智算规模达60EFLOPS，占全国2%。",
+    "image": "http://t14.baidu.com/it/u=907880074,435685679&fm=225&app=113&f=JPEG?w=720&h=1280&s=E1778B742F4A4C4D105EB4C90300E0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "1524889",
+    "simhash": 11140293034533675032
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "华为乾崑智驾云端智算规模占全国2%",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "华为乾崑智驾云端智算规模占全国2%",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "算力"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E6%99%BA%E9%A9%BE%E4%BA%91%E7%AB%AF%E6%99%BA%E7%AE%97%E8%A7%84%E6%A8%A1%E5%8D%A0%E5%85%A8%E5%9B%BD2%25"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "华为乾崑智驾云端智算规模",
+      "keywords": [
+        "EFLOPS",
+        "华为"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "华为乾崑智驾云端智算规模占全国2%",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E6%99%BA%E9%A9%BE%E4%BA%91%E7%AB%AF%E6%99%BA%E7%AE%97%E8%A7%84%E6%A8%A1%E5%8D%A0%E5%85%A8%E5%9B%BD2%25"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fc5c25349444"
+  }
+}

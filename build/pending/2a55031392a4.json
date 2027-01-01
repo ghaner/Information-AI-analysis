@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "2a55031392a4",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E9%A9%BB%E5%B9%BF%E5%B7%9E%E6%80%BB%E9%A2%86%E4%BA%8B%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E9%A9%BB%E5%B9%BF%E5%B7%9E%E6%80%BB%E9%A2%86%E4%BA%8B%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
+    "original_link": "",
+    "title": "巴基斯坦驻广州总领事送上新年祝福",
+    "body": "1月1日，巴基斯坦新任驻广州总领事亚西尔·伊克巴尔·巴特通过《羊城晚报》向中国朋友送上新年祝福，并用乌尔都语表达“新年吉祥”。",
+    "image": "http://t14.baidu.com/it/u=1385801594,2215310677&fm=225&app=113&f=JPEG?w=381&h=508&s=B3157184D6E26EAE700139A00300E08A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "2643941",
+    "simhash": 15165235676453966749
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "巴基斯坦驻广州总领事送上新年祝福",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国",
+        "广州"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "巴基斯坦驻广州总领事送上新年祝福 1月1日，巴基斯坦新任驻广州总领事亚西尔·伊克巴尔·巴特通过《羊城晚报》向中国朋友送上新年祝福，并用乌尔都语表达“新年吉祥”"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴基斯坦驻广州总领事送上新年祝福",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E9%A9%BB%E5%B9%BF%E5%B7%9E%E6%80%BB%E9%A2%86%E4%BA%8B%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴基斯坦驻广州总领事送上",
+      "keywords": [
+        "中国",
+        "广州"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴基斯坦驻广州总领事送上新年祝福",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E9%A9%BB%E5%B9%BF%E5%B7%9E%E6%80%BB%E9%A2%86%E4%BA%8B%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2a55031392a4"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "16fa9067f830",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__fa1cf5be404d420039c7b752d24060bd0e57fe7a",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__fa1cf5be404d420039c7b752d24060bd0e57fe7a/",
+    "original_link": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3",
+    "title": "9. 英国颁布开创性法律，打造无烟一代 - AP News",
+    "body": "Britain enacts groundbreaking law to create a smoke-free generation ( apnews.com ) 06:51 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T06:51:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 6841489815208093422
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "9. 英国颁布开创性法律，打造无烟一代 - AP News",
+      "when": "2027-01-01T06:51:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "9. 英国颁布开创性法律，打造无烟一代 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "9. 英国颁布开创性法律",
+      "keywords": [
+        "law",
+        "create",
+        "free",
+        "英国",
+        "Britain",
+        "smoke",
+        "groundbreaking",
+        "generation",
+        "apnews",
+        "enacts",
+        "News",
+        "com"
+      ],
+      "start_hint": "2027-01-01T06:51:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "9. 英国颁布开创性法律，打造无烟一代 - AP News",
+        "happened_at": "2027-01-01T06:51:00+08:00",
+        "reported_at": "2027-01-01T06:51:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__fa1cf5be404d420039c7b752d24060bd0e57fe7a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "16fa9067f830"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "article": {
+    "id": "f5bd21323782",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__45ae602d3521fd51a3e535b47db95d5900553b7e",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__45ae602d3521fd51a3e535b47db95d5900553b7e/",
+    "original_link": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+    "title": "6. 伊朗称必将为哈梅内伊遇害复仇，特朗普权衡对德黑兰发动“快速打击” - Fox News",
+    "body": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off' ( www.foxnews.com ) 08:13 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T08:13:50+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 6912549267223596750
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "6. 伊朗称必将为哈梅内伊遇害复仇，特朗普权衡对德黑兰发动“快速打击” - Fox News",
+      "when": "2027-01-01T08:13:50+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "6. 伊朗称必将为哈梅内伊遇害复仇，特朗普权衡对德黑兰发动“快速打击” - Fox News Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off' ( www.foxnews.com ) 08:13 #Fox News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "6. 伊朗称必将为哈梅内伊遇害复仇，特朗普权衡对德黑兰发动“快速打击” - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "6. 伊朗称必将为哈梅内",
+      "keywords": [
+        "伊朗",
+        "certain",
+        "Tehran",
+        "Khamenei",
+        "Iran",
+        "Trump",
+        "News",
+        "for",
+        "www",
+        "off",
+        "Fox",
+        "killing",
+        "特朗普",
+        "com",
+        "revenge",
+        "dust",
+        "says",
+        "weighs",
+        "foxnews"
+      ],
+      "start_hint": "2027-01-01T08:13:50+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "6. 伊朗称必将为哈梅内伊遇害复仇，特朗普权衡对德黑兰发动“快速打击” - Fox News",
+        "happened_at": "2027-01-01T08:13:50+08:00",
+        "reported_at": "2027-01-01T08:13:50+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__45ae602d3521fd51a3e535b47db95d5900553b7e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f5bd21323782"
+  }
+}

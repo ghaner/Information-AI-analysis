@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "d9250d304eb2",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E3%80%8A%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F3%E3%80%8B%E6%88%902026%E5%B9%B4%E5%BA%A6%E7%A5%A8%E6%88%BF%E5%86%A0%E5%86%9B",
+    "link": "https://www.baidu.com/s?wd=%E3%80%8A%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F3%E3%80%8B%E6%88%902026%E5%B9%B4%E5%BA%A6%E7%A5%A8%E6%88%BF%E5%86%A0%E5%86%9B",
+    "original_link": "",
+    "title": "《飞驰人生3》成2026年度票房冠军",
+    "body": "2027年1月1日，猫眼研究院发布《2026中国电影市场数据洞察》。数据显示，2026全年票房累计341.10亿，总观影人次8.69亿。年度票房冠军为《飞驰人生3》44.2亿，第二到五名分别为《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》，票房均在20亿以上。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fcbe344c9dba0f803984ca370178035f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "5039382",
+    "simhash": 9647930815119728118
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "《飞驰人生3》成2026年度票房冠军",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "《飞驰人生3》成2026年度票房冠军",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E3%80%8A%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F3%E3%80%8B%E6%88%902026%E5%B9%B4%E5%BA%A6%E7%A5%A8%E6%88%BF%E5%86%A0%E5%86%9B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "《飞驰人生3》成2026",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "《飞驰人生3》成2026年度票房冠军",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E3%80%8A%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F3%E3%80%8B%E6%88%902026%E5%B9%B4%E5%BA%A6%E7%A5%A8%E6%88%BF%E5%86%A0%E5%86%9B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d9250d304eb2"
+  }
+}

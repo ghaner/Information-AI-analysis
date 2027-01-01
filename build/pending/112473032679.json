@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "112473032679",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__2988b3e104372e9248a3b78abec89621ebbab7e8",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__2988b3e104372e9248a3b78abec89621ebbab7e8/",
+    "original_link": "https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160",
+    "title": "19. 习近平新年讲话展现中国坚韧创新的形象 - WSJ",
+    "body": "Xi’s New Year Speech Projects Image of a Resilient, Innovative China ( www.wsj.com ) 26-12-31 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T22:04:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 14060611007655479752
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "19. 习近平新年讲话展现中国坚韧创新的形象 - WSJ",
+      "when": "2026-12-31T22:04:00+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "19. 习近平新年讲话展现中国坚韧创新的形象 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "19. 习近平新年讲话展",
+      "keywords": [
+        "Year",
+        "www",
+        "Innovative",
+        "China",
+        "WSJ",
+        "Projects",
+        "Image",
+        "New",
+        "Speech",
+        "wsj",
+        "Resilient",
+        "com",
+        "中国"
+      ],
+      "start_hint": "2026-12-31T22:04:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "19. 习近平新年讲话展现中国坚韧创新的形象 - WSJ",
+        "happened_at": "2026-12-31T22:04:00+08:00",
+        "reported_at": "2026-12-31T22:04:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__2988b3e104372e9248a3b78abec89621ebbab7e8/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "112473032679"
+  }
+}

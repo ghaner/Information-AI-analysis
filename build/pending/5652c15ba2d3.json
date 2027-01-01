@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "5652c15ba2d3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__92ef159dc1138707786f11c46f096e6f5dcff565",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__92ef159dc1138707786f11c46f096e6f5dcff565/",
+    "original_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbl9IRWtudU9LQk9zeWVlT2d6VkU3YllqNkdYMWFwYWdJQ19wZFhrOVprb3ozZWFZMVB1bU9odU9uTEJlWlFtNXBXMHBMN3VSb3VIMnBzc3ZiQVpJWVl4ak92Tk1tN3NRTXI1VnBUZ3BrLWdMdmJkb3dUaXJjR1g2SUdYbzNwMWl1d1R5a05jcW5RdEVyYm9RTXY2V0Zndw?oc=5",
+    "title": "57. 报道称，克什米尔喜马拉雅山脉一村庄发生雪崩，至少28人遇难 - AP News",
+    "body": "At least 28 people killed by avalanche in Himalayan village in Kashmir, report says ( news.google.com ) 26-12-31 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T17:52:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 4429814210054278591
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 报道称，克什米尔喜马拉雅山脉一村庄发生雪崩，至少28人遇难 - AP News",
+      "when": "2026-12-31T17:52:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 报道称，克什米尔喜马拉雅山脉一村庄发生雪崩，至少28人遇难 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNbl9IRWtudU9LQk9zeWVlT2d6VkU3YllqNkdYMWFwYWdJQ19wZFhrOVprb3ozZWFZMVB1bU9odU9uTEJlWlFtNXBXMHBMN3VSb3VIMnBzc3ZiQVpJWVl4ak92Tk1tN3NRTXI1VnBUZ3BrLWdMdmJkb3dUaXJjR1g2SUdYbzNwMWl1d1R5a05jcW5RdEVyYm9RTXY2V0Zndw?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 报道称，克什米尔",
+      "keywords": [
+        "killed",
+        "report",
+        "least",
+        "says",
+        "Kashmir",
+        "village",
+        "google",
+        "people",
+        "avalanche",
+        "news",
+        "News",
+        "com",
+        "Himalayan"
+      ],
+      "start_hint": "2026-12-31T17:52:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 报道称，克什米尔喜马拉雅山脉一村庄发生雪崩，至少28人遇难 - AP News",
+        "happened_at": "2026-12-31T17:52:00+08:00",
+        "reported_at": "2026-12-31T17:52:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__92ef159dc1138707786f11c46f096e6f5dcff565/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5652c15ba2d3"
+  }
+}

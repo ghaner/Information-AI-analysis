@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "74905ce71153",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%9F%B3%E5%AE%87%E5%A5%87%E6%99%92%E7%BB%93%E5%A9%9A%E7%85%A7%EF%BC%9A2027%E7%88%B1%E4%BD%A0%E7%88%B1%E5%A6%BB",
+    "link": "https://www.baidu.com/s?wd=%E7%9F%B3%E5%AE%87%E5%A5%87%E6%99%92%E7%BB%93%E5%A9%9A%E7%85%A7%EF%BC%9A2027%E7%88%B1%E4%BD%A0%E7%88%B1%E5%A6%BB",
+    "original_link": "",
+    "title": "石宇奇晒结婚照：2027爱你爱妻",
+    "body": "1月1日，羽毛球运动员石宇奇晒出赛场照和结婚照，配文：高光，沉淀，转瞬之间，球场有换边，人生亦有，2027爱你爱妻！",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/003041e853a7c3b60289179d6f6a7519",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "4858300",
+    "simhash": 1653515734925680148
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "石宇奇晒结婚照：2027爱你爱妻",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "石宇奇晒结婚照：2027爱你爱妻",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%9F%B3%E5%AE%87%E5%A5%87%E6%99%92%E7%BB%93%E5%A9%9A%E7%85%A7%EF%BC%9A2027%E7%88%B1%E4%BD%A0%E7%88%B1%E5%A6%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "石宇奇晒结婚照：2027",
+      "keywords": [],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "石宇奇晒结婚照：2027爱你爱妻",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%9F%B3%E5%AE%87%E5%A5%87%E6%99%92%E7%BB%93%E5%A9%9A%E7%85%A7%EF%BC%9A2027%E7%88%B1%E4%BD%A0%E7%88%B1%E5%A6%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "74905ce71153"
+  }
+}

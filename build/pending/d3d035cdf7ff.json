@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "d3d035cdf7ff",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%A2%AB%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E7%82%B9%E5%90%8D%E5%82%AC%E7%A8%8E%E7%9A%84%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%8E%B0%E8%BA%AB%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E8%A2%AB%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E7%82%B9%E5%90%8D%E5%82%AC%E7%A8%8E%E7%9A%84%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%8E%B0%E8%BA%AB%E4%BA%86",
+    "original_link": "",
+    "title": "被税务部门点名催税的潘张欣现身了",
+    "body": "2027年1月1日，SOHO中国联合创始人潘张欣在社交平台“X”发文现身。此前，2026年12月23日，国家税务总局北京市朝阳区税务局呼家楼税务所发布公告，因多次电话联系不上潘张欣，采取公告送达方式，催促其就离岸信托相关收入申报缴纳个人所得税。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/54f8b19833ac64d6c137f8148d41a962",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "5902373",
+    "simhash": 7129959476119305652
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "被税务部门点名催税的潘张欣现身了",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国",
+        "北京"
+      ],
+      "why": [
+        "此前，2026年12月23日，国家税务总局北京市朝阳区税务局呼家楼税务所发布公告，因多次电话联系不上潘张欣，采取公告送达方式，催促其就离岸信托相关收入申报缴纳个人所得税"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "被税务部门点名催税的潘张欣现身了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "北京"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%A2%AB%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E7%82%B9%E5%90%8D%E5%82%AC%E7%A8%8E%E7%9A%84%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%8E%B0%E8%BA%AB%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "被税务部门点名催税的潘张",
+      "keywords": [
+        "SOHO",
+        "中国",
+        "北京"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "被税务部门点名催税的潘张欣现身了",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%A2%AB%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E7%82%B9%E5%90%8D%E5%82%AC%E7%A8%8E%E7%9A%84%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%8E%B0%E8%BA%AB%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d3d035cdf7ff"
+  }
+}

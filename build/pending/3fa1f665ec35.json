@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "3fa1f665ec35",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%B7%B4%E4%B8%93%E5%AE%B6%E7%A7%B0%E6%8B%89%E7%BE%8E%E5%B0%86%E8%BF%8E%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E5%85%B3%E9%94%AE%E6%9C%9F",
+    "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E4%B8%93%E5%AE%B6%E7%A7%B0%E6%8B%89%E7%BE%8E%E5%B0%86%E8%BF%8E%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E5%85%B3%E9%94%AE%E6%9C%9F",
+    "original_link": "",
+    "title": "巴专家称拉美将迎对华合作关键期",
+    "body": "2026年12月28日，巴西专家撰文指出，2027年将是中国与拉美和加勒比地区关系发展的关键年份，双方迈入战略合作新阶段，迎来对华合作关键机遇期。",
+    "image": "http://t9.baidu.com/it/u=436304863,2393599291&fm=3035&app=3035&f=JPEG?w=1197&h=615&s=3ACFAC449499906D5A9E0C13030050CA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "1860749",
+    "simhash": 54069953863355044
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "巴专家称拉美将迎对华合作关键期",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "巴专家称拉美将迎对华合作关键期 2026年12月28日，巴西专家撰文指出，2027年将是中国与拉美和加勒比地区关系发展的关键年份，双方迈入战略合作新阶段，迎来对华合作关键机遇期"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "巴专家称拉美将迎对华合作关键期",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%B7%B4%E4%B8%93%E5%AE%B6%E7%A7%B0%E6%8B%89%E7%BE%8E%E5%B0%86%E8%BF%8E%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E5%85%B3%E9%94%AE%E6%9C%9F"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "巴专家称拉美将迎对华合作",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "巴专家称拉美将迎对华合作关键期",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%B7%B4%E4%B8%93%E5%AE%B6%E7%A7%B0%E6%8B%89%E7%BE%8E%E5%B0%86%E8%BF%8E%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E5%85%B3%E9%94%AE%E6%9C%9F"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3fa1f665ec35"
+  }
+}

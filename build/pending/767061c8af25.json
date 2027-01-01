@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "767061c8af25",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__eb40d7b22e76c42ab0be8560c9758747a8ce009e",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__eb40d7b22e76c42ab0be8560c9758747a8ce009e/",
+    "original_link": "https://www.reuters.com/world/europe/ukraine-touts-2026-battlefield-gains-russian-advance-stalls-2026-12-31/",
+    "title": "30. 乌克兰称2026年战场取得进展，俄罗斯攻势陷入停滞 - Reuters",
+    "body": "Ukraine touts 2026 battlefield gains as Russian advance stalls ( www.reuters.com ) 26-12-31 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T23:25:43+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 14872950720299420022
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "30. 乌克兰称2026年战场取得进展，俄罗斯攻势陷入停滞 - Reuters",
+      "when": "2026-12-31T23:25:43+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. 乌克兰称2026年战场取得进展，俄罗斯攻势陷入停滞 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/europe/ukraine-touts-2026-battlefield-gains-russian-advance-stalls-2026-12-31/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "30. 乌克兰称2026",
+      "keywords": [
+        "Ukraine",
+        "俄罗斯",
+        "advance",
+        "www",
+        "reuters",
+        "touts",
+        "Russian",
+        "乌克兰",
+        "gains",
+        "stalls",
+        "battlefield",
+        "com",
+        "Reuters"
+      ],
+      "start_hint": "2026-12-31T23:25:43+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. 乌克兰称2026年战场取得进展，俄罗斯攻势陷入停滞 - Reuters",
+        "happened_at": "2026-12-31T23:25:43+08:00",
+        "reported_at": "2026-12-31T23:25:43+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__eb40d7b22e76c42ab0be8560c9758747a8ce009e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "767061c8af25"
+  }
+}

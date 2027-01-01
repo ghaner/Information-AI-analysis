@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "c3c18ed34100",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__3cf71dd56912f74b5c427293febe6b76d59c332c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__3cf71dd56912f74b5c427293febe6b76d59c332c/",
+    "original_link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026",
+    "title": "104. 今日股市：特朗普推动市场，油价和铜价大涨 - WSJ",
+    "body": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump ( www.wsj.com ) 26-12-31 #WSJ",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T19:35:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 14832981643230699342
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "104. 今日股市：特朗普推动市场，油价和铜价大涨 - WSJ",
+      "when": "2026-12-31T19:35:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "104. 今日股市：特朗普推动市场，油价和铜价大涨 - WSJ",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "104. 今日股市：特朗",
+      "keywords": [
+        "Market",
+        "With",
+        "Copper",
+        "www",
+        "Oil",
+        "Drives",
+        "WSJ",
+        "Stock",
+        "Today",
+        "Jump",
+        "and",
+        "wsj",
+        "Markets",
+        "Trump",
+        "特朗普",
+        "com"
+      ],
+      "start_hint": "2026-12-31T19:35:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "104. 今日股市：特朗普推动市场，油价和铜价大涨 - WSJ",
+        "happened_at": "2026-12-31T19:35:00+08:00",
+        "reported_at": "2026-12-31T19:35:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__3cf71dd56912f74b5c427293febe6b76d59c332c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c3c18ed34100"
+  }
+}

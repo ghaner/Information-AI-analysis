@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "3d8d5bcdd3c7",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%92%8C%E5%9B%A2%E9%98%9F%E5%9C%A8%E9%BB%91%E6%B2%B3%E6%94%BE%E7%83%9F%E8%8A%B1",
+    "link": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%92%8C%E5%9B%A2%E9%98%9F%E5%9C%A8%E9%BB%91%E6%B2%B3%E6%94%BE%E7%83%9F%E8%8A%B1",
+    "original_link": "",
+    "title": "雷军和团队在黑河放烟花",
+    "body": "2026年12月31日晚，雷军与团队在黑龙江黑河冬测基地燃放烟花送新年祝福。这是其连续第三年赴黑河参与冬测，期间澎程N70 Max完成极寒长途挑战。",
+    "image": "http://gips0.baidu.com/it/u=1462462097,909656807&fm=3041&app=3041&f=JPEG?w=800&h=1448&s=E4741CC7961205DCD909E19B01008091",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "1700812",
+    "simhash": 9306235782519081848
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "雷军和团队在黑河放烟花",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "雷军和团队在黑河放烟花",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%92%8C%E5%9B%A2%E9%98%9F%E5%9C%A8%E9%BB%91%E6%B2%B3%E6%94%BE%E7%83%9F%E8%8A%B1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "雷军和团队在黑河放烟花",
+      "keywords": [
+        "N70",
+        "Max"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "雷军和团队在黑河放烟花",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%92%8C%E5%9B%A2%E9%98%9F%E5%9C%A8%E9%BB%91%E6%B2%B3%E6%94%BE%E7%83%9F%E8%8A%B1"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3d8d5bcdd3c7"
+  }
+}

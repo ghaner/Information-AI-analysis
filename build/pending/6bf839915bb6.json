@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "6bf839915bb6",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__d3a8b1d4fb08b873242d09f1edce666540cb65f3",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__d3a8b1d4fb08b873242d09f1edce666540cb65f3/",
+    "original_link": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
+    "title": "33. 特朗普对铜征收15%的关税，可能加剧住房和科技领域的通胀压力 - ABC News - 突发新闻、最新新闻和视频",
+    "body": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech - ABC News - Breaking News, Latest News and Videos ( abcnews.com ) 02:09",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T02:09:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 11261325788801234348
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "可能加剧住房和科技"
+      ],
+      "what": "33. 特朗普对铜征收15%的关税，可能加剧住房和科技领域的通胀压力 - ABC News - 突发新闻、最新新闻和视频",
+      "when": "2027-01-01T02:09:32+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "33. 特朗普对铜征收15%的关税，可能加剧住房和科技领域的通胀压力 - ABC News - 突发新闻、最新新闻和视频",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "可能加剧住房和科技",
+      "keywords": [
+        "housing",
+        "and",
+        "可能加剧住房和科技",
+        "pressure",
+        "Breaking",
+        "tech",
+        "tariff",
+        "hits",
+        "Trump",
+        "News",
+        "Videos",
+        "potentially",
+        "ABC",
+        "copper",
+        "inflationary",
+        "特朗普",
+        "com",
+        "abcnews",
+        "adding",
+        "Latest",
+        "with"
+      ],
+      "start_hint": "2027-01-01T02:09:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "33. 特朗普对铜征收15%的关税，可能加剧住房和科技领域的通胀压力 - ABC News - 突发新闻、最新新闻和视频",
+        "happened_at": "2027-01-01T02:09:32+08:00",
+        "reported_at": "2027-01-01T02:09:32+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__d3a8b1d4fb08b873242d09f1edce666540cb65f3/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "6bf839915bb6"
+  }
+}

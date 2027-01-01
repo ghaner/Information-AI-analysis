@@ -1,0 +1,126 @@
+{
+  "article": {
+    "id": "22bd74e9668b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__bf1d5b16387674765c3902ac81b0edfeb088c251",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__bf1d5b16387674765c3902ac81b0edfeb088c251/",
+    "original_link": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+    "title": "40. 特朗普签署法案，禁止中国汽车至少15年进入美国市场，为美国汽车制造商带来胜利 - AP News",
+    "body": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers ( apnews.com ) 04:06 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T04:06:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 14008392368808968328
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "40. 特朗普签署法案，禁止中国汽车至少15年进入美国市场，为美国汽车制造商带来胜利 - AP News",
+      "when": "2027-01-01T04:06:00+08:00",
+      "where": [
+        "中国",
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "40. 特朗普签署法案，禁止中国汽车至少15年进入美国市场，为美国汽车制造商带来胜利 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "40. 特朗普签署法案，",
+      "keywords": [
+        "Chinese",
+        "for",
+        "autos",
+        "handing",
+        "from",
+        "automakers",
+        "bill",
+        "banning",
+        "least",
+        "win",
+        "signs",
+        "years",
+        "apnews",
+        "Trump",
+        "特朗普",
+        "News",
+        "com",
+        "中国",
+        "美国"
+      ],
+      "start_hint": "2027-01-01T04:06:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "40. 特朗普签署法案，禁止中国汽车至少15年进入美国市场，为美国汽车制造商带来胜利 - AP News",
+        "happened_at": "2027-01-01T04:06:00+08:00",
+        "reported_at": "2027-01-01T04:06:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__bf1d5b16387674765c3902ac81b0edfeb088c251/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "22bd74e9668b"
+  }
+}

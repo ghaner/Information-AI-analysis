@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "24457b54c96c",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__735d0d13c7db1f319d460edfc98adfe2f480540e",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__735d0d13c7db1f319d460edfc98adfe2f480540e/",
+    "original_link": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+    "title": "20. 俄罗斯在2026年伊始于战场上推进，并期待和平协议将顿巴斯交给自己。乌克兰则在年末发起反攻，将战火进一步带入俄罗斯境内。 - Meduza",
+    "body": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia. ( meduza.io ) 26-12-31 #Meduza",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T16:23:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 12667728576279296420
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "20. 俄罗斯在2026年伊始于战场上推进，并期待和平协议将顿巴斯交给自己。乌克兰则在年末发起反攻，将战火进一步带入俄罗斯境内。 - Meduza",
+      "when": "2026-12-31T16:23:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "20. 俄罗斯在2026年伊始于战场上推进，并期待和平协议将顿巴斯交给自己",
+        "乌克兰则在年末发起反攻，将战火进一步带入俄罗斯境内"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "20. 俄罗斯在2026年伊始于战场上推进，并期待和平协议将顿巴斯交给自己。乌克兰则在年末发起反攻，将战火进一步带入俄罗斯境内。 - Meduza",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "20. 俄罗斯在2026",
+      "keywords": [
+        "Meduza",
+        "Donbas",
+        "hand",
+        "year",
+        "the",
+        "and",
+        "expecting",
+        "into",
+        "bringing",
+        "ended",
+        "Ukraine",
+        "俄罗斯",
+        "advancing",
+        "counterattacking",
+        "peace",
+        "battlefield",
+        "deeper",
+        "deal",
+        "Russia",
+        "乌克兰",
+        "meduza",
+        "war",
+        "began"
+      ],
+      "start_hint": "2026-12-31T16:23:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "20. 俄罗斯在2026年伊始于战场上推进，并期待和平协议将顿巴斯交给自己。乌克兰则在年末发起反攻，将战火进一步带入俄罗斯境内。 - Meduza",
+        "happened_at": "2026-12-31T16:23:00+08:00",
+        "reported_at": "2026-12-31T16:23:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2026_12_31__735d0d13c7db1f319d460edfc98adfe2f480540e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "24457b54c96c"
+  }
+}

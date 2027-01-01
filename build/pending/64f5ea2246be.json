@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "64f5ea2246be",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__c7490937b751b4c370765d02df779945fee7d518",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__c7490937b751b4c370765d02df779945fee7d518/",
+    "original_link": "https://ktla.com/news/nationworld/uber-driver-arrested-25k-overcharge/",
+    "title": "53. 警方称，Uber司机因向一名90岁老人收取超过2.6万美元的回家车费而被捕 - KTLA",
+    "body": "Uber driver arrested after charging 90-year-old more than 26K for ride home, police say ( ktla.com ) 26-12-31 #KTLA",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T23:11:05+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 5285179511988530606
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "53. 警方称，Uber司机因向一名90岁老人收取超过2.6万美元的回家车费而被捕 - KTLA",
+      "when": "2026-12-31T23:11:05+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "53. 警方称，Uber司机因向一名90岁老人收取超过2.6万美元的回家车费而被捕 - KTLA Uber driver arrested after charging 90-year-old more than 26K for ride home, police say ( ktla.com ) 26-12-31 #KTLA"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "53. 警方称，Uber司机因向一名90岁老人收取超过2.6万美元的回家车费而被捕 - KTLA",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://ktla.com/news/nationworld/uber-driver-arrested-25k-overcharge/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "53. 警方称，Uber",
+      "keywords": [
+        "for",
+        "ride",
+        "com",
+        "say",
+        "after",
+        "driver",
+        "old",
+        "arrested",
+        "year",
+        "Uber",
+        "police",
+        "charging",
+        "more",
+        "than",
+        "KTLA",
+        "ktla",
+        "home"
+      ],
+      "start_hint": "2026-12-31T23:11:05+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "53. 警方称，Uber司机因向一名90岁老人收取超过2.6万美元的回家车费而被捕 - KTLA",
+        "happened_at": "2026-12-31T23:11:05+08:00",
+        "reported_at": "2026-12-31T23:11:05+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__c7490937b751b4c370765d02df779945fee7d518/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "64f5ea2246be"
+  }
+}

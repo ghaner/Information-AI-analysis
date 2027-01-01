@@ -1,0 +1,111 @@
+{
+  "article": {
+    "id": "06bcfb1604a0",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7",
+    "link": "https://www.baidu.com/s?wd=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7",
+    "original_link": "",
+    "title": "法院裁定：恒大地产集团破产",
+    "body": "2026年12月31日，广州中级人民法院裁定宣告恒大地产集团有限公司破产。此前，广州中院于2026年8月21日裁定受理恒大破产清算一案并指定管理人。经清查，恒大不能清偿到期债务且资产不足以清偿全部债务，无人提出重整或和解申请，法院遂依法宣告其破产。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/8ebb653c27cd6adb75d095362f84df26",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "2018249",
+    "simhash": 2370587010224323348
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "恒大地产集团",
+        "法院裁定宣告恒大地产集团",
+        "有限公司"
+      ],
+      "what": "法院裁定：恒大地产集团破产",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "广州"
+      ],
+      "why": [
+        "此前，广州中院于2026年8月21日裁定受理恒大破产清算一案并指定管理人"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "法院裁定：恒大地产集团破产",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "广州"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "恒大地产集团",
+      "keywords": [
+        "裁定宣告恒大地产集团",
+        "有限公司",
+        "恒大地产集团",
+        "广州"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "法院裁定：恒大地产集团破产",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "06bcfb1604a0"
+  }
+}

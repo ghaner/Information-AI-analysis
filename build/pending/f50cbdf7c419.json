@@ -1,0 +1,117 @@
+{
+  "article": {
+    "id": "f50cbdf7c419",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__da37a629ebffacf938d47dea948224f974ad7155",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__da37a629ebffacf938d47dea948224f974ad7155/",
+    "original_link": "https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents/",
+    "title": "54. 微软 AI 高管预测 2027 年将发生“严重失控”事件 - The Hill",
+    "body": "Microsoft AI exec predicts ‘serious loss of control’ incident in 2027 ( thehill.com ) 00:08 #The Hill",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T00:08:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 2927979719676871502
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "54. 微软 AI 高管预测 2027 年将发生“严重失控”事件 - The Hill",
+      "when": "2027-01-01T00:08:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "54. 微软 AI 高管预测 2027 年将发生“严重失控”事件 - The Hill Microsoft AI exec predicts ‘serious loss of control’ incident in 2027 ( thehill.com ) 00:08 #The Hill"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "54. 微软 AI 高管预测 2027 年将发生“严重失控”事件 - The Hill",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "54. 微软 AI 高管",
+      "keywords": [
+        "predicts",
+        "incident",
+        "微软",
+        "control",
+        "thehill",
+        "serious",
+        "The",
+        "exec",
+        "Microsoft",
+        "Hill",
+        "com",
+        "loss"
+      ],
+      "start_hint": "2027-01-01T00:08:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "54. 微软 AI 高管预测 2027 年将发生“严重失控”事件 - The Hill",
+        "happened_at": "2027-01-01T00:08:00+08:00",
+        "reported_at": "2027-01-01T00:08:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__da37a629ebffacf938d47dea948224f974ad7155/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f50cbdf7c419"
+  }
+}

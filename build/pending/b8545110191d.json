@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "b8545110191d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__fd75b9cf9dd81fb66fb3172656ff63f9e91f7343",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__fd75b9cf9dd81fb66fb3172656ff63f9e91f7343/",
+    "original_link": "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html",
+    "title": "59. 华尔街预计标普500指数将在2027年上涨——但对涨幅能有多大看法不一 - Yahoo Finance",
+    "body": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go ( finance.yahoo.com ) 26-12-31 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2026-12-31T23:45:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 17303467104688540725
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "59. 华尔街预计标普500指数将在2027年上涨——但对涨幅能有多大看法不一 - Yahoo Finance",
+      "when": "2026-12-31T23:45:27+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "59. 华尔街预计标普500指数将在2027年上涨——但对涨幅能有多大看法不一 - Yahoo Finance Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go ( finance.yahoo.com ) 26-12-31 #Yahoo Finance"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "59. 华尔街预计标普500指数将在2027年上涨——但对涨幅能有多大看法不一 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "59. 华尔街预计标普5",
+      "keywords": [
+        "Yahoo",
+        "high",
+        "sees",
+        "Street",
+        "yahoo",
+        "but",
+        "how",
+        "finance",
+        "Finance",
+        "can",
+        "split",
+        "rising",
+        "Wall",
+        "com"
+      ],
+      "start_hint": "2026-12-31T23:45:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "59. 华尔街预计标普500指数将在2027年上涨——但对涨幅能有多大看法不一 - Yahoo Finance",
+        "happened_at": "2026-12-31T23:45:27+08:00",
+        "reported_at": "2026-12-31T23:45:27+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2026_12_31__fd75b9cf9dd81fb66fb3172656ff63f9e91f7343/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b8545110191d"
+  }
+}

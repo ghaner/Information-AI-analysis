@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "acbe669d19e6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%85%A8%E7%90%833.5%E4%BA%BF%E9%83%A8iPhone%E6%81%90%E9%9D%A2%E4%B8%B4%E5%AE%89%E5%85%A8%E5%A8%81%E8%83%81",
+    "link": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%833.5%E4%BA%BF%E9%83%A8iPhone%E6%81%90%E9%9D%A2%E4%B8%B4%E5%AE%89%E5%85%A8%E5%A8%81%E8%83%81",
+    "original_link": "",
+    "title": "全球3.5亿部iPhone恐面临安全威胁",
+    "body": "12月30日报告显示，约3.5亿台未更新iPhone面临“d0wnp0ur”恶意代码攻击，该程序利用漏洞通过网站无感窃密，苹果已在iOS 27.3修复。",
+    "image": "http://t7.baidu.com/it/u=301052858,513827509&fm=3035&app=3035&f=JPEG?w=780&h=452&s=AEA06085006B2F1B9C3D34970300E082",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "2181642",
+    "simhash": 9583819450671906949
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "全球3.5亿部iPhone恐面临安全威胁",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "全球3.5亿部iPhone恐面临安全威胁 12月30日报告显示，约3.5亿台未更新iPhone面临“d0wnp0ur”恶意代码攻击，该程序利用漏洞通过网站无感窃密，苹果已在iOS 27.3修复"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "d0wnp0ur",
+        "source": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%833.5%E4%BA%BF%E9%83%A8iPhone%E6%81%90%E9%9D%A2%E4%B8%B4%E5%AE%89%E5%85%A8%E5%A8%81%E8%83%81"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "全球3.5亿部iPhone恐面临安全威胁",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%833.5%E4%BA%BF%E9%83%A8iPhone%E6%81%90%E9%9D%A2%E4%B8%B4%E5%AE%89%E5%85%A8%E5%A8%81%E8%83%81"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "全球3.5亿部iPhon",
+      "keywords": [
+        "苹果",
+        "iOS",
+        "d0wnp0ur",
+        "iPhone"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "全球3.5亿部iPhone恐面临安全威胁",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%833.5%E4%BA%BF%E9%83%A8iPhone%E6%81%90%E9%9D%A2%E4%B8%B4%E5%AE%89%E5%85%A8%E5%A8%81%E8%83%81"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "acbe669d19e6"
+  }
+}

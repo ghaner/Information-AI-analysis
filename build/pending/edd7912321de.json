@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "edd7912321de",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%AD%98%E5%82%A8%E2%80%9C%E5%B9%B4%E6%9C%AB%E7%BF%BB%E8%BD%A6%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E5%AD%98%E5%82%A8%E2%80%9C%E5%B9%B4%E6%9C%AB%E7%BF%BB%E8%BD%A6%E2%80%9D",
+    "original_link": "",
+    "title": "存储“年末翻车”",
+    "body": "2026年12月，受终端需求疲软与年末库存调整影响，存储芯片价格大幅下跌。NAND闪存现货价两月跌超50%，DDR5合约价跌近10%，下游模组厂面临严峻去库存压力。",
+    "image": "http://t7.baidu.com/it/u=2890152753,2048273306&fm=217&app=125&f=JPEG?w=788&h=444&s=B93B409466F0B9DAD43E15860300F088",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "604820",
+    "simhash": 9846980081854054944
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "存储“年末翻车”",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "存储“年末翻车” 2026年12月，受终端需求疲软与年末库存调整影响，存储芯片价格大幅下跌"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "存储“年末翻车”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%AD%98%E5%82%A8%E2%80%9C%E5%B9%B4%E6%9C%AB%E7%BF%BB%E8%BD%A6%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "存储“年末翻车”",
+      "keywords": [
+        "DDR5",
+        "NAND"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "存储“年末翻车”",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%AD%98%E5%82%A8%E2%80%9C%E5%B9%B4%E6%9C%AB%E7%BF%BB%E8%BD%A6%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "edd7912321de"
+  }
+}

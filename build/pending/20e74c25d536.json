@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "20e74c25d536",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%AF%8D%E4%BA%B2%E9%80%81%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F%E9%BC%93%E5%8A%B1%E5%A4%A7%E5%AE%B6%E8%BF%BD%E6%A2%A6",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%AF%8D%E4%BA%B2%E9%80%81%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F%E9%BC%93%E5%8A%B1%E5%A4%A7%E5%AE%B6%E8%BF%BD%E6%A2%A6",
+    "original_link": "",
+    "title": "马斯克母亲送新年祝福鼓励大家追梦",
+    "body": "1月1日，梅耶·马斯克发布新年祝福，以“年龄不是限制”鼓励大众勇敢追梦。她同时向中国朋友致以问候，期待早日重返中国并多去各地看看。",
+    "image": "http://t13.baidu.com/it/u=880532916,430851145&fm=225&app=113&f=JPEG?w=720&h=1280&s=E306F0094A425EC6143A78DC030050BE",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "1850167",
+    "simhash": 10408526848033120984
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马斯克母亲送新年祝福鼓励大家追梦",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "年龄不是限制",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%AF%8D%E4%BA%B2%E9%80%81%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F%E9%BC%93%E5%8A%B1%E5%A4%A7%E5%AE%B6%E8%BF%BD%E6%A2%A6"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马斯克母亲送新年祝福鼓励大家追梦",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%AF%8D%E4%BA%B2%E9%80%81%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F%E9%BC%93%E5%8A%B1%E5%A4%A7%E5%AE%B6%E8%BF%BD%E6%A2%A6"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马斯克母亲送新年祝福鼓励",
+      "keywords": [
+        "马斯克",
+        "中国"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马斯克母亲送新年祝福鼓励大家追梦",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%AF%8D%E4%BA%B2%E9%80%81%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F%E9%BC%93%E5%8A%B1%E5%A4%A7%E5%AE%B6%E8%BF%BD%E6%A2%A6"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "20e74c25d536"
+  }
+}

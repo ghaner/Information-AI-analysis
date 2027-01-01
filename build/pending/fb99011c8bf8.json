@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "fb99011c8bf8",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__7b074a19c095e1bf569f28b72c5bd9d5a46740bb",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__7b074a19c095e1bf569f28b72c5bd9d5a46740bb/",
+    "original_link": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
+    "title": "1. 伊朗深埋地下的核设施令美国最大型炸弹面临挑战 - The Washington Post",
+    "body": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs ( www.washingtonpost.com ) 12:05 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T12:05:52+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 14053043564493656330
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "1. 伊朗深埋地下的核设施令美国最大型炸弹面临挑战 - The Washington Post",
+      "when": "2027-01-01T12:05:52+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "1. 伊朗深埋地下的核设施令美国最大型炸弹面临挑战 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "1. 伊朗深埋地下的核设",
+      "keywords": [
+        "伊朗",
+        "for",
+        "site",
+        "com",
+        "www",
+        "nuclear",
+        "The",
+        "buried",
+        "biggest",
+        "bombs",
+        "washingtonpost",
+        "poses",
+        "Post",
+        "deeply",
+        "challenge",
+        "Washington",
+        "Iran",
+        "美国"
+      ],
+      "start_hint": "2027-01-01T12:05:52+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 伊朗深埋地下的核设施令美国最大型炸弹面临挑战 - The Washington Post",
+        "happened_at": "2027-01-01T12:05:52+08:00",
+        "reported_at": "2027-01-01T12:05:52+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__7b074a19c095e1bf569f28b72c5bd9d5a46740bb/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fb99011c8bf8"
+  }
+}

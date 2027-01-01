@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "69c15384cb2d",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__6660999e421c9994039c5e7c578c7b1de9ea980c",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__6660999e421c9994039c5e7c578c7b1de9ea980c/",
+    "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
+    "title": "5. 特朗普下调扩大美国生产企业的汽车关税税率 - Bloomberg.com",
+    "body": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production ( www.bloomberg.com ) 06:13 #Bloomberg.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T06:13:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 6890861643927016286
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "5. 特朗普下调扩大美国生产企业的汽车关税税率 - Bloomberg.com",
+      "when": "2027-01-01T06:13:08+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "5. 特朗普下调扩大美国生产企业的汽车关税税率 - Bloomberg.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "5. 特朗普下调扩大美国",
+      "keywords": [
+        "Expand",
+        "Firms",
+        "Auto",
+        "www",
+        "Cuts",
+        "Rate",
+        "For",
+        "Tariff",
+        "Production",
+        "That",
+        "Bloomberg",
+        "Trump",
+        "bloomberg",
+        "特朗普",
+        "com",
+        "美国"
+      ],
+      "start_hint": "2027-01-01T06:13:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "5. 特朗普下调扩大美国生产企业的汽车关税税率 - Bloomberg.com",
+        "happened_at": "2027-01-01T06:13:08+08:00",
+        "reported_at": "2027-01-01T06:13:08+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__6660999e421c9994039c5e7c578c7b1de9ea980c/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "69c15384cb2d"
+  }
+}

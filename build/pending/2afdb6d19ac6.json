@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "2afdb6d19ac6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E7%82%B8+Grok+5%E5%8F%91%E5%B8%83",
+    "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E7%82%B8+Grok+5%E5%8F%91%E5%B8%83",
+    "original_link": "",
+    "title": "马斯克新年第一炸 Grok 5发布",
+    "body": "2027年开年第一天，马斯克旗下SpaceX SI宣布Grok 5 Beta发布。该模型拥有1.8万亿参数，动用22万张GPU在11天内完成训练，并在FrontierRSI排行榜上登顶全球第一，跑分超越多款竞品。目前Grok 5已开放Beta申请，API测试期间打五折。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/05cd208deb998f149e2d116e867e1233",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "4058916",
+    "simhash": 3070298814775196369
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "马斯克新年第一炸 Grok 5发布",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "马斯克新年第一炸 Grok 5发布 2027年开年第一天，马斯克旗下SpaceX SI宣布Grok 5 Beta发布"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "马斯克新年第一炸 Grok 5发布",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E7%82%B8+Grok+5%E5%8F%91%E5%B8%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "马斯克新年第一炸 Gro",
+      "keywords": [
+        "Grok",
+        "SpaceX",
+        "GPU",
+        "API",
+        "Beta",
+        "FrontierRSI",
+        "马斯克"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "马斯克新年第一炸 Grok 5发布",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E7%82%B8+Grok+5%E5%8F%91%E5%B8%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "2afdb6d19ac6"
+  }
+}

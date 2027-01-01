@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "935f783d2792",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E4%B8%9C%E9%83%A8%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%AF%B7%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB",
+    "link": "https://www.baidu.com/s?wd=%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E4%B8%9C%E9%83%A8%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%AF%B7%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB",
+    "original_link": "",
+    "title": "刚果（金）东部中国公民请立即撤离",
+    "body": "2026年12月31日，中国驻刚果(金)使馆紧急提醒，因东部安全形势恶化及矿区遭空袭，在南基伍省等地采金的中国公民务必立即停止作业并迅速撤离。",
+    "image": "http://t13.baidu.com/it/u=536622797,326054970&fm=225&app=113&f=JPEG?w=381&h=509&s=B2A14DA1C83A8FCC04B93D3C0300804A",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "3428672",
+    "simhash": 11143759150936182450
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "刚果（金）东部中国公民请立即撤离",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "刚果（金）东部中国公民请立即撤离 2026年12月31日，中国驻刚果(金)使馆紧急提醒，因东部安全形势恶化及矿区遭空袭，在南基伍省等地采金的中国公民务必立即停止作业并迅速撤离"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "刚果（金）东部中国公民请立即撤离",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E4%B8%9C%E9%83%A8%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%AF%B7%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "刚果（金）东部中国公民请",
+      "keywords": [
+        "中国"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "刚果（金）东部中国公民请立即撤离",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E4%B8%9C%E9%83%A8%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%AF%B7%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "935f783d2792"
+  }
+}

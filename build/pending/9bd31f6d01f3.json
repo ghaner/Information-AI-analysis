@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "9bd31f6d01f3",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%94%AE%E8%BF%9E%E7%BB%AD4%E5%B9%B4%E5%A4%BA%E5%BE%97%E5%85%A8%E5%9B%BD%E9%94%80%E5%86%A0",
+    "link": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%94%AE%E8%BF%9E%E7%BB%AD4%E5%B9%B4%E5%A4%BA%E5%BE%97%E5%85%A8%E5%9B%BD%E9%94%80%E5%86%A0",
+    "original_link": "",
+    "title": "保时捷女销售连续4年夺得全国销冠",
+    "body": "1月1日，青岛保时捷女销售牟倩文发文回应连续第四年夺得全国销冠，感谢新老车主支持并称会继续加油。此前，她曾因业绩走红遭质疑及AI伪造不雅视频网暴，其选择报警维权。值得注意的是，其所在美东汽车集团正面临营收下滑与亏损压力。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/5c1c330e6d65300011586e5340c089c4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:24:17+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-01T15:24:17+08:00",
+    "hot_score": "5613944",
+    "simhash": 1198820411562295424
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "其所在美东汽车集团"
+      ],
+      "what": "保时捷女销售连续4年夺得全国销冠",
+      "when": "2027-01-01T15:24:17+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "此前，她曾因业绩走红遭质疑及AI伪造不雅视频网暴，其选择报警维权"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "保时捷女销售连续4年夺得全国销冠",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%94%AE%E8%BF%9E%E7%BB%AD4%E5%B9%B4%E5%A4%BA%E5%BE%97%E5%85%A8%E5%9B%BD%E9%94%80%E5%86%A0"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "其所在美东汽车集团",
+      "keywords": [
+        "其所在美东汽车集团"
+      ],
+      "start_hint": "2027-01-01T15:24:17+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "保时捷女销售连续4年夺得全国销冠",
+        "happened_at": "2027-01-01T15:24:17+08:00",
+        "reported_at": "2027-01-01T15:24:17+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%94%AE%E8%BF%9E%E7%BB%AD4%E5%B9%B4%E5%A4%BA%E5%BE%97%E5%85%A8%E5%9B%BD%E9%94%80%E5%86%A0"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9bd31f6d01f3"
+  }
+}

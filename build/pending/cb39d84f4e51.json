@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "cb39d84f4e51",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__a6dda8c29a967bb200e467ff44cf18e5c7e41622",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__a6dda8c29a967bb200e467ff44cf18e5c7e41622/",
+    "original_link": "https://apnews.com/article/stock-markets-holiday-trump-dollar-inflation-336451e25b4884a601ec0e85366b7543",
+    "title": "4. 亚洲市场休市，将于下周新年后重新开市 - AP News",
+    "body": "Markets are closed in Asia, set to reopen next week for the new year ( apnews.com ) 11:02 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T11:02:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-01T15:24:14+08:00",
+    "hot_score": "",
+    "simhash": 14694847022715888958
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "4. 亚洲市场休市，将于下周新年后重新开市 - AP News",
+      "when": "2027-01-01T11:02:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "4. 亚洲市场休市，将于下周新年后重新开市 - AP News Markets are closed in Asia, set to reopen next week for the new year ( apnews.com ) 11:02 #AP News"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "4. 亚洲市场休市，将于下周新年后重新开市 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/stock-markets-holiday-trump-dollar-inflation-336451e25b4884a601ec0e85366b7543"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "4. 亚洲市场休市，将于",
+      "keywords": [
+        "for",
+        "com",
+        "are",
+        "next",
+        "reopen",
+        "year",
+        "Asia",
+        "closed",
+        "the",
+        "week",
+        "Markets",
+        "apnews",
+        "new",
+        "News",
+        "set"
+      ],
+      "start_hint": "2027-01-01T11:02:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "4. 亚洲市场休市，将于下周新年后重新开市 - AP News",
+        "happened_at": "2027-01-01T11:02:00+08:00",
+        "reported_at": "2027-01-01T11:02:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__a6dda8c29a967bb200e467ff44cf18e5c7e41622/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cb39d84f4e51"
+  }
+}
