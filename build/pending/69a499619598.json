@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "69a499619598",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__0a74f585658b0afc292caf983327ce40074c4dc2",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__0a74f585658b0afc292caf983327ce40074c4dc2/",
+    "original_link": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
+    "title": "52. 欧盟禁令生效，俄罗斯失去最大液化天然气市场 - The Kyiv Independent",
+    "body": "Russia loses largest LNG market as EU ban takes effect ( kyivindependent.com ) 01-01 #The Kyiv Independent",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T16:47:27+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 7891664100265270254
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "52. 欧盟禁令生效，俄罗斯失去最大液化天然气市场 - The Kyiv Independent",
+      "when": "2027-01-01T16:47:27+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "52. 欧盟禁令生效，俄罗斯失去最大液化天然气市场 - The Kyiv Independent",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "52. 欧盟禁令生效，俄",
+      "keywords": [
+        "The",
+        "Independent",
+        "LNG",
+        "Kyiv",
+        "Russia",
+        "俄罗斯",
+        "loses",
+        "market",
+        "ban",
+        "欧盟",
+        "largest",
+        "takes",
+        "kyivindependent",
+        "effect",
+        "com"
+      ],
+      "start_hint": "2027-01-01T16:47:27+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "52. 欧盟禁令生效，俄罗斯失去最大液化天然气市场 - The Kyiv Independent",
+        "happened_at": "2027-01-01T16:47:27+08:00",
+        "reported_at": "2027-01-01T16:47:27+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__0a74f585658b0afc292caf983327ce40074c4dc2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "69a499619598"
+  }
+}

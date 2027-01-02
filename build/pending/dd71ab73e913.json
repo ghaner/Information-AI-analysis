@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "dd71ab73e913",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__f3bfaa25a58786c01f823128ff4cf7bfcb9c1584",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__f3bfaa25a58786c01f823128ff4cf7bfcb9c1584/",
+    "original_link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+    "title": "38. 随着对美国可能发动新一轮军事打击的担忧加剧，英国撤离驻伊朗外交官 - Financial Times",
+    "body": "UK withdraws diplomats from Iran as fears rise of new US military strikes ( www.ft.com ) 01:36 #Financial Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T01:36:34+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 4874708575998598579
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "38. 随着对美国可能发动新一轮军事打击的担忧加剧，英国撤离驻伊朗外交官 - Financial Times",
+      "when": "2027-01-02T01:36:34+08:00",
+      "where": [
+        "美国",
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "38. 随着对美国可能发动新一轮军事打击的担忧加剧，英国撤离驻伊朗外交官 - Financial Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国",
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "38. 随着对美国可能发",
+      "keywords": [
+        "rise",
+        "military",
+        "www",
+        "from",
+        "Financial",
+        "com",
+        "strikes",
+        "Times",
+        "Iran",
+        "withdraws",
+        "伊朗",
+        "fears",
+        "英国",
+        "diplomats",
+        "new",
+        "美国"
+      ],
+      "start_hint": "2027-01-02T01:36:34+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "38. 随着对美国可能发动新一轮军事打击的担忧加剧，英国撤离驻伊朗外交官 - Financial Times",
+        "happened_at": "2027-01-02T01:36:34+08:00",
+        "reported_at": "2027-01-02T01:36:34+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__f3bfaa25a58786c01f823128ff4cf7bfcb9c1584/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dd71ab73e913"
+  }
+}

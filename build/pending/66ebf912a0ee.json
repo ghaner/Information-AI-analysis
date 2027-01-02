@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "66ebf912a0ee",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__b119cdddcf72141ac8acb131cde3eb93d7e44ac7",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__b119cdddcf72141ac8acb131cde3eb93d7e44ac7/",
+    "original_link": "https://apnews.com/article/iran-trump-strikes-war-where-things-stand-3a8d6e7932bd765ac519cd7775c17223",
+    "title": "32. 美伊紧张局势再度升温，当前情况如何 - AP News",
+    "body": "Here’s where things stand as US-Iran tensions rise again ( apnews.com ) 03:57 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T03:57:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 8265747930616612283
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 美伊紧张局势再度升温，当前情况如何 - AP News",
+      "when": "2027-01-02T03:57:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 美伊紧张局势再度升温，当前情况如何 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/iran-trump-strikes-war-where-things-stand-3a8d6e7932bd765ac519cd7775c17223"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 美伊紧张局势再度",
+      "keywords": [
+        "rise",
+        "News",
+        "apnews",
+        "things",
+        "Here",
+        "stand",
+        "tensions",
+        "Iran",
+        "com",
+        "again",
+        "where"
+      ],
+      "start_hint": "2027-01-02T03:57:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 美伊紧张局势再度升温，当前情况如何 - AP News",
+        "happened_at": "2027-01-02T03:57:00+08:00",
+        "reported_at": "2027-01-02T03:57:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__b119cdddcf72141ac8acb131cde3eb93d7e44ac7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "66ebf912a0ee"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "3c336d3eb69f",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%B5%B7%E5%A4%96%E9%94%80%E9%87%8F%E5%A2%9E80%E4%B8%87%E8%BE%86",
+    "link": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%B5%B7%E5%A4%96%E9%94%80%E9%87%8F%E5%A2%9E80%E4%B8%87%E8%BE%86",
+    "original_link": "",
+    "title": "比亚迪海外销量增80万辆",
+    "body": "",
+    "image": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "1070641",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "比亚迪海外销量增80万辆",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "比亚迪海外销量增80万辆",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%B5%B7%E5%A4%96%E9%94%80%E9%87%8F%E5%A2%9E80%E4%B8%87%E8%BE%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比亚迪海外销量增80万辆",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "比亚迪海外销量增80万辆",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E6%B5%B7%E5%A4%96%E9%94%80%E9%87%8F%E5%A2%9E80%E4%B8%87%E8%BE%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3c336d3eb69f"
+  }
+}

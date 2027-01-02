@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "0b0aabdac855",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__61930897105355952574ea17b8bf145d0259ff85",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__61930897105355952574ea17b8bf145d0259ff85/",
+    "original_link": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+    "title": "71. 雪崩席卷印度管辖的克什米尔一村庄，数十人死亡 - The Washington Post",
+    "body": "Dozens dead after avalanche sweeps into village in India-administered Kashmir ( www.washingtonpost.com ) 01-01 #The Washington Post",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:11:08+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 15798735851832887362
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "71. 雪崩席卷印度管辖的克什米尔一村庄，数十人死亡 - The Washington Post",
+      "when": "2027-01-01T15:11:08+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "71. 雪崩席卷印度管辖的克什米尔一村庄，数十人死亡 - The Washington Post",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "71. 雪崩席卷印度管辖",
+      "keywords": [
+        "village",
+        "The",
+        "administered",
+        "www",
+        "dead",
+        "washingtonpost",
+        "Post",
+        "avalanche",
+        "India",
+        "Washington",
+        "into",
+        "印度",
+        "sweeps",
+        "Dozens",
+        "com",
+        "after",
+        "Kashmir"
+      ],
+      "start_hint": "2027-01-01T15:11:08+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "71. 雪崩席卷印度管辖的克什米尔一村庄，数十人死亡 - The Washington Post",
+        "happened_at": "2027-01-01T15:11:08+08:00",
+        "reported_at": "2027-01-01T15:11:08+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__61930897105355952574ea17b8bf145d0259ff85/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0b0aabdac855"
+  }
+}

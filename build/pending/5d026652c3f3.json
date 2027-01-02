@@ -1,0 +1,109 @@
+{
+  "article": {
+    "id": "5d026652c3f3",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83",
+    "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83",
+    "original_link": "",
+    "title": "国补退出后部分手机降价千元",
+    "body": "近期，记者实探门店发现，国补退出后手机厂商即刻降价，多品牌降幅超500元。官方信息显示，自2026年12月31日起，华为Mate90系列多款机型价格下调，最高降幅1000元。有商家称，在芯片涨价的背景下，目前降价可能只是阶段性促销行为。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/748c2ca303a8d84f73d1fc7274b9486a",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "4369827",
+    "simhash": 6945464926015739164
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "国补退出后部分手机降价千元",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "国补退出后部分手机降价千元",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": true,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [
+          "半导体"
+        ],
+        "stocks": [],
+        "price_effect": "预期/可能：事件或影响相关板块情绪，尚无行情证据",
+        "observed_move": "",
+        "market_note": "以上为事件影响分析，不构成投资建议"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "国补退出后部分手机降价千",
+      "keywords": [
+        "华为",
+        "Mate90"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "国补退出后部分手机降价千元",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "5d026652c3f3"
+  }
+}

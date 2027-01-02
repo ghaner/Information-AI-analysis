@@ -1,0 +1,107 @@
+{
+  "article": {
+    "id": "cb87e7bc98f3",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%9C%97%E4%BD%BF%E9%A6%86%E7%89%B9%E5%88%AB%E6%8F%90%E9%86%92",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%9C%97%E4%BD%BF%E9%A6%86%E7%89%B9%E5%88%AB%E6%8F%90%E9%86%92",
+    "original_link": "",
+    "title": "中国驻伊朗使馆特别提醒",
+    "body": "当地时间1月2日，伊朗再次遭受军事打击，当地安全形势极为严峻。对此，中国驻伊朗使领馆特别提醒在伊中国公民密切关注形势发展，提高警惕，立即做好紧急避险，切勿前往敏感地点和人员密集场所。如遇紧急情况，请及时报警并与驻伊朗使领馆联系。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/c3dc087cd6fdc083a4638be42d3cc3f4",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "759783",
+    "simhash": 1590984744315863937
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "中国驻伊朗使馆特别提醒",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "中国"
+      ],
+      "why": [
+        "中国驻伊朗使馆特别提醒 当地时间1月2日，伊朗再次遭受军事打击，当地安全形势极为严峻"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "中国驻伊朗使馆特别提醒",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%9C%97%E4%BD%BF%E9%A6%86%E7%89%B9%E5%88%AB%E6%8F%90%E9%86%92"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "中国驻伊朗使馆特别提醒",
+      "keywords": [
+        "伊朗",
+        "中国"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "中国驻伊朗使馆特别提醒",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%9C%97%E4%BD%BF%E9%A6%86%E7%89%B9%E5%88%AB%E6%8F%90%E9%86%92"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "cb87e7bc98f3"
+  }
+}

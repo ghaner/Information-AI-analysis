@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "beca162ed743",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__f8e5a74daaa1e4dedee3944059caa7be64852a09",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__f8e5a74daaa1e4dedee3944059caa7be64852a09/",
+    "original_link": "https://www.wral.com/lifestyles/health/turning-18-united-kingdom-no-more-cigarattes-january-2027/",
+    "title": "42. 今年在英国年满18岁？你将永远无法购买香烟 - WRAL",
+    "body": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes ( www.wral.com ) 00:30 #WRAL",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T00:30:44+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 5702819810111092714
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "42. 今年在英国年满18岁？你将永远无法购买香烟 - WRAL",
+      "when": "2027-01-02T00:30:44+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "你将永远无法购买香烟 - WRAL Turning 18 in the UK this year? You’ll never be able to buy cigarettes ( www.wral.com ) 00:30 #WRAL"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "42. 今年在英国年满18岁？你将永远无法购买香烟 - WRAL",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wral.com/lifestyles/health/turning-18-united-kingdom-no-more-cigarattes-january-2027/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "42. 今年在英国年满1",
+      "keywords": [
+        "able",
+        "this",
+        "www",
+        "the",
+        "year",
+        "You",
+        "never",
+        "Turning",
+        "cigarettes",
+        "com",
+        "buy",
+        "wral",
+        "英国",
+        "WRAL"
+      ],
+      "start_hint": "2027-01-02T00:30:44+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "42. 今年在英国年满18岁？你将永远无法购买香烟 - WRAL",
+        "happened_at": "2027-01-02T00:30:44+08:00",
+        "reported_at": "2027-01-02T00:30:44+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__f8e5a74daaa1e4dedee3944059caa7be64852a09/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "beca162ed743"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "89c63c1f40b5",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%90%AF%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+    "link": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%90%AF%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+    "original_link": "",
+    "title": "直击美以重启对伊朗大规模空袭",
+    "body": "当地时间1月2日凌晨，美以重启对伊朗大规模空袭。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ad00977a6c0823db101fbc26e32199b2",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "3744433",
+    "simhash": null
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "直击美以重启对伊朗大规模空袭",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "直击美以重启对伊朗大规模空袭",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%90%AF%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "直击美以重启对伊朗大规模",
+      "keywords": [
+        "伊朗"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "直击美以重启对伊朗大规模空袭",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%90%AF%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "89c63c1f40b5"
+  }
+}

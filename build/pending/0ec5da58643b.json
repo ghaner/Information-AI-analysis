@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "0ec5da58643b",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_02__159422d1460e62e794c803efcdc70049165d541a",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_02__159422d1460e62e794c803efcdc70049165d541a/",
+    "original_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
+    "title": "12. 美国和以色列对伊朗发动新一轮袭击，油价上涨，比特币下跌 - MarketWatch",
+    "body": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran ( www.marketwatch.com ) 10:26 #MarketWatch",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T10:26:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 14215074197771278690
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "12. 美国和以色列对伊朗发动新一轮袭击，油价上涨，比特币下跌 - MarketWatch",
+      "when": "2027-01-02T10:26:00+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "12. 美国和以色列对伊朗发动新一轮袭击，油价上涨，比特币下跌 - MarketWatch",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "12. 美国和以色列对伊",
+      "keywords": [
+        "new",
+        "and",
+        "Israel",
+        "www",
+        "marketwatch",
+        "以色列",
+        "bitcoin",
+        "MarketWatch",
+        "slides",
+        "strikes",
+        "launch",
+        "Iran",
+        "伊朗",
+        "com",
+        "prices",
+        "Oil",
+        "climb",
+        "美国"
+      ],
+      "start_hint": "2027-01-02T10:26:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "12. 美国和以色列对伊朗发动新一轮袭击，油价上涨，比特币下跌 - MarketWatch",
+        "happened_at": "2027-01-02T10:26:00+08:00",
+        "reported_at": "2027-01-02T10:26:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_02__159422d1460e62e794c803efcdc70049165d541a/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0ec5da58643b"
+  }
+}

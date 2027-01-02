@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "4f0e0bc3f937",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BD%A6%E4%B8%BB%E5%87%BA%E5%9B%BD%E5%90%8E%E5%8E%BB%E4%B8%96+%E6%9C%BA%E5%9C%BA%E5%81%9C%E8%BD%A6%E8%B4%B9%E7%94%A8%E4%B8%8A%E4%B8%87",
+    "link": "https://www.baidu.com/s?wd=%E8%BD%A6%E4%B8%BB%E5%87%BA%E5%9B%BD%E5%90%8E%E5%8E%BB%E4%B8%96+%E6%9C%BA%E5%9C%BA%E5%81%9C%E8%BD%A6%E8%B4%B9%E7%94%A8%E4%B8%8A%E4%B8%87",
+    "original_link": "",
+    "title": "车主出国后去世 机场停车费用上万",
+    "body": "针对车主去世产生上万停车费一事，停车场回应称，此前一车主出国后去世，其车辆于4月10日至11月11日在机场停放215天，按50元/天产生10750元费用。目前已申请最低优惠价9.9元/天共计2128元。家属称车仅值3000元且需换电瓶不愿支付。场方表示私人愿掏1000元，建议和平协商。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9f64debc1779b3ec5054251f871912e0",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:38+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:38+08:00",
+    "hot_score": "4192659",
+    "simhash": 12848337594087187633
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "车主出国后去世 机场停车费用上万",
+      "when": "2027-01-02T14:53:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "场方表示私人愿掏1000元，建议和平协商"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "车主出国后去世 机场停车费用上万",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BD%A6%E4%B8%BB%E5%87%BA%E5%9B%BD%E5%90%8E%E5%8E%BB%E4%B8%96+%E6%9C%BA%E5%9C%BA%E5%81%9C%E8%BD%A6%E8%B4%B9%E7%94%A8%E4%B8%8A%E4%B8%87"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "车主出国后去世 机场停车",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "车主出国后去世 机场停车费用上万",
+        "happened_at": "2027-01-02T14:53:38+08:00",
+        "reported_at": "2027-01-02T14:53:38+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BD%A6%E4%B8%BB%E5%87%BA%E5%9B%BD%E5%90%8E%E5%8E%BB%E4%B8%96+%E6%9C%BA%E5%9C%BA%E5%81%9C%E8%BD%A6%E8%B4%B9%E7%94%A8%E4%B8%8A%E4%B8%87"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "4f0e0bc3f937"
+  }
+}

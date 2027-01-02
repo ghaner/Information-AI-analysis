@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "8e0de9c6f9a6",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__963ddac29dce3bd7437f9a722b955f339486cdb2",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__963ddac29dce3bd7437f9a722b955f339486cdb2/",
+    "original_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0JDSlFxbnBQUGVZRS11NVBxdVl0V0t1X3hUOGFYN1lYQnd1ak8taVc0WlF1ZHU0NW93ZWFMUmhsUHhSVkZGcmtGcTZod2ZKc0JOeEhlQkhKa1Rua1V5cGs0Z19ZbzBEMWxpUnRieUJyZG9YcGxIX1JrV2FwRldkaVloU3d2VmVqeFRjZkxiUzM?oc=5",
+    "title": "37. 黎巴嫩称真主党抗议活动中有24名安全人员受伤 - The New York Times",
+    "body": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests ( news.google.com ) 02:40 #The New York Times",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T02:40:55+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 8832777846648923658
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "37. 黎巴嫩称真主党抗议活动中有24名安全人员受伤 - The New York Times",
+      "when": "2027-01-02T02:40:55+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "37. 黎巴嫩称真主党抗议活动中有24名安全人员受伤 - The New York Times Lebanon Says 24 Security Officers Hurt in Hezbollah Protests ( news.google.com ) 02:40 #The New York Times"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "37. 黎巴嫩称真主党抗议活动中有24名安全人员受伤 - The New York Times",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0JDSlFxbnBQUGVZRS11NVBxdVl0V0t1X3hUOGFYN1lYQnd1ak8taVc0WlF1ZHU0NW93ZWFMUmhsUHhSVkZGcmtGcTZod2ZKc0JOeEhlQkhKa1Rua1V5cGs0Z19ZbzBEMWxpUnRieUJyZG9YcGxIX1JrV2FwRldkaVloU3d2VmVqeFRjZkxiUzM?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "37. 黎巴嫩称真主党抗",
+      "keywords": [
+        "The",
+        "York",
+        "Lebanon",
+        "google",
+        "Says",
+        "Officers",
+        "New",
+        "Protests",
+        "Times",
+        "Hezbollah",
+        "Hurt",
+        "Security",
+        "news",
+        "com"
+      ],
+      "start_hint": "2027-01-02T02:40:55+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "37. 黎巴嫩称真主党抗议活动中有24名安全人员受伤 - The New York Times",
+        "happened_at": "2027-01-02T02:40:55+08:00",
+        "reported_at": "2027-01-02T02:40:55+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__963ddac29dce3bd7437f9a722b955f339486cdb2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "8e0de9c6f9a6"
+  }
+}

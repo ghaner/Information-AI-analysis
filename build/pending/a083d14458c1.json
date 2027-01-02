@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "a083d14458c1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__d73ca69fc91d7fe84f5513219cac697b1277db42",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__d73ca69fc91d7fe84f5513219cac697b1277db42/",
+    "original_link": "https://www.nbcnews.com/world/europe/mourners-mark-anniversary-swiss-nightclub-fire-killed-41-rcna617338",
+    "title": "33. 哀悼者纪念瑞士夜总会火灾周年，事故造成41人死亡 - NBC News",
+    "body": "Mourners mark anniversary of Swiss nightclub fire that killed 41 ( www.nbcnews.com ) 01-01 #NBC News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T18:56:53+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 8478112736017307299
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "33. 哀悼者纪念瑞士夜总会火灾周年，事故造成41人死亡 - NBC News",
+      "when": "2027-01-01T18:56:53+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "33. 哀悼者纪念瑞士夜总会火灾周年，事故造成41人死亡 - NBC News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.nbcnews.com/world/europe/mourners-mark-anniversary-swiss-nightclub-fire-killed-41-rcna617338"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "33. 哀悼者纪念瑞士夜",
+      "keywords": [
+        "anniversary",
+        "News",
+        "NBC",
+        "fire",
+        "www",
+        "killed",
+        "nbcnews",
+        "nightclub",
+        "mark",
+        "that",
+        "Mourners",
+        "com",
+        "Swiss"
+      ],
+      "start_hint": "2027-01-01T18:56:53+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "33. 哀悼者纪念瑞士夜总会火灾周年，事故造成41人死亡 - NBC News",
+        "happened_at": "2027-01-01T18:56:53+08:00",
+        "reported_at": "2027-01-01T18:56:53+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__d73ca69fc91d7fe84f5513219cac697b1277db42/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a083d14458c1"
+  }
+}

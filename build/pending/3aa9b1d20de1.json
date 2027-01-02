@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "3aa9b1d20de1",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__d4e8c8a5b8a552df437fa3761e171e5e9c297d97",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__d4e8c8a5b8a552df437fa3761e171e5e9c297d97/",
+    "original_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYbFpHYUFRRko2NXNGSElKaE5OSUR3VGh2VGFjQ0Z5TS1mcFhWN0JKN0JvRVR5RDdrcG9rR2I2SVpteF81ZWFVbVhBaTJEQ3dxNDlYUzNHMG4zRExYc1BnQ2pjdGx3aGRKWDR3bU5tdlEtQQ?oc=5",
+    "title": "60. 教宗呼吁为这个被“崇拜权力”主导的世界带来和平与救赎 - NPR",
+    "body": "Pope urges peace and salvation for world dominated by 'worship of power' ( news.google.com ) 01-01 #NPR",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T19:50:49+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 8490508647835832605
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "60. 教宗呼吁为这个被“崇拜权力”主导的世界带来和平与救赎 - NPR",
+      "when": "2027-01-01T19:50:49+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "60. 教宗呼吁为这个被“崇拜权力”主导的世界带来和平与救赎 - NPR",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTFBYbFpHYUFRRko2NXNGSElKaE5OSUR3VGh2VGFjQ0Z5TS1mcFhWN0JKN0JvRVR5RDdrcG9rR2I2SVpteF81ZWFVbVhBaTJEQ3dxNDlYUzNHMG4zRExYc1BnQ2pjdGx3aGRKWDR3bU5tdlEtQQ?oc=5"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "60. 教宗呼吁为这个被",
+      "keywords": [
+        "and",
+        "power",
+        "google",
+        "urges",
+        "com",
+        "NPR",
+        "world",
+        "dominated",
+        "worship",
+        "news",
+        "Pope",
+        "for",
+        "salvation",
+        "peace"
+      ],
+      "start_hint": "2027-01-01T19:50:49+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "60. 教宗呼吁为这个被“崇拜权力”主导的世界带来和平与救赎 - NPR",
+        "happened_at": "2027-01-01T19:50:49+08:00",
+        "reported_at": "2027-01-01T19:50:49+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__d4e8c8a5b8a552df437fa3761e171e5e9c297d97/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "3aa9b1d20de1"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "01122110cfed",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__5e09e815714be70c1dcc335d9fbd45a1c9a60d46",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__5e09e815714be70c1dcc335d9fbd45a1c9a60d46/",
+    "original_link": "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl",
+    "title": "44. 今年在英国年满18岁？你将永远无法购买香烟 - CNN",
+    "body": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes ( www.cnn.com ) 01-01 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T22:00:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 13957918496163852746
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "44. 今年在英国年满18岁？你将永远无法购买香烟 - CNN",
+      "when": "2027-01-01T22:00:57+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "你将永远无法购买香烟 - CNN Turning 18 in the UK this year? You’ll never be able to buy cigarettes ( www.cnn.com ) 01-01 #CNN"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "44. 今年在英国年满18岁？你将永远无法购买香烟 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "44. 今年在英国年满1",
+      "keywords": [
+        "able",
+        "this",
+        "www",
+        "the",
+        "year",
+        "You",
+        "never",
+        "CNN",
+        "Turning",
+        "cigarettes",
+        "com",
+        "buy",
+        "英国",
+        "cnn"
+      ],
+      "start_hint": "2027-01-01T22:00:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "44. 今年在英国年满18岁？你将永远无法购买香烟 - CNN",
+        "happened_at": "2027-01-01T22:00:57+08:00",
+        "reported_at": "2027-01-01T22:00:57+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__5e09e815714be70c1dcc335d9fbd45a1c9a60d46/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "01122110cfed"
+  }
+}

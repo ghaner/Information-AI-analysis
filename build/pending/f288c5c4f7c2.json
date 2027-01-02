@@ -1,0 +1,105 @@
+{
+  "article": {
+    "id": "f288c5c4f7c2",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E5%94%87%E8%85%AD%E8%A3%82%E6%82%A3%E8%80%85%E5%9B%9E%E5%88%B0%E5%AB%A3%E7%84%B6%E5%8C%BB%E9%99%A2%E5%BD%93%E6%8A%A4%E5%A3%AB",
+    "link": "https://www.baidu.com/s?wd=%E5%94%87%E8%85%AD%E8%A3%82%E6%82%A3%E8%80%85%E5%9B%9E%E5%88%B0%E5%AB%A3%E7%84%B6%E5%8C%BB%E9%99%A2%E5%BD%93%E6%8A%A4%E5%A3%AB",
+    "original_link": "",
+    "title": "唇腭裂患者回到嫣然医院当护士",
+    "body": "近日，嫣然医院院长回应，曾在该院接受修复治疗的唇腭裂儿童长大后回到嫣然医院担任护士，修复效果良好已看不出痕迹。此前，2006年受助的一名内蒙古唇腭裂患儿现年20岁正学医，毕业后亦计划加入嫣然，称\"靠近光才能发光\"。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/9c029925a4eca8a7fe907685ecca1f5f",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:38+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:38+08:00",
+    "hot_score": "3104454",
+    "simhash": 14495118603371680213
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "唇腭裂患者回到嫣然医院当护士",
+      "when": "2027-01-02T14:53:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "唇腭裂患者回到嫣然医院当护士 近日，嫣然医院院长回应，曾在该院接受修复治疗的唇腭裂儿童长大后回到嫣然医院担任护士，修复效果良好已看不出痕迹",
+        "此前，2006年受助的一名内蒙古唇腭裂患儿现年20岁正学医，毕业后亦计划加入嫣然，称\"靠近光才能发光\""
+      ],
+      "how": [
+        "此前，2006年受助的一名内蒙古唇腭裂患儿现年20岁正学医，毕业后亦计划加入嫣然，称\"靠近光才能发光\""
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "唇腭裂患者回到嫣然医院当护士",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E5%94%87%E8%85%AD%E8%A3%82%E6%82%A3%E8%80%85%E5%9B%9E%E5%88%B0%E5%AB%A3%E7%84%B6%E5%8C%BB%E9%99%A2%E5%BD%93%E6%8A%A4%E5%A3%AB"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "唇腭裂患者回到嫣然医院当",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "唇腭裂患者回到嫣然医院当护士",
+        "happened_at": "2027-01-02T14:53:38+08:00",
+        "reported_at": "2027-01-02T14:53:38+08:00",
+        "source": "https://www.baidu.com/s?wd=%E5%94%87%E8%85%AD%E8%A3%82%E6%82%A3%E8%80%85%E5%9B%9E%E5%88%B0%E5%AB%A3%E7%84%B6%E5%8C%BB%E9%99%A2%E5%BD%93%E6%8A%A4%E5%A3%AB"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "f288c5c4f7c2"
+  }
+}

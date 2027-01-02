@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "eb43c22118bb",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E6%B2%99%E6%A2%A8%E6%BB%9E%E9%94%80+%E8%80%81%E5%90%9B%E5%B1%B1%E6%AF%8F%E5%A4%A9%E8%92%B82000%E6%96%A4%E9%80%81%E6%B8%B8%E5%AE%A2",
+    "link": "https://www.baidu.com/s?wd=%E6%B2%99%E6%A2%A8%E6%BB%9E%E9%94%80+%E8%80%81%E5%90%9B%E5%B1%B1%E6%AF%8F%E5%A4%A9%E8%92%B82000%E6%96%A4%E9%80%81%E6%B8%B8%E5%AE%A2",
+    "original_link": "",
+    "title": "沙梨滞销 老君山每天蒸2000斤送游客",
+    "body": "近日，河南栾川县庙子镇十万斤沙梨丰收后遭遇滞销，老君山景区主动上门收购，从元旦起每天蒸制2000斤免费送给游客，直至十万斤沙梨全部送完。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/fcb51dcb455a97f9527b48a7e31798da",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:38+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:38+08:00",
+    "hot_score": "7332881",
+    "simhash": 10776166056349046502
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "沙梨滞销 老君山每天蒸2000斤送游客",
+      "when": "2027-01-02T14:53:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "沙梨滞销 老君山每天蒸2000斤送游客",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E6%B2%99%E6%A2%A8%E6%BB%9E%E9%94%80+%E8%80%81%E5%90%9B%E5%B1%B1%E6%AF%8F%E5%A4%A9%E8%92%B82000%E6%96%A4%E9%80%81%E6%B8%B8%E5%AE%A2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "沙梨滞销 老君山每天蒸2",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "沙梨滞销 老君山每天蒸2000斤送游客",
+        "happened_at": "2027-01-02T14:53:38+08:00",
+        "reported_at": "2027-01-02T14:53:38+08:00",
+        "source": "https://www.baidu.com/s?wd=%E6%B2%99%E6%A2%A8%E6%BB%9E%E9%94%80+%E8%80%81%E5%90%9B%E5%B1%B1%E6%AF%8F%E5%A4%A9%E8%92%B82000%E6%96%A4%E9%80%81%E6%B8%B8%E5%AE%A2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "eb43c22118bb"
+  }
+}

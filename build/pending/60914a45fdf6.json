@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "60914a45fdf6",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%90%91%E7%BB%8F%E9%94%80%E5%95%86%E5%8F%91%E6%94%BE%E8%BF%9110%E4%BA%BF%E5%85%83%E7%BA%A2%E5%8C%85",
+    "link": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%90%91%E7%BB%8F%E9%94%80%E5%95%86%E5%8F%91%E6%94%BE%E8%BF%9110%E4%BA%BF%E5%85%83%E7%BA%A2%E5%8C%85",
+    "original_link": "",
+    "title": "王传福向经销商发放近10亿元红包",
+    "body": "1月2日，比亚迪集团品牌及公关处总经理李云飞发文称，2027开年第一天，比亚迪举办了首场线上会议，比亚迪董事长王传福现场向全国经销商发了近10亿元红包，有近400名主要经销商参会。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3b8fdf6de82c005e0a1dbb9a838346d9",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "4527041",
+    "simhash": 7457639892950112936
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "比亚迪集团"
+      ],
+      "what": "王传福向经销商发放近10亿元红包",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "王传福向经销商发放近10亿元红包",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%90%91%E7%BB%8F%E9%94%80%E5%95%86%E5%8F%91%E6%94%BE%E8%BF%9110%E4%BA%BF%E5%85%83%E7%BA%A2%E5%8C%85"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "比亚迪集团",
+      "keywords": [
+        "比亚迪集团"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "王传福向经销商发放近10亿元红包",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%90%91%E7%BB%8F%E9%94%80%E5%95%86%E5%8F%91%E6%94%BE%E8%BF%9110%E4%BA%BF%E5%85%83%E7%BA%A2%E5%8C%85"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "60914a45fdf6"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "956922b9e881",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%96%B0%E4%B8%80%E8%BD%AE%E6%89%93%E5%87%BB%E5%B7%B2%E8%87%B4%E8%87%B3%E5%B0%9114%E6%AD%BB25%E4%BC%A4",
+    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%96%B0%E4%B8%80%E8%BD%AE%E6%89%93%E5%87%BB%E5%B7%B2%E8%87%B4%E8%87%B3%E5%B0%9114%E6%AD%BB25%E4%BC%A4",
+    "original_link": "",
+    "title": "美以对伊新一轮打击已致至少14死25伤",
+    "body": "据伊朗方面消息，截至当地时间2日9时，美国和以色列对伊朗的袭击已造成至少14人死亡、25人受伤。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/6444f0a735391eb7a7cffab9c10c5530",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "2339559",
+    "simhash": 15489382450842472304
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "美以对伊新一轮打击已致至少14死25伤",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "美以对伊新一轮打击已致至少14死25伤 据伊朗方面消息，截至当地时间2日9时，美国和以色列对伊朗的袭击已造成至少14人死亡、25人受伤"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "美以对伊新一轮打击已致至少14死25伤",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%96%B0%E4%B8%80%E8%BD%AE%E6%89%93%E5%87%BB%E5%B7%B2%E8%87%B4%E8%87%B3%E5%B0%9114%E6%AD%BB25%E4%BC%A4"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "美以对伊新一轮打击已致至",
+      "keywords": [
+        "伊朗",
+        "以色列",
+        "美国"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "美以对伊新一轮打击已致至少14死25伤",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%96%B0%E4%B8%80%E8%BD%AE%E6%89%93%E5%87%BB%E5%B7%B2%E8%87%B4%E8%87%B3%E5%B0%9114%E6%AD%BB25%E4%BC%A4"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "956922b9e881"
+  }
+}

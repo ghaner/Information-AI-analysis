@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "27c6aac77623",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__ebacbc8875280ee27ab58d11977d6820a2423a0b",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__ebacbc8875280ee27ab58d11977d6820a2423a0b/",
+    "original_link": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/",
+    "title": "81. 印度克什米尔雪崩现场积雪深、天气恶劣，救援工作受阻 - Reuters",
+    "body": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site ( www.reuters.com ) 01-01 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T20:38:32+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 12798211903551134899
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "81. 印度克什米尔雪崩现场积雪深、天气恶劣，救援工作受阻 - Reuters",
+      "when": "2027-01-01T20:38:32+08:00",
+      "where": [
+        "印度"
+      ],
+      "why": [
+        "81. 印度克什米尔雪崩现场积雪深、天气恶劣，救援工作受阻 - Reuters Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site ( www.reuters.com ) 01-01 #Reuters"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "81. 印度克什米尔雪崩现场积雪深、天气恶劣，救援工作受阻 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "印度"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "81. 印度克什米尔雪崩",
+      "keywords": [
+        "Deep",
+        "www",
+        "snow",
+        "Indian",
+        "bad",
+        "site",
+        "avalanche",
+        "Reuters",
+        "efforts",
+        "reuters",
+        "hamper",
+        "印度",
+        "com",
+        "weather",
+        "rescue",
+        "Kashmir"
+      ],
+      "start_hint": "2027-01-01T20:38:32+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "81. 印度克什米尔雪崩现场积雪深、天气恶劣，救援工作受阻 - Reuters",
+        "happened_at": "2027-01-01T20:38:32+08:00",
+        "reported_at": "2027-01-01T20:38:32+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__ebacbc8875280ee27ab58d11977d6820a2423a0b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "27c6aac77623"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "7c51fede2eaa",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=8200%E5%85%83%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%86%B2%E9%94%8B%E8%A1%A3%E8%A2%AB%E7%82%92%E8%87%B31%E4%B8%876",
+    "link": "https://www.baidu.com/s?wd=8200%E5%85%83%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%86%B2%E9%94%8B%E8%A1%A3%E8%A2%AB%E7%82%92%E8%87%B31%E4%B8%876",
+    "original_link": "",
+    "title": "8200元始祖鸟冲锋衣被炒至1万6",
+    "body": "记者从多家门店了解到，始祖鸟羊年限定冲锋衣已售罄且不再补货。此前，该产品于新年第一天正式发售，单件售价8200元，消费者需一年内累计消费满6000元才获购买资格。随后，其价格最高被炒至15999元，目前已回落至1万元左右。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/bdbedda7c2519fc329b97482a81adc9d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:38+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:38+08:00",
+    "hot_score": "4845683",
+    "simhash": 1403250667121805340
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "8200元始祖鸟冲锋衣被炒至1万6",
+      "when": "2027-01-02T14:53:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "8200元始祖鸟冲锋衣被炒至1万6",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=8200%E5%85%83%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%86%B2%E9%94%8B%E8%A1%A3%E8%A2%AB%E7%82%92%E8%87%B31%E4%B8%876"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "8200元始祖鸟冲锋衣被",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "8200元始祖鸟冲锋衣被炒至1万6",
+        "happened_at": "2027-01-02T14:53:38+08:00",
+        "reported_at": "2027-01-02T14:53:38+08:00",
+        "source": "https://www.baidu.com/s?wd=8200%E5%85%83%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%86%B2%E9%94%8B%E8%A1%A3%E8%A2%AB%E7%82%92%E8%87%B31%E4%B8%876"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7c51fede2eaa"
+  }
+}

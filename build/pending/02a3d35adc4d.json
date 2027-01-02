@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "02a3d35adc4d",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E3%80%8A%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E3%80%8B%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85",
+    "link": "https://www.baidu.com/s?wd=%E3%80%8A%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E3%80%8B%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85",
+    "original_link": "",
+    "title": "《爸爸去哪儿》杨阳洋官宣恋情",
+    "body": "1日晚，《爸爸去哪儿》杨威儿子杨阳洋官宣恋情：“我对象呐，哦，原来在去年就找到啦。”并晒出多张与女友合照。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a8fd17eedb77405f864becf0bff723a8",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:38+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:38+08:00",
+    "hot_score": "5986482",
+    "simhash": 2527640910801145440
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "《爸爸去哪儿》杨阳洋官宣恋情",
+      "when": "2027-01-02T14:53:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "我对象呐，哦，原来在去年就找到啦。",
+        "source": "https://www.baidu.com/s?wd=%E3%80%8A%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E3%80%8B%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "《爸爸去哪儿》杨阳洋官宣恋情",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E3%80%8A%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E3%80%8B%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "《爸爸去哪儿》杨阳洋官宣",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "《爸爸去哪儿》杨阳洋官宣恋情",
+        "happened_at": "2027-01-02T14:53:38+08:00",
+        "reported_at": "2027-01-02T14:53:38+08:00",
+        "source": "https://www.baidu.com/s?wd=%E3%80%8A%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E3%80%8B%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "02a3d35adc4d"
+  }
+}

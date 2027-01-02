@@ -1,0 +1,123 @@
+{
+  "article": {
+    "id": "c965b0203d4d",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__761d5a7a327a553d006c54b010cb8d2409cdfa1d",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__761d5a7a327a553d006c54b010cb8d2409cdfa1d/",
+    "original_link": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+    "title": "17. 在数月战事平静期后，美国和以色列对伊朗发动新一轮空袭 - Reuters",
+    "body": "US, Israel launch new airstrikes against Iran after months-long lull in fighting ( www.reuters.com ) 07:26 #Reuters",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T07:26:13+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 16359103447594587635
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "17. 在数月战事平静期后，美国和以色列对伊朗发动新一轮空袭 - Reuters",
+      "when": "2027-01-02T07:26:13+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "17. 在数月战事平静期后，美国和以色列对伊朗发动新一轮空袭 - Reuters",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "17. 在数月战事平静期",
+      "keywords": [
+        "after",
+        "lull",
+        "against",
+        "months",
+        "www",
+        "fighting",
+        "Reuters",
+        "long",
+        "reuters",
+        "launch",
+        "Iran",
+        "伊朗",
+        "com",
+        "airstrikes",
+        "Israel",
+        "以色列",
+        "new",
+        "美国"
+      ],
+      "start_hint": "2027-01-02T07:26:13+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "17. 在数月战事平静期后，美国和以色列对伊朗发动新一轮空袭 - Reuters",
+        "happened_at": "2027-01-02T07:26:13+08:00",
+        "reported_at": "2027-01-02T07:26:13+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__761d5a7a327a553d006c54b010cb8d2409cdfa1d/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c965b0203d4d"
+  }
+}

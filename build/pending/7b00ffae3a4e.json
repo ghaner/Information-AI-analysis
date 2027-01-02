@@ -1,0 +1,67 @@
+{
+  "article": {
+    "id": "7b00ffae3a4e",
+    "source_id": "buzzing_sciencealert",
+    "source_name": "ScienceAlert 中文",
+    "tier": 2,
+    "kind_hint": "research",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/sciencealert/posts/2026/53/en_rss_2027_01_02__www-sciencealert-com---171769",
+    "link": "https://i.buzzing.cc/sciencealert/posts/2026/53/en_rss_2027_01_02__www-sciencealert-com---171769/",
+    "original_link": "https://www.sciencealert.com/a-small-change-to-the-way-you-walk-could-help-protect-your-knees-from-osteoarthritis-study-finds",
+    "title": "1. 研究发现，稍微改变走路方式或有助于保护膝盖免受骨关节炎侵害",
+    "body": "A Small Change to The Way You Walk Could Help Protect Your Knees From Osteoarthritis, Study Finds ( www.sciencealert.com ) 11:00",
+    "image": "https://www.sciencealert.com/images/2027/01/WalkingAngle-1200x675.png",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T11:00:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 9877616518171972586
+  },
+  "analysis": {
+    "background": "1. 研究发现，稍微改变走路方式或有助于保护膝盖免受骨关节炎侵害 A Small Change to The Way You Walk Could Help Protect Your Knees From Osteoarthritis, Study Finds ( www.sciencealert.com ) 11:00",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "1. 研究发现，稍微改变走路方式或有助于保护膝盖免受骨关节炎侵害",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2027-01-02T11:00:00+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "1. 研究发现，稍微改变",
+      "keywords": [
+        "Small",
+        "The",
+        "Change",
+        "Finds",
+        "Osteoarthritis",
+        "Your",
+        "www",
+        "Help"
+      ],
+      "start_hint": "2027-01-02T11:00:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "1. 研究发现，稍微改变走路方式或有助于保护膝盖免受骨关节炎侵害",
+        "happened_at": "2027-01-02T11:00:00+08:00",
+        "reported_at": "2027-01-02T11:00:00+08:00",
+        "source": "https://i.buzzing.cc/sciencealert/posts/2026/53/en_rss_2027_01_02__www-sciencealert-com---171769/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "7b00ffae3a4e"
+  }
+}

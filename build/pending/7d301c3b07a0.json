@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "7d301c3b07a0",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__96141d50d89b6cee2736438e198ba687da784564",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__96141d50d89b6cee2736438e198ba687da784564/",
+    "original_link": "https://finance.yahoo.com/markets/stocks/articles/im-picking-best-stock-every-083501802.html",
+    "title": "31. 我正在为2027年每个行业挑选最佳股票。这是我最看好的科技股。 - Yahoo Finance",
+    "body": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. ( finance.yahoo.com ) 01-01 #Yahoo Finance",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T16:35:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 16568024974209735999
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "这是我最看好的科技"
+      ],
+      "what": "31. 我正在为2027年每个行业挑选最佳股票。这是我最看好的科技股。 - Yahoo Finance",
+      "when": "2027-01-01T16:35:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. 我正在为2027年每个行业挑选最佳股票。这是我最看好的科技股。 - Yahoo Finance",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://finance.yahoo.com/markets/stocks/articles/im-picking-best-stock-every-083501802.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "这是我最看好的科技",
+      "keywords": [
+        "Best",
+        "Stock",
+        "Yahoo",
+        "yahoo",
+        "the",
+        "Here",
+        "这是我最看好的科技",
+        "finance",
+        "Sector",
+        "Top",
+        "Technology",
+        "Every",
+        "Picking",
+        "for",
+        "Finance",
+        "com"
+      ],
+      "start_hint": "2027-01-01T16:35:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. 我正在为2027年每个行业挑选最佳股票。这是我最看好的科技股。 - Yahoo Finance",
+        "happened_at": "2027-01-01T16:35:01+08:00",
+        "reported_at": "2027-01-01T16:35:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__96141d50d89b6cee2736438e198ba687da784564/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "7d301c3b07a0"
+  }
+}

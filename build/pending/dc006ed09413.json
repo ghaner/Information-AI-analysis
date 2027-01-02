@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "dc006ed09413",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__ccb2c206a2f29549740052c1d66822087952d2b6",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__ccb2c206a2f29549740052c1d66822087952d2b6/",
+    "original_link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force",
+    "title": "90. 旨在打造英国“无烟”一代的开创性法律正式生效 - Al Jazeera",
+    "body": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force ( www.aljazeera.com ) 01-01 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T17:45:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 15992786604967230146
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "90. 旨在打造英国“无烟”一代的开创性法律正式生效 - Al Jazeera",
+      "when": "2027-01-01T17:45:00+08:00",
+      "where": [
+        "英国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "90. 旨在打造英国“无烟”一代的开创性法律正式生效 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "英国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "90. 旨在打造英国“无",
+      "keywords": [
+        "free",
+        "www",
+        "the",
+        "smoke",
+        "comes",
+        "force",
+        "create",
+        "aljazeera",
+        "into",
+        "Groundbreaking",
+        "law",
+        "Jazeera",
+        "英国",
+        "com",
+        "generation"
+      ],
+      "start_hint": "2027-01-01T17:45:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "90. 旨在打造英国“无烟”一代的开创性法律正式生效 - Al Jazeera",
+        "happened_at": "2027-01-01T17:45:00+08:00",
+        "reported_at": "2027-01-01T17:45:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__ccb2c206a2f29549740052c1d66822087952d2b6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dc006ed09413"
+  }
+}

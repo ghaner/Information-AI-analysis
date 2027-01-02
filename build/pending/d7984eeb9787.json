@@ -1,0 +1,118 @@
+{
+  "article": {
+    "id": "d7984eeb9787",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__142bad2fb68e11f78934d4d24de6ebf93af7bfb0",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__142bad2fb68e11f78934d4d24de6ebf93af7bfb0/",
+    "original_link": "https://www.foxnews.com/tech/how-to-claim-your-childs-trump-account-and-request-1000",
+    "title": "32. 如何为孩子申领 Trump Account 并申请 1,000 美元 - Fox News",
+    "body": "How to claim your child’s Trump Account and request 1,000 ( www.foxnews.com ) 01-01 #Fox News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T21:56:06+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 982420929743623526
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "32. 如何为孩子申领 Trump Account 并申请 1,000 美元 - Fox News",
+      "when": "2027-01-01T21:56:06+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "32. 如何为孩子申领 Trump Account 并申请 1,000 美元 - Fox News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.foxnews.com/tech/how-to-claim-your-childs-trump-account-and-request-1000"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "32. 如何为孩子申领 ",
+      "keywords": [
+        "Account",
+        "News",
+        "child",
+        "and",
+        "www",
+        "Fox",
+        "How",
+        "Trump",
+        "foxnews",
+        "com",
+        "request",
+        "your",
+        "claim"
+      ],
+      "start_hint": "2027-01-01T21:56:06+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "32. 如何为孩子申领 Trump Account 并申请 1,000 美元 - Fox News",
+        "happened_at": "2027-01-01T21:56:06+08:00",
+        "reported_at": "2027-01-01T21:56:06+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__142bad2fb68e11f78934d4d24de6ebf93af7bfb0/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d7984eeb9787"
+  }
+}

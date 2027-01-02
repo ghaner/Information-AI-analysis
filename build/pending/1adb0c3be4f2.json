@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "1adb0c3be4f2",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E7%BB%99%E6%96%B0%E5%A9%9A%E5%A4%AB%E5%A6%BB%E5%8F%91%E7%8E%B0%E9%87%91",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E7%BB%99%E6%96%B0%E5%A9%9A%E5%A4%AB%E5%A6%BB%E5%8F%91%E7%8E%B0%E9%87%91",
+    "original_link": "",
+    "title": "韩国给新婚夫妻发现金",
+    "body": "日前，韩国公布2027年主要政策调整手册。自2027年元旦起，首次登记结婚的夫妻每人将获50万韩元，两人共100万韩元现金补贴，而非现行最高100万韩元的结婚所得税抵减优惠，须在结婚登记日起一年内提出申请，每人一生限领一次。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/49c239db75938e1c4db8d676111fb26d",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "1226302",
+    "simhash": 2306281459652723365
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "韩国给新婚夫妻发现金",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "自2027年元旦起，首次登记结婚的夫妻每人将获50万韩元，两人共100万韩元现金补贴，而非现行最高100万韩元的结婚所得税抵减优惠，须在结婚登记日起一年内提出申请，每人一生限领一次"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "韩国给新婚夫妻发现金",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E7%BB%99%E6%96%B0%E5%A9%9A%E5%A4%AB%E5%A6%BB%E5%8F%91%E7%8E%B0%E9%87%91"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "韩国给新婚夫妻发现金",
+      "keywords": [
+        "韩国"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韩国给新婚夫妻发现金",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E7%BB%99%E6%96%B0%E5%A9%9A%E5%A4%AB%E5%A6%BB%E5%8F%91%E7%8E%B0%E9%87%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "1adb0c3be4f2"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "article": {
+    "id": "97bd28c148e1",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=3398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E2%80%9C%E9%81%AE%E4%B8%8D%E4%BD%8F%E8%83%83%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=3398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E2%80%9C%E9%81%AE%E4%B8%8D%E4%BD%8F%E8%83%83%E2%80%9D",
+    "original_link": "",
+    "title": "3398元羽绒服“遮不住胃”",
+    "body": "近日，北面与SKIMS联名推出的3398元超短羽绒服因“短到遮不住胃”引发争议。该系列于去年12月初在国内限定上架，目前销售端多款售罄且有溢价。分析指出，此举是品牌拥抱时装化审美以寻找新增长点，但也面临将流量转化为复购及保持功能边界的考验。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/a7a1359dee125e7a5fb4f826940f7367",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "4212840",
+    "simhash": 12266382007026980864
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "3398元羽绒服“遮不住胃”",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "3398元羽绒服“遮不住胃” 近日，北面与SKIMS联名推出的3398元超短羽绒服因“短到遮不住胃”引发争议"
+      ],
+      "how": [
+        "分析指出，此举是品牌拥抱时装化审美以寻找新增长点，但也面临将流量转化为复购及保持功能边界的考验"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "短到遮不住胃",
+        "source": "https://www.baidu.com/s?wd=3398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E2%80%9C%E9%81%AE%E4%B8%8D%E4%BD%8F%E8%83%83%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "3398元羽绒服“遮不住胃”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=3398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E2%80%9C%E9%81%AE%E4%B8%8D%E4%BD%8F%E8%83%83%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "3398元羽绒服“遮不住",
+      "keywords": [
+        "SKIMS"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "3398元羽绒服“遮不住胃”",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=3398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E2%80%9C%E9%81%AE%E4%B8%8D%E4%BD%8F%E8%83%83%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "97bd28c148e1"
+  }
+}

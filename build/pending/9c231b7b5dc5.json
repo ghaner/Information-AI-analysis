@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "9c231b7b5dc5",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__cb7dea9aefee588dcec4e0d2b4bbd58bcf2cbcd7",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__cb7dea9aefee588dcec4e0d2b4bbd58bcf2cbcd7/",
+    "original_link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+    "title": "40. 伊朗将与五个地区国家举行会议：这为何重要 - Al Jazeera",
+    "body": "Iran to host meeting with five regional countries: Why it matters ( www.aljazeera.com ) 01-01 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T21:22:57+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 2157196335454114646
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "40. 伊朗将与五个地区国家举行会议：这为何重要 - Al Jazeera",
+      "when": "2027-01-01T21:22:57+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "40. 伊朗将与五个地区国家举行会议：这为何重要 - Al Jazeera Iran to host meeting with five regional countries: Why it matters ( www.aljazeera.com ) 01-01 #Al Jazeera"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "40. 伊朗将与五个地区国家举行会议：这为何重要 - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "40. 伊朗将与五个地区",
+      "keywords": [
+        "host",
+        "matters",
+        "countries",
+        "www",
+        "five",
+        "regional",
+        "with",
+        "Why",
+        "meeting",
+        "aljazeera",
+        "Iran",
+        "伊朗",
+        "com",
+        "Jazeera"
+      ],
+      "start_hint": "2027-01-01T21:22:57+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "40. 伊朗将与五个地区国家举行会议：这为何重要 - Al Jazeera",
+        "happened_at": "2027-01-01T21:22:57+08:00",
+        "reported_at": "2027-01-01T21:22:57+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__cb7dea9aefee588dcec4e0d2b4bbd58bcf2cbcd7/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9c231b7b5dc5"
+  }
+}

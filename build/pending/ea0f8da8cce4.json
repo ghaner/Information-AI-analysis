@@ -1,0 +1,108 @@
+{
+  "article": {
+    "id": "ea0f8da8cce4",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E4%B8%80%E5%A4%9C%E8%BF%87%E5%8E%BB+%E4%BC%8A%E6%9C%97%E5%B1%80%E5%8A%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86",
+    "link": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%9C%E8%BF%87%E5%8E%BB+%E4%BC%8A%E6%9C%97%E5%B1%80%E5%8A%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86",
+    "original_link": "",
+    "title": "一夜过去 伊朗局势怎么样了",
+    "body": "当地时间1月2日凌晨，伊朗首都德黑兰响起爆炸声，美国以色列对伊朗再次发动袭击。一夜过去，伊朗局势怎么样？来看记者从前方发回的报道。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/56a63e39dd65a723b53dfa4fc0ace6d1",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "3434082",
+    "simhash": 2165462287437956250
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "一夜过去 伊朗局势怎么样了",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "一夜过去 伊朗局势怎么样了",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%9C%E8%BF%87%E5%8E%BB+%E4%BC%8A%E6%9C%97%E5%B1%80%E5%8A%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "一夜过去 伊朗局势怎么样",
+      "keywords": [
+        "伊朗",
+        "以色列",
+        "美国"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "一夜过去 伊朗局势怎么样了",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%9C%E8%BF%87%E5%8E%BB+%E4%BC%8A%E6%9C%97%E5%B1%80%E5%8A%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ea0f8da8cce4"
+  }
+}

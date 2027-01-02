@@ -1,0 +1,129 @@
+{
+  "article": {
+    "id": "fb4a3b7fd1df",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__2a4c0f1be20f63cf21eeefe78cd290e53b5b3750/",
+    "original_link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "title": "78. OpenAI、Anthropic、Google、Meta 等人工智能公司将受纽约州《RAISE法案》监管，该法案将于1月1日生效 - CNBC",
+    "body": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 ( www.cnbc.com ) 01-01 #CNBC",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T19:00:01+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 15542508292531794633
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "等人工智能公司"
+      ],
+      "what": "78. OpenAI、Anthropic、Google、Meta 等人工智能公司将受纽约州《RAISE法案》监管，该法案将于1月1日生效 - CNBC",
+      "when": "2027-01-01T19:00:01+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "78. OpenAI、Anthropic、Google、Meta 等人工智能公司将受纽约州《RAISE法案》监管，该法案将于1月1日生效 - CNBC OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 ( www.cnbc.com ) 01-01 #CNBC"
+      ],
+      "how": [
+        "78. OpenAI、Anthropic、Google、Meta 等人工智能公司将受纽约州《RAISE法案》监管，该法案将于1月1日生效 - CNBC OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 ( www.cnbc.com ) 01-01 #CNBC"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "78. OpenAI、Anthropic、Google、Meta 等人工智能公司将受纽约州《RAISE法案》监管，该法案将于1月1日生效 - CNBC",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "等人工智能公司",
+      "keywords": [
+        "York",
+        "regulated",
+        "into",
+        "Google",
+        "com",
+        "under",
+        "cnbc",
+        "RAISE",
+        "www",
+        "other",
+        "will",
+        "effect",
+        "goes",
+        "OpenAI",
+        "New",
+        "等人工智能公司",
+        "CNBC",
+        "and",
+        "Act",
+        "companies",
+        "Meta",
+        "Anthropic",
+        "Jan",
+        "which"
+      ],
+      "start_hint": "2027-01-01T19:00:01+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "78. OpenAI、Anthropic、Google、Meta 等人工智能公司将受纽约州《RAISE法案》监管，该法案将于1月1日生效 - CNBC",
+        "happened_at": "2027-01-01T19:00:01+08:00",
+        "reported_at": "2027-01-01T19:00:01+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__2a4c0f1be20f63cf21eeefe78cd290e53b5b3750/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "fb4a3b7fd1df"
+  }
+}

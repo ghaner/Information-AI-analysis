@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "ea2edab8e385",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E8%BD%A6%E4%BC%812027%E5%B9%B4%E5%87%86%E5%A4%87%E8%BF%99%E6%A0%B7%E5%B9%B2",
+    "link": "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E8%BD%A6%E4%BC%812027%E5%B9%B4%E5%87%86%E5%A4%87%E8%BF%99%E6%A0%B7%E5%B9%B2",
+    "original_link": "",
+    "title": "这些车企2027年准备这样干",
+    "body": "1月1日，吉利、奇瑞等多家车企发布2027年新年献词，透露新年战略“玄机”。受国内乘用车零售低位下探影响，车企正告别低水平同质化竞争与规模扩张，转向全球化本地运营、AI技术突破及合规发展。中金预计2027年国内乘用车广义海外销量将达1150万辆。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/621b91174bc9ed9f49c121232618ed34",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "1240173",
+    "simhash": 6963350456014557619
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "这些车企2027年准备这样干",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "受国内乘用车零售低位下探影响，车企正告别低水平同质化竞争与规模扩张，转向全球化本地运营、AI技术突破及合规发展"
+      ],
+      "how": [
+        "中金预计2027年国内乘用车广义海外销量将达1150万辆"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "这些车企2027年准备这样干",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E8%BD%A6%E4%BC%812027%E5%B9%B4%E5%87%86%E5%A4%87%E8%BF%99%E6%A0%B7%E5%B9%B2"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "这些车企2027年准备这",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "这些车企2027年准备这样干",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E8%BD%A6%E4%BC%812027%E5%B9%B4%E5%87%86%E5%A4%87%E8%BF%99%E6%A0%B7%E5%B9%B2"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "ea2edab8e385"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "412d238cea5e",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__b0f2235f7bbbc1e4b8006327d3f0a854bae85a1f",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__b0f2235f7bbbc1e4b8006327d3f0a854bae85a1f/",
+    "original_link": "https://www.paddleyourownkanoo.com/2027/01/02/dubai-international-airport-grounds-all-planes-after-uae-targeted-by-iranian-missiles/",
+    "title": "13. 阿联酋遭伊朗导弹袭击后，迪拜国际机场所有飞机停飞 - PYOK",
+    "body": "Dubai International Airport Grounds All Planes After UAE Targeted By Iranian Missiles ( www.paddleyourownkanoo.com ) 09:24 #PYOK",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T09:24:25+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 6716631261382173158
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "13. 阿联酋遭伊朗导弹袭击后，迪拜国际机场所有飞机停飞 - PYOK",
+      "when": "2027-01-02T09:24:25+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "13. 阿联酋遭伊朗导弹袭击后，迪拜国际机场所有飞机停飞 - PYOK",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.paddleyourownkanoo.com/2027/01/02/dubai-international-airport-grounds-all-planes-after-uae-targeted-by-iranian-missiles/"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "13. 阿联酋遭伊朗导弹",
+      "keywords": [
+        "www",
+        "After",
+        "Airport",
+        "International",
+        "paddleyourownkanoo",
+        "Dubai",
+        "All",
+        "Planes",
+        "PYOK",
+        "Grounds",
+        "UAE",
+        "Iranian",
+        "伊朗",
+        "com",
+        "Missiles",
+        "Targeted"
+      ],
+      "start_hint": "2027-01-02T09:24:25+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "13. 阿联酋遭伊朗导弹袭击后，迪拜国际机场所有飞机停飞 - PYOK",
+        "happened_at": "2027-01-02T09:24:25+08:00",
+        "reported_at": "2027-01-02T09:24:25+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__b0f2235f7bbbc1e4b8006327d3f0a854bae85a1f/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "412d238cea5e"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "9e6adad2c029",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__07ecee7516707e79a3338d4e28dcd9ea6b9fbe5b",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__07ecee7516707e79a3338d4e28dcd9ea6b9fbe5b/",
+    "original_link": "https://www.kcci.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
+    "title": "30. 从肯尼亚到韩国再到纽约市，人们以烟花和对和平的期盼迎接2027年 - KCCI",
+    "body": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace ( www.kcci.com ) 01-01 #KCCI",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T14:31:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 5757730829836216886
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "30. 从肯尼亚到韩国再到纽约市，人们以烟花和对和平的期盼迎接2027年 - KCCI",
+      "when": "2027-01-01T14:31:00+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "30. 从肯尼亚到韩国再到纽约市，人们以烟花和对和平的期盼迎接2027年 - KCCI",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.kcci.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "30. 从肯尼亚到韩国再",
+      "keywords": [
+        "York",
+        "hopes",
+        "Korea",
+        "com",
+        "peace",
+        "www",
+        "fireworks",
+        "韩国",
+        "with",
+        "for",
+        "KCCI",
+        "ring",
+        "crowds",
+        "South",
+        "New",
+        "Kenya",
+        "and",
+        "kcci",
+        "From",
+        "City"
+      ],
+      "start_hint": "2027-01-01T14:31:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "30. 从肯尼亚到韩国再到纽约市，人们以烟花和对和平的期盼迎接2027年 - KCCI",
+        "happened_at": "2027-01-01T14:31:00+08:00",
+        "reported_at": "2027-01-01T14:31:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__07ecee7516707e79a3338d4e28dcd9ea6b9fbe5b/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9e6adad2c029"
+  }
+}

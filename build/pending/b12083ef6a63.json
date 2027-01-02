@@ -1,0 +1,125 @@
+{
+  "article": {
+    "id": "b12083ef6a63",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__a13163d40687ba6226730b4cca94944cb25379e5",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__a13163d40687ba6226730b4cca94944cb25379e5/",
+    "original_link": "https://www.wcvb.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
+    "title": "31. 从肯尼亚、韩国到纽约市，人群以烟花和对和平的期盼迎接2027年 - WCVB",
+    "body": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace ( www.wcvb.com ) 01-01 #WCVB",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T14:31:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 5640408610421076758
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "31. 从肯尼亚、韩国到纽约市，人群以烟花和对和平的期盼迎接2027年 - WCVB",
+      "when": "2027-01-01T14:31:00+08:00",
+      "where": [
+        "韩国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "31. 从肯尼亚、韩国到纽约市，人群以烟花和对和平的期盼迎接2027年 - WCVB",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "韩国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.wcvb.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "31. 从肯尼亚、韩国到",
+      "keywords": [
+        "York",
+        "hopes",
+        "Korea",
+        "com",
+        "peace",
+        "www",
+        "fireworks",
+        "韩国",
+        "with",
+        "for",
+        "ring",
+        "crowds",
+        "South",
+        "New",
+        "WCVB",
+        "Kenya",
+        "and",
+        "From",
+        "City",
+        "wcvb"
+      ],
+      "start_hint": "2027-01-01T14:31:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "31. 从肯尼亚、韩国到纽约市，人群以烟花和对和平的期盼迎接2027年 - WCVB",
+        "happened_at": "2027-01-01T14:31:00+08:00",
+        "reported_at": "2027-01-01T14:31:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__a13163d40687ba6226730b4cca94944cb25379e5/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "b12083ef6a63"
+  }
+}

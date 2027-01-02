@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "9ba45a8e2d9b",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__1f83a55eb21aafd8add71bd06c49f873dd82b229",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__1f83a55eb21aafd8add71bd06c49f873dd82b229/",
+    "original_link": "https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations",
+    "title": "47. 新年期间烟花致至少两人死亡，德国人就禁令展开辩论 - Euronews.com",
+    "body": "Germans debate ban after fireworks kill at least two over New Year ( www.euronews.com ) 01-01 #Euronews.com",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T19:05:58+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 14172870371488236458
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "47. 新年期间烟花致至少两人死亡，德国人就禁令展开辩论 - Euronews.com",
+      "when": "2027-01-01T19:05:58+08:00",
+      "where": [
+        "德国"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "47. 新年期间烟花致至少两人死亡，德国人就禁令展开辩论 - Euronews.com",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "德国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "47. 新年期间烟花致至",
+      "keywords": [
+        "kill",
+        "least",
+        "Germans",
+        "www",
+        "euronews",
+        "Euronews",
+        "fireworks",
+        "ban",
+        "Year",
+        "德国",
+        "two",
+        "New",
+        "debate",
+        "com",
+        "after",
+        "over"
+      ],
+      "start_hint": "2027-01-01T19:05:58+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "47. 新年期间烟花致至少两人死亡，德国人就禁令展开辩论 - Euronews.com",
+        "happened_at": "2027-01-01T19:05:58+08:00",
+        "reported_at": "2027-01-01T19:05:58+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__1f83a55eb21aafd8add71bd06c49f873dd82b229/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "9ba45a8e2d9b"
+  }
+}

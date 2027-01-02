@@ -1,0 +1,61 @@
+{
+  "article": {
+    "id": "e3bb0f39eb95",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%9F%A6%E4%B8%9C%E5%A5%957%E5%B9%B4%E4%B8%80%E5%89%91%E8%AE%BA%E6%96%87%E5%B7%AE%E7%82%B9%E8%A2%ABAI%E6%8A%A2%E5%8F%91",
+    "link": "https://www.baidu.com/s?wd=%E9%9F%A6%E4%B8%9C%E5%A5%957%E5%B9%B4%E4%B8%80%E5%89%91%E8%AE%BA%E6%96%87%E5%B7%AE%E7%82%B9%E8%A2%ABAI%E6%8A%A2%E5%8F%91",
+    "original_link": "",
+    "title": "韦东奕7年一剑论文差点被AI抢发",
+    "body": "近日，韦东奕团队在arXiv公开400余页数学论文《管道泊肃叶流的转捩阈值猜想》。起因是团队发现网上已出现AI生成的同领域研究，为防抢发不得不提前上传。该团队耗时近8年研究，论文初稿由ChatGPT不到2小时完成。尽管人类理解程度为0的AI论文结果不及该团队，但此事反映出AI正改变人类数学家的研究与发表节奏。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/3ad932c44f1e3fc32a2b3ec4c17020ab",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "4684144",
+    "simhash": 9823624025015059557
+  },
+  "analysis": {
+    "background": "韦东奕7年一剑论文差点被AI抢发 近日，韦东奕团队在arXiv公开400余页数学论文《管道泊肃叶流的转捩阈值猜想》。起因是团队发现网上已出现AI生成的同领域研究，为防抢发不得不提前上传。该团队耗时近8年研究，论文初稿由ChatGPT不到2小时完成。尽管人类理解程度为0的AI论文结果不及该团队，但此事反映出AI正改变人类数学家的研究与发表节奏。",
+    "literature_review": "规则引擎不生成文献综述，待 WorkBuddy LLM 精修",
+    "research_question": "韦东奕7年一剑论文差点被AI抢发",
+    "objectives": "待 LLM 精修",
+    "contents": "待 LLM 精修",
+    "subjects": "待 LLM 精修",
+    "methods": "待 LLM 精修",
+    "key_points": "待 LLM 精修",
+    "difficulties": "待 LLM 精修",
+    "innovations": "待 LLM 精修",
+    "results": "待 LLM 精修",
+    "conclusions": "待 LLM 精修",
+    "progress": "2027-01-02T14:53:37+08:00",
+    "expected_outputs": "待 LLM 精修",
+    "significance": "待 LLM 精修",
+    "event_anchor": {
+      "subject": "韦东奕7年一剑论文差点被",
+      "keywords": [
+        "ChatGPT",
+        "arXiv"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "韦东奕7年一剑论文差点被AI抢发",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%9F%A6%E4%B8%9C%E5%A5%957%E5%B9%B4%E4%B8%80%E5%89%91%E8%AE%BA%E6%96%87%E5%B7%AE%E7%82%B9%E8%A2%ABAI%E6%8A%A2%E5%8F%91"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "research",
+    "article_id": "e3bb0f39eb95"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "56d115be4f63",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A612%E6%9C%88%E9%94%80%E5%94%AE%E6%96%B0%E8%BD%A613.5%E4%B8%87%E8%BE%86",
+    "link": "https://www.baidu.com/s?wd=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A612%E6%9C%88%E9%94%80%E5%94%AE%E6%96%B0%E8%BD%A613.5%E4%B8%87%E8%BE%86",
+    "original_link": "",
+    "title": "长城汽车12月销售新车13.5万辆",
+    "body": "长城汽车公布2026年12月销量数据，当月共销售新车13.5万辆，实现同比增长8.56%。",
+    "image": "http://t15.baidu.com/it/u=3835461832,423982416&fm=225&app=113&f=JPEG?w=720&h=1280&s=F1778F743F4A4C4D407EB4C90300E0BA",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "1369397",
+    "simhash": 12367465372839134512
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "长城汽车12月销售新车13.5万辆",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "长城汽车12月销售新车13.5万辆",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A612%E6%9C%88%E9%94%80%E5%94%AE%E6%96%B0%E8%BD%A613.5%E4%B8%87%E8%BE%86"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "长城汽车12月销售新车1",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "长城汽车12月销售新车13.5万辆",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A612%E6%9C%88%E9%94%80%E5%94%AE%E6%96%B0%E8%BD%A613.5%E4%B8%87%E8%BE%86"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "56d115be4f63"
+  }
+}

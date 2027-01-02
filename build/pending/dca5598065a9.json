@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "dca5598065a9",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__762248e83888c3d6a11b06409276f339cd86b33e",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__762248e83888c3d6a11b06409276f339cd86b33e/",
+    "original_link": "https://apnews.com/article/mideast-gaza-january-1-2027-3f0e95770678ea3bff06f2b4313c986d",
+    "title": "82. 以色列空袭造成14名巴勒斯坦人死亡，以及其他中东新闻 - AP News",
+    "body": "Israeli strikes kill 14 Palestinians, and other Mideast news ( apnews.com ) 01-01 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T18:10:48+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 5220614189085582783
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "82. 以色列空袭造成14名巴勒斯坦人死亡，以及其他中东新闻 - AP News",
+      "when": "2027-01-01T18:10:48+08:00",
+      "where": [
+        "中东"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "82. 以色列空袭造成14名巴勒斯坦人死亡，以及其他中东新闻 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中东"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/mideast-gaza-january-1-2027-3f0e95770678ea3bff06f2b4313c986d"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "82. 以色列空袭造成1",
+      "keywords": [
+        "kill",
+        "News",
+        "and",
+        "巴勒斯坦",
+        "apnews",
+        "Israeli",
+        "com",
+        "other",
+        "Mideast",
+        "strikes",
+        "news",
+        "Palestinians",
+        "以色列",
+        "中东"
+      ],
+      "start_hint": "2027-01-01T18:10:48+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "82. 以色列空袭造成14名巴勒斯坦人死亡，以及其他中东新闻 - AP News",
+        "happened_at": "2027-01-01T18:10:48+08:00",
+        "reported_at": "2027-01-01T18:10:48+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__762248e83888c3d6a11b06409276f339cd86b33e/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "dca5598065a9"
+  }
+}

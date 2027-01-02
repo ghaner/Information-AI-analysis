@@ -1,0 +1,119 @@
+{
+  "article": {
+    "id": "34ccb51f2356",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__c7ac41443248881320da4c33c465689ba29f99d6",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__c7ac41443248881320da4c33c465689ba29f99d6/",
+    "original_link": "https://apnews.com/article/switzerland-crans-montana-bar-fire-anniversary-ae6b1e88e5ffc929d9d59e80f0c35380",
+    "title": "57. 哀悼者聚集在瑞士阿尔卑斯山滑雪胜地，纪念致命夜总会火灾周年 - AP News",
+    "body": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire ( apnews.com ) 01-01 #AP News",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T19:41:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 1577469975749629871
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "57. 哀悼者聚集在瑞士阿尔卑斯山滑雪胜地，纪念致命夜总会火灾周年 - AP News",
+      "when": "2027-01-01T19:41:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "57. 哀悼者聚集在瑞士阿尔卑斯山滑雪胜地，纪念致命夜总会火灾周年 - AP News",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://apnews.com/article/switzerland-crans-montana-bar-fire-anniversary-ae6b1e88e5ffc929d9d59e80f0c35380"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "57. 哀悼者聚集在瑞士",
+      "keywords": [
+        "anniversary",
+        "News",
+        "ski",
+        "fire",
+        "apnews",
+        "deadly",
+        "Alpine",
+        "nightclub",
+        "resort",
+        "mark",
+        "Mourners",
+        "com",
+        "gather",
+        "Swiss"
+      ],
+      "start_hint": "2027-01-01T19:41:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "57. 哀悼者聚集在瑞士阿尔卑斯山滑雪胜地，纪念致命夜总会火灾周年 - AP News",
+        "happened_at": "2027-01-01T19:41:00+08:00",
+        "reported_at": "2027-01-01T19:41:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__c7ac41443248881320da4c33c465689ba29f99d6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "34ccb51f2356"
+  }
+}

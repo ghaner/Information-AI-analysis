@@ -1,0 +1,116 @@
+{
+  "article": {
+    "id": "35aec2c051b7",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__aa1e5ff57f955b55e8b88a5e38222e398185d5e2",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__aa1e5ff57f955b55e8b88a5e38222e398185d5e2/",
+    "original_link": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+    "title": "23. 美伊紧张局势再度升温，当前局势如何 - PBS",
+    "body": "Where things stand as U.S.-Iran tensions rise again ( www.pbs.org ) 04:15 #PBS",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T04:15:39+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 17475226330236884405
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "23. 美伊紧张局势再度升温，当前局势如何 - PBS",
+      "when": "2027-01-02T04:15:39+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "23. 美伊紧张局势再度升温，当前局势如何 - PBS",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "23. 美伊紧张局势再度",
+      "keywords": [
+        "rise",
+        "www",
+        "things",
+        "pbs",
+        "Where",
+        "stand",
+        "tensions",
+        "org",
+        "PBS",
+        "Iran",
+        "again"
+      ],
+      "start_hint": "2027-01-02T04:15:39+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "23. 美伊紧张局势再度升温，当前局势如何 - PBS",
+        "happened_at": "2027-01-02T04:15:39+08:00",
+        "reported_at": "2027-01-02T04:15:39+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_02__aa1e5ff57f955b55e8b88a5e38222e398185d5e2/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "35aec2c051b7"
+  }
+}

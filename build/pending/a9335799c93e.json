@@ -1,0 +1,110 @@
+{
+  "article": {
+    "id": "a9335799c93e",
+    "source_id": "baidu_finance",
+    "source_name": "百度热搜·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=OpenAI%E4%B9%9F%E5%9C%A8%E5%81%B7%E5%81%B7%E5%9B%9E%E4%BC%A0%E7%94%A8%E6%88%B7%E9%9A%90%E7%A7%81%E6%95%B0%E6%8D%AE",
+    "link": "https://www.baidu.com/s?wd=OpenAI%E4%B9%9F%E5%9C%A8%E5%81%B7%E5%81%B7%E5%9B%9E%E4%BC%A0%E7%94%A8%E6%88%B7%E9%9A%90%E7%A7%81%E6%95%B0%E6%8D%AE",
+    "original_link": "",
+    "title": "OpenAI也在偷偷回传用户隐私数据",
+    "body": "近日，OpenAI被曝ChatGPT桌面端存在隐私问题。研究员测试发现，即使用户关闭隐私开关，客户端仍会将本地未提交代码、密码及密钥明文上传至服务器。OpenAI Codex负责人Tibo火速回应，承认因去年6月更新引入Bug导致此问题。目前OpenAI已部署热补丁丢弃此类数据，并承诺尽快删除误传数据。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/48bc81f3b27a5a44ca77b20bd48189d3",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "430605",
+    "simhash": 15866633518550931283
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "OpenAI也在偷偷回传用户隐私数据",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "OpenAI Codex负责人Tibo火速回应，承认因去年6月更新引入Bug导致此问题"
+      ],
+      "how": [
+        "研究员测试发现，即使用户关闭隐私开关，客户端仍会将本地未提交代码、密码及密钥明文上传至服务器"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "OpenAI也在偷偷回传用户隐私数据",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=OpenAI%E4%B9%9F%E5%9C%A8%E5%81%B7%E5%81%B7%E5%9B%9E%E4%BC%A0%E7%94%A8%E6%88%B7%E9%9A%90%E7%A7%81%E6%95%B0%E6%8D%AE"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "OpenAI也在偷偷回传",
+      "keywords": [
+        "ChatGPT",
+        "Codex",
+        "OpenAI",
+        "Bug",
+        "Tibo"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "OpenAI也在偷偷回传用户隐私数据",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=OpenAI%E4%B9%9F%E5%9C%A8%E5%81%B7%E5%81%B7%E5%9B%9E%E4%BC%A0%E7%94%A8%E6%88%B7%E9%9A%90%E7%A7%81%E6%95%B0%E6%8D%AE"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a9335799c93e"
+  }
+}

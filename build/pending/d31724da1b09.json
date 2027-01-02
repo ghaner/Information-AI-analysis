@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "d31724da1b09",
+    "source_id": "buzzing_finance",
+    "source_name": "Buzzing·财经",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__1737ada5bd2df00a7d6971550874984409227c12",
+    "link": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__1737ada5bd2df00a7d6971550874984409227c12/",
+    "original_link": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+    "title": "88. Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
+    "body": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm ( www.businessinsider.com ) 01-01 #Business Insider",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T12:53:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 4852245475604054699
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "的用户数据发送给外部公司"
+      ],
+      "what": "88. Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
+      "when": "2027-01-01T12:53:00+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "88. Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider Anthropic says it 'unintentionally' sent 2 years of user data to outside firm ( www.businessinsider.com ) 01-01 #Business Insider"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "88. Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·财经",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "的用户数据发送给外部公司",
+      "keywords": [
+        "businessinsider",
+        "户数据发送给外部公司",
+        "www",
+        "Business",
+        "says",
+        "years",
+        "firm",
+        "sent",
+        "Anthropic",
+        "user",
+        "outside",
+        "Insider",
+        "unintentionally",
+        "data",
+        "com"
+      ],
+      "start_hint": "2027-01-01T12:53:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "88. Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
+        "happened_at": "2027-01-01T12:53:00+08:00",
+        "reported_at": "2027-01-01T12:53:00+08:00",
+        "source": "https://i.buzzing.cc/finance/posts/2026/53/en_googlenews_2027_01_01__1737ada5bd2df00a7d6971550874984409227c12/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "d31724da1b09"
+  }
+}

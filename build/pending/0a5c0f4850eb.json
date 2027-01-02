@@ -1,0 +1,112 @@
+{
+  "article": {
+    "id": "0a5c0f4850eb",
+    "source_id": "baidu_internation",
+    "source_name": "百度热搜·国际",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E2%80%9C%E6%88%98%E4%BA%89%E5%8F%88%E5%BC%80%E5%A7%8B%E4%BA%86%E2%80%9D",
+    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%98%E4%BA%89%E5%8F%88%E5%BC%80%E5%A7%8B%E4%BA%86%E2%80%9D",
+    "original_link": "",
+    "title": "“战争又开始了”",
+    "body": "当地时间1月2日凌晨，美国和以色列对伊朗发动军事打击，德黑兰多个地区启动防空系统。伊朗人奥贾格对记者说：“听到爆炸声时，我知道战争又开始了。我们经历了太多，但没有人愿意看到自己的国家遭受侵略。我们希望和平，但也必须捍卫自己的国家。”",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/ab5c3027883c722fe3b9d255557acd7e",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:37+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:37+08:00",
+    "hot_score": "4053183",
+    "simhash": 8645042311220835707
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "“战争又开始了”",
+      "when": "2027-01-02T14:53:37+08:00",
+      "where": [
+        "美国"
+      ],
+      "why": [
+        "我们经历了太多，但没有人愿意看到自己的国家遭受侵略"
+      ],
+      "how": [
+        "“战争又开始了” 当地时间1月2日凌晨，美国和以色列对伊朗发动军事打击，德黑兰多个地区启动防空系统"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "战争又开始了",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%98%E4%BA%89%E5%8F%88%E5%BC%80%E5%A7%8B%E4%BA%86%E2%80%9D"
+      },
+      {
+        "text": "听到爆炸声时，我知道战争又开始了。我们经历了太多，但没有人愿意看到自己的国家遭受侵略。我们希望和平，但也必须捍卫自己的国家。",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%98%E4%BA%89%E5%8F%88%E5%BC%80%E5%A7%8B%E4%BA%86%E2%80%9D"
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "“战争又开始了”",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "美国"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·国际",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%98%E4%BA%89%E5%8F%88%E5%BC%80%E5%A7%8B%E4%BA%86%E2%80%9D"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "“战争又开始了”",
+      "keywords": [
+        "伊朗",
+        "以色列",
+        "美国"
+      ],
+      "start_hint": "2027-01-02T14:53:37+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "“战争又开始了”",
+        "happened_at": "2027-01-02T14:53:37+08:00",
+        "reported_at": "2027-01-02T14:53:37+08:00",
+        "source": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%98%E4%BA%89%E5%8F%88%E5%BC%80%E5%A7%8B%E4%BA%86%E2%80%9D"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "0a5c0f4850eb"
+  }
+}

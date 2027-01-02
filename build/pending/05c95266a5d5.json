@@ -1,0 +1,104 @@
+{
+  "article": {
+    "id": "05c95266a5d5",
+    "source_id": "baidu_realtime",
+    "source_name": "百度热搜·实时",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://baidu.com/s?wd=%E8%94%A1%E7%A3%8A%E8%A1%A8%E7%A4%BA%E5%8D%95%E5%9F%BA%E5%9B%A0%E6%B8%90%E5%86%BB%E7%97%87%E8%A2%AB%E6%94%BB%E5%85%8B",
+    "link": "https://www.baidu.com/s?wd=%E8%94%A1%E7%A3%8A%E8%A1%A8%E7%A4%BA%E5%8D%95%E5%9F%BA%E5%9B%A0%E6%B8%90%E5%86%BB%E7%97%87%E8%A2%AB%E6%94%BB%E5%85%8B",
+    "original_link": "",
+    "title": "蔡磊表示单基因渐冻症被攻克",
+    "body": "1月1日，渐冻症抗争者蔡磊发布新年公开信，透露单基因渐冻症已被攻克，药物疗效经过近五年验证，相关成果处于世界领先水平，散发型渐冻症药物研发及临床治疗也取得多项关键进展。",
+    "image": "https://fyb-2.cdn.bcebos.com/hotboard_image/69e284f02535b5cc8851f97924175527",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-02T14:53:38+08:00",
+    "pub_conf": 0.3,
+    "first_seen_at": "2027-01-02T14:53:38+08:00",
+    "hot_score": "5502033",
+    "simhash": 6324746500917291415
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "蔡磊表示单基因渐冻症被攻克",
+      "when": "2027-01-02T14:53:38+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "蔡磊表示单基因渐冻症被攻克 1月1日，渐冻症抗争者蔡磊发布新年公开信，透露单基因渐冻症已被攻克，药物疗效经过近五年验证，相关成果处于世界领先水平，散发型渐冻症药物研发及临床治疗也取得多项关键进展"
+      ],
+      "how": [
+        "蔡磊表示单基因渐冻症被攻克 1月1日，渐冻症抗争者蔡磊发布新年公开信，透露单基因渐冻症已被攻克，药物疗效经过近五年验证，相关成果处于世界领先水平，散发型渐冻症药物研发及临床治疗也取得多项关键进展"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "蔡磊表示单基因渐冻症被攻克",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "百度热搜·实时",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.baidu.com/s?wd=%E8%94%A1%E7%A3%8A%E8%A1%A8%E7%A4%BA%E5%8D%95%E5%9F%BA%E5%9B%A0%E6%B8%90%E5%86%BB%E7%97%87%E8%A2%AB%E6%94%BB%E5%85%8B"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "蔡磊表示单基因渐冻症被攻",
+      "keywords": [],
+      "start_hint": "2027-01-02T14:53:38+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "蔡磊表示单基因渐冻症被攻克",
+        "happened_at": "2027-01-02T14:53:38+08:00",
+        "reported_at": "2027-01-02T14:53:38+08:00",
+        "source": "https://www.baidu.com/s?wd=%E8%94%A1%E7%A3%8A%E8%A1%A8%E7%A4%BA%E5%8D%95%E5%9F%BA%E5%9B%A0%E6%B8%90%E5%86%BB%E7%97%87%E8%A2%AB%E6%94%BB%E5%85%8B"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "05c95266a5d5"
+  }
+}

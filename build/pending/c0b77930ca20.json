@@ -1,0 +1,115 @@
+{
+  "article": {
+    "id": "c0b77930ca20",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__4e4a2c472d2ba330154548301330511ffdc128a6",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__4e4a2c472d2ba330154548301330511ffdc128a6/",
+    "original_link": "https://www.cnn.com/2027/01/01/politics/2027-global-power-endurance-mcgurk",
+    "title": "89. 如果说2026年是转折之年，那么2027年将是耐力的考验 - CNN",
+    "body": "If 2026 was a hinge year, 2027 will be a test of endurance ( www.cnn.com ) 01-01 #CNN",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T18:00:21+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 7908342469983673218
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "89. 如果说2026年是转折之年，那么2027年将是耐力的考验 - CNN",
+      "when": "2027-01-01T18:00:21+08:00",
+      "where": [
+        "未标注"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "89. 如果说2026年是转折之年，那么2027年将是耐力的考验 - CNN If 2026 was a hinge year, 2027 will be a test of endurance ( www.cnn.com ) 01-01 #CNN"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "89. 如果说2026年是转折之年，那么2027年将是耐力的考验 - CNN",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "未标注"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.cnn.com/2027/01/01/politics/2027-global-power-endurance-mcgurk"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "89. 如果说2026年",
+      "keywords": [
+        "www",
+        "was",
+        "year",
+        "CNN",
+        "hinge",
+        "will",
+        "com",
+        "test",
+        "cnn",
+        "endurance"
+      ],
+      "start_hint": "2027-01-01T18:00:21+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "89. 如果说2026年是转折之年，那么2027年将是耐力的考验 - CNN",
+        "happened_at": "2027-01-01T18:00:21+08:00",
+        "reported_at": "2027-01-01T18:00:21+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__4e4a2c472d2ba330154548301330511ffdc128a6/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "c0b77930ca20"
+  }
+}

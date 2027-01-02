@@ -1,0 +1,121 @@
+{
+  "article": {
+    "id": "a502a81fbf32",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__200b1b3a5bfccbfe7156ff8a7dd4e369c39b1444",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__200b1b3a5bfccbfe7156ff8a7dd4e369c39b1444/",
+    "original_link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+    "title": "78. 中国国家主席习近平在新年致辞中敦促台湾民众支持“统一” - Al Jazeera",
+    "body": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address ( www.aljazeera.com ) 01-01 #Al Jazeera",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T10:54:40+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 5161216445396538339
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "78. 中国国家主席习近平在新年致辞中敦促台湾民众支持“统一” - Al Jazeera",
+      "when": "2027-01-01T10:54:40+08:00",
+      "where": [
+        "中国",
+        "台湾"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "78. 中国国家主席习近平在新年致辞中敦促台湾民众支持“统一” - Al Jazeera",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "中国",
+        "台湾"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "78. 中国国家主席习近",
+      "keywords": [
+        "Taiwanese",
+        "support",
+        "reunification",
+        "www",
+        "Year",
+        "urges",
+        "China",
+        "aljazeera",
+        "New",
+        "com",
+        "Jazeera",
+        "address",
+        "中国",
+        "台湾"
+      ],
+      "start_hint": "2027-01-01T10:54:40+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "78. 中国国家主席习近平在新年致辞中敦促台湾民众支持“统一” - Al Jazeera",
+        "happened_at": "2027-01-01T10:54:40+08:00",
+        "reported_at": "2027-01-01T10:54:40+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__200b1b3a5bfccbfe7156ff8a7dd4e369c39b1444/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "a502a81fbf32"
+  }
+}

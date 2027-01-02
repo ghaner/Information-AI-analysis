@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "53806a09fac3",
+    "source_id": "buzzing_news",
+    "source_name": "Buzzing·综合新闻",
+    "tier": 2,
+    "kind_hint": "news",
+    "degraded": false,
+    "url": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__8ca4bc8b27a121e238187ff687f6597990d9bace",
+    "link": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__8ca4bc8b27a121e238187ff687f6597990d9bace/",
+    "original_link": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+    "title": "101. 乌克兰战争简报：分析显示，俄罗斯2026年在战场上几乎没有取得进展 - The Guardian",
+    "body": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows ( www.theguardian.com ) 01-01 #The Guardian",
+    "image": "",
+    "stocks": [],
+    "plates": [],
+    "published_at": "2027-01-01T15:47:00+08:00",
+    "pub_conf": 0.9,
+    "first_seen_at": "2027-01-02T14:53:36+08:00",
+    "hot_score": "",
+    "simhash": 14241788500541352242
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": [
+        "未证实"
+      ],
+      "what": "101. 乌克兰战争简报：分析显示，俄罗斯2026年在战场上几乎没有取得进展 - The Guardian",
+      "when": "2027-01-01T15:47:00+08:00",
+      "where": [
+        "俄罗斯"
+      ],
+      "why": [
+        "未证实"
+      ],
+      "how": [
+        "未证实"
+      ]
+    },
+    "stakeholder_voices": [
+      {
+        "text": "未检索到相关方发言",
+        "source": ""
+      }
+    ],
+    "social_commentary": [
+      {
+        "text": "规则引擎不生成社会舆论，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "text": "规则引擎不生成专业解读，待 WorkBuddy LLM 精修",
+        "source": ""
+      }
+    ],
+    "related_research": [],
+    "impact": {
+      "direct": "101. 乌克兰战争简报：分析显示，俄罗斯2026年在战场上几乎没有取得进展 - The Guardian",
+      "indirect": "待 LLM 精修",
+      "scope": [
+        "俄罗斯"
+      ],
+      "a_share": {
+        "applicable": false,
+        "reason": "无可核查的 A 股业务映射，不构成可交易影响",
+        "sectors": [],
+        "stocks": [],
+        "price_effect": "",
+        "observed_move": "",
+        "market_note": "与 A 股无可核查关联，未硬凑标的"
+      }
+    },
+    "source_analysis": {
+      "first_source": "Buzzing·综合新闻",
+      "source_type": "公共媒体/平台",
+      "original_links": [
+        "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
+      ],
+      "cross_checks": [],
+      "reliability": "tier2"
+    },
+    "forecast": "待跟踪（规则引擎不生成推演）",
+    "event_anchor": {
+      "subject": "101. 乌克兰战争简报",
+      "keywords": [
+        "乌克兰",
+        "The",
+        "war",
+        "briefing",
+        "www",
+        "analysis",
+        "made",
+        "Russia",
+        "Ukraine",
+        "俄罗斯",
+        "shows",
+        "theguardian",
+        "almost",
+        "Guardian",
+        "com",
+        "advances",
+        "battlefield"
+      ],
+      "start_hint": "2027-01-01T15:47:00+08:00"
+    },
+    "delta": [
+      {
+        "kind": "claim",
+        "text": "101. 乌克兰战争简报：分析显示，俄罗斯2026年在战场上几乎没有取得进展 - The Guardian",
+        "happened_at": "2027-01-01T15:47:00+08:00",
+        "reported_at": "2027-01-01T15:47:00+08:00",
+        "source": "https://i.buzzing.cc/news/posts/2026/53/en_googlenews_2027_01_01__8ca4bc8b27a121e238187ff687f6597990d9bace/"
+      }
+    ],
+    "analysis_engine": "rule",
+    "fallback_reason": "未提供可用 LLM 密钥或调用失败",
+    "kind": "news",
+    "article_id": "53806a09fac3"
+  }
+}
